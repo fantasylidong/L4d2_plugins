@@ -1,4 +1,4 @@
-# [ANNE-AI-36] Neko 多特刷特与玩家投票套件（冷启动 !ntg 修复版） (`neko_specials_suite`)
+# [AI-36] Neko 多特刷特与玩家投票套件（冷启动 !ntg 修复版） (`neko_specials_suite`)
 
 > **定位**：基于 BinHooks 的 Neko 多特战役五件套（刷特核心 NekoSpecials + 击杀统计 NekoKillHud + 玩家投票 NekoVote + 动态服名 NekoServerName + 管理菜单 NekoAdminMenu），已修复刚开服非管理员无法用 !ntg 投票修改特感配置的问题。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-AI-36` |
+| **插件编号** | `AI-36` |
 | **所属分类** | 特感 AI 与导演刷特（`plugins/ai-spawn/neko_specials_suite`） |
 | **当前版本** | `1.0-fix` |
-| **作者 / 来源** | Neko Channel, Mr Cheng (东 修复开服首次 !ntg 失效) · 社区二改 / Anne 深度适配 |
+| **作者 / 来源** | Neko Channel, Mr Cheng (东 修复开服首次 !ntg 失效) · 社区二改与深度适配 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)`、`binhooks (Neko 体系外部前置扩展，需服主另行安装 binhooks 扩展与对应 gamedata)`、`nativevotes (仅 NekoVote.smx 需要)` |
 | **可选加速 / 协同** | `topmenus / adminmenu (仅 NekoAdminMenu.smx 需要)` |
-| **关联模块** | `ANNE-AI-01` |
+| **关联模块** | `AI-01` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`ANNE-AI-36-neko_specials_suite.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-AI-36-neko_specials_suite.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-36-neko_specials_suite.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-36-neko_specials_suite.zip) |
 | **预编译二进制 (`NekoSpecials.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`NekoSpecials.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/neko_specials_suite/NekoSpecials.smx) |
 | **插件源码 (`NekoSpecials.sp`)** | 代码审阅或二次开发 | [`NekoSpecials.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/neko_specials_suite/NekoSpecials.sp) |
 | **预编译二进制 (`NekoKillHud.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`NekoKillHud.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/neko_specials_suite/NekoKillHud.smx) |
@@ -37,14 +37,14 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Neko 多特战役独立生态套件**：基于外部 `binhooks` 扩展运行，与 Anne `infected_control` 刷特体系二选一使用。
+> **体系选型指引**：属于 **Neko 多特战役独立生态套件**：基于外部 `binhooks` 扩展运行，与 `infected_control` 刷特体系二选一使用。
 
 - **修复刚开服 `!ntg` 投票失效 Bug**：针对 Neko 多特体系刚启动时普通玩家无法呼出 `!ntg` 调整特感数量/刷特时间的问题做了专门修正。
-- **5 插件模块化按需选装**：压缩包内同时提供 `NekoSpecials.smx`（核心刷特，必装）、`NekoVote.smx`（`!ntg` 玩家投票，可选）、`NekoKillHud.smx`（击杀/友伤/Tank 伤害 HUD，可选）、`NekoServerName.smx`（动态服名，可选）、`NekoAdminMenu.smx`（`!admin` 菜单集成，可选），服主可只取所需模块放入 `plugins/`。注意：**切勿与 Anne 体系 `ANNE-AI-01 (infected_control)` 同时加载**，且运行前须先安装 Neko 社区 `binhooks` 扩展。
+- **5 插件模块化按需选装**：压缩包内同时提供 `NekoSpecials.smx`（核心刷特，必装）、`NekoVote.smx`（`!ntg` 玩家投票，可选）、`NekoKillHud.smx`（击杀/友伤/Tank 伤害 HUD，可选）、`NekoServerName.smx`（动态服名，可选）、`NekoAdminMenu.smx`（`!admin` 菜单集成，可选），服主可只取所需模块放入 `plugins/`。注意：**切勿与 `AI-01 (infected_control)` 同时加载**，且运行前须先安装 Neko 社区 `binhooks` 扩展。
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`ANNE-AI-36-neko_specials_suite.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-AI-36-neko_specials_suite.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
+1. **完整包一键安装（推荐）**：下载 [`AI-36-neko_specials_suite.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-36-neko_specials_suite.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
 2. **单文件手动安装**：将 `NekoSpecials.smx`, `NekoKillHud.smx`, `NekoVote.smx`, `NekoServerName.smx`, `NekoAdminMenu.smx` 放入 `left4dead2/addons/sourcemod/plugins/`，并按上方下载表同步放入配套的 `gamedata` / `translations` / 配置文件。
 3. **加载生效**：重启服务端或通过控制台执行 `sm plugins load NekoSpecials`。
 

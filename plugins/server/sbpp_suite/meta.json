@@ -1,0 +1,97 @@
+{
+  "id": "SRV-45",
+  "slug": "sbpp_suite",
+  "name_cn": "SourceBans++ 增强版封禁与禁言管理套件",
+  "name_en": "SourceBans++ Enhanced Suite",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.6.4",
+  "author": "SourceBans++ Dev Team, 东 (fantasylidong)",
+  "origin": "adapted",
+  "summary": "包含封禁核心 (sbpp_main)、语音/文字禁言 (sbpp_comms)、历史记录核查 (sbpp_checker)、管理员配置同步 (sbpp_admcfg) 与玩家举报 (sbpp_report) 五大组件的完整套件，深度接入 anne_db 连接复用并支持单 IP + /24 + /16 CIDR 网段封禁联查。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "sbpp_main.sp",
+      "smx": "sbpp_main.smx"
+    },
+    {
+      "sp": "sbpp_comms.sp",
+      "smx": "sbpp_comms.smx"
+    },
+    {
+      "sp": "sbpp_checker.sp",
+      "smx": "sbpp_checker.smx"
+    },
+    {
+      "sp": "sbpp_admcfg.sp",
+      "smx": "sbpp_admcfg.smx"
+    },
+    {
+      "sp": "sbpp_report.sp",
+      "smx": "sbpp_report.smx"
+    }
+  ],
+  "public_includes": [
+    "include/sourcebanspp.inc",
+    "include/sourcecomms.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/sourcebans.phrases.txt",
+    "translations/chi/sourcecomms.phrases.txt",
+    "translations/chi/sourcereport.phrases.txt",
+    "translations/da/sourcebans.phrases.txt",
+    "translations/de/sourcebans.phrases.txt",
+    "translations/de/sourcecomms.phrases.txt",
+    "translations/es/sourcecomms.phrases.txt",
+    "translations/fr/sourcebans.phrases.txt",
+    "translations/fr/sourcecomms.phrases.txt",
+    "translations/fr/sourcereport.phrases.txt",
+    "translations/hu/sourcebans.phrases.txt",
+    "translations/hu/sourcecomms.phrases.txt",
+    "translations/jp/sourcebans.phrases.txt",
+    "translations/jp/sourcecomms.phrases.txt",
+    "translations/jp/sourcereport.phrases.txt",
+    "translations/ko/sourcebans.phrases.txt",
+    "translations/ko/sourcecomms.phrases.txt",
+    "translations/ko/sourcereport.phrases.txt",
+    "translations/nl/sourcebans.phrases.txt",
+    "translations/no/sourcebans.phrases.txt",
+    "translations/pl/sourcebans.phrases.txt",
+    "translations/pl/sourcecomms.phrases.txt",
+    "translations/pl/sourcereport.phrases.txt",
+    "translations/pt/sourcecomms.phrases.txt",
+    "translations/ru/sourcebans.phrases.txt",
+    "translations/ru/sourcecomms.phrases.txt",
+    "translations/sourcebans.phrases.txt",
+    "translations/sourcecomms.phrases.txt",
+    "translations/sourcereport.phrases.txt",
+    "translations/vi/sourcebans.phrases.txt",
+    "translations/vi/sourcecomms.phrases.txt",
+    "translations/vi/sourcereport.phrases.txt",
+    "translations/zho/sourcebans.phrases.txt",
+    "translations/zho/sourcecomms.phrases.txt",
+    "translations/zho/sourcereport.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/databases.cfg.example"
+  ],
+  "extra_files": [],
+  "required_extensions": [
+    "dbi.mysql / dbi.sqlite (SourceMod Built-in)"
+  ],
+  "optional_dependencies": [
+    "SRV-01"
+  ],
+  "optional_extensions": [
+    "SRV-01 (anne_db 异步数据库连接中心，复用 sourcebans 数据库句柄)"
+  ],
+  "related_items": [
+    "SRV-01",
+    "FIX-28"
+  ]
+}

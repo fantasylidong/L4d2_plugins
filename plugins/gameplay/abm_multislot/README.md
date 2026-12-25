@@ -1,4 +1,4 @@
-# [ANNE-GP-39] ABM 5+ 多人生还者扩容与 Bot 接管系统 (`abm_multislot`)
+# [GP-39] ABM 5+ 多人生还者扩容与 Bot 接管系统 (`abm_multislot`)
 
 > 一句话定位：经典的一站式 5 人以上合作/对抗多人生还者与特感槽位管理插件，涵盖增删 Bot、闲置接管、复活传送、初始发枪与八人外观分配。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **编号** | `ANNE-GP-39` |
+| **编号** | `GP-39` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/abm_multislot`） |
 | **当前版本** | `0.1.98` (`0.1.98 Shadowysn`) |
 | **作者 / 来源** | Victor "NgBUCKWANGS" Gonzalez, Shadowysn · 社区多人服经典适配 |
 | **编译平台** | 跨平台（`Linux / Windows` 含双端签名 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks`（含 `dhooks`）、配套 [`gamedata/abm.txt`](../../../gamedata/abm.txt) |
-| **可选联动** | [`ANNE-GP-40` (`superversus_balance`)](../superversus_balance/README.md)（强烈推荐搭配，用于 5+ 多人服动态缩放 Tank 血量、尸潮与额外医疗包） |
+| **可选联动** | [`GP-40` (`superversus_balance`)](../superversus_balance/README.md)（强烈推荐搭配，用于 5+ 多人服动态缩放 Tank 血量、尸潮与额外医疗包） |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含 `abm.smx` 与双端 `gamedata/abm.txt`，解压覆盖至 `left4dead2/` 即可） | [`ANNE-GP-39-abm_multislot.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-39-abm_multislot.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含 `abm.smx` 与双端 `gamedata/abm.txt`，解压覆盖至 `left4dead2/` 即可） | [`GP-39-abm_multislot.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-39-abm_multislot.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`abm.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/abm_multislot/abm.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`abm.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/abm_multislot/abm.sp) |
 | **配套签名 (`gamedata` Raw)** | Linux / Windows 双端 `SetHumanSpec` / `TakeOverBot` / `RoundRespawn` 等签名（放入 `addons/sourcemod/gamedata/`） | [`abm.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/abm.txt) |
@@ -29,12 +29,12 @@
 - **开局第 5+ 生还者初始补给发放**：为超出原生 4 人安全屋拾取上限的额外生还者自动配发主武器（`abm_primaryweapon`）、副武器/近战（`abm_secondaryweapon`）、投掷物、医疗物品与临时药剂。
 - **全套服管交互菜单 (`!abm`)**：内置可视化管理菜单，一键执行队伍切换、指定接管某个 Bot、复活、更换 8 人角色模型、清空装备、传送以及批量创建/移除 Bot。
 - **多人体系选型与解耦提示**：
-  - **经典轻量方案**：`ANNE-GP-39` (`abm_multislot`) + [`ANNE-GP-40` (`superversus_balance`)](../superversus_balance/README.md)（后者已剥离生还者接管 SDKCall，仅负责人数关联的 Tank 血量、尸潮与医疗包平衡，二者零冲突）。
-  - **Anne 现代模块化八人真身份方案**：若使用 Anne 新版 `join` + [`ANNE-GP-41` (`survivor_identity_select`)](../survivor_identity_select/README.md) + [`ANNE-GP-42` (`survivor_identity_manager`)](../survivor_identity_manager/README.md) 套件，请**不要同时加载** `abm.smx`，以免两套 `SetHumanSpec` / `TakeOverBot` 接管逻辑竞争。
+  - **经典轻量方案**：`GP-39` (`abm_multislot`) + [`GP-40` (`superversus_balance`)](../superversus_balance/README.md)（后者已剥离生还者接管 SDKCall，仅负责人数关联的 Tank 血量、尸潮与医疗包平衡，二者零冲突）。
+  - **模块化八人真身份方案**：若使用模块化 `join` + [`GP-41` (`survivor_identity_select`)](../survivor_identity_select/README.md) + [`GP-42` (`survivor_identity_manager`)](../survivor_identity_manager/README.md) 套件，请**不要同时加载** `abm.smx`，以免两套 `SetHumanSpec` / `TakeOverBot` 接管逻辑竞争。
 
 ## 安装方法
 
-1. **推荐完整包安装**：下载 [`ANNE-GP-39-abm_multislot.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-39-abm_multislot.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. **推荐完整包安装**：下载 [`GP-39-abm_multislot.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-39-abm_multislot.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. **手动单文件安装**：
    - 将 `abm.smx` 放入 `left4dead2/addons/sourcemod/plugins/`。
    - 将 `abm.txt` 放入 `left4dead2/addons/sourcemod/gamedata/`。

@@ -1,4 +1,4 @@
-# [ANNE-GP-35] 随机混合地图组投票与跨战役连打 (`mixmap`)
+# [GP-35] 随机混合地图组投票与跨战役连打 (`mixmap`)
 
 > **一句话定位**：支持玩家发起内置投票从官图/三方图/乱序预设池中抽取 5 图混合赛程（或由管理员手动编排任意跨战役地图序列），跨章节自动保留对抗总比分与落后换边，并已原生适配合作战役、标准对抗与 [`versus_coop_mode`](../versus_coop_mode/README.md)。
 
@@ -8,13 +8,13 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **编号** | `ANNE-GP-35` |
+| **编号** | `GP-35` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/mixmap`） |
 | **当前版本** | `2.5.1-anne` |
-| **作者 / 来源** | Bred, Hitomi（参考 CMT）· 东（Anne 修复 `sm_nextmap` 参数残留与 `versus_coop_mode` 换章兼容） |
+| **作者 / 来源** | Bred, Hitomi（参考 CMT）· 东（修复 `sm_nextmap` 参数残留与 `versus_coop_mode` 换章兼容） |
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `builtinvotes` 扩展、`left4dhooks`（复用 `gamedata/left4dhooks.l4d2.txt` 中的 `CTerrorGameRules::SetCampaignScores` 签名） |
-| **可选联动** | [`ANNE-GP-33` (`versus_coop_mode`)](../versus_coop_mode/README.md)（自动识别单回合战役化换图）· `l4d2_playstats`（可选调用统计播报） |
+| **可选联动** | [`GP-33` (`versus_coop_mode`)](../versus_coop_mode/README.md)（自动识别单回合战役化换图）· `l4d2_playstats`（可选调用统计播报） |
 
 ---
 
@@ -22,7 +22,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx`、`left4dhooks.l4d2.txt`、6 语种翻译及 `cfg/mixmap/*` 6 套预设地图池与简称表，解压至 `left4dead2/` 即可） | [`ANNE-GP-35-mixmap.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-35-mixmap.zip) |
+| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx`、`left4dhooks.l4d2.txt`、6 语种翻译及 `cfg/mixmap/*` 6 套预设地图池与简称表，解压至 `left4dead2/` 即可） | [`GP-35-mixmap.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-35-mixmap.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件快速替换更新（放入 `addons/sourcemod/plugins/`） | [`l4d2_mixmap.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/mixmap/l4d2_mixmap.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`l4d2_mixmap.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/mixmap/l4d2_mixmap.sp) |
 | **GameData 签名 (`.txt` Raw)** | 放入 `addons/sourcemod/gamedata/` | [`left4dhooks.l4d2.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/left4dhooks.l4d2.txt) |
@@ -30,7 +30,7 @@
 
 ---
 
-## 三、核心功能与 Anne 定制修复说明
+## 三、核心功能与 定制修复说明
 
 1. **按章节位次/乱序标签池随机组图 + 同战役上限防重**：
    - 通过 `cfg/mixmap/*.cfg` 中的 `sm_addmap <地图代码> <标签>` 与 `sm_tagrank <标签> <顺位>` 自由构建抽签池；随包内置 6 套开箱即用预设：
@@ -41,16 +41,16 @@
    - 支持通过 `l4d2mm_max_maps_num`（默认 `2`）限制同一部战役最多入选几张章节，并支持终局救援离开后自动开启下一轮随机连打。
 2. **跨战役总分继承与特殊双章战役（C6/C7、C9/C14）无缝桥接**：
    - 专门处理 `c6m2_bedlam`、`c9m2_lots` 等双章战役结束时的分数提取与强制跨战役切图，通过 `CTerrorGameRules::SetCampaignScores` 与 `L4D2Direct_SetVSCampaignScore` 恢复两队累积比分并在落后时自动调用 `L4D2_SwapTeams()` 平衡先后手。
-3. **Anne 关键修复与多模式兼容**：
+3. **关键修复与多模式兼容**：
    - **修复 `sm_nextmap` 残留污染**：彻底清理旧版写入 `''` 导致 SourceMod 换图后异常回填旧地图名的问题，换图启动与插件卸载时均安全复位 `sm_nextmap`。
-   - **原生兼容 `coop` / `realism` / `versus` / `versus_coop_mode`**：在标准对抗下于下半场结束（`L4D2_OnEndVersusModeRound_Post`）推进下一张混合图；在合作战役或加载了 [`ANNE-GP-33` (`versus_coop_mode`)](../versus_coop_mode/README.md) 的单回合内鬼对抗模式下自动改由 `map_transition`（经 `VersusCoopMode_IsMapTransitioning()` 校验）与 `finale_vehicle_leaving` 推进赛程。
+   - **原生兼容 `coop` / `realism` / `versus` / `versus_coop_mode`**：在标准对抗下于下半场结束（`L4D2_OnEndVersusModeRound_Post`）推进下一张混合图；在合作战役或加载了 [`GP-33` (`versus_coop_mode`)](../versus_coop_mode/README.md) 的单回合内鬼对抗模式下自动改由 `map_transition`（经 `VersusCoopMode_IsMapTransitioning()` 校验）与 `finale_vehicle_leaving` 推进赛程。
 
 ---
 
 ## 四、安装步骤
 
 1. 确保服务器已安装 `builtinvotes` 与 `left4dhooks`。
-2. 下载 [`ANNE-GP-35-mixmap.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-35-mixmap.zip)，解压覆盖至服务端 `left4dead2/` 目录（自动就位 `addons/sourcemod/plugins/l4d2_mixmap.smx`、全语种翻译以及 `left4dead2/cfg/mixmap/*.cfg` 与 `mapnames.txt`）。
+2. 下载 [`GP-35-mixmap.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-35-mixmap.zip)，解压覆盖至服务端 `left4dead2/` 目录（自动就位 `addons/sourcemod/plugins/l4d2_mixmap.smx`、全语种翻译以及 `left4dead2/cfg/mixmap/*.cfg` 与 `mapnames.txt`）。
 3. 重启服务器或执行 `sm plugins load l4d2_mixmap`，玩家在游戏内输入 `!mixmap` 即可发起投票。
 
 ---

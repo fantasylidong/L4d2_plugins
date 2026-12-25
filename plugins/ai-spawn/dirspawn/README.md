@@ -1,4 +1,4 @@
-# [ANNE-AI-17] 战役导演多特刷特解锁器 (DirSpawn + MaxSpecial Unlock) (`dirspawn`)
+# [AI-17] 战役导演多特刷特解锁器 (DirSpawn + MaxSpecial Unlock) (`dirspawn`)
 
 > **定位**：面向战役 / 写实 / 绝境模式的原生导演节奏多特刷特器，通过 SourceScramble 解锁 Coop 引擎硬编码 3 特上限，保留原汁原味导演波次感。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-AI-17` |
+| **插件编号** | `AI-17` |
 | **所属分类** | 特感 AI 与导演刷特（`plugins/ai-spawn/dirspawn`） |
 | **当前版本** | `1.6.2` |
 | **作者 / 来源** | morzlee (fantasylidong) · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)`、`sourcescramble (启用 dirspawn_unlock_maxspecial 解锁战役 3 特上限时必需)` |
 | **可选加速 / 协同** | 无 |
-| **关联模块** | `ANNE-AI-01` · `ANNE-GP-17` |
+| **关联模块** | `AI-01` · `GP-17` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`ANNE-AI-17-dirspawn.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-AI-17-dirspawn.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-17-dirspawn.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-17-dirspawn.zip) |
 | **预编译二进制 (`l4d2_dirspawn.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d2_dirspawn.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/dirspawn/l4d2_dirspawn.smx) |
 | **插件源码 (`l4d2_dirspawn.sp`)** | 代码审阅或二次开发 | [`l4d2_dirspawn.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/dirspawn/l4d2_dirspawn.sp) |
 | **配套 GameData (`infected_control.txt`)** | 放入 `addons/sourcemod/gamedata/` | [`infected_control.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/infected_control.txt) |
@@ -27,14 +27,14 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Anne 3.0 有向路网刷特与全局协同层**，可同时驱动 Anne 3.0 状态机 AI（`ANNE-AI-03..09`）或 HardSI 2.0/Classic 轻量 AI（`ANNE-AI-19..28`）。
+> **体系选型指引**：属于 **3.0 有向路网刷特与全局协同层**，可同时驱动 Actions 3.0 状态机 AI（`AI-03..09`）或 HardSI 2.0/Classic 轻量 AI（`AI-19..28`）。
 
-- **战役 / 写实模式最佳拍档**：与药役强压定时刷特的 `ANNE-AI-01 (infected_control)` 不同，`dirspawn` 保留 Valve 导演系统（AIDirector）的高潮/缓和自然节奏，同时通过 `infected_control.txt` 中的 `CDirector::GetMaxPlayerZombies` 补丁突破战役模式最多 3 只特感的引擎死锁。
-- **与动态备弹插件无缝配合**：可搭配 `ANNE-GP-17 (dynamic_ammo)` 按特感强度自动缩放战役弹药补给。
+- **战役 / 写实模式最佳拍档**：与药役强压定时刷特的 `AI-01 (infected_control)` 不同，`dirspawn` 保留 Valve 导演系统（AIDirector）的高潮/缓和自然节奏，同时通过 `infected_control.txt` 中的 `CDirector::GetMaxPlayerZombies` 补丁突破战役模式最多 3 只特感的引擎死锁。
+- **与动态备弹插件无缝配合**：可搭配 `GP-17 (dynamic_ammo)` 按特感强度自动缩放战役弹药补给。
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`ANNE-AI-17-dirspawn.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-AI-17-dirspawn.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
+1. **完整包一键安装（推荐）**：下载 [`AI-17-dirspawn.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-17-dirspawn.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
 2. **单文件手动安装**：将 `l4d2_dirspawn.smx` 放入 `left4dead2/addons/sourcemod/plugins/`，并按上方下载表同步放入配套的 `gamedata` / `translations` / 配置文件。
 3. **加载生效**：重启服务端或通过控制台执行 `sm plugins load l4d2_dirspawn`。
 

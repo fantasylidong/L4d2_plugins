@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-FIX-12",
+  "id": "FIX-12",
   "slug": "door_lock",
   "name_cn": "安全门加载等待锁与三方图终点门防误锁修复",
   "name_en": "L4D2 Saferoom Locker (Custom-Map Door Verified)",
@@ -7,7 +7,7 @@
   "type": "plugin",
   "version": "2.14",
   "author": "alasfourom, morzlee",
-  "origin": "anne-enhanced",
+  "origin": "modified-community",
   "summary": "过关换图后锁定起点安全门并仅冻结生还者 Bot 等待所有玩家加载就绪；接入 anne_checkpoint_door 路网/换图触发器双重校验，彻底杜绝无起点门三方图误锁终点安全门。",
   "platform": "smx-cross-platform",
   "compiler": "spcomp64 1.12.0.7263",
@@ -35,6 +35,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-FIX-13"
+    "FIX-13"
   ]
 }

@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-47",
+  "id": "GP-47",
   "slug": "allow_cs_weapons",
   "name_cn": "全地图解除 CS 武器刷新限制内存补丁",
   "name_en": "Allow CS Weapons on Every Map (l4d2_allow_cs_weapons)",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.2",
-  "author": "Sir, AnneHappy (东)",
+  "author": "Sir, 东 (fantasylidong)",
   "origin": "adapted",
   "summary": "通过 SourceScramble 内存补丁解除 CDirectorItemManager::AreCSWeaponsAllowed 限制，并在武器生成前清除 m_bNoCSWeapons 标记以全图放行 CS 武器。",
   "platform": "smx-cross-platform-gamedata",
@@ -30,6 +30,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-46"
+    "GP-46"
   ]
 }

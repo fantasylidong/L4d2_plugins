@@ -1,4 +1,4 @@
-# [ANNE-GP-47] 全地图解除 CS 武器刷新限制内存补丁 (`allow_cs_weapons`)
+# [GP-47] 全地图解除 CS 武器刷新限制内存补丁 (`allow_cs_weapons`)
 
 > 一句话定位：通过轻量级双层拦截（`CDirectorItemManager::AreCSWeaponsAllowed` 内存补丁 + 武器生成器 `m_bNoCSWeapons` 属性清零），让所有官方图与三方地图的随机武器刷新点均可自然刷出 AWP、Scout、SG552 与 MP5 等 CS 武器。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **编号** | `ANNE-GP-47` |
+| **编号** | `GP-47` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/allow_cs_weapons`） |
 | **当前版本** | `1.2` |
-| **作者 / 来源** | Sir, AnneHappy (东) · Zonemod / Anne 竞技与合作通用补丁 |
+| **作者 / 来源** | Sir, 东 (fantasylidong) · 竞技与多特合作通用补丁 |
 | **编译平台** | 跨平台（`Linux / Windows` 含双端内存补丁签名 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `sourcescramble` 扩展、配套 [`gamedata/l4d2_allow_cs_weapons.txt`](../../../gamedata/l4d2_allow_cs_weapons.txt) |
-| **可选联动** | [`ANNE-GP-46` (`melee_in_saferoom`)](../melee_in_saferoom/README.md) · 武器属性平衡与武器限购插件 |
+| **可选联动** | [`GP-46` (`melee_in_saferoom`)](../melee_in_saferoom/README.md) · 武器属性平衡与武器限购插件 |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含 `.smx` 与双端 `gamedata`，解压覆盖至 `left4dead2/` 即可） | [`ANNE-GP-47-allow_cs_weapons.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-47-allow_cs_weapons.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含 `.smx` 与双端 `gamedata`，解压覆盖至 `left4dead2/` 即可） | [`GP-47-allow_cs_weapons.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-47-allow_cs_weapons.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d2_allow_cs_weapons.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/allow_cs_weapons/l4d2_allow_cs_weapons.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`l4d2_allow_cs_weapons.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/allow_cs_weapons/l4d2_allow_cs_weapons.sp) |
 | **配套签名 (`gamedata` Raw)** | Linux / Windows 双端 `CDirectorItemManager::AreCSWeaponsAllowed` `MemoryPatch` 配置 | [`l4d2_allow_cs_weapons.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/l4d2_allow_cs_weapons.txt) |
@@ -32,7 +32,7 @@
 
 ## 安装方法
 
-1. **推荐完整包安装**：下载 [`ANNE-GP-47-allow_cs_weapons.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-47-allow_cs_weapons.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. **推荐完整包安装**：下载 [`GP-47-allow_cs_weapons.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-47-allow_cs_weapons.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. **手动单文件安装**：
    - 确保服务端已安装 `sourcescramble` 扩展。
    - 将 `l4d2_allow_cs_weapons.smx` 放入 `left4dead2/addons/sourcemod/plugins/`。

@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-19",
+  "id": "SRV-19",
   "slug": "restrict_gamemode",
   "name_cn": "游戏模式黑白名单与难度锁定",
   "name_en": "Restricted Game Modes & Difficulty Lock",
@@ -9,7 +9,7 @@
   "authors": [
     "东"
   ],
-  "origin": "anne-original",
+  "origin": "self-authored",
   "decoupled_from": null,
   "platform": "smx-cross-platform",
   "strict_warnings": true,

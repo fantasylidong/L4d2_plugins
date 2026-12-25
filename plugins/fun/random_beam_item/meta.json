@@ -1,8 +1,8 @@
 {
-  "id": "ANNE-FUN-05",
+  "id": "FUN-05",
   "slug": "random_beam_item",
   "name_cn": "地图物资彩色光柱标记系统",
-  "name_en": "[L4D1 & L4D2] Random Beam Item (Anne Edict-Budget & Per-Client Edition)",
+  "name_en": "[L4D1 & L4D2] Random Beam Item (Edict-Budget & Per-Client Edition)",
   "category": "fun",
   "type": "plugin",
   "version": "1.1.1",
@@ -35,6 +35,6 @@
   "required_extensions": [],
   "optional_extensions": [
     "sendproxy (按客户端个性化隐藏光柱，缺失自动降级为全局显示)",
-    "ANNE-SRV-01 (anne_db 偏好入库)"
+    "SRV-01 (anne_db 偏好入库)"
   ]
 }

@@ -1,4 +1,4 @@
-# [ANNE-GP-34] 地图 Nav 导航网格变体按需重定向加载器 (`nav_variant_loader`)
+# [GP-34] 地图 Nav 导航网格变体按需重定向加载器 (`nav_variant_loader`)
 
 > **一句话定位**：通过 `DHooks` 拦截引擎底层 `IBaseFileSystem::ReadFile` 并在切换配置时主动释放 `CNavMesh::ReleaseCachedNavData` 缓存，按当前 Stripper 路径与模式配置把官方地图 `.nav` 无缝重定向至定制导航网格变体（**仅支持 Linux 服务端**）。
 
@@ -8,13 +8,13 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **编号** | `ANNE-GP-34` |
+| **编号** | `GP-34` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/nav_variant_loader`） |
 | **当前版本** | `0.2` |
 | **作者 / 来源** | morzlee（东）· 原创自研 |
 | **编译平台** | **仅 Linux (`Linux x86 SRCDS`)**<br>`依赖 Linux server_srv.so 符号签名与虚表偏移 \| spcomp64 1.12.0.7263 \| SourceMod >= 1.12` |
 | **必需依赖** | `dhooks`、配套 `gamedata/l4d2_nav_variant.txt`（仅 Linux）、映射配置 `configs/nav_variants.cfg` |
-| **可选联动** | `Stripper:Source`（自动监听 `stripper_cfg_path` 匹配守卫）· `readyup`（可选监听 `l4d_ready_cfg_name` 配置名守卫）· [`ANNE-EXT-03` (`anne_spawn_accel`)](../../../extensions/anne_spawn_accel/README.md) |
+| **可选联动** | `Stripper:Source`（自动监听 `stripper_cfg_path` 匹配守卫）· `readyup`（可选监听 `l4d_ready_cfg_name` 配置名守卫）· [`EXT-03` (`anne_spawn_accel`)](../../../extensions/anne_spawn_accel/README.md) |
 
 ---
 
@@ -22,7 +22,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx`、Linux `l4d2_nav_variant.txt` 与默认 `nav_variants.cfg`，解压至 `left4dead2/` 即可） | [`ANNE-GP-34-nav_variant_loader.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-34-nav_variant_loader.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx`、Linux `l4d2_nav_variant.txt` 与默认 `nav_variants.cfg`，解压至 `left4dead2/` 即可） | [`GP-34-nav_variant_loader.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-34-nav_variant_loader.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件快速替换更新（放入 `addons/sourcemod/plugins/`） | [`l4d2_nav_variant.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/nav_variant_loader/l4d2_nav_variant.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`l4d2_nav_variant.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/nav_variant_loader/l4d2_nav_variant.sp) |
 | **GameData 签名 (`.txt` Raw)** | 放入 `addons/sourcemod/gamedata/`（**仅 Linux `@filesystem` / `@TheNavMesh` / `ReleaseCachedNavData`**） | [`l4d2_nav_variant.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/l4d2_nav_variant.txt) |
@@ -47,7 +47,7 @@
 
 ## 四、安装步骤
 
-1. 下载 [`ANNE-GP-34-nav_variant_loader.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-34-nav_variant_loader.zip)，解压至 Linux 服务端 `left4dead2/` 目录。
+1. 下载 [`GP-34-nav_variant_loader.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-34-nav_variant_loader.zip)，解压至 Linux 服务端 `left4dead2/` 目录。
 2. 将定制的变体 `.nav` 文件放置于 `left4dead2/maps/anne_nav/`（或在 `addons/sourcemod/configs/nav_variants.cfg` 中自定义的 `maps/<subdir>/` 路径）。
 3. 根据你的 Stripper 目录设置 `l4d2_nav_variant_stripper_path`（默认匹配 `cfg/stripper/zonemod_anne`；若无需绑定特定 Stripper 目录可将其设为空字符串 `""`），切图后可通过 `sm_nav_variant_status` 验证 `current_file_read_success=1`。
 

@@ -1,0 +1,39 @@
+# [SRV-14] 击杀女巫回血奖励微插件 (`witch_kill_heal`)
+
+> **定位**：从 server.sp 拆出的击杀 Witch 实血奖励微型插件，零其他规则耦合。
+
+## 元数据与编译信息
+
+| 属性 | 详情 |
+| --- | --- |
+| **插件编号** | `SRV-14` |
+| **所属分类** | 服管运营与竞技对抗（`plugins/server/witch_kill_heal`） |
+| **当前版本** | `1.1.0` |
+| **作者 / 来源** | Caibiii, 夜羽真白, 东 · 原创自研 |
+| **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
+| **必需依赖** | 无额外强依赖（纯 SourceMod 原生运行） |
+| **可选协同模块** | `SRV-12`、`GP-07` |
+
+## 直接下载（双轨直链）
+
+| 下载项 | 适用场景 | 直接下载链接 |
+| --- | --- | --- |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`SRV-14-witch_kill_heal.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-14-witch_kill_heal.zip) |
+| **预编译二进制 (`witch_kill_heal.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`witch_kill_heal.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/witch_kill_heal/witch_kill_heal.smx) |
+| **插件源码 (`witch_kill_heal.sp`)** | 代码审阅或二次开发（放入 `addons/sourcemod/scripting/`） | [`witch_kill_heal.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/witch_kill_heal/witch_kill_heal.sp) |
+
+## 核心功能与解耦设计说明
+
+- **极简微插件设计**：仅监听 `witch_killed` 事件，为成功击杀女巫的生还者按设定值恢复永久实血（自动限制不超过最大生命值上限），方便任何战役或多特服按需单独挂载。
+
+## 安装方法
+
+1. **完整包一键安装（推荐）**：下载上方 [`SRV-14-witch_kill_heal.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-14-witch_kill_heal.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
+2. **单文件手动安装**：下载 `witch_kill_heal.smx` 放入 `left4dead2/addons/sourcemod/plugins/`；若上方下载表列出了配套的 `gamedata`、`translations` 或配置文件模板，请一并放入对应目录（首次使用 `.example` 配置模板时请复制并去掉 `.example` 后缀后按本服实际信息填写）。
+3. **加载验证**：重启服务器或在服务端控制台执行 `sm plugins load witch_kill_heal`，随后通过 `sm plugins list` 确认状态为运行中。
+
+## 核心参数与指令（ConVars & Commands）
+
+| 参数 / 指令 / 接口 | 类型与默认值 | 说明 |
+| --- | --- | --- |
+| `anne_witch_kill_heal_hp` | ConVar（默认 `"15"`） | 生还者击杀 Witch 时回复的永久实血量（0 = 关闭奖励） |

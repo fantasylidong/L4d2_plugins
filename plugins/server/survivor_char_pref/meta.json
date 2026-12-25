@@ -1,0 +1,52 @@
+{
+  "id": "SRV-07",
+  "slug": "survivor_char_pref",
+  "name_cn": "安全屋角色互换与多优先级角色偏好",
+  "name_en": "Survivor Character Swap & Preference",
+  "category": "server",
+  "type": "plugin",
+  "version": "2.0.0",
+  "author": "东, morzlee (Decoupled)",
+  "origin": "self-authored",
+  "summary": "从 join.sp 解耦的安全屋角色互换 (!swapchar)、模型菜单 (!csc) 与多优先级角色偏好 (!cpref)，支持对接 rpg_system 或独立走 anne_db 持久化，在 PVE 角色选择插件启用时自动让权。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "survivor_char_pref.sp",
+      "smx": "survivor_char_pref.smx"
+    }
+  ],
+  "public_includes": [
+    "include/anne_survivor_pref.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/join.phrases.txt",
+    "translations/join.phrases.txt",
+    "translations/jp/join.phrases.txt",
+    "translations/ko/join.phrases.txt",
+    "translations/vi/join.phrases.txt",
+    "translations/zho/join.phrases.txt"
+  ],
+  "configs": [
+    "configs/sql/survivor_preferences.sql"
+  ],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "anne_db (SRV-01)",
+    "rpg_system (STA-03)",
+    "survivor_identity_select (GP-41)"
+  ],
+  "related_items": [
+    "SRV-01",
+    "SRV-05",
+    "STA-03",
+    "GP-41"
+  ],
+  "extra_files": []
+}

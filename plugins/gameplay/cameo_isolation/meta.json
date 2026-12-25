@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-44",
+  "id": "GP-44",
   "slug": "cameo_isolation",
   "name_cn": "短暂时刻一代客串演出与生还者跨代角色隔离保护",
   "name_en": "L4D1 Cameo Guardian Performance Isolation (l4d2_cameo_isolation)",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.0.4",
-  "author": "Easy, DeepSeek, AnneHappy (东)",
+  "author": "Easy, DeepSeek, 东 (fantasylidong)",
   "origin": "self-authored",
   "summary": "在开放一代角色的服务器上隔离《短暂时刻》等客串地图的一代守护者演出（Team 4）与在场生还者队伍（Team 2），防止玩家被抓去定身摆造型或误传送。",
   "platform": "smx-cross-platform-gamedata",
@@ -30,8 +30,8 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-41",
-    "ANNE-GP-42",
-    "ANNE-GP-45"
+    "GP-41",
+    "GP-42",
+    "GP-45"
   ]
 }

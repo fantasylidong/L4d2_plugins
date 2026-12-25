@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-GP-10",
+  "id": "GP-10",
   "slug": "weapon_limits",
   "name_cn": "战役安全屋与全局武器拾取数量限制",
   "name_en": "L4D Weapon Limits (Coop Saferoom Edition)",
@@ -28,8 +28,8 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-11",
-    "ANNE-GP-12",
-    "ANNE-GP-13"
+    "GP-11",
+    "GP-12",
+    "GP-13"
   ]
 }

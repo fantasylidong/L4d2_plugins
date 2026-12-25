@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-GP-04",
+  "id": "GP-04",
   "slug": "tank_facts_announce",
   "name_cn": "Tank 拳击/投石/打铁战绩统计播报（适配让克）",
   "name_en": "L4D2 Tank Facts Announce (TankSwap Compatible)",
@@ -31,11 +31,11 @@
   ],
   "required_extensions": [],
   "optional_extensions": [
-    "ANNE-GP-03 (tankswap)"
+    "GP-03 (tankswap)"
   ],
   "related_items": [
-    "ANNE-GP-01",
-    "ANNE-GP-03",
-    "ANNE-GP-05"
+    "GP-01",
+    "GP-03",
+    "GP-05"
   ]
 }

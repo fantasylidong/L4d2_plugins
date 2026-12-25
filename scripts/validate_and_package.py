@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Validate repository metadata, dependencies, binary headers, and credential safety,
-and optionally package individual <ID>-<slug>.zip + category ANNE-BUNDLE-*.zip archives
-for GitHub Releases.
+Validate repository metadata, GitHub Actions workflow YAML/expressions, dependencies,
+binary headers, and credential safety, and optionally package individual <ID>-<slug>.zip
++ category L4D2-BUNDLE-*.zip archives for GitHub Releases.
 """
 
 from __future__ import annotations
@@ -18,16 +18,21 @@ import zipfile
 from pathlib import Path
 from typing import Any
 
+try:
+    import yaml  # type: ignore[import-untyped]
+except ImportError:
+    yaml = None
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
 CATEGORY_PREFIX_MAP: dict[str, tuple[str, str]] = {
-    "extensions": ("ANNE-EXT", "ANNE-BUNDLE-EXT"),
-    "ai-spawn": ("ANNE-AI", "ANNE-BUNDLE-AI"),
-    "gameplay": ("ANNE-GP", "ANNE-BUNDLE-GP"),
-    "server": ("ANNE-SRV", "ANNE-BUNDLE-SRV"),
-    "stats-rpg": ("ANNE-STA", "ANNE-BUNDLE-STA"),
-    "fixes": ("ANNE-FIX", "ANNE-BUNDLE-FIX"),
-    "fun": ("ANNE-FUN", "ANNE-BUNDLE-FUN"),
+    "extensions": ("EXT", "L4D2-BUNDLE-EXT"),
+    "ai-spawn": ("AI", "L4D2-BUNDLE-AI"),
+    "gameplay": ("GP", "L4D2-BUNDLE-GP"),
+    "server": ("SRV", "L4D2-BUNDLE-SRV"),
+    "stats-rpg": ("STA", "L4D2-BUNDLE-STA"),
+    "fixes": ("FIX", "L4D2-BUNDLE-FIX"),
+    "fun": ("FUN", "L4D2-BUNDLE-FUN"),
 }
 
 VALID_PLATFORMS = {
@@ -58,6 +63,101 @@ FORBIDDEN_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
 ]
 
 BINARY_SUFFIXES = {".smx", ".so", ".dll", ".exe", ".zip", ".gz", ".xz", ".vpk", ".mdl", ".vtf", ".mp3", ".wav"}
+
+
+def validate_workflow_expression_string(text: str, node_path: str, rel_file: str, errors: list[str]) -> int:
+    """Verify every '${{' in a parsed YAML string has a matching '}}' and no inline '#'."""
+    count = 0
+    depth = 0
+    in_sq = False
+    i = 0
+    while i < len(text):
+        if depth == 0:
+            if text.startswith("${{", i):
+                depth = 1
+                in_sq = False
+                count += 1
+                i += 3
+                continue
+            i += 1
+        else:
+            ch = text[i]
+            if ch == "'":
+                if in_sq and i + 1 < len(text) and text[i + 1] == "'":
+                    i += 2
+                    continue
+                in_sq = not in_sq
+                i += 1
+                continue
+            if not in_sq and text.startswith("}}", i):
+                depth = 0
+                i += 2
+                continue
+            if not in_sq and text.startswith("${{", i):
+                errors.append(f"[WORKFLOW] Nested unclosed '${{{{' in {rel_file} ({node_path}): {text!r}")
+                return count
+            if not in_sq and ch == "#":
+                errors.append(
+                    f"[WORKFLOW] Unquoted '#' inside '${{{{ ... }}}}' expression in {rel_file} ({node_path}): {text!r}"
+                )
+                return count
+            if not in_sq and ch in ("\r", "\n"):
+                errors.append(f"[WORKFLOW] Multi-line unclosed '${{{{' in {rel_file} ({node_path}): {text!r}")
+                return count
+            i += 1
+
+    if depth != 0:
+        errors.append(
+            f"[WORKFLOW] Unclosed '${{{{' expression (truncated by YAML '#' comment?) in {rel_file} ({node_path}): {text!r}"
+        )
+    return count
+
+
+def validate_github_workflows(errors: list[str]) -> int:
+    wf_dir = REPO_ROOT / ".github" / "workflows"
+    if not wf_dir.is_dir():
+        return 0
+    wf_files = sorted(list(wf_dir.glob("*.yml")) + list(wf_dir.glob("*.yaml")))
+    if not wf_files or yaml is None:
+        return 0
+
+    for wf in wf_files:
+        rel = wf.relative_to(REPO_ROOT).as_posix()
+        raw = wf.read_text(encoding="utf-8")
+        try:
+            doc = yaml.safe_load(raw)
+        except Exception as exc:
+            errors.append(f"[WORKFLOW] Invalid YAML in {rel}: {exc}")
+            continue
+
+        if not isinstance(doc, dict) or not isinstance(doc.get("jobs"), dict):
+            errors.append(f"[WORKFLOW] Missing top-level 'jobs' mapping in {rel}")
+            continue
+
+        def walk(node: Any, path: str) -> int:
+            total = 0
+            if isinstance(node, dict):
+                for k, v in node.items():
+                    if isinstance(k, str):
+                        total += validate_workflow_expression_string(k, f"{path}.<key:{k}>", rel, errors)
+                    total += walk(v, f"{path}.{k}")
+            elif isinstance(node, list):
+                for idx, item in enumerate(node):
+                    total += walk(item, f"{path}[{idx}]")
+            elif isinstance(node, str):
+                total += validate_workflow_expression_string(node, path, rel, errors)
+            return total
+
+        ast_expr_count = walk(doc, "root")
+        raw_expr_count = sum(
+            line.count("${{") for line in raw.splitlines() if not line.lstrip().startswith("#")
+        )
+        if ast_expr_count != raw_expr_count:
+            errors.append(
+                f"[WORKFLOW] Parsed expression count ({ast_expr_count}) != raw non-comment '${{{{' count "
+                f"({raw_expr_count}) in {rel} (check for unquoted '#' truncating YAML lines)"
+            )
+    return len(wf_files)
 
 
 def scan_security_and_private_files(errors: list[str]) -> int:
@@ -389,9 +489,9 @@ def package_all(
 
     # Master ALL bundle
     if all_bundle_files:
-        all_path = out_dir / "ANNE-BUNDLE-ALL.zip"
+        all_path = out_dir / "L4D2-BUNDLE-ALL.zip"
         all_info = (
-            f"Bundle     : ANNE-BUNDLE-ALL\n"
+            f"Bundle     : L4D2-BUNDLE-ALL\n"
             f"Total Items: {len(validated)}\n"
             f"Build      : #{build_number}\n"
             f"Commit     : {commit_sha}\n"
@@ -432,6 +532,7 @@ def main() -> int:
     args = parser.parse_args()
 
     errors: list[str] = []
+    wf_checked = validate_github_workflows(errors)
     scanned = scan_security_and_private_files(errors)
     items = discover_item_dirs()
 
@@ -448,6 +549,7 @@ def main() -> int:
 
     print(
         f"Validation PASSED: {len(validated)} catalog item(s) verified, "
+        f"{wf_checked} workflow file(s) AST-checked, "
         f"{scanned} text file(s) clean of credentials/private assets."
     )
 

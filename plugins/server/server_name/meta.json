@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-17",
+  "id": "SRV-17",
   "slug": "server_name",
   "name_cn": "动态服务器主机名",
   "name_en": "Dynamic Server Hostname",
@@ -10,7 +10,7 @@
     "Sir",
     "东"
   ],
-  "origin": "anne-adapted",
+  "origin": "modified-community",
   "decoupled_from": null,
   "platform": "smx-cross-platform",
   "strict_warnings": true,
@@ -22,7 +22,7 @@
   ],
   "dependencies": [],
   "optional_dependencies": [
-    "ANNE-SRV-43"
+    "SRV-43"
   ],
   "required_extensions": [],
   "public_includes": [],
@@ -44,6 +44,6 @@
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-43"
+    "SRV-43"
   ]
 }

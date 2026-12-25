@@ -1,25 +1,25 @@
-# [ANNE-SRV-43] Confogl 竞技与多特模式配置管理框架 (`confoglcompmod`)
+# [SRV-43] Confogl 竞技与多特模式配置管理框架 (`confoglcompmod`)
 
-> **定位**：L4D2 药役对抗（ZoneMod / NextMod / Apex）与 Anne 多特合作（AnneHappy / AllCharger / Alone / 1vHT）统一依赖的底层模式生命周期、ConVar 锁定、地图坐标库与物资管控核心框架。
+> **定位**：L4D2 药役对抗（ZoneMod / NextMod / Apex）与多特合作（多特战役 / 特训 / 单人模式）统一依赖的底层模式生命周期、ConVar 锁定、地图坐标库与物资管控核心框架。
 
 ## 元数据与编译信息
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-SRV-43` |
+| **插件编号** | `SRV-43` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/confoglcompmod`） |
 | **当前版本** | `2.6.1` |
-| **作者 / 来源** | Confogl Team, A1m`, `AnneHappy` · Anne 兼容框架构建版 |
+| **作者 / 来源** | Confogl Team, A1m` · 多模式兼容框架构建版 |
 | **编译平台** | 跨平台含双端签名（`Linux / Windows` SMX 字节码 + 双端 `left4dhooks.l4d2.txt` \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks`（含 `dhooks` 及 `gamedata/left4dhooks.l4d2.txt`） |
-| **可选协同依赖** | [`ANNE-SRV-02` (`anne_cvar_shield`)](../anne_cvar_shield/README.md)（投票参数免被模式重载覆盖） · [`ANNE-SRV-42` (`confogl_autoloader`)](../confogl_autoloader/README.md)（冷启动自动加载默认配置） |
-| **关联模块** | [`ANNE-SRV-02` (`anne_cvar_shield`)](../anne_cvar_shield/README.md) · [`ANNE-SRV-32` (`specrates`)](../specrates/README.md) · [`ANNE-SRV-37` (`player_count_unload_mode`)](../player_count_unload_mode/README.md) · [`ANNE-SRV-42` (`confogl_autoloader`)](../confogl_autoloader/README.md) |
+| **可选协同依赖** | [`SRV-02` (`anne_cvar_shield`)](../anne_cvar_shield/README.md)（投票参数免被模式重载覆盖） · [`SRV-42` (`confogl_autoloader`)](../confogl_autoloader/README.md)（冷启动自动加载默认配置） |
+| **关联模块** | [`SRV-02` (`anne_cvar_shield`)](../anne_cvar_shield/README.md) · [`SRV-32` (`specrates`)](../specrates/README.md) · [`SRV-37` (`player_count_unload_mode`)](../player_count_unload_mode/README.md) · [`SRV-42` (`confogl_autoloader`)](../confogl_autoloader/README.md) |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx`、`confogl.inc`、`left4dhooks.l4d2.txt`、`mapinfo.txt`、`saferoominfo.txt` 与 6 语种翻译，解压覆盖至 `left4dead2/`） | [`ANNE-SRV-43-confoglcompmod.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-SRV-43-confoglcompmod.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx`、`confogl.inc`、`left4dhooks.l4d2.txt`、`mapinfo.txt`、`saferoominfo.txt` 与 6 语种翻译，解压覆盖至 `left4dead2/`） | [`SRV-43-confoglcompmod.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-43-confoglcompmod.zip) |
 | **预编译二进制 (`confoglcompmod.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`confoglcompmod.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/confoglcompmod/confoglcompmod.smx) |
 | **主入口源码 (`confoglcompmod.sp`)** | 主入口源码（17 个功能子模块位于同目录 `confoglcompmod/`） | [`confoglcompmod.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/confoglcompmod/confoglcompmod.sp) |
 | **公共头文件 (`confogl.inc`)** | 供上层插件调用 `LGO_IsMatchModeLoaded`、`LGO_BuildConfigPath`、`LGO_GetMapValue*` 等 Native | [`confogl.inc`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/include/confogl.inc) |
@@ -45,7 +45,7 @@
 ## 安装方法
 
 1. **前置条件**：确保服务端已安装 `left4dhooks` 扩展。
-2. **完整包一键安装（推荐）**：下载 [`ANNE-SRV-43-confoglcompmod.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-SRV-43-confoglcompmod.zip)，解压覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`configs/` 与 `translations/`），并准备 `cfg/cfgogl/<你的模式>/` 与 `addons/sourcemod/configs/matchmodes.txt`。
+2. **完整包一键安装（推荐）**：下载 [`SRV-43-confoglcompmod.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-43-confoglcompmod.zip)，解压覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`configs/` 与 `translations/`），并准备 `cfg/cfgogl/<你的模式>/` 与 `addons/sourcemod/configs/matchmodes.txt`。
 3. **加载生效**：重启服务器或执行 `sm plugins load confoglcompmod`。
 
 ## 核心参数与指令清单（ConVars & Commands）

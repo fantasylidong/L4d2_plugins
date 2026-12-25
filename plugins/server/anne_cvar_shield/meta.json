@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-SRV-02",
+  "id": "SRV-02",
   "slug": "anne_cvar_shield",
-  "name_cn": "Anne CVar 参数保护与持久化盾",
-  "name_en": "Anne CVar Shield",
+  "name_cn": "CVar 参数保护与持久化护盾",
+  "name_en": "ConVar Protection & Persistence Shield",
   "category": "server",
   "type": "plugin",
   "version": "2.3.0",
-  "author": "morzlee / AnneHappy",
+  "author": "morzlee",
   "origin": "self-authored",
   "summary": "保护投票与管理员设定的核心 ConVar 免受换图/模式配置重载覆盖，支持作用域锁定与自动回滚。",
   "platform": "smx-cross-platform",
@@ -28,9 +28,9 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-03",
-    "ANNE-SRV-20",
-    "ANNE-SRV-21"
+    "SRV-03",
+    "SRV-20",
+    "SRV-21"
   ],
   "extra_files": []
 }

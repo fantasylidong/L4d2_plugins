@@ -1,4 +1,4 @@
-# [ANNE-EXT-02] Anne NextBot 调度与路径快照守护拓展 (`anne_nextbot`)
+# [EXT-02] NextBot 调度与路径快照守护拓展 (`anne_nextbot`)
 
 > **一句话定位**：L4D2 SourceMod 原生 C++ NextBot 基础设施扩展——提供 **`SurvivorBot::IsReachable` 空指针防崩**、**刷特期 Steam 详情上报节流**、**Bot 冗余全图实体扫描跳过**、**分兵种 NextBot 刷新频率调度**，以及全服唯一的 **`PathFollower::Update` 安全路径快照分发 Broker**。
 
@@ -8,7 +8,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **拓展编号** | `ANNE-EXT-02` |
+| **拓展编号** | `EXT-02` |
 | **所属分类** | 原生与定制 C++ 拓展（`extensions/anne_nextbot`） |
 | **当前版本** | `1.4.1` |
 | **作者 / 来源** | 东 (`AnneHappy`) · 原创自研 C++ 拓展 |
@@ -21,7 +21,7 @@
 
 | 下载项 | 适用平台 / 场景 | 下载直链 |
 | --- | --- | --- |
-| **双端开箱即用完整包 (`.zip`)** | Linux & Windows 通用（含 `.so` + `.dll` + `.autoload` + `gamedata` + `.inc`，解压至 `left4dead2/` 即可） | [`ANNE-EXT-02-anne_nextbot.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-EXT-02-anne_nextbot.zip) |
+| **双端开箱即用完整包 (`.zip`)** | Linux & Windows 通用（含 `.so` + `.dll` + `.autoload` + `gamedata` + `.inc`，解压至 `left4dead2/` 即可） | [`EXT-02-anne_nextbot.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/EXT-02-anne_nextbot.zip) |
 | **Linux 拓展二进制 (`.so` Raw)** | Linux SRCDS (`addons/sourcemod/extensions/`) | [`anne_nextbot.ext.2.l4d2.so`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/anne_nextbot/bin/anne_nextbot.ext.2.l4d2.so) |
 | **Windows 拓展二进制 (`.dll` Raw)** | Windows SRCDS (`addons/sourcemod/extensions/`) | [`anne_nextbot.ext.2.l4d2.dll`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/anne_nextbot/bin/anne_nextbot.ext.2.l4d2.dll) |
 | **自动加载声明 (`.autoload` Raw)** | 放入 `addons/sourcemod/extensions/` 随服自动启用 | [`anne_nextbot.autoload`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/anne_nextbot/anne_nextbot.autoload) |
@@ -52,7 +52,7 @@
 
 ## 四、安装与核验步骤
 
-1. 下载 [`ANNE-EXT-02-anne_nextbot.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-EXT-02-anne_nextbot.zip)，直接解压覆盖至服务端 `left4dead2/` 目录。
+1. 下载 [`EXT-02-anne_nextbot.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/EXT-02-anne_nextbot.zip)，直接解压覆盖至服务端 `left4dead2/` 目录。
 2. **重启 SRCDS 进程**以加载新版共享库。
 3. 在服务端控制台执行：
    ```text

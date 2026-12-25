@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-AI-07",
+  "id": "AI-07",
   "slug": "ai_smoker3",
-  "name_cn": "Anne 3.0 Smoker 掩体拉扯与横移规避 AI",
-  "name_en": "Anne 3.0 Smoker Behavior AI (ai_smoker3)",
+  "name_cn": "Actions 3.0 Smoker 掩体拉扯与横移规避 AI",
+  "name_en": "Actions 3.0 Smoker Behavior AI (ai_smoker3)",
   "category": "ai-spawn",
   "type": "plugin",
   "version": "1.0.1.8",
-  "author": "夜羽真白, AnneHappy (morzlee)",
+  "author": "夜羽真白, morzlee",
   "origin": "self-authored",
   "summary": "基于 Actions 状态机的第三代 Smoker AI：支持准星规避横移连跳、高处/视野边缘瞬拉、被砍断舌后自动寻找掩体脱战等高级策略。",
   "platform": "smx-cross-platform-gamedata",
@@ -28,17 +28,17 @@
   "configs": [],
   "extra_files": [],
   "required_extensions": [
-    "ANNE-EXT-04 (actions >= 3.7.6-anne.2)",
+    "EXT-04 (actions >= 3.7.6-anne.2)",
     "left4dhooks (dhooks)"
   ],
   "optional_extensions": [
-    "ANNE-EXT-02 (anne_nextbot >= 1.4.1)",
-    "ANNE-EXT-03 (anne_spawn_accel)"
+    "EXT-02 (anne_nextbot >= 1.4.1)",
+    "EXT-03 (anne_spawn_accel)"
   ],
   "related_items": [
-    "ANNE-EXT-02",
-    "ANNE-EXT-04",
-    "ANNE-AI-02",
-    "ANNE-AI-25"
+    "EXT-02",
+    "EXT-04",
+    "AI-02",
+    "AI-25"
   ]
 }

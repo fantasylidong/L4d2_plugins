@@ -1,4 +1,4 @@
-# [ANNE-SRV-25] 战役与三方图原生投票换图 (`map_vote`)
+# [SRV-25] 战役与三方图原生投票换图 (`map_vote`)
 
 > **定位**：基于原生投票库与引擎任务解析的官图/三方图双分类可视化投票换图插件（支持多语种战役名与章节名本地化）。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-SRV-25` |
+| **插件编号** | `SRV-25` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/map_vote`） |
 | **当前版本** | `0.9.5-custom` |
-| **作者 / 来源** | fdxx, Anne Team · 深度定制增强 (Anne Adapted) |
+| **作者 / 来源** | fdxx, 东 (fantasylidong) · 深度定制增强 |
 | **编译平台** | 跨平台 + GameData（`Linux / Windows` SMX 字节码与双端签名配置 \| `spcomp64 1.12.0.7263`） |
-| **必需依赖** | `ANNE-SRV-24`、`left4dhooks` |
+| **必需依赖** | `SRV-24`、`left4dhooks` |
 | **可选协同模块** | 无（独立单功能运行） |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`ANNE-SRV-25-map_vote.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-SRV-25-map_vote.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`SRV-25-map_vote.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-25-map_vote.zip) |
 | **预编译二进制 (`l4d2_map_vote.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d2_map_vote.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/map_vote/l4d2_map_vote.smx) |
 | **插件源码 (`l4d2_map_vote.sp`)** | 代码审阅或二次开发（放入 `addons/sourcemod/scripting/`） | [`l4d2_map_vote.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/map_vote/l4d2_map_vote.sp) |
 | **签名数据 (`l4d2_map_vote.txt`)** | 放入 `addons/sourcemod/gamedata/` | [`l4d2_map_vote.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/l4d2_map_vote.txt) |
@@ -32,7 +32,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载上方 [`ANNE-SRV-25-map_vote.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-SRV-25-map_vote.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
+1. **完整包一键安装（推荐）**：下载上方 [`SRV-25-map_vote.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-25-map_vote.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
 2. **单文件手动安装**：下载 `l4d2_map_vote.smx` 放入 `left4dead2/addons/sourcemod/plugins/`；若上方下载表列出了配套的 `gamedata`、`translations` 或配置文件模板，请一并放入对应目录（首次使用 `.example` 配置模板时请复制并去掉 `.example` 后缀后按本服实际信息填写）。
 3. **加载验证**：重启服务器或在服务端控制台执行 `sm plugins load l4d2_map_vote`，随后通过 `sm plugins list` 确认状态为运行中。
 

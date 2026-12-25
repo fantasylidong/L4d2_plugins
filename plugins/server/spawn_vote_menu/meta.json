@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-20",
+  "id": "SRV-20",
   "slug": "spawn_vote_menu",
   "name_cn": "刷特参数与预设投票菜单",
   "name_en": "Special Infected Spawn Vote Menu",
@@ -7,10 +7,10 @@
   "type": "plugin",
   "version": "1.0.8",
   "authors": [
-    "Anne Team",
+    "东 (fantasylidong)",
     "东"
   ],
-  "origin": "anne-original",
+  "origin": "self-authored",
   "decoupled_from": null,
   "platform": "smx-cross-platform",
   "strict_warnings": true,
@@ -22,9 +22,9 @@
   ],
   "dependencies": [],
   "optional_dependencies": [
-    "ANNE-SRV-01",
-    "ANNE-SRV-02",
-    "ANNE-AI-01"
+    "SRV-01",
+    "SRV-02",
+    "AI-01"
   ],
   "required_extensions": [
     "builtinvotes"
@@ -53,17 +53,16 @@
     "vote",
     "spawn",
     "special-infected",
-    "builtinvotes",
-    "annehappy"
+    "builtinvotes"
   ],
   "summary": "专为多特战役设计的 BuiltinVotes 可视化刷特数量与刷新秒数分级投票菜单（!spawnvote / !sivote），原生联动护盾与预设持久化。",
-  "author": "Anne Team, 东",
+  "author": "东 (fantasylidong)",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-01",
-    "ANNE-SRV-02",
-    "ANNE-AI-01"
+    "SRV-01",
+    "SRV-02",
+    "AI-01"
   ]
 }

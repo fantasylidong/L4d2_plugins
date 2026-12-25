@@ -1,4 +1,4 @@
-# [ANNE-SRV-27] ACS 自动战役轮换与切图套件 (`acs_map_switcher`)
+# [SRV-27] ACS 自动战役轮换与切图套件 (`acs_map_switcher`)
 
 > **定位**：完整的 Automatic Campaign Switcher (ACS v2.3.0) 自动战役轮换与终局提前投票套件（一次性打包 acs + l4d2_mission_manager + l4d2_changelevel 三件套及中英翻译）。
 
@@ -6,10 +6,10 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-SRV-27` |
+| **插件编号** | `SRV-27` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/acs_map_switcher`） |
 | **当前版本** | `2.3.0` |
-| **作者 / 来源** | Chris Pringle, Target, Lux · 深度定制增强 (Anne Adapted) |
+| **作者 / 来源** | Chris Pringle, Target, Lux · 深度定制增强 |
 | **编译平台** | 跨平台 + GameData（`Linux / Windows` SMX 字节码与双端签名配置 \| `spcomp64 1.12.0.7263`） |
 | **必需依赖** | 无额外强依赖（纯 SourceMod 原生运行） |
 | **可选协同模块** | 无（独立单功能运行） |
@@ -18,7 +18,7 @@
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`ANNE-SRV-27-acs_map_switcher.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-SRV-27-acs_map_switcher.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`SRV-27-acs_map_switcher.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-27-acs_map_switcher.zip) |
 | **预编译二进制 (`acs.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`acs.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/acs_map_switcher/acs.smx) |
 | **插件源码 (`acs.sp`)** | 代码审阅或二次开发（放入 `addons/sourcemod/scripting/`） | [`acs.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/acs_map_switcher/acs.sp) |
 | **预编译二进制 (`l4d2_mission_manager.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d2_mission_manager.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/acs_map_switcher/l4d2_mission_manager.smx) |
@@ -40,7 +40,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载上方 [`ANNE-SRV-27-acs_map_switcher.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-SRV-27-acs_map_switcher.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
+1. **完整包一键安装（推荐）**：下载上方 [`SRV-27-acs_map_switcher.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-27-acs_map_switcher.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
 2. **单文件手动安装**：下载 `acs.smx`、`l4d2_mission_manager.smx`、`l4d2_changelevel.smx` 放入 `left4dead2/addons/sourcemod/plugins/`；若上方下载表列出了配套的 `gamedata`、`translations` 或配置文件模板，请一并放入对应目录（首次使用 `.example` 配置模板时请复制并去掉 `.example` 后缀后按本服实际信息填写）。
 3. **加载验证**：重启服务器或在服务端控制台执行 `sm plugins load acs && sm plugins load l4d2_mission_manager && sm plugins load l4d2_changelevel`，随后通过 `sm plugins list` 确认状态为运行中。
 

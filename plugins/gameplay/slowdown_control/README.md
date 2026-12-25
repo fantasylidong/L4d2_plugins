@@ -1,4 +1,4 @@
-# [ANNE-GP-05] 枪械受击与涉水减速精细控制（适配让克） (`slowdown_control`)
+# [GP-05] 枪械受击与涉水减速精细控制（适配让克） (`slowdown_control`)
 
 > 一句话定位：精细接管生还者与特感/Tank 的涉水移速、单发枪械命中减速权重及下蹲移速，兼容 tankswap 让克防重复刷屏。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-GP-05` |
+| **插件编号** | `GP-05` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/slowdown_control`） |
 | **当前版本** | `2.7.2` |
 | **作者 / 来源** | Visor, Sir, darkid, Forgetest, A1m`, Derpduck, 东 · 旧仓 `2.7.2` 定制增强版（修复 `OnIsTankPass` 原型并软依赖 `tankswap`） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
-| **可选联动 / 配套模块** | [`ANNE-GP-03` Tank 让克面板](../tankswap/README.md)（可选软联动） · [`ANNE-GP-11` 枪械属性修改器](../weapon_attributes/README.md) |
+| **可选联动 / 配套模块** | [`GP-03` Tank 让克面板](../tankswap/README.md)（可选软联动） · [`GP-11` 枪械属性修改器](../weapon_attributes/README.md) |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`ANNE-GP-05-slowdown_control.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-05-slowdown_control.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-05-slowdown_control.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-05-slowdown_control.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d2_slowdown_control.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/slowdown_control/l4d2_slowdown_control.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅与二次开发 | [`l4d2_slowdown_control.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/slowdown_control/l4d2_slowdown_control.sp) |
 | **多语言翻译文件 (`.phrases.txt` Raw)** | 放入 `addons/sourcemod/translations/`（完整多语种随 `.zip` 打包） | [`l4d2_slowdown_control.phrases.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/translations/l4d2_slowdown_control.phrases.txt) |
@@ -31,7 +31,7 @@
 
 ## 安装方法
 
-1. **推荐方式（完整包覆盖）**：下载上方 [`ANNE-GP-05-slowdown_control.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-05-slowdown_control.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
+1. **推荐方式（完整包覆盖）**：下载上方 [`GP-05-slowdown_control.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-05-slowdown_control.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
 2. **单文件热更方式**：将 [`l4d2_slowdown_control.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/slowdown_control/l4d2_slowdown_control.smx) 放入 `left4dead2/addons/sourcemod/plugins/`（若上方列有配套 `gamedata` 或 `translations`，请确保对应目录已存在该文件）。
 3. 重启服务器或在服务端控制台执行 `sm plugins load l4d2_slowdown_control` 即可生效。
 

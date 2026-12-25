@@ -1,13 +1,13 @@
 {
-  "id": "ANNE-FIX-06",
+  "id": "FIX-06",
   "slug": "block_no_steam_logon",
   "name_cn": "No Steam Logon 瞬断防踢保护",
   "name_en": "Block No Steam Logon",
   "category": "fixes",
   "type": "plugin",
   "version": "1.2.4-anne",
-  "author": "blueblur, AnneHappy",
-  "origin": "anne-enhanced",
+  "author": "blueblur, 东 (fantasylidong)",
+  "origin": "modified-community",
   "summary": "拦截 Steam 会话波动引起的验证响应码 1（未连接 Steam）与 6（票据取消）误踢，同时保留 VAC/盗版/异地登录真实拦截与网络超时断线检查。",
   "platform": "smx-cross-platform-gamedata",
   "compiler": "spcomp64 1.12.0.7263",
@@ -30,6 +30,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-FIX-05"
+    "FIX-05"
   ]
 }

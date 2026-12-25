@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-04",
+  "id": "STA-04",
   "slug": "rpg_cosmetics_tags",
   "name_cn": "自定义称号与外观快捷桥接模块",
   "name_en": "RPG Cosmetics & Custom Tags Bridge",
@@ -27,16 +27,16 @@
     "clientprefs"
   ],
   "optional_extensions": [
-    "ANNE-STA-06 (hextags_lite / hextags)",
-    "ANNE-STA-01 (l4d_stats)",
-    "ANNE-SRV-01 (anne_db)",
-    "ANNE-FUN-02 (l4d_hats)"
+    "STA-06 (hextags_lite / hextags)",
+    "STA-01 (l4d_stats)",
+    "SRV-01 (anne_db)",
+    "FUN-02 (l4d_hats)"
   ],
   "related_items": [
-    "ANNE-STA-01",
-    "ANNE-STA-02",
-    "ANNE-STA-03",
-    "ANNE-STA-06",
-    "ANNE-STA-07"
+    "STA-01",
+    "STA-02",
+    "STA-03",
+    "STA-06",
+    "STA-07"
   ]
 }

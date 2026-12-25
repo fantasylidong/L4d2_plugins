@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-20",
+  "id": "GP-20",
   "slug": "rygive_menu",
   "name_cn": "管理员多功能物资刷取与调试菜单",
   "name_en": "RYGive Admin Item & Debug Menu",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.2.5",
-  "author": "sorallll, morzlee (Anne 配额与软联动版)",
+  "author": "sorallll, morzlee (配额与软联动版)",
   "origin": "community-modified",
   "summary": "功能全面的管理员刷枪/近战/医疗补给、生成特感/Bot、复活传送与调试菜单，内置普通管理员单局配额限制并与 RPG / !noff 软解耦联动。",
   "platform": "smx-cross-platform-gamedata",
@@ -36,13 +36,13 @@
     "left4dhooks (dhooks)"
   ],
   "optional_extensions": [
-    "ANNE-GP-21 (admin_noff)",
-    "ANNE-STA-03 (anne_rpg)",
-    "ANNE-AI-01 (infected_control)",
-    "ANNE-GP-33 (versus_coop_mode)"
+    "GP-21 (admin_noff)",
+    "STA-03 (rpg_system)",
+    "AI-01 (infected_control)",
+    "GP-33 (versus_coop_mode)"
   ],
   "related_items": [
-    "ANNE-GP-21",
-    "ANNE-GP-33"
+    "GP-21",
+    "GP-33"
   ]
 }

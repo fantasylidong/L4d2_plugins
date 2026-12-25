@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-AI-11",
+  "id": "AI-11",
   "slug": "si_target_limit",
   "name_cn": "单生还者特感集火与被控数量上限保护",
   "name_en": "Special Infected Per-Survivor Target Limit",
@@ -31,7 +31,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-01",
-    "ANNE-AI-10"
+    "AI-01",
+    "AI-10"
   ]
 }

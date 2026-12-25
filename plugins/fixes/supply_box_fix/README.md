@@ -1,4 +1,4 @@
-# [ANNE-FIX-07] 三方图补给柜过量展示模型预裁剪修复 (`supply_box_fix`)
+# [FIX-07] 三方图补给柜过量展示模型预裁剪修复 (`supply_box_fix`)
 
 > 一句话定位：利用 SourceMod 1.12 原生 `EntityLump` 在地图 `CreateEdict` 分配实体前，预先将三方图标准补给柜（Footlocker）内成百上千个纯视觉陈列模型裁剪至每组最多 5 个，从根源消除回合重开 `CleanUpMap` 峰值 `ED_Alloc: no free edicts` 崩溃。
 
@@ -6,24 +6,24 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-FIX-07` |
+| **插件编号** | `FIX-07` |
 | **所属分类** | 漏洞修复与稳定防护（`plugins/fixes/supply_box_fix`） |
 | **插件文件名** | `l4d2_supply_box_fix.sp` → `l4d2_supply_box_fix.smx` |
 | **当前版本** | `1.1.0` |
-| **作者 / 来源** | Anne (`morzlee`) · 原创自研 |
+| **作者 / 来源** | morzlee · 原创自研 |
 | **编译平台** | **跨平台 (`Linux / Windows`)** · SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12.0`（需内置 `EntityLump`） |
 | **必需依赖** | SourceMod 1.12 内置 `entitylump`（无外部扩展或 GameData 依赖） |
-| **关联推荐** | [`ANNE-FIX-01` Anne 实体压力安全清理器](../anne_entity_cleaner/README.md) |
+| **关联推荐** | [`FIX-01` 实体压力安全清理器](../anne_entity_cleaner/README.md) |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（解压覆盖至服务端 `left4dead2/` 目录） | [`ANNE-FIX-07-supply_box_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FIX-07-supply_box_fix.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（解压覆盖至服务端 `left4dead2/` 目录） | [`FIX-07-supply_box_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-07-supply_box_fix.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`l4d2_supply_box_fix.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/supply_box_fix/l4d2_supply_box_fix.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅或二次开发 | [`l4d2_supply_box_fix.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/supply_box_fix/l4d2_supply_box_fix.sp) |
 
-## 核心功能与 Anne 增强说明
+## 核心功能与 定制增强说明
 
 1. **为什么必须在 `OnMapInit` 阶段操作 `EntityLump`？**
    - 许多大型三方战役图（如带大量开箱物资柜的地图）会在每个补给柜模板 `ptemplate_{pipebomb,molotov,adrenaline,pills}-<N>` 中堆叠十几个甚至数十个纯装饰用的 `prop_dynamic_override` 模型。
@@ -34,7 +34,7 @@
 
 ## 安装方法
 
-1. 下载 [`ANNE-FIX-07-supply_box_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FIX-07-supply_box_fix.zip) 解压至 `left4dead2/`（或将 `l4d2_supply_box_fix.smx` 放入 `addons/sourcemod/plugins/`）。
+1. 下载 [`FIX-07-supply_box_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-07-supply_box_fix.zip) 解压至 `left4dead2/`（或将 `l4d2_supply_box_fix.smx` 放入 `addons/sourcemod/plugins/`）。
 2. 加载插件后**需切换一次地图（`changelevel`）**以触发 `OnMapInit` 生效（仅重启当前回合不会重新解析地图 Lump）。
 
 ## 核心参数与指令（ConVars & Commands）

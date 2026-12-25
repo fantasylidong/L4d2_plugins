@@ -1,4 +1,4 @@
-# [ANNE-AI-14] 特感爬梯速度增强与防堵梯卡死 (`ai_ladder_boost`)
+# [AI-14] 特感爬梯速度增强与防堵梯卡死 (`ai_ladder_boost`)
 
 > **定位**：按兵种提升 AI（及可选真人）特感爬梯速度并处理梯顶卡顿，缩短高台地图特感上下梯暴露活靶子时间。
 
@@ -6,33 +6,33 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-AI-14` |
+| **插件编号** | `AI-14` |
 | **所属分类** | 特感 AI 与导演刷特（`plugins/ai-spawn/ai_ladder_boost`） |
 | **当前版本** | `1.1.5` |
-| **作者 / 来源** | AiMee, AnneHappy (morzlee) · 原创自研 |
+| **作者 / 来源** | AiMee, morzlee · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
 | **可选加速 / 协同** | 无 |
-| **关联模块** | `ANNE-AI-01` · `ANNE-AI-13` |
+| **关联模块** | `AI-01` · `AI-13` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`ANNE-AI-14-ai_ladder_boost.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-AI-14-ai_ladder_boost.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-14-ai_ladder_boost.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-14-ai_ladder_boost.zip) |
 | **预编译二进制 (`l4d2_ai_ladder_boost.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d2_ai_ladder_boost.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/ai_ladder_boost/l4d2_ai_ladder_boost.smx) |
 | **插件源码 (`l4d2_ai_ladder_boost.sp`)** | 代码审阅或二次开发 | [`l4d2_ai_ladder_boost.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/ai_ladder_boost/l4d2_ai_ladder_boost.sp) |
 | **配套翻译文件 (`l4d2_ai_ladder_boost.phrases.txt`)** | 放入 `addons/sourcemod/translations/`（完整多语种见 `.zip` 包） | [`l4d2_ai_ladder_boost.phrases.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/translations/l4d2_ai_ladder_boost.phrases.txt) |
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Anne 3.0 有向路网刷特与全局协同层**，可同时驱动 Anne 3.0 状态机 AI（`ANNE-AI-03..09`）或 HardSI 2.0/Classic 轻量 AI（`ANNE-AI-19..28`）。
+> **体系选型指引**：属于 **3.0 有向路网刷特与全局协同层**，可同时驱动 Actions 3.0 状态机 AI（`AI-03..09`）或 HardSI 2.0/Classic 轻量 AI（`AI-19..28`）。
 
 - **分兵种爬梯倍率控制**：可针对 Tank、Charger、Boomer、Spitter、Smoker、Hunter、Jockey 分别调节爬梯速度倍率与适用范围，避免高处防守点因梯子过长导致特感排队送死。
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`ANNE-AI-14-ai_ladder_boost.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-AI-14-ai_ladder_boost.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
+1. **完整包一键安装（推荐）**：下载 [`AI-14-ai_ladder_boost.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-14-ai_ladder_boost.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
 2. **单文件手动安装**：将 `l4d2_ai_ladder_boost.smx` 放入 `left4dead2/addons/sourcemod/plugins/`，并按上方下载表同步放入配套的 `gamedata` / `translations` / 配置文件。
 3. **加载生效**：重启服务端或通过控制台执行 `sm plugins load l4d2_ai_ladder_boost`。
 

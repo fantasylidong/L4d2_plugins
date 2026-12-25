@@ -1,8 +1,8 @@
 {
-  "id": "ANNE-GP-15",
+  "id": "GP-15",
   "slug": "pill_hint",
   "name_cn": "出门全图药丸路程分布提示",
-  "name_en": "Anne Pill Hint",
+  "name_en": "Map Pill Flow Hint",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.0.4",
@@ -36,7 +36,7 @@
     "confogl (LGO_IsEntityInSaferoom)"
   ],
   "related_items": [
-    "ANNE-GP-14",
-    "ANNE-GP-18"
+    "GP-14",
+    "GP-18"
   ]
 }

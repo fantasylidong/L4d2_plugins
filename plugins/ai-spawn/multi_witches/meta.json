@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-AI-34",
+  "id": "AI-34",
   "slug": "multi_witches",
   "name_cn": "多女巫定时定量生成器 (Multi Witches)",
   "name_en": "L4D2 Multi Witches Spawner",
   "category": "ai-spawn",
   "type": "plugin",
   "version": "1.5.4",
-  "author": "Sheleu, Dragokas (AnneHappy 适配优化)",
+  "author": "Sheleu, Dragokas, 东 (适配优化)",
   "origin": "modified",
   "summary": "按路线进度与自定义计时器在整张地图生成多只站立/坐姿/游荡 Witch，支撑「女巫派对 (WitchParty)」及高难战役玩法。",
   "platform": "smx-cross-platform",
@@ -36,8 +36,8 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-33",
-    "ANNE-AI-35",
-    "ANNE-SRV-14"
+    "AI-33",
+    "AI-35",
+    "SRV-14"
   ]
 }

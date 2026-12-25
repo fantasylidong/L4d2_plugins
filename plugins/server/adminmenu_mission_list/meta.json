@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-28",
+  "id": "SRV-28",
   "slug": "adminmenu_mission_list",
   "name_cn": "管理员菜单三方图与战役列表",
   "name_en": "Admin Menu Addon & Official Mission List",
@@ -8,9 +8,9 @@
   "version": "1.5.1",
   "authors": [
     "fdxx",
-    "Anne Team"
+    "东 (fantasylidong)"
   ],
-  "origin": "anne-adapted",
+  "origin": "modified-community",
   "decoupled_from": null,
   "platform": "smx-cross-platform",
   "strict_warnings": true,
@@ -21,7 +21,7 @@
     }
   ],
   "dependencies": [
-    "ANNE-SRV-24"
+    "SRV-24"
   ],
   "optional_dependencies": [],
   "required_extensions": [
@@ -58,11 +58,11 @@
     "changelevel"
   ],
   "summary": "直接嵌入 SourceMod `!admin` 管理员菜单的官图与三方图分级换图列表插件，支持中文战役名与章节直达。",
-  "author": "fdxx, Anne Team",
+  "author": "fdxx, 东 (fantasylidong)",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-24"
+    "SRV-24"
   ]
 }

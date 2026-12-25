@@ -1,13 +1,13 @@
 {
-  "id": "ANNE-FIX-14",
+  "id": "FIX-14",
   "slug": "charger_collision_patch",
   "name_cn": "多人同角色 Charger 冲锋碰撞与击飞修复",
   "name_en": "Charger Duplicate Character Collision Patch",
   "category": "fixes",
   "type": "plugin",
   "version": "2.0.1",
-  "author": "Lux, AnneHappy",
-  "origin": "anne-enhanced",
+  "author": "Lux, 东 (fantasylidong)",
+  "origin": "modified-community",
   "summary": "修复 5+ 多人生还者服务器中同角色索引生还者仅第一人会被 Charger 撞飞的原版缺陷，防止抓人后重复结算撞击伤害并动态挂载撞击音效钩子。",
   "platform": "smx-cross-platform-gamedata",
   "compiler": "spcomp64 1.12.0.7263",
@@ -31,7 +31,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-FIX-15",
-    "ANNE-FIX-19"
+    "FIX-15",
+    "FIX-19"
   ]
 }

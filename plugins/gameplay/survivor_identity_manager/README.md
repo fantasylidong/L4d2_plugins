@@ -1,24 +1,24 @@
-# [ANNE-GP-42] 生还者身份保持、跨代索引池与最少重复重排三件套 (`survivor_identity_manager`)
+# [GP-42] 生还者身份保持、跨代索引池与最少重复重排三件套 (`survivor_identity_manager`)
 
-> 一句话定位：Anne 多人八人跨代生还者底层真身份治理三件套——在出生构造流程同步注入角色彻底消除闲置/接管丢动画 Bug，统一接管一代图二代八人索引池，并提供最少重复角色自动重排。
+> 一句话定位：多人八人跨代生还者底层真身份治理三件套——在出生构造流程同步注入角色彻底消除闲置/接管丢动画 Bug，统一接管一代图二代八人索引池，并提供最少重复角色自动重排。
 
 ## 元数据与编译信息
 
 | 属性 | 详情 |
 | --- | --- |
-| **编号** | `ANNE-GP-42` |
+| **编号** | `GP-42` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/survivor_identity_manager`） |
 | **当前版本** | `1.0.1`（`set_manager 1.0.1` / `identity_manager 1.0.0` / `setleast 1.0.0`） |
-| **作者 / 来源** | Easy, DeepSeek, AnneHappy (东) · 原创模块化自研三件套 |
+| **作者 / 来源** | Easy, DeepSeek, 东 (fantasylidong) · 原创模块化自研三件套 |
 | **编译平台** | 跨平台（`Linux / Windows` 含三份双端签名 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks`（含 `dhooks`）、配套三份 `gamedata/l4d2_survivor_*.txt` |
-| **可选联动** | [`ANNE-GP-41` (`survivor_identity_select`)](../survivor_identity_select/README.md) · [`ANNE-GP-43` (`restart_equipment_manager`)](../restart_equipment_manager/README.md) · [`ANNE-GP-44` (`cameo_isolation`)](../cameo_isolation/README.md) · [`ANNE-GP-45` (`survivor_slot_mirror`)](../survivor_slot_mirror/README.md) |
+| **可选联动** | [`GP-41` (`survivor_identity_select`)](../survivor_identity_select/README.md) · [`GP-43` (`restart_equipment_manager`)](../restart_equipment_manager/README.md) · [`GP-44` (`cameo_isolation`)](../cameo_isolation/README.md) · [`GP-45` (`survivor_slot_mirror`)](../survivor_slot_mirror/README.md) |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（一键打包 3 个 `.smx`、3 份双端 `gamedata`、翻译与公共 `.inc`，解压覆盖至 `left4dead2/` 即可） | [`ANNE-GP-42-survivor_identity_manager.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-42-survivor_identity_manager.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（一键打包 3 个 `.smx`、3 份双端 `gamedata`、翻译与公共 `.inc`，解压覆盖至 `left4dead2/` 即可） | [`GP-42-survivor_identity_manager.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-42-survivor_identity_manager.zip) |
 | **预编译插件 1 (`.smx` Raw)** | 出生期身份保持核心（放入 `addons/sourcemod/plugins/`） | [`l4d2_survivor_identity_manager.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/survivor_identity_manager/l4d2_survivor_identity_manager.smx) |
 | **预编译插件 2 (`.smx` Raw)** | 跨代生还者索引池管理器（放入 `addons/sourcemod/plugins/`） | [`l4d2_survivor_set_manager.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/survivor_identity_manager/l4d2_survivor_set_manager.smx) |
 | **预编译插件 3 (`.smx` Raw)** | 最少重复角色整理器（放入 `addons/sourcemod/plugins/`） | [`l4d2_survivor_identity_setleast.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/survivor_identity_manager/l4d2_survivor_identity_setleast.smx) |
@@ -41,12 +41,12 @@
 
 ## 安装方法
 
-1. **推荐完整包安装**：下载 [`ANNE-GP-42-survivor_identity_manager.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-42-survivor_identity_manager.zip)，解压覆盖至服务端 `left4dead2/` 目录（3 个 `.smx`、3 份 `gamedata`、翻译与 `.inc` 一次性全部就位）。
+1. **推荐完整包安装**：下载 [`GP-42-survivor_identity_manager.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-42-survivor_identity_manager.zip)，解压覆盖至服务端 `left4dead2/` 目录（3 个 `.smx`、3 份 `gamedata`、翻译与 `.inc` 一次性全部就位）。
 2. **手动单文件安装**：
    - 将 3 个 `.smx` 放入 `left4dead2/addons/sourcemod/plugins/`。
    - 将 3 个对应的 `.txt` 放入 `left4dead2/addons/sourcemod/gamedata/`。
    - 将 `l4d2_survivor_identity_manager.phrases.txt` 放入 `left4dead2/addons/sourcemod/translations/`。
-3. 推荐与 [`ANNE-GP-41` (`survivor_identity_select`)](../survivor_identity_select/README.md) 及 [`ANNE-GP-43..45`](../restart_equipment_manager/README.md) 组合使用；**切勿与旧版 `l4d_survivor_identity_fix` 或 `ABM` 的 `abm_identityfix 1` 同时开启**。
+3. 推荐与 [`GP-41` (`survivor_identity_select`)](../survivor_identity_select/README.md) 及 [`GP-43..45`](../restart_equipment_manager/README.md) 组合使用；**切勿与旧版 `l4d_survivor_identity_fix` 或 `ABM` 的 `abm_identityfix 1` 同时开启**。
 
 ## 核心参数与指令（ConVars, Commands & Natives）
 

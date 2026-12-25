@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-AI-05",
+  "id": "AI-05",
   "slug": "ai_boomer3",
-  "name_cn": "Anne 3.0 Boomer 路径连跳与喷吐选位 AI",
-  "name_en": "Anne 3.0 Boomer Behavior AI (ai_boomer3)",
+  "name_cn": "Actions 3.0 Boomer 路径连跳与喷吐选位 AI",
+  "name_en": "Actions 3.0 Boomer Behavior AI (ai_boomer3)",
   "category": "ai-spawn",
   "type": "plugin",
   "version": "3.0.15",
-  "author": "夜羽真白, AnneHappy (morzlee)",
+  "author": "夜羽真白, morzlee",
   "origin": "self-authored",
   "summary": "基于 Actions 与 PathFollower 路径快照的第三代 Boomer AI：支持高台空投切入、视线规避、旋转多目标喷吐覆盖与连跳推进。",
   "platform": "smx-cross-platform",
@@ -25,17 +25,17 @@
   "configs": [],
   "extra_files": [],
   "required_extensions": [
-    "ANNE-EXT-04 (actions >= 3.7.6-anne.2)",
+    "EXT-04 (actions >= 3.7.6-anne.2)",
     "left4dhooks (dhooks)"
   ],
   "optional_extensions": [
-    "ANNE-EXT-02 (anne_nextbot >= 1.4.1)"
+    "EXT-02 (anne_nextbot >= 1.4.1)"
   ],
   "related_items": [
-    "ANNE-EXT-02",
-    "ANNE-EXT-04",
-    "ANNE-AI-02",
-    "ANNE-AI-23",
-    "ANNE-GP-25"
+    "EXT-02",
+    "EXT-04",
+    "AI-02",
+    "AI-23",
+    "GP-25"
   ]
 }

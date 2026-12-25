@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-GP-22",
+  "id": "GP-22",
   "slug": "punch_angle",
   "name_cn": "玩家个人射击后坐力与受击视角去抖开关",
   "name_en": "L4D2 Punch Angle / Recoil Toggle",
@@ -37,10 +37,10 @@
     "clientprefs"
   ],
   "optional_extensions": [
-    "ANNE-STA-03 (anne_rpg)"
+    "STA-03 (rpg_system)"
   ],
   "related_items": [
-    "ANNE-GP-11",
-    "ANNE-GP-13"
+    "GP-11",
+    "GP-13"
   ]
 }

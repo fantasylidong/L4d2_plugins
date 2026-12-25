@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-14",
+  "id": "GP-14",
   "slug": "item_hint",
   "name_cn": "物资发光标记与特感/位置战术标点",
   "name_en": "L4D2 Item Hint & Spot Marker",
   "category": "gameplay",
   "type": "plugin",
   "version": "2.0.1",
-  "author": "BHaType, fdxx, HarryPotter, 东 (Anne 适配)",
+  "author": "BHaType, fdxx, HarryPotter, 东 (适配版)",
   "origin": "community-modified",
   "summary": "使用语音菜单「看(Look)」准星对准地上物资、地图点位或特感时，自动触发高亮轮廓、屏幕导师图标与聊天距离播报（类似喋血复仇 Ping 标点）。",
   "platform": "smx-cross-platform-gamedata",
@@ -34,10 +34,10 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [
-    "ANNE-STA-01 (l4d_stats)"
+    "STA-01 (l4d_stats)"
   ],
   "related_items": [
-    "ANNE-GP-15",
-    "ANNE-GP-16"
+    "GP-15",
+    "GP-16"
   ]
 }

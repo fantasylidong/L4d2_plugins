@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-10",
+  "id": "STA-10",
   "slug": "veterans_steamworks",
   "name_cn": "Veterans 玩家游戏时长查询核心 (SteamWorks 版)",
   "name_en": "Veterans Playtime Query Core (SteamWorks Edition)",
@@ -36,12 +36,12 @@
     "SteamWorks"
   ],
   "optional_extensions": [
-    "ANNE-STA-01 (l4d_stats)",
-    "ANNE-STA-09 (veterans_gatekeeper)"
+    "STA-01 (l4d_stats)",
+    "STA-09 (veterans_gatekeeper)"
   ],
   "related_items": [
-    "ANNE-STA-01",
-    "ANNE-STA-08",
-    "ANNE-STA-09"
+    "STA-01",
+    "STA-08",
+    "STA-09"
   ]
 }

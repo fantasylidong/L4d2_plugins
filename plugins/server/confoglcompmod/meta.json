@@ -1,14 +1,14 @@
 {
-  "id": "ANNE-SRV-43",
+  "id": "SRV-43",
   "slug": "confoglcompmod",
   "name_cn": "Confogl 竞技与多特模式配置管理框架",
-  "name_en": "Confogl's Competitive Mod (Anne Framework Build)",
+  "name_en": "Confogl's Competitive Mod (Coop & Versus Framework Build)",
   "category": "server",
   "type": "plugin",
   "version": "2.6.1",
-  "author": "Confogl Team, A1m`, AnneHappy",
+  "author": "Confogl Team, A1m`, 东 (fantasylidong)",
   "origin": "adapted",
-  "summary": "Anne 多特合作与药役对抗共用的核心模式配置加载器 (!match / sm_forcematch / sm_resetmatch)：集成 ConVar 锁定、客户端参数校验、MapInfo 地图/安全屋坐标解析、物资替换与 Boss 刷新锁。",
+  "summary": "多特合作与药役对抗共用的核心模式配置加载器 (!match / sm_forcematch / sm_resetmatch)：集成 ConVar 锁定、客户端参数校验、MapInfo 地图/安全屋坐标解析、物资替换与 Boss 刷新锁。",
   "platform": "smx-cross-platform-gamedata",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
@@ -43,9 +43,9 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-02",
-    "ANNE-SRV-32",
-    "ANNE-SRV-37",
-    "ANNE-SRV-42"
+    "SRV-02",
+    "SRV-32",
+    "SRV-37",
+    "SRV-42"
   ]
 }

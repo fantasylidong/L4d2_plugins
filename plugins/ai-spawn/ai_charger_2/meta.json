@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-AI-22",
+  "id": "AI-22",
   "slug": "ai_charger_2",
   "name_cn": "HardSI 2.0 轻量 Charger 连跳与预判冲锋 AI",
   "name_en": "HardSI 2.0 Charger Enhance (ai_charger_2)",
@@ -29,7 +29,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-04",
-    "ANNE-AI-19"
+    "AI-04",
+    "AI-19"
   ]
 }

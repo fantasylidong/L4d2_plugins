@@ -1,4 +1,4 @@
-# [ANNE-SRV-39] Anne 跨服全服聊天、找队友广播与地图纪录通报 (`global_chat`)
+# [SRV-39] 跨服全服聊天、找队友广播与地图纪录通报 (`global_chat`)
 
 > **定位**：基于共享 MySQL 数据表的轻量跨服通信中枢：提供跨服公屏聊天（`!qf`）、面向全集群旁观玩家的找队友招募通知（`!zd` 聊天 + 屏幕 HUD 同步显示）、按 `l4d_stats` 积分分档的每日发言配额，以及供统计插件调用的跨服破纪录广播 Native。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-SRV-39` |
+| **插件编号** | `SRV-39` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/global_chat`） |
 | **当前版本** | `1.1.1` |
 | **作者 / 来源** | `AnneHappy` · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `dbi.mysql`（SourceMod 官方内置 MySQL 驱动） |
-| **可选协同依赖** | [`ANNE-SRV-01` (`anne_db`)](../anne_db/README.md)（共享连接与代数防重入重连） · `ANNE-STA-01` (`l4d_stats` 积分分档配额与破纪录通报) · [`ANNE-SRV-36` (`blacklist`)](../blacklist/README.md)（自动按个人黑名单过滤跨服发言） |
-| **关联模块** | [`ANNE-SRV-01` (`anne_db`)](../anne_db/README.md) · [`ANNE-SRV-36` (`blacklist`)](../blacklist/README.md) · [`ANNE-SRV-38` (`chatlog`)](../chatlog/README.md) · `ANNE-STA-01` |
+| **可选协同依赖** | [`SRV-01` (`anne_db`)](../anne_db/README.md)（共享连接与代数防重入重连） · `STA-01` (`l4d_stats` 积分分档配额与破纪录通报) · [`SRV-36` (`blacklist`)](../blacklist/README.md)（自动按个人黑名单过滤跨服发言） |
+| **关联模块** | [`SRV-01` (`anne_db`)](../anne_db/README.md) · [`SRV-36` (`blacklist`)](../blacklist/README.md) · [`SRV-38` (`chatlog`)](../chatlog/README.md) · `STA-01` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx`、公共 `.inc`、建表 SQL、数据库模板及 12 份多语言翻译文件，解压覆盖至 `left4dead2/`） | [`ANNE-SRV-39-global_chat.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-SRV-39-global_chat.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx`、公共 `.inc`、建表 SQL、数据库模板及 12 份多语言翻译文件，解压覆盖至 `left4dead2/`） | [`SRV-39-global_chat.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-39-global_chat.zip) |
 | **预编译二进制 (`global_chat.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`global_chat.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/global_chat/global_chat.smx) |
 | **插件源码 (`global_chat.sp`)** | 代码审阅或二次开发 | [`global_chat.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/global_chat/global_chat.sp) |
 | **公共头文件 (`global_chat.inc`)** | 供其他插件调用 `GlobalChat_Broadcast` / `GlobalChat_BroadcastMapRecord` | [`global_chat.inc`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/include/global_chat.inc) |
@@ -37,7 +37,7 @@
    - 玩家可通过 `!qfmenu` / `!zdmenu` 随时自主开关接收状态。
 3. **积分阶梯每日配额 + 黑名单联动过滤**：
    - 软联动 `l4d_stats`：按普通玩家、`100W`、`500W`、`1000W`、`2000W` 积分及普通管理员（`b` 权限）自动阶梯式提升每日 `!qf` 与 `!zd` 可用次数（`z` 权限无限次）；未安装 `l4d_stats` 时自动统一按普通默认配额运行。
-   - 开启 `sm_qf_blacklist_filter 1` 时，自动定时同步 `ANNE-SRV-36 (blacklist)` 的 `player_blocks` 表缓存，若接收方已拉黑发送者 `SteamID64`，跨服聊天与找队友消息将在本地静默过滤。
+   - 开启 `sm_qf_blacklist_filter 1` 时，自动定时同步 `SRV-36 (blacklist)` 的 `player_blocks` 表缓存，若接收方已拉黑发送者 `SteamID64`，跨服聊天与找队友消息将在本地静默过滤。
 4. **跨服系统广播与地图破纪录 Native**：
    - 注册 `global_chat` 库，提供 `GlobalChat_Broadcast`（通用系统广播）与 `GlobalChat_BroadcastMapRecord`（多语言参数化通关破纪录全服喜报）。
    - 数据库连接严格遵循 `anne_db` 异步代数计数器（`g_iDatabaseGeneration`）与断连重连规范，跨图保持连接不断开。
@@ -45,7 +45,7 @@
 ## 安装方法
 
 1. **配置数据库**：在 `addons/sourcemod/configs/databases.cfg` 中添加 `"globalchat"` MySQL 配置段（若启用黑名单过滤且分库，同时确认 `"l4dstats"` 配置段存在），并可执行 `sql/global_chat.sql` 初始化表结构。
-2. **完整包一键安装（推荐）**：下载 [`ANNE-SRV-39-global_chat.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-SRV-39-global_chat.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+2. **完整包一键安装（推荐）**：下载 [`SRV-39-global_chat.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-39-global_chat.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 3. **加载生效**：重启服务器或执行 `sm plugins load global_chat`（自动生成 `cfg/sourcemod/global_chat.cfg`）。
 
 ## 参数与指令清单（ConVars & Commands）

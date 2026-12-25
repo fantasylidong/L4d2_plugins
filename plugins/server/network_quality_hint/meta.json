@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-SRV-35",
+  "id": "SRV-35",
   "slug": "network_quality_hint",
   "name_cn": "玩家网络质量秒级采样提示与可选遥测上报",
   "name_en": "Network Quality Hint",
   "category": "server",
   "type": "plugin",
   "version": "1.1.7",
-  "author": "Anne",
+  "author": "东 (fantasylidong)",
   "origin": "self-authored",
   "summary": "以 1 秒粒度持续采样玩家 Ping/Loss/Choke 峰值与 P95 分布，异常连续超标时主动发送切线诊断提示（!net/!ping/!loss）；外部 HTTP 遥测默认关闭且零私有域名。",
   "platform": "smx-cross-platform",
@@ -38,6 +38,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-32"
+    "SRV-32"
   ]
 }

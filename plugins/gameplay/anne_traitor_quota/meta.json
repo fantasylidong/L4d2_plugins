@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-31",
+  "id": "GP-31",
   "slug": "anne_traitor_quota",
   "name_cn": "内鬼模式 MySQL 每日配额与控克封禁服务",
-  "name_en": "Anne Traitor Daily Quota & Tank Block Service",
+  "name_en": "Traitor Daily Quota & Tank Block Service",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.0.0",
-  "author": "东 (AnneHappy)",
+  "author": "东 (fantasylidong)",
   "origin": "self-authored",
   "summary": "为 infected_control 内鬼模式提供基于 anne_db / MySQL 的跨服每日内鬼次数配额、SourceBans 管理员剩余年限自动加成、配额退还及玩家接管 Tank 违规封禁冷却。",
   "platform": "smx-cross-platform",
@@ -36,14 +36,14 @@
     "configs/sql/traitor_quota.sql"
   ],
   "required_extensions": [
-    "ANNE-SRV-01 (anne_db + MySQL dbi)"
+    "SRV-01 (anne_db + MySQL dbi)"
   ],
   "optional_extensions": [
     "sourcebans (sb_admins 管理员剩余年数加成读取)"
   ],
   "related_items": [
-    "ANNE-SRV-01",
-    "ANNE-AI-01",
-    "ANNE-GP-30"
+    "SRV-01",
+    "AI-01",
+    "GP-30"
   ]
 }

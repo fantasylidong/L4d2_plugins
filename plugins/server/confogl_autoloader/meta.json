@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-42",
+  "id": "SRV-42",
   "slug": "confogl_autoloader",
   "name_cn": "服务器冷启动默认模式配置自动加载器",
   "name_en": "Confogl Default Config Autoloader",
@@ -26,14 +26,14 @@
   "extra_files": [],
   "required_extensions": [],
   "optional_dependencies": [
-    "ANNE-SRV-43"
+    "SRV-43"
   ],
   "optional_extensions": [
-    "ANNE-SRV-43 (confoglcompmod 提供 sm_forcematch 模式切换能力)"
+    "SRV-43 (confoglcompmod 提供 sm_forcematch 模式切换能力)"
   ],
   "related_items": [
-    "ANNE-SRV-37",
-    "ANNE-SRV-41",
-    "ANNE-SRV-43"
+    "SRV-37",
+    "SRV-41",
+    "SRV-43"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-14",
+  "id": "STA-14",
   "slug": "survivor_mvp",
   "name_cn": "生还者回合 MVP 伤害与友伤结算播报",
   "name_en": "Survivor MVP Notification",
@@ -38,8 +38,8 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-STA-13",
-    "ANNE-STA-15",
-    "ANNE-STA-16"
+    "STA-13",
+    "STA-15",
+    "STA-16"
   ]
 }

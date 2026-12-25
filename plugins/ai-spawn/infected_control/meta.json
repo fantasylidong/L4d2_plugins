@@ -1,8 +1,8 @@
 {
-  "id": "ANNE-AI-01",
+  "id": "AI-01",
   "slug": "infected_control",
-  "name_cn": "Anne 有向路网智能刷特核心控制器",
-  "name_en": "Anne Directed-Nav Infected Spawn Controller",
+  "name_cn": "有向路网智能刷特核心控制器",
+  "name_en": "Directed-Nav Infected Spawn Controller",
   "category": "ai-spawn",
   "type": "plugin",
   "version": "2.6.8",
@@ -40,14 +40,14 @@
     "left4dhooks (dhooks)"
   ],
   "optional_extensions": [
-    "ANNE-EXT-03 (anne_spawn_accel >= 1.7.2，强烈推荐，缺失时自动回退纯 SP 找点与射线)"
+    "EXT-03 (anne_spawn_accel >= 1.7.2，强烈推荐，缺失时自动回退纯 SP 找点与射线)"
   ],
   "related_items": [
-    "ANNE-EXT-03",
-    "ANNE-AI-02",
-    "ANNE-AI-03",
-    "ANNE-AI-10",
-    "ANNE-AI-11",
-    "ANNE-GP-31"
+    "EXT-03",
+    "AI-02",
+    "AI-03",
+    "AI-10",
+    "AI-11",
+    "GP-31"
   ]
 }

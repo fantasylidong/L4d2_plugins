@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-AI-23",
+  "id": "AI-23",
   "slug": "ai_boomer_2",
   "name_cn": "HardSI 2.0 轻量 Boomer 连跳与扫掠喷吐 AI",
   "name_en": "HardSI 2.0 Boomer Enhance (ai_boomer_2)",
@@ -31,7 +31,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-05",
-    "ANNE-AI-19"
+    "AI-05",
+    "AI-19"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-AI-24",
+  "id": "AI-24",
   "slug": "ai_spitter_2",
   "name_cn": "HardSI 2.0 轻量 Spitter 被控优先集火与连跳 AI",
   "name_en": "HardSI 2.0 Spitter Enhance (ai_spitter_2)",
@@ -31,7 +31,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-06",
-    "ANNE-AI-19"
+    "AI-06",
+    "AI-19"
   ]
 }

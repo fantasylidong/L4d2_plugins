@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-01",
+  "id": "STA-01",
   "slug": "l4d_stats",
   "name_cn": "玩家积分排行与季度/地图记录核心系统",
   "name_en": "L4D2 Player Stats, Quarter Rank & Map Records",
@@ -42,16 +42,16 @@
     "dbi.mysql"
   ],
   "optional_extensions": [
-    "ANNE-SRV-01 (anne_db)",
-    "ANNE-STA-03 (anne_rpg)",
-    "ANNE-SRV-39 (global_chat)"
+    "SRV-01 (anne_db)",
+    "STA-03 (rpg_system)",
+    "SRV-39 (global_chat)"
   ],
   "related_items": [
-    "ANNE-SRV-01",
-    "ANNE-STA-03",
-    "ANNE-STA-04",
-    "ANNE-STA-06",
-    "ANNE-STA-07",
-    "ANNE-STA-08"
+    "SRV-01",
+    "STA-03",
+    "STA-04",
+    "STA-06",
+    "STA-07",
+    "STA-08"
   ]
 }

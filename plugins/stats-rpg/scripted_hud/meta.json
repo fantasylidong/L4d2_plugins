@@ -1,7 +1,7 @@
 {
-  "id": "ANNE-STA-17",
+  "id": "STA-17",
   "slug": "scripted_hud",
-  "name_cn": "Anne 动态 EMS 脚本路程与击杀信息流 HUD",
+  "name_cn": "动态 EMS 脚本路程与击杀信息流 HUD",
   "name_en": "L4D2 Scripted HUD & Kill Feed",
   "category": "stats-rpg",
   "type": "plugin",
@@ -43,13 +43,13 @@
   ],
   "optional_extensions": [
     "sendproxy (Linux 下支持每位玩家独立自定义开关各 HUD 槽位)",
-    "ANNE-SRV-01 (anne_db)",
-    "ANNE-AI-01 (infected_control)",
+    "SRV-01 (anne_db)",
+    "AI-01 (infected_control)",
     "witch_and_tankifier"
   ],
   "related_items": [
-    "ANNE-SRV-01",
-    "ANNE-AI-01",
-    "ANNE-STA-18"
+    "SRV-01",
+    "AI-01",
+    "STA-18"
   ]
 }

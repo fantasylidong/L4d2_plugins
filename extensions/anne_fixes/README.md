@@ -1,4 +1,4 @@
-# [ANNE-EXT-01] Anne 引擎与碰撞修复聚合拓展 (`anne_fixes`)
+# [EXT-01] 引擎防崩与碰撞修复聚合拓展 (`anne_fixes`)
 
 > **一句话定位**：专为 Left 4 Dead 2 编写的 SourceMod 原生 C++ 扩展，在服务端启动最早期自动加载，一次性提供 **7 项引擎层常驻崩溃/截断/机制补丁**，并将 **11 个高频碰撞过滤、移动射击、呕吐 Hitbox 与可靠单播音效热路径**下沉至原生 C++。
 
@@ -8,7 +8,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **拓展编号** | `ANNE-EXT-01` |
+| **拓展编号** | `EXT-01` |
 | **所属分类** | 原生与定制 C++ 拓展（`extensions/anne_fixes`） |
 | **当前版本** | `1.5.0` |
 | **作者 / 来源** | 东 (`AnneHappy`) · 原创自研 C++ 拓展 |
@@ -21,7 +21,7 @@
 
 | 下载项 | 适用平台 / 场景 | 下载直链 |
 | --- | --- | --- |
-| **双端开箱即用完整包 (`.zip`)** | Linux & Windows 通用（含 `.so` + `.dll` + `.autoload` + `gamedata` + `.inc`，解压覆盖至 `left4dead2/` 即可） | [`ANNE-EXT-01-anne_fixes.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-EXT-01-anne_fixes.zip) |
+| **双端开箱即用完整包 (`.zip`)** | Linux & Windows 通用（含 `.so` + `.dll` + `.autoload` + `gamedata` + `.inc`，解压覆盖至 `left4dead2/` 即可） | [`EXT-01-anne_fixes.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/EXT-01-anne_fixes.zip) |
 | **Linux 拓展二进制 (`.so` Raw)** | Linux SRCDS (`addons/sourcemod/extensions/`) | [`anne_fixes.ext.2.l4d2.so`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/anne_fixes/bin/anne_fixes.ext.2.l4d2.so) |
 | **Windows 拓展二进制 (`.dll` Raw)** | Windows SRCDS (`addons/sourcemod/extensions/`) | [`anne_fixes.ext.2.l4d2.dll`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/anne_fixes/bin/anne_fixes.ext.2.l4d2.dll) |
 | **自动加载声明 (`.autoload` Raw)** | 放入 `addons/sourcemod/extensions/` 随服自动启用 | [`anne_fixes.autoload`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/anne_fixes/anne_fixes.autoload) |
@@ -48,7 +48,7 @@
 - **M1 碰撞过滤聚合 (`anne_fixes_passfilter`)**：单个 C++ Detour + `O(1)` 实体标签数组统一处理特感梯碰撞、石头/舌头穿普感、Jockey 卡梯、Tank 挥拳挡尸、舌头穿队友与 Spitter 痰液扩散 6 条规则，省去高频跨虚拟机 `CH_PassFilter` 回调。
 - **M2 移动与射击 (`anne_fixes_rocketjump` / `firebullets` / `ladderblock`)**：原生接管踩特感火箭跳修复、移动开火子弹起点修正与爬梯防堵推开。
 - **M3 呕吐 Hitbox (`anne_fixes_vomit_hitboxes`)**：使 Boomer 呕吐穿透已中胆汁的倒地/被控生还者，消除喷吐期散弹枪射线帧耗时尖峰。
-- **可靠单播音效通道 (`anne_fixes_reliable_sound`)**：通过 `SVC_Sounds` 可靠网络流向单个客户端精准发送/停止音效（供 `ANNE-FUN-04` `hitsound` 调用，避免高并发连射丢音）。
+- **可靠单播音效通道 (`anne_fixes_reliable_sound`)**：通过 `SVC_Sounds` 可靠网络流向单个客户端精准发送/停止音效（供 `FUN-04` `hitsound` 调用，避免高并发连射丢音）。
 
 > **伴生插件保留说明**：M1 / M2 / M3 模块遵循**按伴生 `.smx` 插件注册激活**的解耦契约——当对应修复插件加载时自动接管热路径（原 `.smx` 自动摘除自身高开销 Hook），当某模式卸载该 `.smx` 或将对应 ConVar 热切为 `0` 时立即无感回退，因此请保留需要的伴生 `.smx` 插件以便按模式灵活控制。
 
@@ -56,7 +56,7 @@
 
 ## 四、安装与升级步骤
 
-1. **推荐完整包安装**：下载 [`ANNE-EXT-01-anne_fixes.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-EXT-01-anne_fixes.zip)，直接解压覆盖到服务端 `left4dead2/` 目录。
+1. **推荐完整包安装**：下载 [`EXT-01-anne_fixes.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/EXT-01-anne_fixes.zip)，直接解压覆盖到服务端 `left4dead2/` 目录。
 2. **重启进程**：首次安装或替换 `.so` / `.dll` 二进制后，**必须完整重启 SRCDS 进程**（Linux `dlopen` 对同名已加载共享库热重载可能复用旧内存镜像）。
 3. **运行期核验**：在服务端控制台或 RCON 执行：
    ```text

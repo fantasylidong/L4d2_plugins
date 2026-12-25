@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-SRV-40",
+  "id": "SRV-40",
   "slug": "updater",
   "name_cn": "SteamWorks 插件在线热更新核心与多源清单加载器",
-  "name_en": "Updater (Anne Persisted Cache Fork) & Unified AutoUpdate Loader",
+  "name_en": "Updater (Persisted Cache Fork) & Unified AutoUpdate Loader",
   "category": "server",
   "type": "plugin",
   "version": "1.3.4-anne.1",
-  "author": "GoD-Tony, Tk, 东 (fantasylidong), AnneHappy",
+  "author": "GoD-Tony, Tk, 东 (fantasylidong)",
   "origin": "adapted",
   "summary": "含哈希持久化清单版本缓存的 Updater 热更核心 (updater.smx) 与脱敏配置驱动的多源自动订阅客户端 (autoupdate.smx)，默认关闭且零硬编码更新源。",
   "platform": "smx-cross-platform",
@@ -40,6 +40,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-41"
+    "SRV-41"
   ]
 }

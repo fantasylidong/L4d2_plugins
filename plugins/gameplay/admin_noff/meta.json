@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-GP-21",
+  "id": "GP-21",
   "slug": "admin_noff",
   "name_cn": "管理员自身对队友友伤开关（`!noff` 独立解耦版）",
   "name_en": "Admin Self Friendly-Fire Toggle (!noff)",
@@ -25,12 +25,12 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [
-    "ANNE-GP-20 (rygive_menu)",
-    "ANNE-AI-01 (infected_control)",
-    "ANNE-GP-33 (versus_coop_mode)"
+    "GP-20 (rygive_menu)",
+    "AI-01 (infected_control)",
+    "GP-33 (versus_coop_mode)"
   ],
   "related_items": [
-    "ANNE-GP-20",
-    "ANNE-GP-23"
+    "GP-20",
+    "GP-23"
   ]
 }

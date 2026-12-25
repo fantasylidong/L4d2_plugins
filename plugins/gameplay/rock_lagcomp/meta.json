@@ -1,13 +1,13 @@
 {
-  "id": "ANNE-GP-08",
+  "id": "GP-08",
   "slug": "rock_lagcomp",
   "name_cn": "Tank 投石延迟补偿与自定义球体判定",
-  "name_en": "L4D2 Tank Rock Lag Compensation (Anne Edition)",
+  "name_en": "L4D2 Tank Rock Lag Compensation (Enhanced Edition)",
   "category": "gameplay",
   "type": "plugin",
   "version": "2.3.0-anne",
-  "author": "Luckylockm, Harry, Silvers, AnneHappy",
-  "origin": "anne-adapted",
+  "author": "Luckylockm, Harry, Silvers, 东 (fantasylidong)",
+  "origin": "modified-community",
   "summary": "为生还者点射打碎 Tank 石头提供高精度回溯延迟补偿、脱手保护无敌帧与按枪械距离分档的伤害结算。",
   "platform": "smx-cross-platform",
   "compiler": "spcomp64 1.12.0.7263",
@@ -35,7 +35,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-09",
-    "ANNE-GP-11"
+    "GP-09",
+    "GP-11"
   ]
 }

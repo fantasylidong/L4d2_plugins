@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-12",
+  "id": "STA-12",
   "slug": "damage_show",
   "name_cn": "浮动伤害数字 HUD 显示 (MySQL + Cookie 持久化)",
   "name_en": "L4D2 Damage Show HUD",
@@ -36,13 +36,13 @@
     "clientprefs"
   ],
   "optional_extensions": [
-    "ANNE-SRV-01 (anne_db)",
+    "SRV-01 (anne_db)",
     "dbi.mysql",
-    "ANNE-STA-03 (anne_rpg)"
+    "STA-03 (rpg_system)"
   ],
   "related_items": [
-    "ANNE-SRV-01",
-    "ANNE-STA-03",
-    "ANNE-STA-13"
+    "SRV-01",
+    "STA-03",
+    "STA-13"
   ]
 }

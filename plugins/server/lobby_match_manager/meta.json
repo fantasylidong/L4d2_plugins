@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-29",
+  "id": "SRV-29",
   "slug": "lobby_match_manager",
   "name_cn": "Steam 大厅匹配与预留槽位管理",
   "name_en": "L4D2 Lobby Match & Reservation Manager",
@@ -8,9 +8,9 @@
   "version": "0.15",
   "authors": [
     "fdxx",
-    "Anne Team"
+    "东 (fantasylidong)"
   ],
-  "origin": "anne-adapted",
+  "origin": "modified-community",
   "decoupled_from": null,
   "platform": "smx-cross-platform-gamedata",
   "strict_warnings": true,
@@ -21,7 +21,7 @@
     }
   ],
   "dependencies": [
-    "ANNE-SRV-24"
+    "SRV-24"
   ],
   "optional_dependencies": [],
   "required_extensions": [
@@ -52,11 +52,11 @@
     "dhooks"
   ],
   "summary": "基于 DHooks 与 SourceScramble 内存补丁的 Steam 大厅匹配预留锁精细管理器（支持手动/自动解绑大厅预留以突破 4/8 人直连限制）。",
-  "author": "fdxx, Anne Team",
+  "author": "fdxx, 东 (fantasylidong)",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-24"
+    "SRV-24"
   ]
 }

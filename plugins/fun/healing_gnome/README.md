@@ -1,4 +1,4 @@
-# [ANNE-FUN-03] 治疗侏儒回血玩具 (`healing_gnome`)
+# [FUN-03] 治疗侏儒回血玩具 (`healing_gnome`)
 
 > **一句话定位**：将《黑色狂欢节》的花园侏儒玩偶变成可携带的移动医疗站——手持侏儒可持续恢复实血或虚血（可选回满时清除黑白状态，或开启范围治疗波纹光环）。
 
@@ -8,7 +8,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-FUN-03` |
+| **插件编号** | `FUN-03` |
 | **所属分类** | 趣味娱乐与外观特效（`plugins/fun/healing_gnome`） |
 | **当前版本** | `1.16` |
 | **作者 / 来源** | SilverShot · 东（多语言翻译与多特服参数适配） |
@@ -21,7 +21,7 @@
 
 | 下载项 | 适用场景 | 下载直链 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx` + 中英日韩等多语种 `gnome.phrases.txt`，解压至 `left4dead2/` 即可） | [`ANNE-FUN-03-healing_gnome.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FUN-03-healing_gnome.zip) |
+| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx` + 中英日韩等多语种 `gnome.phrases.txt`，解压至 `left4dead2/` 即可） | [`FUN-03-healing_gnome.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-03-healing_gnome.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`gnome.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/healing_gnome/gnome.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`gnome.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/healing_gnome/gnome.sp) |
 
@@ -38,7 +38,7 @@
 
 ## 四、安装步骤
 
-1. 下载 [`ANNE-FUN-03-healing_gnome.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FUN-03-healing_gnome.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. 下载 [`FUN-03-healing_gnome.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-03-healing_gnome.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. 首次启动会自动生成 `cfg/sourcemod/l4d2_gnome.cfg`，按服务器难度调整 `l4d2_gnome_safe`（如设为 `1` 让安全屋每关刷出一只侏儒）。
 
 ---

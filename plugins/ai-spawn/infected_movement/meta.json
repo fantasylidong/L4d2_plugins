@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-AI-28",
+  "id": "AI-28",
   "slug": "infected_movement",
   "name_cn": "特感释放技能期间移动自由度增强",
   "name_en": "Special Infected Ability Movement",
   "category": "ai-spawn",
   "type": "plugin",
   "version": "1.9",
-  "author": "SilverShot (AnneHappy 调优适配)",
+  "author": "SilverShot, 东 (调优适配)",
   "origin": "modified",
   "summary": "允许 Smoker 出舌拖拽、Boomer 呕吐、Spitter 吐酸期间按配置保持一定移动与跳跃能力，提升 AI 与真人特感存活及操作上限。",
   "platform": "smx-cross-platform",
@@ -29,9 +29,9 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-05",
-    "ANNE-AI-06",
-    "ANNE-AI-07",
-    "ANNE-AI-19"
+    "AI-05",
+    "AI-06",
+    "AI-07",
+    "AI-19"
   ]
 }

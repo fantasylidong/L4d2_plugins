@@ -1,4 +1,4 @@
-# [ANNE-FUN-02] 玩家头顶装饰帽子系统 (`hats`)
+# [FUN-02] 玩家头顶装饰帽子系统 (`hats`)
 
 > **一句话定位**：使用 L4D2 原版内置模型为玩家头顶挂载近百种趣味装饰帽子（无需客户端下载任何第三方模型），自动处理第一/第三人称视角显隐切换、防隔墙透视发光，并支持与积分/RPG 系统软联动。
 
@@ -8,13 +8,13 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-FUN-02` |
+| **插件编号** | `FUN-02` |
 | **所属分类** | 趣味娱乐与外观特效（`plugins/fun/hats`） |
 | **当前版本** | `1.47.0` |
-| **作者 / 来源** | SilverShot · 东（Anne 多语言、数据库偏好与积分软联动适配） |
+| **作者 / 来源** | SilverShot · 东（多语言、数据库偏好与积分软联动适配） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | SourceMod 内置 `clientprefs` |
-| **可选联动** | `ANNE-STA-01` (`l4d_stats`) · `ANNE-STA-03` (`anne_rpg`) · `ThirdPersonShoulder_Detect`（均已 `#undef REQUIRE_PLUGIN` 软绑定，独立安装即可运行） |
+| **可选联动** | `STA-01` (`l4d_stats`) · `STA-03` (`rpg_system`) · `ThirdPersonShoulder_Detect`（均已 `#undef REQUIRE_PLUGIN` 软绑定，独立安装即可运行） |
 
 ---
 
@@ -22,7 +22,7 @@
 
 | 下载项 | 适用场景 | 下载直链 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx` + `data/l4d_hats.cfg` 模型清单 + 全语种帽子名翻译 + `.inc`，解压至 `left4dead2/` 即可） | [`ANNE-FUN-02-hats.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FUN-02-hats.zip) |
+| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx` + `data/l4d_hats.cfg` 模型清单 + 全语种帽子名翻译 + `.inc`，解压至 `left4dead2/` 即可） | [`FUN-02-hats.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-02-hats.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`l4d_hats.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/hats/l4d_hats.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`l4d_hats.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/hats/l4d_hats.sp) |
 | **帽子模型配置 (`l4d_hats.cfg` Raw)** | 放入 `addons/sourcemod/data/l4d_hats.cfg` | [`l4d_hats.cfg`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/configs/data/l4d_hats.cfg) |
@@ -36,13 +36,13 @@
 - **智能视角防挡视线**：第一人称作战时自动对本人隐藏头顶模型避免遮挡准星；切换第三人称（`c_thirdpersonshoulder`）、挂边、倒地或被特感控制时自动显示。
 - **独立或联动双模式**：
   - **独立运行**：将 `l4d_hats_menu` 与 `l4d_hats_make` 设为空串 `""` 即可开放全服玩家自由选戴，并通过 `l4d_hats_save 1` 用本地 `clientprefs` SQLite 保存个人帽子偏好。
-  - **RPG 商城联动**：默认 `l4d_hats_menu "f"` 可交由 `anne_rpg` 积分商城控制解锁与跨服 MySQL 持久化。
+  - **RPG 商城联动**：默认 `l4d_hats_menu "f"` 可交由 `rpg_system` 积分商城控制解锁与跨服 MySQL 持久化。
 
 ---
 
 ## 四、安装步骤
 
-1. 下载 [`ANNE-FUN-02-hats.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FUN-02-hats.zip)，解压覆盖到服务端 `left4dead2/` 目录。
+1. 下载 [`FUN-02-hats.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-02-hats.zip)，解压覆盖到服务端 `left4dead2/` 目录。
 2. 若希望所有普通玩家无需积分商城也能直接输入 `!hats` 选帽子，请在 `cfg/sourcemod/l4d_hats.cfg` 中将 `l4d_hats_menu ""` 与 `l4d_hats_make ""` 置空，并设 `l4d_hats_save "1"`。
 
 ---

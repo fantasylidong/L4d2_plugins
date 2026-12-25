@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-FIX-08",
+  "id": "FIX-08",
   "slug": "smoker_anim_fix",
   "name_cn": "AI Smoker 吐舌起手动画对齐修复",
   "name_en": "Smoker Tongue Animation Fix",
@@ -7,7 +7,7 @@
   "type": "plugin",
   "version": "2.0",
   "author": "HoongDou, morzlee",
-  "origin": "anne-enhanced",
+  "origin": "modified-community",
   "summary": "修复 AI Smoker 吐舌攻击时缺失真人起手动作导致的无前摇隐蔽拉人问题；采用按需单客户端 AnimHook 挂载、抓人即止与下一帧安全摘钩机制。",
   "platform": "smx-cross-platform",
   "compiler": "spcomp64 1.12.0.7263",

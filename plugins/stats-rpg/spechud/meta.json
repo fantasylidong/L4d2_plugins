@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-18",
+  "id": "STA-18",
   "slug": "spechud",
   "name_cn": "竞技旁观者全局战术面板与 Tank HUD",
   "name_en": "Hyper-V Spectator & Tank HUD Manager",
@@ -37,19 +37,19 @@
     "builtinvotes"
   ],
   "optional_extensions": [
-    "ANNE-SRV-30 (readyup)",
-    "ANNE-SRV-31 (pause)",
+    "SRV-30 (readyup)",
+    "SRV-31 (pause)",
     "l4d2_boss_percents",
     "l4d2_hybrid_scoremod",
     "l4d_tank_control_eq",
-    "ANNE-AI-09 (l4d_target_override)",
+    "AI-09 (l4d_target_override)",
     "lerpmonitor",
     "witch_and_tankifier"
   ],
   "related_items": [
-    "ANNE-SRV-30",
-    "ANNE-SRV-31",
-    "ANNE-AI-09",
-    "ANNE-STA-17"
+    "SRV-30",
+    "SRV-31",
+    "AI-09",
+    "STA-17"
   ]
 }

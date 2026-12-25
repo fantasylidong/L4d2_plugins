@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-FUN-09",
+  "id": "FUN-09",
   "slug": "restore_vocalize",
   "name_cn": "恢复生还者经典互动语音 (TLS Vocalize 恢复)",
   "name_en": "Restore Blocked Vocalize",
   "category": "fun",
   "type": "plugin",
   "version": "1.2.1",
-  "author": "Forgetest, Anne 适配",
+  "author": "Forgetest, 东 (适配)",
   "origin": "modified-community",
   "summary": "恢复《最后一战》(The Last Stand) 更新后被官方封禁或限制的生还者经典趣味 vocalize 语音台词（欢呼、嘲讽、大笑等）。",
   "platform": "smx-cross-platform",
@@ -24,7 +24,7 @@
   "configs": [],
   "extra_files": [],
   "required_extensions": [
-    "ANNE-FUN-08 (sceneprocessor)"
+    "FUN-08 (sceneprocessor)"
   ],
   "optional_extensions": []
 }

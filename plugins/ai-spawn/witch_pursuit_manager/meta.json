@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-AI-35",
+  "id": "AI-35",
   "slug": "witch_pursuit_manager",
   "name_cn": "多人生还者 Witch 持续追击与仇恨接管管理器",
   "name_en": "L4D2 Witch Pursuit & Target Handover Manager",
   "category": "ai-spawn",
   "type": "plugin",
   "version": "1.0.0",
-  "author": "Easy, 小燐RM, DeepSeek (CompetitiveWithAnne 稳定性修复)",
+  "author": "Easy, 小燐RM, DeepSeek (稳定性修复)",
   "origin": "modified",
   "summary": "基于 Actions 状态机与专用 GameData 强化多人服 Witch 惊吓追击行为：修复 5+ 生还者换人/倒地后 Witch 丢失目标发呆退走的问题，支持连环追杀。",
   "platform": "smx-cross-platform-gamedata",
@@ -27,14 +27,14 @@
   "configs": [],
   "extra_files": [],
   "required_extensions": [
-    "ANNE-EXT-04 (actions >= 3.7.6-anne.2)",
+    "EXT-04 (actions >= 3.7.6-anne.2)",
     "left4dhooks (dhooks)"
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-EXT-04",
-    "ANNE-AI-33",
-    "ANNE-AI-34",
-    "ANNE-FIX-17"
+    "EXT-04",
+    "AI-33",
+    "AI-34",
+    "FIX-17"
   ]
 }

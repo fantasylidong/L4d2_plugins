@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-23",
+  "id": "GP-23",
   "slug": "godframes_control",
   "name_cn": "无敌帧与友伤综合控制 (合并霰弹枪与近距友伤回退)",
   "name_en": "L4D2 Godframes Control Merged with FF & Shotgun FF",
   "category": "gameplay",
   "type": "plugin",
   "version": "0.6.10",
-  "author": "Stabby, CircleSquared, Tabun, Visor, dcx, Sir, Spoon, A1m`, 东 (Anne 热路径与 Hook 优化)",
+  "author": "Stabby, CircleSquared, Tabun, Visor, dcx, Sir, Spoon, A1m`, 东 (热路径与 Hook 优化)",
   "origin": "modified-community",
   "summary": "统一接管生还者被控释放后的假无敌帧时长、酸液/小尸额外保护、铁与石头怒气补偿，并内聚近距/Bot 友伤回退及单喷弹丸友伤精细缩放。",
   "platform": "smx-cross-platform",
@@ -30,6 +30,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-04"
+    "GP-04"
   ]
 }

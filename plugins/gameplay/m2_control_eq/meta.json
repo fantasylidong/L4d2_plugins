@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-26",
+  "id": "GP-26",
   "slug": "m2_control_eq",
   "name_cn": "右键推击惩罚与特感被推冷却控制",
   "name_en": "L4D2 M2 Shove Penalty & Stagger Cooldown Control",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.18-anne",
-  "author": "Jahze, Visor, A1m`, Forgetest, Harry, 东 (Anne 仅胖子延迟开关适配)",
+  "author": "Jahze, Visor, A1m`, Forgetest, Harry, 东 (仅胖子延迟开关适配)",
   "origin": "modified-community",
   "summary": "在推开或空推 Hunter/Jockey/Smoker 后精确叠加右键推击冷却惩罚，封堵特感硬直结束瞬发二次扑咬/喷吐，并新增 l4d2_m2_boomer_only 独立开关适配多特合作模式。",
   "platform": "smx-cross-platform",
@@ -28,6 +28,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-25"
+    "GP-25"
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "id": "SRV-11",
+  "slug": "survivor_bot_cmds",
+  "name_cn": "多人 Bot 增删对齐与自杀指令",
+  "name_en": "Survivor Bot & Suicide Commands",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.1.0",
+  "author": "def075, Caibiii, 东 (Decoupled)",
+  "origin": "self-authored",
+  "summary": "从 server.sp 解耦的多人生还者 Bot 动态增删/人数对齐 (!addbot / !delbot / !setbot) 及玩家自杀指令 (!zs / !kill / !killall)。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "survivor_bot_cmds.sp",
+      "smx": "survivor_bot_cmds.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/server.phrases.txt",
+    "translations/jp/server.phrases.txt",
+    "translations/ko/server.phrases.txt",
+    "translations/server.phrases.txt",
+    "translations/vi/server.phrases.txt",
+    "translations/zho/server.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "l4d_CreateSurvivorBot (未安装时自动回退 sb_add)"
+  ],
+  "related_items": [
+    "SRV-12",
+    "SRV-13",
+    "SRV-14"
+  ],
+  "extra_files": []
+}

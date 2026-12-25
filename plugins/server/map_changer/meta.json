@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-26",
+  "id": "SRV-26",
   "slug": "map_changer",
   "name_cn": "终局自动轮换与防炸服切图",
   "name_en": "Finale Auto Map Changer",
@@ -8,9 +8,9 @@
   "version": "1.0.5",
   "authors": [
     "fdxx",
-    "Anne Team"
+    "东 (fantasylidong)"
   ],
-  "origin": "anne-adapted",
+  "origin": "modified-community",
   "decoupled_from": null,
   "platform": "smx-cross-platform",
   "strict_warnings": true,
@@ -21,7 +21,7 @@
     }
   ],
   "dependencies": [
-    "ANNE-SRV-24"
+    "SRV-24"
   ],
   "optional_dependencies": [],
   "required_extensions": [
@@ -46,11 +46,11 @@
     "campaign"
   ],
   "summary": "战役/对抗终局通关或团灭达标后的自动下一张官图/三方图轮换插件，防止救援结束后卡死或循环同一张地图。",
-  "author": "fdxx, Anne Team",
+  "author": "fdxx, 东 (fantasylidong)",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-24"
+    "SRV-24"
   ]
 }

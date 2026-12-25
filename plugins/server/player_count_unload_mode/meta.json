@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-37",
+  "id": "SRV-37",
   "slug": "player_count_unload_mode",
   "name_cn": "高峰期与低人数自动卸载单人/特殊模式控制器",
   "name_en": "High Peak Server Status & Mode Unload Controller",
@@ -38,16 +38,16 @@
     "SteamWorks"
   ],
   "optional_dependencies": [
-    "ANNE-SRV-01"
+    "SRV-01"
   ],
   "optional_extensions": [
-    "ANNE-SRV-01 (anne_db 异步数据库连接中心)",
-    "ANNE-SRV-43 (confoglcompmod 执行 sm_resetmatch 卸载模式)"
+    "SRV-01 (anne_db 异步数据库连接中心)",
+    "SRV-43 (confoglcompmod 执行 sm_resetmatch 卸载模式)"
   ],
   "related_items": [
-    "ANNE-SRV-01",
-    "ANNE-SRV-42",
-    "ANNE-SRV-43",
-    "ANNE-AI-16"
+    "SRV-01",
+    "SRV-42",
+    "SRV-43",
+    "AI-16"
   ]
 }

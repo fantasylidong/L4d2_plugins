@@ -1,4 +1,4 @@
-# [ANNE-GP-23] 无敌帧与友伤综合控制 (`godframes_control`)
+# [GP-23] 无敌帧与友伤综合控制 (合并霰弹枪与近距友伤回退) (`godframes_control`)
 
 > **一句话定位**：统一接管 L4D2 生还者解控后的假无敌帧时长、酸液/小尸附加保护、铁与石头怒气补偿，并内聚 `l4d2_survivor_ff` 近距/Bot 友伤回退与 `l4d2_shotgun_ff` 单喷弹丸友伤精细缩放。
 
@@ -8,13 +8,13 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **编号** | `ANNE-GP-23` |
+| **编号** | `GP-23` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/godframes_control`） |
 | **当前版本** | `0.6.10` |
-| **作者 / 来源** | Stabby, CircleSquared, Tabun, Visor, dcx, Sir, Spoon, A1m` · 东（Anne 热路径与 Hook 防叠加优化） |
+| **作者 / 来源** | Stabby, CircleSquared, Tabun, Visor, dcx, Sir, Spoon, A1m` · 东（热路径与 Hook 防叠加优化） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks`（含 `dhooks`） |
-| **可选联动** | 对外暴露 `godframecontrol.inc`（`GiveClientGodFrames` Native 与 `L4D2_GodFrameRenderChange` Forward），可与 [`ANNE-GP-04` 被控起身时长控制](../getup_time_control/README.md) 等战斗插件协同 |
+| **可选联动** | 对外暴露 `godframecontrol.inc`（`GiveClientGodFrames` Native 与 `L4D2_GodFrameRenderChange` Forward），可与 [`GP-04` 被控起身时长控制](../getup_time_control/README.md) 等战斗插件协同 |
 
 ---
 
@@ -22,7 +22,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx` 与公共头文件 `godframecontrol.inc`，解压至 `left4dead2/` 即可） | [`ANNE-GP-23-godframes_control.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-23-godframes_control.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx` 与公共头文件 `godframecontrol.inc`，解压至 `left4dead2/` 即可） | [`GP-23-godframes_control.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-23-godframes_control.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件快速替换更新（放入 `addons/sourcemod/plugins/`） | [`l4d2_godframes_control_merge.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/godframes_control/l4d2_godframes_control_merge.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`l4d2_godframes_control_merge.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/godframes_control/l4d2_godframes_control_merge.sp) |
 | **公共头文件 (`.inc` Raw)** | 供第三方插件调用无敌帧接口（放入 `addons/sourcemod/scripting/include/`） | [`godframecontrol.inc`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/include/godframecontrol.inc) |
@@ -43,14 +43,14 @@
    - 支持配置友伤优先扣除实血比例（`l4d2_undoff_permdmgfrac`）。
 3. **单发霰弹枪弹丸友伤归一化（Shotgun FF）**：
    - 按同帧命中的 T1 单喷（木喷 `weapon_pumpshotgun` / 铁喷 `weapon_shotgun_chrome`）弹丸数乘以系数并在 `[min, max]` 区间夹紧结算，消除原版贴脸一喷瞬秒满血队友的极端判定。
-4. **Anne 优化改进**：
+4. **定制优化改进**：
    - 增加 `g_bSurvivorHooked` 状态追踪，彻底修复玩家反复切队或 Bot 替换导致的 `SDKHook_OnTakeDamage` / `SDKHook_TraceAttack` 重复挂载问题，并将全部热路径 ConVar 缓存化。
 
 ---
 
 ## 四、安装步骤
 
-1. **推荐方式**：下载 [`ANNE-GP-23-godframes_control.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-23-godframes_control.zip)，解压覆盖至服务端 `left4dead2/` 目录（请确保未同时加载旧版独立的 `l4d2_godframes_control.smx`、`l4d2_survivor_ff.smx` 或 `l4d2_shotgun_ff.smx`）。
+1. **推荐方式**：下载 [`GP-23-godframes_control.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-23-godframes_control.zip)，解压覆盖至服务端 `left4dead2/` 目录（请确保未同时加载旧版独立的 `l4d2_godframes_control.smx`、`l4d2_survivor_ff.smx` 或 `l4d2_shotgun_ff.smx`）。
 2. **手动单文件安装**：将 `l4d2_godframes_control_merge.smx` 放入 `left4dead2/addons/sourcemod/plugins/`。
 3. 重启服务器或执行 `sm plugins load l4d2_godframes_control_merge`。
 

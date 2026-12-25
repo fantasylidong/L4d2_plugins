@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-FIX-13",
+  "id": "FIX-13",
   "slug": "safe_door_spam",
   "name_cn": "安全门防频繁开关与三方图起点门精确倒塌保护",
   "name_en": "Saferoom Door Spam Protection (Custom-Map Verified)",
@@ -7,8 +7,8 @@
   "type": "plugin",
   "version": "1.21.1",
   "author": "SilverShot, morzlee",
-  "origin": "anne-enhanced",
-  "summary": "控制起点安全门开启自动倒塌并为终点安全门施加开关冷却防恶意玩门；Anne 版接入 anne_checkpoint_door 精确校验，修复三方图终点安全门被误判为起点门推倒的问题。",
+  "origin": "modified-community",
+  "summary": "控制起点安全门开启自动倒塌并为终点安全门施加开关冷却防恶意玩门；定制版接入 anne_checkpoint_door 精确校验，修复三方图终点安全门被误判为起点门推倒的问题。",
   "platform": "smx-cross-platform",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
@@ -38,6 +38,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-FIX-12"
+    "FIX-12"
   ]
 }

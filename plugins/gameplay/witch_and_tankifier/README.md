@@ -1,4 +1,4 @@
-# [ANNE-GP-37] 全地图 Tank 与 Witch 固定路程刷新控制器 (`witch_and_tankifier`)
+# [GP-37] 全地图 Tank 与 Witch 固定路程刷新控制器 (`witch_and_tankifier`)
 
 > 一句话定位：统一接管每张地图的导演系统 Tank 与 Witch 路程刷新区间、静态禁刷表与巫克避让间距，并提供防一局多克保护与跨插件 Native 接口。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **编号** | `ANNE-GP-37` |
+| **编号** | `GP-37` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/witch_and_tankifier`） |
 | **当前版本** | `2.4.1` |
-| **作者 / 来源** | CanadaRox, Sir, devilesk, Derpduck, Forgetest, AnneHappy (东) · 竞技对抗核心适配 |
+| **作者 / 来源** | CanadaRox, Sir, devilesk, Derpduck, Forgetest, 东 (fantasylidong) · 竞技对抗核心适配 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks`（含 `dhooks`）、`l4d2lib`、`l4d2util` |
-| **可选联动** | [`ANNE-GP-36` (`boss_vote`)](../boss_vote/README.md) · [`ANNE-GP-38` (`tank_control_eq`)](../tank_control_eq/README.md) · `l4d2_boss_percents` |
+| **可选联动** | [`GP-36` (`boss_vote`)](../boss_vote/README.md) · [`GP-38` (`tank_control_eq`)](../tank_control_eq/README.md) · `l4d2_boss_percents` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含 `.smx` 与 `witch_and_tankifier.inc` 公共头文件，解压覆盖至 `left4dead2/` 即可） | [`ANNE-GP-37-witch_and_tankifier.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-37-witch_and_tankifier.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含 `.smx` 与 `witch_and_tankifier.inc` 公共头文件，解压覆盖至 `left4dead2/` 即可） | [`GP-37-witch_and_tankifier.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-37-witch_and_tankifier.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`witch_and_tankifier.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/witch_and_tankifier/witch_and_tankifier.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`witch_and_tankifier.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/witch_and_tankifier/witch_and_tankifier.sp) |
 | **公共头文件 (`.inc` Raw)** | 供 `l4d_boss_vote` 等插件调用路程校验与改点 Native | [`witch_and_tankifier.inc`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/include/witch_and_tankifier.inc) |
@@ -27,12 +27,12 @@
 
 - **统一接管地图 Boss 路程生成**：基于地图 `mapinfo.txt`（`l4d2lib`）与 `versus_boss_flow_min` / `versus_boss_flow_max` 计算每张地图合法的 Tank 与 Witch 路程区间，支持通过服务端配置指令 `static_tank_map` / `static_witch_map` 登记固定救援或剧情 Boss 地图（跳过额外随机路程 Boss）。
 - **Witch 避让 Tank 区间计算**：通过 `sm_witch_avoid_tank_spawn` 在 Tank 刷新百分比前后划定对称禁刷缓冲带，防止对抗/多特推进中同一路程点同时遭遇路程 Tank 与拦路 Witch。
-- **Anne 定制单回合单路程克保护**：新增回合级 `g_bTankSpawnedThisRound` 状态追踪与 `TANK_CHANGE_COOLDOWN`（`3.0s`）冷却锁，并对外暴露 `IsTankSpawnedThisRound()` 与 `GetTankChangeCooldown()` Native；当本回合路程克已刷出后禁止再次重设并重新激活导演路程克，彻底阻断中途改克导致的一局双克异常。
-- **解耦设计**：专注底层 `L4D2Direct_SetVSTankFlowPercent` / `SetVSWitchFlowPercent` 与合法区间几何运算，上层交互与投票界面完全交由 [`ANNE-GP-36` (`boss_vote`)](../boss_vote/README.md) 独立实现。
+- **单回合单路程克保护**：新增回合级 `g_bTankSpawnedThisRound` 状态追踪与 `TANK_CHANGE_COOLDOWN`（`3.0s`）冷却锁，并对外暴露 `IsTankSpawnedThisRound()` 与 `GetTankChangeCooldown()` Native；当本回合路程克已刷出后禁止再次重设并重新激活导演路程克，彻底阻断中途改克导致的一局双克异常。
+- **解耦设计**：专注底层 `L4D2Direct_SetVSTankFlowPercent` / `SetVSWitchFlowPercent` 与合法区间几何运算，上层交互与投票界面完全交由 [`GP-36` (`boss_vote`)](../boss_vote/README.md) 独立实现。
 
 ## 安装方法
 
-1. **推荐完整包安装**：下载 [`ANNE-GP-37-witch_and_tankifier.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-37-witch_and_tankifier.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. **推荐完整包安装**：下载 [`GP-37-witch_and_tankifier.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-37-witch_and_tankifier.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. **手动单文件安装**：
    - 确保服务端已安装 `left4dhooks` 与 `l4d2lib`。
    - 将 `witch_and_tankifier.smx` 放入 `left4dead2/addons/sourcemod/plugins/`（二次开发可同步放入 `include/witch_and_tankifier.inc`）。

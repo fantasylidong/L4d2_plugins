@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-13",
+  "id": "STA-13",
   "slug": "hit_statistics",
   "name_cn": "轻量特感与僵尸击杀数据统计面板",
   "name_en": "Kills & Hit Statistics",
@@ -35,7 +35,7 @@
     "adminmenu (topmenus)"
   ],
   "related_items": [
-    "ANNE-STA-12",
-    "ANNE-STA-14"
+    "STA-12",
+    "STA-14"
   ]
 }

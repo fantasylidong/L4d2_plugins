@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-34",
+  "id": "SRV-34",
   "slug": "spec_target_memory",
   "name_cn": "旁观观战目标记忆与复活自动切回",
   "name_en": "L4D2 Spectator Target Memory",
@@ -27,7 +27,7 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-32",
-    "ANNE-SRV-33"
+    "SRV-32",
+    "SRV-33"
   ]
 }

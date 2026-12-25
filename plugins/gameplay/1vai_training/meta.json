@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-29",
+  "id": "GP-29",
   "slug": "1vai_training",
   "name_cn": "1vAI 单人训练瞬时起身辅助",
   "name_en": "L4D2 1vAI Solo Training Instant Standup",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.2",
-  "author": "东 (fantasylidong / AnneHappy)",
+  "author": "东 (fantasylidong)",
   "origin": "self-authored",
   "summary": "专为单人 1vAI 特感训练设计：生还者离开安全区后通过 PostThinkPost 将受控/倒地起身动画周期推进至完成态实现零硬直瞬时起身，与单人扣血解控插件解耦配合。",
   "platform": "smx-cross-platform",
@@ -28,7 +28,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-04",
-    "ANNE-GP-28"
+    "GP-04",
+    "GP-28"
   ]
 }

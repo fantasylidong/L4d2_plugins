@@ -1,6 +1,6 @@
-# [ANNE-FUN-05] 地图物资彩色光柱标记系统 (`random_beam_item`)
+# [FUN-05] 地图物资彩色光柱标记系统 (`random_beam_item`)
 
-> **一句话定位**：为地图上的枪械、医疗包、药丸/针与投掷物生成醒目的垂直彩色光柱，让高速推进的多特合作服一眼辨识远处物资；Anne 增强版额外加入了**全服 Edict 实体水位安全熔断**与**按玩家个性化分类显隐持久化**。
+> **一句话定位**：为地图上的枪械、医疗包、药丸/针与投掷物生成醒目的垂直彩色光柱，让高速推进的多特合作服一眼辨识远处物资；定制增强版额外加入了**全服 Edict 实体水位安全熔断**与**按玩家个性化分类显隐持久化**。
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-FUN-05` |
+| **插件编号** | `FUN-05` |
 | **所属分类** | 趣味娱乐与外观特效（`plugins/fun/random_beam_item`） |
 | **当前版本** | `1.1.1` |
-| **作者 / 来源** | Mart · morzlee（Anne Edict 预算熔断、`SendProxy` 按玩家显隐与 `beam_item_prefs` 数据库适配） |
+| **作者 / 来源** | Mart · morzlee（Edict 预算熔断、`SendProxy` 按玩家显隐与 `beam_item_prefs` 数据库适配） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无硬性外部扩展依赖 |
-| **可选增强** | • `sendproxy` 扩展（Linux）：实现不同玩家看到不同物资光柱开关；缺失时自动降级为全局显示<br>• `ANNE-SRV-01` (`anne_db` / MySQL `beam_item_prefs` 表)：保存玩家个人光柱分类开关 |
+| **可选增强** | • `sendproxy` 扩展（Linux）：实现不同玩家看到不同物资光柱开关；缺失时自动降级为全局显示<br>• `SRV-01` (`anne_db` / MySQL `beam_item_prefs` 表)：保存玩家个人光柱分类开关 |
 
 ---
 
@@ -22,14 +22,14 @@
 
 | 下载项 | 适用场景 | 下载直链 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx` + 多语种翻译 + `sql/rpg.sql` 建表脚本，解压至 `left4dead2/` 即可） | [`ANNE-FUN-05-random_beam_item.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FUN-05-random_beam_item.zip) |
+| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx` + 多语种翻译 + `sql/rpg.sql` 建表脚本，解压至 `left4dead2/` 即可） | [`FUN-05-random_beam_item.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-05-random_beam_item.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`l4d_random_beam_item.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/random_beam_item/l4d_random_beam_item.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`l4d_random_beam_item.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/random_beam_item/l4d_random_beam_item.sp) |
 | **建表脚本 (`rpg.sql` Raw)** | 含 `beam_item_prefs` 表结构（可选数据库持久化时导入） | [`rpg.sql`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/configs/sql/rpg.sql) |
 
 ---
 
-## 三、Anne 定制增强说明
+## 三、定制增强说明
 
 1. **Edict 实体上限防炸服熔断 (`l4d_random_beam_item_edict_limit`)**：L4D2 引擎全图网络实体上限为 `2048`（满额即触发 `ED_Alloc: no free edicts` 崩溃）。本版实时监测全服已占用 Edict 数——超过 `1800`（玩家自选额外光柱为 `1900`）时自动停止新建光柱实体，彻底杜绝大型三方图因光柱过多引发的炸服。
 2. **玩家个性化光柱菜单 (`!beam`)**：当服务器安装了 `sendproxy` 扩展时，每位玩家可通过 `!beam` 独立勾选自己想看的物资类别（如只看药丸/医疗包，隐藏普通副武器光柱），偏好自动跨图保存。
@@ -38,7 +38,7 @@
 
 ## 四、安装步骤
 
-1. 下载 [`ANNE-FUN-05-random_beam_item.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FUN-05-random_beam_item.zip)，解压覆盖到服务端 `left4dead2/` 目录。
+1. 下载 [`FUN-05-random_beam_item.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-05-random_beam_item.zip)，解压覆盖到服务端 `left4dead2/` 目录。
 2. 若启用 MySQL 跨服保存偏好，请确保已导入 [`configs/sql/rpg.sql`](../../../configs/sql/rpg.sql) 中的 `beam_item_prefs` 表（无数据库时仍可正常工作）。
 
 ---

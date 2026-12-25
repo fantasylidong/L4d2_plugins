@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-15",
+  "id": "STA-15",
   "slug": "realtime_stats",
   "name_cn": "对抗实时高光与回合战况统计",
   "name_en": "L4D2 Realtime Stats",
@@ -35,7 +35,7 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-STA-14",
-    "ANNE-STA-16"
+    "STA-14",
+    "STA-16"
   ]
 }

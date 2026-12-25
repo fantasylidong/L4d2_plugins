@@ -1,4 +1,4 @@
-# [ANNE-GP-16] 全物资互递交换与 Bot 自动捡递补给 (`gear_transfer`)
+# [GP-16] 全物资互递交换与 Bot 自动捡递补给 (`gear_transfer`)
 
 > 一句话定位：允许生还者之间自由传递、索取或互换急救包、电击器、投掷物、弹药包与药丸，并支持生还者 Bot 自动沿途捡物递给真人队友。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-GP-16` |
+| **插件编号** | `GP-16` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/gear_transfer`） |
 | **当前版本** | `2.36` |
-| **作者 / 来源** | SilverShot (Anne 维护版) · Anne 战役/多特服适配版（清理 A2S_RULES 冗余通知标志，含 12 语种完整翻译） |
+| **作者 / 来源** | SilverShot (维护版) · 战役/多特服适配版（清理 A2S_RULES 冗余通知标志，含 12 语种完整翻译） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外第三方扩展依赖（仅需 SourceMod 内置基础库） |
-| **可选联动 / 配套模块** | [`ANNE-GP-13` 拾取切枪偏好](../pickup_changes/README.md) · [`ANNE-FIX` 药丸传递判定修复](../../fixes/) |
+| **可选联动 / 配套模块** | [`GP-13` 拾取切枪偏好](../pickup_changes/README.md) · [`ANNE-FIX` 药丸传递判定修复](../../fixes/) |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`ANNE-GP-16-gear_transfer.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-16-gear_transfer.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-16-gear_transfer.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-16-gear_transfer.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d_gear_transfer.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/gear_transfer/l4d_gear_transfer.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅与二次开发 | [`l4d_gear_transfer.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/gear_transfer/l4d_gear_transfer.sp) |
 | **多语言翻译文件 (`.phrases.txt` Raw)** | 放入 `addons/sourcemod/translations/`（完整多语种随 `.zip` 打包） | [`gear_transfer.new.phrases.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/translations/gear_transfer.new.phrases.txt) |
@@ -31,7 +31,7 @@
 
 ## 安装方法
 
-1. **推荐方式（完整包覆盖）**：下载上方 [`ANNE-GP-16-gear_transfer.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-16-gear_transfer.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
+1. **推荐方式（完整包覆盖）**：下载上方 [`GP-16-gear_transfer.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-16-gear_transfer.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
 2. **单文件热更方式**：将 [`l4d_gear_transfer.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/gear_transfer/l4d_gear_transfer.smx) 放入 `left4dead2/addons/sourcemod/plugins/`（若上方列有配套 `gamedata` 或 `translations`，请确保对应目录已存在该文件）。
 3. 重启服务器或在服务端控制台执行 `sm plugins load l4d_gear_transfer` 即可生效。
 

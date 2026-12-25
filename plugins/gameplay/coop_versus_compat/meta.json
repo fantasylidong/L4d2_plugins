@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-32",
+  "id": "GP-32",
   "slug": "coop_versus_compat",
   "name_cn": "纯战役三方图对抗机关实体兼容层",
   "name_en": "L4D2 Coop-Only Map Versus Entity I/O Compatibility",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.0.0",
-  "author": "东 (Anne)",
+  "author": "东 (fantasylidong)",
   "origin": "self-authored",
   "summary": "在不伪造引擎游戏模式的前提下，于地图 EntityLump 初始化阶段自动识别仅有 coop 无原生 versus 的三方战役地图，将 info_gamemode 的 OnCoop/OnCoopPostIO 机关连接重映射至对抗阶段。",
   "platform": "smx-cross-platform-gamedata",
@@ -32,6 +32,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-33"
+    "GP-33"
   ]
 }

@@ -1,4 +1,4 @@
-# [ANNE-EXT-03] Anne 有向路网与战术距离场刷特加速拓展 (`anne_spawn_accel`)
+# [EXT-03] 有向路网与战术距离场刷特加速拓展 (`anne_spawn_accel`)
 
 > **一句话定位**：L4D2 SourceMod 原生 C++ 多线程空间计算与有向 Nav 路网加速扩展——通过后台双工作线程、0.2s 双缓冲每生还者反向距离场、`DropToGround` 落点 Hull 安全检测与动态战术代价 A*，将高密度多特服的刷特找点与路网选敌从 SourcePawn 主线程彻底解放。
 
@@ -8,7 +8,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **拓展编号** | `ANNE-EXT-03` |
+| **拓展编号** | `EXT-03` |
 | **所属分类** | 原生与定制 C++ 拓展（`extensions/anne_spawn_accel`） |
 | **当前版本** | `1.7.2` |
 | **作者 / 来源** | 东 (`AnneHappy`) · 原创自研 C++ 拓展（含离线单测 `tests/nav_graph_test.cpp`） |
@@ -21,7 +21,7 @@
 
 | 下载项 | 适用平台 / 场景 | 下载直链 |
 | --- | --- | --- |
-| **双端开箱即用完整包 (`.zip`)** | Linux & Windows 通用（含 `.so` + `.dll` + `.autoload` + `gamedata` + `.inc`，解压至 `left4dead2/` 即可） | [`ANNE-EXT-03-anne_spawn_accel.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-EXT-03-anne_spawn_accel.zip) |
+| **双端开箱即用完整包 (`.zip`)** | Linux & Windows 通用（含 `.so` + `.dll` + `.autoload` + `gamedata` + `.inc`，解压至 `left4dead2/` 即可） | [`EXT-03-anne_spawn_accel.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/EXT-03-anne_spawn_accel.zip) |
 | **Linux 拓展二进制 (`.so` Raw)** | Linux SRCDS (`addons/sourcemod/extensions/`) | [`anne_spawn_accel.ext.2.l4d2.so`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/anne_spawn_accel/bin/anne_spawn_accel.ext.2.l4d2.so) |
 | **Windows 拓展二进制 (`.dll` Raw)** | Windows SRCDS (`addons/sourcemod/extensions/`) | [`anne_spawn_accel.ext.2.l4d2.dll`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/anne_spawn_accel/bin/anne_spawn_accel.ext.2.l4d2.dll) |
 | **自动加载声明 (`.autoload` Raw)** | 放入 `addons/sourcemod/extensions/` 随服自动启用 | [`anne_spawn_accel.autoload`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/anne_spawn_accel/anne_spawn_accel.autoload) |
@@ -43,15 +43,15 @@
 ### 2. 零耦合软依赖边界（未安装自动降级）
 
 本拓展为**纯算力 Native 提供方**，不挂载任何引擎 Detour，也不改变游戏规则；所有消费本拓展的插件均通过 `MarkNativeAsOptional` 软绑定：
-- **`ANNE-AI-01` (`infected_control`)**：启用原生有向图候选排序与落点安全检测（未安装拓展时自动回退纯 SP 刷点计算）。
-- **`ANNE-AI-10` (`l4d_target_override`) & `ANNE-AI-11` (`si_target_limit`)**：使用真实路网有向距离选靶（未安装时自动回退直线欧氏距离）。
-- **`ANNE-AI-12` (`tank_stuck_teleport`) & `ANNE-AI-03` (`ai_tank3`)**：使用原生可见性快筛、落点安全检测与路网可达距离评估。
+- **`AI-01` (`infected_control`)**：启用原生有向图候选排序与落点安全检测（未安装拓展时自动回退纯 SP 刷点计算）。
+- **`AI-10` (`l4d_target_override`) & `AI-11` (`si_target_limit`)**：使用真实路网有向距离选靶（未安装时自动回退直线欧氏距离）。
+- **`AI-12` (`tank_stuck_teleport`) & `AI-03` (`ai_tank3`)**：使用原生可见性快筛、落点安全检测与路网可达距离评估。
 
 ---
 
 ## 四、安装、核验与离线单测
 
-1. 下载 [`ANNE-EXT-03-anne_spawn_accel.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-EXT-03-anne_spawn_accel.zip)，解压覆盖至服务端 `left4dead2/` 目录后**重启 SRCDS 进程**。
+1. 下载 [`EXT-03-anne_spawn_accel.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/EXT-03-anne_spawn_accel.zip)，解压覆盖至服务端 `left4dead2/` 目录后**重启 SRCDS 进程**。
 2. 控制台执行 `sm exts list` 确认 `Anne Spawn Accel (1.7.2)` 状态为 `RUNNING`。
 3. 离线运行内置路网图 C++17 单元测试（无需启动游戏服务端）：
    ```bash

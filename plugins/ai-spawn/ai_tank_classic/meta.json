@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-AI-21",
+  "id": "AI-21",
   "slug": "ai_tank_classic",
   "name_cn": "HardSI Classic 经典纯追击连跳 Tank AI",
   "name_en": "HardSI Classic Tank Enhance (ai_tank_new)",
@@ -39,8 +39,8 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-03",
-    "ANNE-AI-19",
-    "ANNE-AI-20"
+    "AI-03",
+    "AI-19",
+    "AI-20"
   ]
 }

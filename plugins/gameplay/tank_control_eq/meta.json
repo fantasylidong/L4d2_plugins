@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-38",
+  "id": "GP-38",
   "slug": "tank_control_eq",
   "name_cn": "对抗模式 Tank 控制权公平轮换与分配系统",
   "name_en": "L4D2 Tank Control EQ (l4d_tank_control_eq)",
   "category": "gameplay",
   "type": "plugin",
   "version": "0.0.30",
-  "author": "arti, Sheo, Sir, Altair-Sossai, AnneHappy (东)",
+  "author": "arti, Sheo, Sir, Altair-Sossai, 东 (fantasylidong)",
   "origin": "adapted",
   "summary": "在感染者队伍玩家间无重样公平轮换分配 Tank 控制权，支持断线宽限窗口找回、管理员随机洗牌或指定控克及对外事件广播。",
   "platform": "smx-cross-platform",
@@ -39,8 +39,8 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-36",
-    "ANNE-GP-37",
-    "ANNE-AI-01"
+    "GP-36",
+    "GP-37",
+    "AI-01"
   ]
 }

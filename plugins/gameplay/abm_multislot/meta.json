@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-GP-39",
+  "id": "GP-39",
   "slug": "abm_multislot",
   "name_cn": "ABM 5+ 多人生还者扩容与 Bot 接管系统",
   "name_en": "ABM: A 5+ Player Enhancement Plugin (abm)",
@@ -30,8 +30,8 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-40",
-    "ANNE-GP-41",
-    "ANNE-GP-42"
+    "GP-40",
+    "GP-41",
+    "GP-42"
   ]
 }

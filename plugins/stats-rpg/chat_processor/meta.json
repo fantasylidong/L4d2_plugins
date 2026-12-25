@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-05",
+  "id": "STA-05",
   "slug": "chat_processor",
   "name_cn": "Chat-Processor 聊天消息格式化底座",
   "name_en": "Chat-Processor",
@@ -37,7 +37,7 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-STA-06",
-    "ANNE-STA-07"
+    "STA-06",
+    "STA-07"
   ]
 }

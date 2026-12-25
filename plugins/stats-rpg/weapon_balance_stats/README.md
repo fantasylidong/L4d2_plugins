@@ -1,4 +1,4 @@
-# [ANNE-STA-11] 枪械平衡低开销遥测与个人分武器统计 (`weapon_balance_stats`)
+# [STA-11] 枪械平衡低开销遥测与个人分武器统计 (`weapon_balance_stats`)
 
 > 一句话定位：以内存分桶聚合 + 回合结算异步刷盘实现的超低开销枪械命中、伤害、爆头与个人每日分武器战绩统计系统。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-STA-11` |
+| **插件编号** | `STA-11` |
 | **所属分类** | 积分统计、RPG 商店与称号 HUD（`plugins/stats-rpg/weapon_balance_stats`） |
 | **当前版本** | `1.5.2` |
 | **作者 / 来源** | `morzlee` · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks`（含 `dhooks`）、`dbi.mysql` |
-| **可选联动** | [`ANNE-SRV-01` (`anne_db`)](../../server/anne_db/README.md) · [`ANNE-STA-01` (`l4d_stats`)](../l4d_stats/README.md) · `l4d2_weapon_attributes` |
+| **可选联动** | [`SRV-01` (`anne_db`)](../../server/anne_db/README.md) · [`STA-01` (`l4d_stats`)](../l4d_stats/README.md) · `l4d2_weapon_attributes` |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx`、建表 SQL、`databases.cfg.example` 与 `.inc`） | [`ANNE-STA-11-weapon_balance_stats.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-STA-11-weapon_balance_stats.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx`、建表 SQL、`databases.cfg.example` 与 `.inc`） | [`STA-11-weapon_balance_stats.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-11-weapon_balance_stats.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更新（放入 `addons/sourcemod/plugins/`） | [`l4d2_weapon_balance_stats.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/weapon_balance_stats/l4d2_weapon_balance_stats.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`l4d2_weapon_balance_stats.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/weapon_balance_stats/l4d2_weapon_balance_stats.sp) |
 | **公共头文件 (`.inc` Raw)** | 供外部模式插件标注当前武器配置预设标识 | [`l4d2_weapon_balance_stats.inc`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/include/l4d2_weapon_balance_stats.inc) |
@@ -33,7 +33,7 @@
 ## 安装方法
 
 1. 在 MySQL 数据库（默认复用 `"l4dstats"` 连接配置）中导入 [`configs/sql/weapon_balance_stats.sql`](../../../configs/sql/weapon_balance_stats.sql)。
-2. 下载 [`ANNE-STA-11-weapon_balance_stats.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-STA-11-weapon_balance_stats.zip) 解压覆盖至 `left4dead2/`。
+2. 下载 [`STA-11-weapon_balance_stats.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-11-weapon_balance_stats.zip) 解压覆盖至 `left4dead2/`。
 3. 执行 `sm plugins load l4d2_weapon_balance_stats`。
 
 ## 核心配置参数（ConVars）

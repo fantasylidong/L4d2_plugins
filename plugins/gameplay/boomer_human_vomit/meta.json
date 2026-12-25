@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-25",
+  "id": "GP-25",
   "slug": "boomer_human_vomit",
   "name_cn": "AI Boomer 真人瞬时射线喷吐补丁",
   "name_en": "L4D2 AI Boomer Human Vomit Trace Patch",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.0",
-  "author": "东 (anne / AnneHappy)",
+  "author": "东 (fantasylidong)",
   "origin": "self-authored",
   "summary": "通过 SourceScramble 热补丁 CVomit::UpdateAbility 的 IsBot 分支，使 AI Boomer 改走真人瞬时延迟补偿射线喷吐路径而非慢速飞行粒子（仅支持 Linux SRCDS）。",
   "platform": "smx-linux-only",
@@ -30,8 +30,8 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-05",
-    "ANNE-GP-24",
-    "ANNE-GP-26"
+    "AI-05",
+    "GP-24",
+    "GP-26"
   ]
 }

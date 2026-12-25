@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-42",
+  "id": "GP-42",
   "slug": "survivor_identity_manager",
   "name_cn": "生还者身份保持、跨代索引池与最少重复重排三件套",
   "name_en": "Survivor Identity Manager + Survivor Set Manager + SetLeast Suite",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.0.1",
-  "author": "Easy, DeepSeek, AnneHappy (东)",
+  "author": "Easy, DeepSeek, 东 (fantasylidong)",
   "origin": "self-authored",
   "summary": "生还者底层真身份治理三件套：出生期注入角色防丢动画（identity_manager）、一代图解锁二代八人索引池（set_manager）与最少重复角色重排（setleast）。",
   "platform": "smx-cross-platform-gamedata",
@@ -44,9 +44,9 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-41",
-    "ANNE-GP-43",
-    "ANNE-GP-44",
-    "ANNE-GP-45"
+    "GP-41",
+    "GP-43",
+    "GP-44",
+    "GP-45"
   ]
 }

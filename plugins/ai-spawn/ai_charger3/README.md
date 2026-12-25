@@ -1,4 +1,4 @@
-# [ANNE-AI-04] Anne 3.0 Charger 多阶段博弈与连跳冲锋状态机 (`ai_charger3`)
+# [AI-04] Actions 3.0 Charger 多阶段博弈与连跳冲锋状态机 (`ai_charger3`)
 
 > **定位**：基于 Actions 状态机的第三代 Charger AI：包含接近（Approach）、诱骗拉扯（Bait）、锁定预判（Locked）与冲锋微调（Charging）四态状态机及近战博弈防遛机制。
 
@@ -6,34 +6,34 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-AI-04` |
+| **插件编号** | `AI-04` |
 | **所属分类** | 特感 AI 与导演刷特（`plugins/ai-spawn/ai_charger3`） |
 | **当前版本** | `3.0` |
-| **作者 / 来源** | 夜羽真白, AnneHappy (morzlee) · 原创自研 |
+| **作者 / 来源** | 夜羽真白, morzlee · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
-| **必需依赖** | `ANNE-EXT-04 (actions >= 3.7.6-anne.2)`、`left4dhooks (dhooks)` |
-| **可选加速 / 协同** | `ANNE-EXT-02 (anne_nextbot >= 1.4.1)` |
-| **关联模块** | `ANNE-EXT-02` · `ANNE-EXT-04` · `ANNE-AI-02` · `ANNE-AI-22` |
+| **必需依赖** | `EXT-04 (actions >= 3.7.6-anne.2)`、`left4dhooks (dhooks)` |
+| **可选加速 / 协同** | `EXT-02 (anne_nextbot >= 1.4.1)` |
+| **关联模块** | `EXT-02` · `EXT-04` · `AI-02` · `AI-22` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`ANNE-AI-04-ai_charger3.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-AI-04-ai_charger3.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-04-ai_charger3.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-04-ai_charger3.zip) |
 | **预编译二进制 (`ai_charger3.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`ai_charger3.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/ai_charger3/ai_charger3.smx) |
 | **插件源码 (`ai_charger3.sp`)** | 代码审阅或二次开发 | [`ai_charger3.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/ai_charger3/ai_charger3.sp) |
 | **配套 GameData (`l4d2_ai_charger3.txt`)** | 放入 `addons/sourcemod/gamedata/` | [`l4d2_ai_charger3.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/l4d2_ai_charger3.txt) |
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Anne 3.0 NextBot/Actions 状态机特感 AI 系列**（需搭配 [`ANNE-EXT-04 actions_anne`](../../../extensions/actions_anne/README.md)，推荐同装 [`ANNE-EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `ANNE-AI-19..27` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
+> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-19..27` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
 
 - **四阶段显式状态机（`state/*.inc`）**：将 Charger 行为拆解为 `state_approach.inc`（掩体推进与路径连跳）、`state_bait.inc`（准星注视规避与近战博弈晃点）、`state_locked.inc`（目标移速外推锁定与冲锋阻挡预检 `IsChargeBlocked`）和 `state_charging.inc`（空中冲锋与转向修正）。
-- **自包含源码结构**：所有配套运动学与视线防抖头文件均随目录打包，单插件独立编译零跨目录私有引用；无 `actions` 扩展环境可选用 [`ANNE-AI-22 ai_charger_2`](../ai_charger_2/README.md)。
+- **自包含源码结构**：所有配套运动学与视线防抖头文件均随目录打包，单插件独立编译零跨目录私有引用；无 `actions` 扩展环境可选用 [`AI-22 ai_charger_2`](../ai_charger_2/README.md)。
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`ANNE-AI-04-ai_charger3.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-AI-04-ai_charger3.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
+1. **完整包一键安装（推荐）**：下载 [`AI-04-ai_charger3.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-04-ai_charger3.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
 2. **单文件手动安装**：将 `ai_charger3.smx` 放入 `left4dead2/addons/sourcemod/plugins/`，并按上方下载表同步放入配套的 `gamedata` / `translations` / 配置文件。
 3. **加载生效**：重启服务端或通过控制台执行 `sm plugins load ai_charger3`。
 

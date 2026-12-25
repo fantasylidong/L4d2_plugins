@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-AI-12",
+  "id": "AI-12",
   "slug": "tank_stuck_teleport",
-  "name_cn": "Anne Tank 卡死检测与无视野前压安全传送 (ASTT)",
-  "name_en": "Anne Stuck Tank Teleport System (ASTT)",
+  "name_cn": "Tank 卡死检测与无视野前压安全传送",
+  "name_en": "Stuck Tank Teleport System",
   "category": "ai-spawn",
   "type": "plugin",
   "version": "2.4.2",
-  "author": "东 (fantasylidong), AnneHappy",
+  "author": "东 (fantasylidong)",
   "origin": "self-authored",
   "summary": "跨帧切片式 Tank 卡死/掉队监测与智能暗处前压传送系统，支持接入 anne_spawn_accel O(1) 可见性与落点安全加速，杜绝单帧百次射线卡顿。",
   "platform": "smx-cross-platform",
@@ -35,11 +35,11 @@
     "left4dhooks (dhooks)"
   ],
   "optional_extensions": [
-    "ANNE-EXT-03 (anne_spawn_accel >= 1.7.2，替代单帧暴搜 Trace + A*，缺失时自动回退跨帧切片 SP 射线)"
+    "EXT-03 (anne_spawn_accel >= 1.7.2，替代单帧暴搜 Trace + A*，缺失时自动回退跨帧切片 SP 射线)"
   ],
   "related_items": [
-    "ANNE-EXT-03",
-    "ANNE-AI-03",
-    "ANNE-AI-20"
+    "EXT-03",
+    "AI-03",
+    "AI-20"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-AI-33",
+  "id": "AI-33",
   "slug": "witch_on_incap",
   "name_cn": "生还者倒地自动刷新妹子 (Witch on Incap)",
   "name_en": "Spawn Witch on Survivor Incapacitation",
@@ -34,8 +34,8 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-34",
-    "ANNE-AI-35",
-    "ANNE-SRV-14"
+    "AI-34",
+    "AI-35",
+    "SRV-14"
   ]
 }

@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-30",
+  "id": "GP-30",
   "slug": "neigui_traitor",
   "name_cn": "战役内鬼特感接管独立整合包",
-  "name_en": "AnneServer Standalone Coop Traitor Mode",
+  "name_en": "Standalone Coop Traitor Mode",
   "category": "gameplay",
   "type": "plugin",
   "version": "6.53.1",
-  "author": "Anne, 彩笔, 我是派蒙啊, 东",
+  "author": "彩笔, 我是派蒙啊, 东 (fantasylidong)",
   "origin": "self-authored",
   "summary": "经典独立版战役内鬼模式整合插件：通过客户端 mp_gamemode 欺骗允许玩家在合作服切入特感阵营选特感/预约接管 Tank，并整合特感兵种上限、救援关幽灵刷出修复与管理强制旁观菜单。",
   "platform": "smx-cross-platform",
@@ -28,7 +28,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-01",
-    "ANNE-GP-31"
+    "AI-01",
+    "GP-31"
   ]
 }

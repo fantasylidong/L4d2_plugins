@@ -1,8 +1,8 @@
 {
-  "id": "ANNE-SRV-01",
+  "id": "SRV-01",
   "slug": "anne_db",
-  "name_cn": "Anne 异步数据库连接中心",
-  "name_en": "Anne DB Connection Hub",
+  "name_cn": "异步数据库连接与重连中心",
+  "name_en": "Async Database Connection & Reconnect Hub",
   "category": "server",
   "type": "plugin",
   "version": "1.0.0",
@@ -32,13 +32,13 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-07",
-    "ANNE-SRV-36",
-    "ANNE-SRV-38",
-    "ANNE-SRV-39",
-    "ANNE-SRV-45",
-    "ANNE-STA-01",
-    "ANNE-STA-03"
+    "SRV-07",
+    "SRV-36",
+    "SRV-38",
+    "SRV-39",
+    "SRV-45",
+    "STA-01",
+    "STA-03"
   ],
   "extra_files": []
 }

@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-35",
+  "id": "GP-35",
   "slug": "mixmap",
   "name_cn": "随机混合地图组投票与跨战役连打",
   "name_en": "L4D2 Mixmap Random Map Pool & Campaign Stitcher",
   "category": "gameplay",
   "type": "plugin",
   "version": "2.5.1-anne",
-  "author": "Bred, Hitomi, CMT, 东 (Anne VersusCoopMode 与 sm_nextmap 残留修复)",
+  "author": "Bred, Hitomi, CMT, 东 (VersusCoopMode 与 sm_nextmap 残留修复)",
   "origin": "modified-community",
   "summary": "支持玩家通过内置投票抽取官图/三方图/乱序五图混合赛程或管理员手动编排地图序列，跨章节保留对抗总比分并自动平衡换边，已深度适配战役、常规对抗及 versus_coop_mode 模式。",
   "platform": "smx-cross-platform-gamedata",
@@ -43,10 +43,10 @@
     "left4dhooks (dhooks)"
   ],
   "optional_extensions": [
-    "ANNE-GP-33 (versus_coop_mode 软联动换图判定)",
+    "GP-33 (versus_coop_mode 软联动换图判定)",
     "l4d2_playstats"
   ],
   "related_items": [
-    "ANNE-GP-33"
+    "GP-33"
   ]
 }

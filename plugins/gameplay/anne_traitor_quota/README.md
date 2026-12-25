@@ -1,6 +1,6 @@
-# [ANNE-GP-31] 内鬼模式 MySQL 每日配额与控克封禁服务 (`anne_traitor_quota`)
+# [GP-31] 内鬼模式 MySQL 每日配额与控克封禁服务 (`anne_traitor_quota`)
 
-> **一句话定位**：为 [`ANNE-AI-01` (`infected_control`)](../../ai-spawn/infected_control/README.md) 内鬼模式提供基于 `anne_db` / MySQL 的跨服共享每日内鬼次数配额、SourceBans 管理员剩余有效年限自动加成、配额退还及玩家控克违规封禁冷却服务。
+> **一句话定位**：为 [`AI-01` (`infected_control`)](../../ai-spawn/infected_control/README.md) 内鬼模式提供基于 `anne_db` / MySQL 的跨服共享每日内鬼次数配额、SourceBans 管理员剩余有效年限自动加成、配额退还及玩家控克违规封禁冷却服务。
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **编号** | `ANNE-GP-31` |
+| **编号** | `GP-31` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/anne_traitor_quota`） |
 | **当前版本** | `1.0.0` |
 | **作者 / 来源** | 东 (`AnneHappy`) · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
-| **必需依赖** | [`ANNE-SRV-01` (`anne_db`)](../../server/anne_db/README.md)（MySQL 驱动连接管理）、配套多语言翻译 `infected_control.phrases.txt` |
-| **可选联动** | [`ANNE-AI-01` (`infected_control`)](../../ai-spawn/infected_control/README.md)（内鬼模式消费方，通过 `anne_traitor_quota.inc` 软依赖调用）· `sourcebans` 数据库（自动读取 `sb_admins.expires` 计算管理员年限配额加成） |
+| **必需依赖** | [`SRV-01` (`anne_db`)](../../server/anne_db/README.md)（MySQL 驱动连接管理）、配套多语言翻译 `infected_control.phrases.txt` |
+| **可选联动** | [`AI-01` (`infected_control`)](../../ai-spawn/infected_control/README.md)（内鬼模式消费方，通过 `anne_traitor_quota.inc` 软依赖调用）· `sourcebans` 数据库（自动读取 `sb_admins.expires` 计算管理员年限配额加成） |
 
 ---
 
@@ -22,7 +22,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx`、公共头文件、建表 SQL、数据库模板及全语种翻译，解压至 `left4dead2/` 即可） | [`ANNE-GP-31-anne_traitor_quota.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-31-anne_traitor_quota.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx`、公共头文件、建表 SQL、数据库模板及全语种翻译，解压至 `left4dead2/` 即可） | [`GP-31-anne_traitor_quota.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-31-anne_traitor_quota.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件快速替换更新（放入 `addons/sourcemod/plugins/`） | [`anne_traitor_quota.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/anne_traitor_quota/anne_traitor_quota.smx) |
 | **插件源码 (`.sp` / `.inc` Raw)** | 审阅或二次开发（含私有子模块 `storage.inc`） | [`anne_traitor_quota.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/anne_traitor_quota/anne_traitor_quota.sp) · [`storage.inc`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/anne_traitor_quota/anne_traitor_quota/storage.inc) |
 | **公共接口头文件 (`.inc` Raw)** | 供 `infected_control` 等调用方引入（放入 `addons/sourcemod/scripting/include/`） | [`anne_traitor_quota.inc`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/include/anne_traitor_quota.inc) |
@@ -48,8 +48,8 @@
 
 ## 四、安装步骤
 
-1. 确保已安装并配置好 [`ANNE-SRV-01` (`anne_db`)](../../server/anne_db/README.md)，并在 `addons/sourcemod/configs/databases.cfg` 中配置好 MySQL 连接节（默认复用 `"l4dstats"`，可选配置 `"sourcebans"`）。
-2. 下载 [`ANNE-GP-31-anne_traitor_quota.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-GP-31-anne_traitor_quota.zip)，解压至服务端 `left4dead2/`（插件启动时会自动执行 `CREATE TABLE IF NOT EXISTS`，也可手动导入 `sql/traitor_quota.sql`）。
+1. 确保已安装并配置好 [`SRV-01` (`anne_db`)](../../server/anne_db/README.md)，并在 `addons/sourcemod/configs/databases.cfg` 中配置好 MySQL 连接节（默认复用 `"l4dstats"`，可选配置 `"sourcebans"`）。
+2. 下载 [`GP-31-anne_traitor_quota.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-31-anne_traitor_quota.zip)，解压至服务端 `left4dead2/`（插件启动时会自动执行 `CREATE TABLE IF NOT EXISTS`，也可手动导入 `sql/traitor_quota.sql`）。
 3. 重启服务器或执行 `sm plugins load anne_traitor_quota`。
 
 ---

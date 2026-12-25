@@ -1,8 +1,8 @@
 {
-  "id": "ANNE-AI-16",
+  "id": "AI-16",
   "slug": "dynamic_ai_difficulty",
-  "name_cn": "AnneHappy 动态特感 AI 难度自适应与持久化",
-  "name_en": "AnneHappy Dynamic AI Difficulty",
+  "name_cn": "动态特感 AI 难度自适应与持久化",
+  "name_en": "Dynamic Special Infected AI Difficulty",
   "category": "ai-spawn",
   "type": "plugin",
   "version": "1.0.0",
@@ -43,13 +43,13 @@
     "left4dhooks (dhooks)"
   ],
   "optional_extensions": [
-    "dbi.mysql (搭配 ANNE-SRV-01 anne_db 与 ANNE-STA-01 l4d_stats 实现跨服难度状态上报与按积分自适应)"
+    "dbi.mysql (搭配 SRV-01 anne_db 与 STA-01 l4d_stats 实现跨服难度状态上报与按积分自适应)"
   ],
   "related_items": [
-    "ANNE-SRV-01",
-    "ANNE-SRV-02",
-    "ANNE-SRV-03",
-    "ANNE-STA-01",
-    "ANNE-AI-01"
+    "SRV-01",
+    "SRV-02",
+    "SRV-03",
+    "STA-01",
+    "AI-01"
   ]
 }

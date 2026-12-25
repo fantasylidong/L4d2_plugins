@@ -1,8 +1,8 @@
 {
-  "id": "ANNE-GP-03",
+  "id": "GP-03",
   "slug": "tankswap",
   "name_cn": "Tank 让克面板与 AI 代打接管",
-  "name_en": "L4D2 Tank Swap (Anne Edition)",
+  "name_en": "L4D2 Tank Swap (Enhanced Edition)",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.1.0",
@@ -36,7 +36,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-04",
-    "ANNE-GP-05"
+    "GP-04",
+    "GP-05"
   ]
 }

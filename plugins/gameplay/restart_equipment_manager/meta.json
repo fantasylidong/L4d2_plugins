@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-43",
+  "id": "GP-43",
   "slug": "restart_equipment_manager",
   "name_cn": "多人服团灭重开装备按 UserId 精准恢复管理器",
   "name_en": "Equipment Save Manager for Wipe Restart (l4d2_restart_equipment_manager)",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.0.1",
-  "author": "sorallll, Easy, DeepSeek, AnneHappy (东)",
+  "author": "sorallll, Easy, DeepSeek, 东 (fantasylidong)",
   "origin": "adapted",
   "summary": "拦截团灭重开存档恢复流程，将原生按角色索引匹配改为按玩家 UserId 精准还原武器物资，并为无存档 Bot 从空闲存档池智能补齐装备。",
   "platform": "smx-cross-platform-gamedata",
@@ -31,7 +31,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-41",
-    "ANNE-GP-42"
+    "GP-41",
+    "GP-42"
   ]
 }

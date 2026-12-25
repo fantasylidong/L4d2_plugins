@@ -1,4 +1,4 @@
-# [ANNE-SRV-36] 玩家双向黑名单与同服隔离系统 (`blacklist`)
+# [SRV-36] 玩家双向黑名单与同服隔离系统 (`blacklist`)
 
 > **定位**：基于 MySQL / SQLite 自动适配持久化的玩家自助屏蔽与双向同服隔离插件，采用“当前会话不踢人、下次入服生效”防滥用机制，并与全服聊天共享 `player_blocks` 数据表。
 
@@ -6,27 +6,27 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-SRV-36` |
+| **插件编号** | `SRV-36` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/blacklist`） |
 | **当前版本** | `1.3.1` |
 | **作者 / 来源** | `morzlee` / `AnneHappy` · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `dbi.mysql` 或 `dbi.sqlite`（SourceMod 官方内置数据库驱动） |
-| **可选协同依赖** | [`ANNE-SRV-01` (`anne_db`)](../anne_db/README.md)（共享数据库连接池，未安装时自动回退原生异步重连） · [`ANNE-SRV-39` (`global_chat`)](../global_chat/README.md)（共享 `player_blocks` 表过滤跨服聊天发言） |
-| **关联模块** | [`ANNE-SRV-01` (`anne_db`)](../anne_db/README.md) · [`ANNE-SRV-39` (`global_chat`)](../global_chat/README.md) |
+| **可选协同依赖** | [`SRV-01` (`anne_db`)](../anne_db/README.md)（共享数据库连接池，未安装时自动回退原生异步重连） · [`SRV-39` (`global_chat`)](../global_chat/README.md)（共享 `player_blocks` 表过滤跨服聊天发言） |
+| **关联模块** | [`SRV-01` (`anne_db`)](../anne_db/README.md) · [`SRV-39` (`global_chat`)](../global_chat/README.md) |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx`、建表 SQL、数据库模板与 6 语种翻译文件，解压覆盖至 `left4dead2/`） | [`ANNE-SRV-36-blacklist.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-SRV-36-blacklist.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx`、建表 SQL、数据库模板与 6 语种翻译文件，解压覆盖至 `left4dead2/`） | [`SRV-36-blacklist.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-36-blacklist.zip) |
 | **预编译二进制 (`l4d2_blacklist.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d2_blacklist.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/blacklist/l4d2_blacklist.smx) |
 | **插件源码 (`l4d2_blacklist.sp`)** | 代码审阅或二次开发 | [`l4d2_blacklist.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/blacklist/l4d2_blacklist.sp) |
 | **建表脚本 (`player_blocks.sql`)** | MySQL 手动预建表参考（插件亦支持连接后自动建表） | [`player_blocks.sql`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/configs/sql/player_blocks.sql) |
 | **数据库模板 (`databases.cfg.example`)** | `databases.cfg` 连接段配置参考 | [`databases.cfg.example`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/configs/sourcemod/databases.cfg.example) |
 | **多语言翻译 (`l4d2_blocklist.phrases.txt`)** | 基础翻译文件（完整 `chi/zho/jp/ko/vi` 多语种见 `.zip` 包） | [`l4d2_blocklist.phrases.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/translations/l4d2_blocklist.phrases.txt) |
 
-## 核心功能与 Anne 架构亮点
+## 核心功能与 架构亮点
 
 1. **防恶意踢人：按会话延迟生效（Delayed Session Activation）**：
    - 以 `SteamID64` 追踪每位玩家本次在服连续会话的起始时间戳（跨章节换图不重置，仅断线离服后清除）。
@@ -34,7 +34,7 @@
 2. **双向不共存隔离（`sm_bl_mutual`）**：
    - 默认开启双向互斥：无论是“被在场玩家拉黑的人尝试加入”，还是“拉黑了在场某位玩家的人尝试加入”，均自动拦截并提示换服，避免双方同局冲突。
 3. **MySQL / SQLite 双驱动自适应 + `anne_db` 连接复用**：
-   - 接入 `AnneDB_ConnectCompat` 兼容层：若安装了 `ANNE-SRV-01 (anne_db)`，自动共享全服去重连接句柄；连接成功后自动探测底层驱动类型（MySQL 或 SQLite）并执行对应语法的 `CREATE TABLE IF NOT EXISTS` 自动建表。
+   - 接入 `AnneDB_ConnectCompat` 兼容层：若安装了 `SRV-01 (anne_db)`，自动共享全服去重连接句柄；连接成功后自动探测底层驱动类型（MySQL 或 SQLite）并执行对应语法的 `CREATE TABLE IF NOT EXISTS` 自动建表。
 4. **分级配额、免疫保护与交互菜单**：
    - 普通玩家默认拥有 `3` 个屏蔽名额，具备指定管理员 Flag（默认 `b`）的用户享有 `10` 个名额；具备根权限（默认 `z`）的服主进服自动豁免黑名单拦截。
    - 提供完整的 `!blmenu` 可视化菜单（在线选人拉黑、查看与一键解除已屏蔽名单）。
@@ -42,7 +42,7 @@
 ## 安装方法
 
 1. **数据库准备**：在 `addons/sourcemod/configs/databases.cfg` 中确认存在 `l4dstats` 配置段（或通过 `sm_bl_db_section` 指定其他 MySQL / SQLite 配置段，参考 `databases.cfg.example`）。
-2. **完整包一键安装（推荐）**：下载 [`ANNE-SRV-36-blacklist.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-SRV-36-blacklist.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+2. **完整包一键安装（推荐）**：下载 [`SRV-36-blacklist.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-36-blacklist.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 3. **加载生效**：重启服务器或执行 `sm plugins load l4d2_blacklist`（首次连接数据库将自动初始化 `player_blocks` 表）。
 
 ## 参数与指令清单（ConVars & Commands）

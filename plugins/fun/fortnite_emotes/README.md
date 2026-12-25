@@ -1,4 +1,4 @@
-# [ANNE-FUN-01] 堡垒之夜舞蹈与表情动作 (`fortnite_emotes`)
+# [FUN-01] 堡垒之夜舞蹈与表情动作 (修复切队僵死 & ReadyUp 适配版) (`fortnite_emotes`)
 
 > **一句话定位**：在 Left 4 Dead 2 中播放丰富的《堡垒之夜》舞蹈与表情动画，已统一合入**跳舞中途切换队伍导致原 Bot 僵死无法移动的修复**以及 **ReadyUp 开局倒计时自动终止防错位传送适配**。
 
@@ -8,10 +8,10 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-FUN-01` |
+| **插件编号** | `FUN-01` |
 | **所属分类** | 趣味娱乐与外观特效（`plugins/fun/fortnite_emotes`） |
 | **当前版本** | `2020-anne` |
-| **作者 / 来源** | Kodua, Franc1sco franug, TheBO$$, Foxhound · 东（Anne 切队 Bot 僵死修复 & ReadyUp 合一适配） |
+| **作者 / 来源** | Kodua, Franc1sco franug, TheBO$$, Foxhound · 东（切队 Bot 僵死修复 & ReadyUp 合一适配） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **配套资源** | 内置 `models/player/custom_player/foxhound/fortnite_dances_emotes_ok.{mdl,vvd,dx90.vtx}` 骨骼动画模型与多语言翻译 `fnemotes.phrases.txt` |
 
@@ -21,14 +21,14 @@
 
 | 下载项 | 适用场景 | 下载直链 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx` + 全语种翻译 + `models/` 骨骼动画模型，解压至 `left4dead2/` 即可） | [`ANNE-FUN-01-fortnite_emotes.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FUN-01-fortnite_emotes.zip) |
+| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx` + 全语种翻译 + `models/` 骨骼动画模型，解压至 `left4dead2/` 即可） | [`FUN-01-fortnite_emotes.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-01-fortnite_emotes.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`fornite_l4d.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/fortnite_emotes/fornite_l4d.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`fornite_l4d.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/fortnite_emotes/fornite_l4d.sp) |
 | **中文翻译文件 (`.txt` Raw)** | 放入 `addons/sourcemod/translations/`（及 `chi/`） | [`fnemotes.phrases.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/translations/fnemotes.phrases.txt) · [`chi/fnemotes.phrases.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/translations/chi/fnemotes.phrases.txt) |
 
 ---
 
-## 三、Anne 定制修复与合一架构说明
+## 三、定制修复与合一架构说明
 
 旧版仓库曾将舞蹈插件维护成普通版 `fornite_l4d.sp` 与对抗版 `fornite_l4d_readyup.sp` 两套分支；本版本已将两者**无耦合合一**：
 1. **修复跳舞中切换队伍导致生还者 Bot 无法移动 Bug**：在玩家切队、闲置接管或断开时立即清理虚拟父实体绑定与 `MOVETYPE_NONE` 锁定状态，恢复接管 Bot 的正常寻路移动。
@@ -39,7 +39,7 @@
 
 ## 四、安装步骤
 
-1. 下载 [`ANNE-FUN-01-fortnite_emotes.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FUN-01-fortnite_emotes.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（自动就位 `addons/sourcemod/plugins/fornite_l4d.smx`、`addons/sourcemod/translations/*fnemotes.phrases.txt` 与 `models/player/custom_player/foxhound/*`）。
+1. 下载 [`FUN-01-fortnite_emotes.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-01-fortnite_emotes.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（自动就位 `addons/sourcemod/plugins/fornite_l4d.smx`、`addons/sourcemod/translations/*fnemotes.phrases.txt` 与 `models/player/custom_player/foxhound/*`）。
 2. 重启服务器或执行 `sm plugins load fornite_l4d`（换图生效模型预缓存）。
 
 ---

@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-02",
+  "id": "GP-02",
   "slug": "tank_spawn_announce",
   "name_cn": "Tank 生成音效与多通道警告提示",
   "name_en": "Tank Spawn Sound & Alert",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.0.1.1",
-  "author": "夜羽真白 (AnneHappy 多语言增强)",
+  "author": "夜羽真白 (多语言增强)",
   "origin": "self-authored",
   "summary": "在 Tank 刷新登场时向全服播放标志性警报音效并按指定 UI 通道推送真人/AI Tank 警告提示。",
   "platform": "smx-cross-platform",
@@ -35,7 +35,7 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-01",
-    "ANNE-GP-03"
+    "GP-01",
+    "GP-03"
   ]
 }

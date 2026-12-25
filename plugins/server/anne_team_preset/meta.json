@@ -1,8 +1,8 @@
 {
-  "id": "ANNE-SRV-03",
+  "id": "SRV-03",
   "slug": "anne_team_preset",
-  "name_cn": "Anne 车队持久化配置预设管理",
-  "name_en": "Anne Team Persistent Preset",
+  "name_cn": "车队持久化配置预设管理",
+  "name_en": "Team Persistent Preset Manager",
   "category": "server",
   "type": "plugin",
   "version": "1.0.0",
@@ -25,13 +25,13 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [
-    "confoglcompmod (ANNE-SRV-43)",
-    "anne_cvar_shield (ANNE-SRV-02)"
+    "confoglcompmod (SRV-43)",
+    "anne_cvar_shield (SRV-02)"
   ],
   "related_items": [
-    "ANNE-SRV-02",
-    "ANNE-SRV-20",
-    "ANNE-SRV-43"
+    "SRV-02",
+    "SRV-20",
+    "SRV-43"
   ],
   "extra_files": []
 }

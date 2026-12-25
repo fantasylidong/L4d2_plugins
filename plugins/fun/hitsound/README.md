@@ -1,6 +1,6 @@
-# [ANNE-FUN-04] 命中/爆头/击杀音效与准星图标反馈 Plus (`hitsound`)
+# [FUN-04] 命中/爆头/击杀音效与准星图标反馈 Plus (`hitsound`)
 
-> **一句话定位**：高并发散弹/冲锋枪连射不吞音的 L4D2 命中反馈增强插件——支持玩家通过 `!snd` 独立混搭**普通命中、爆头、击杀、爆头致死**四类音效与三类准星覆盖图标，原生支持 [`ANNE-EXT-01` (`anne_fixes`)](../../../extensions/anne_fixes/README.md) 可靠单播音效通道与零下载纯音效模式。
+> **一句话定位**：高并发散弹/冲锋枪连射不吞音的 L4D2 命中反馈增强插件——支持玩家通过 `!snd` 独立混搭**普通命中、爆头、击杀、爆头致死**四类音效与三类准星覆盖图标，原生支持 [`EXT-01` (`anne_fixes`)](../../../extensions/anne_fixes/README.md) 可靠单播音效通道与零下载纯音效模式。
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-FUN-04` |
+| **插件编号** | `FUN-04` |
 | **所属分类** | 趣味娱乐与外观特效（`plugins/fun/hitsound`） |
 | **当前版本** | `2.10.0` |
 | **作者 / 来源** | TsukasaSato, Hesh233 · morzlee（去重公共音效池、可靠单播声道与数据库入库重构） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无硬性第三方扩展依赖 |
-| **可选增强** | • [`ANNE-EXT-01` (`anne_fixes >= 1.5.0`)](../../../extensions/anne_fixes/README.md)：提供 `SVC_Sounds` 可靠单播通道，未安装自动回退 `EmitSoundToClient`<br>• `ANNE-SRV-01` (`anne_db` / MySQL `RPG` 表)：跨服保存个人音效偏好，设 `sm_hitsound_db_enable 0` 即可纯无库运行 |
+| **可选增强** | • [`EXT-01` (`anne_fixes >= 1.5.0`)](../../../extensions/anne_fixes/README.md)：提供 `SVC_Sounds` 可靠单播通道，未安装自动回退 `EmitSoundToClient`<br>• `SRV-01` (`anne_db` / MySQL `RPG` 表)：跨服保存个人音效偏好，设 `sm_hitsound_db_enable 0` 即可纯无库运行 |
 
 ---
 
@@ -22,7 +22,7 @@
 
 | 下载项 | 适用场景 | 下载直链 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx` + 音效/图标套装配置 `hitsound_*.cfg` + 多语种翻译，解压至 `left4dead2/` 即可） | [`ANNE-FUN-04-hitsound.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FUN-04-hitsound.zip) |
+| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx` + 音效/图标套装配置 `hitsound_*.cfg` + 多语种翻译，解压至 `left4dead2/` 即可） | [`FUN-04-hitsound.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-04-hitsound.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`l4d2_hitsound.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/hitsound/l4d2_hitsound.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`l4d2_hitsound.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/hitsound/l4d2_hitsound.sp) |
 | **配套配置模板 (`.cfg` Raw)** | 放入 `addons/sourcemod/configs/` | [`hitsound_sets.cfg`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/configs/sourcemod/hitsound_sets.cfg) · [`hitsound_sounds.cfg`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/configs/sourcemod/hitsound_sounds.cfg) · [`hiticon_sets.cfg`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/configs/sourcemod/hiticon_sets.cfg) |
@@ -44,7 +44,7 @@
 
 ## 四、安装步骤
 
-1. 下载 [`ANNE-FUN-04-hitsound.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FUN-04-hitsound.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. 下载 [`FUN-04-hitsound.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-04-hitsound.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. 若服务器未配置 MySQL `rpg` 数据库，请在 `cfg/sourcemod/` 或 `server.cfg` 中添加 `sm_hitsound_db_enable 0`；若未提供覆盖图标材质下载，请添加 `sm_hitsound_pic_enable 0`。
 
 ---

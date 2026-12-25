@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-FIX-01",
+  "id": "FIX-01",
   "slug": "anne_entity_cleaner",
-  "name_cn": "Anne 实体压力安全清理器",
-  "name_en": "Anne Entity Cleaner",
+  "name_cn": "实体压力安全清理器",
+  "name_en": "Entity Pressure Safety Cleaner",
   "category": "fixes",
   "type": "plugin",
   "version": "1.2.0",
-  "author": "Anne (morzlee)",
+  "author": "morzlee",
   "origin": "self-authored",
   "summary": "基于 Edict 槽位水位阈值的安全残留实体渐进清理与实体类名Top20诊断工具，严格保护地图逻辑与玩家近距装备。",
   "platform": "smx-cross-platform",
@@ -26,6 +26,6 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-FIX-07"
+    "FIX-07"
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "id": "ANNE-FIX-18",
+  "id": "FIX-18",
   "slug": "force_finale_start_fix",
   "name_cn": "三方图救援关 ForceFinaleStart 卡关软锁修复",
   "name_en": "ForceFinaleStart Softlock Fix",
   "category": "fixes",
   "type": "plugin",
   "version": "1.0",
-  "author": "Harry, AnneHappy",
-  "origin": "anne-enhanced",
+  "author": "Harry, 东 (fantasylidong)",
+  "origin": "modified-community",
   "summary": "修复非全员站在 FINALE 导航区时地图触发 ForceFinaleStart 输入导致的救援关无法启动卡关问题，并在换图时安全清理缓存 Nav 指针。",
   "platform": "smx-cross-platform-gamedata",
   "compiler": "spcomp64 1.12.0.7263",
@@ -31,7 +31,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-FIX-12",
-    "ANNE-FIX-13"
+    "FIX-12",
+    "FIX-13"
   ]
 }

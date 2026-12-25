@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-19",
+  "id": "STA-19",
   "slug": "mode_guide_menu",
   "name_cn": "配置驱动服务器玩法与模式引导菜单",
   "name_en": "Config-Driven Server Mode Guide Menu",
@@ -41,13 +41,13 @@
   ],
   "optional_extensions": [
     "left4dhooks (dhooks)",
-    "ANNE-SRV-43 (confoglcompmod)",
-    "ANNE-STA-01 (l4d_stats)",
-    "ANNE-STA-03 (anne_rpg)"
+    "SRV-43 (confoglcompmod)",
+    "STA-01 (l4d_stats)",
+    "STA-03 (rpg_system)"
   ],
   "related_items": [
-    "ANNE-SRV-43",
-    "ANNE-STA-01",
-    "ANNE-STA-03"
+    "SRV-43",
+    "STA-01",
+    "STA-03"
   ]
 }

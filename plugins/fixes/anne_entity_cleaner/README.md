@@ -1,4 +1,4 @@
-# [ANNE-FIX-01] Anne 实体压力安全清理器 (`anne_entity_cleaner`)
+# [FIX-01] 实体压力安全清理器 (`anne_entity_cleaner`)
 
 > 一句话定位：基于真实占用 Edict 水位阈值的渐进式残留实体回收与 Top-20 实体类名诊断插件，在多特高负载服务器中防止 `ED_Alloc: no free edicts` 崩服，同时绝不误删地图机关与玩家近距物资。
 
@@ -6,25 +6,25 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-FIX-01` |
+| **插件编号** | `FIX-01` |
 | **所属分类** | 漏洞修复与稳定防护（`plugins/fixes/anne_entity_cleaner`） |
 | **插件文件名** | `anne_entity_cleaner.sp` → `anne_entity_cleaner.smx` |
 | **当前版本** | `1.2.0` |
-| **作者 / 来源** | Anne (`morzlee`) · 原创自研 |
+| **作者 / 来源** | morzlee · 原创自研 |
 | **编译平台** | **跨平台 (`Linux / Windows`)** · SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12.0` |
 | **必需依赖** | SourceMod 内置 `sdktools`、`sdkhooks`（无第三方扩展依赖） |
 | **配置文件** | 自动生成 `cfg/sourcemod/anne_entity_cleaner.cfg`；审计日志写入 `addons/sourcemod/logs/anne_entity_cleaner.log` |
-| **关联推荐** | [`ANNE-FIX-07` 三方图补给柜过量展示模型预裁剪](../supply_box_fix/README.md) |
+| **关联推荐** | [`FIX-07` 三方图补给柜过量展示模型预裁剪](../supply_box_fix/README.md) |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（解压覆盖至服务端 `left4dead2/` 目录即可） | [`ANNE-FIX-01-anne_entity_cleaner.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FIX-01-anne_entity_cleaner.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（解压覆盖至服务端 `left4dead2/` 目录即可） | [`FIX-01-anne_entity_cleaner.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-01-anne_entity_cleaner.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更新（放入 `addons/sourcemod/plugins/`） | [`anne_entity_cleaner.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/anne_entity_cleaner/anne_entity_cleaner.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅或二次开发 | [`anne_entity_cleaner.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/anne_entity_cleaner/anne_entity_cleaner.sp) |
 
-## 核心功能与 Anne 增强说明
+## 核心功能与 定制增强说明
 
 1. **严格白名单追踪，绝不暴力扫图**：
    - 与传统无差别清理 `prop_*` / 投掷物 / 特效导致三方图卡关的清理插件不同，本插件仅通过紧凑追踪表（`O(tracked)` 复杂度）登记三类明确安全的运行时残留物：
@@ -40,7 +40,7 @@
 
 ## 安装方法
 
-1. **推荐完整包安装**：下载 [`ANNE-FIX-01-anne_entity_cleaner.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FIX-01-anne_entity_cleaner.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. **推荐完整包安装**：下载 [`FIX-01-anne_entity_cleaner.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-01-anne_entity_cleaner.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. **单文件安装**：下载 [`anne_entity_cleaner.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/anne_entity_cleaner/anne_entity_cleaner.smx) 放入 `left4dead2/addons/sourcemod/plugins/`。
 3. 重启服务器或执行 `sm plugins load anne_entity_cleaner`，首次加载会自动生成 `cfg/sourcemod/anne_entity_cleaner.cfg`。
 

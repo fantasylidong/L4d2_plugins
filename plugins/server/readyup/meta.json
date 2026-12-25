@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-30",
+  "id": "SRV-30",
   "slug": "readyup",
   "name_cn": "竞技准备面板系统 (支持团队准备)",
   "name_en": "Competitive Ready-Up System (Player/Auto/Team Ready)",
@@ -10,7 +10,7 @@
     "CanadaRox",
     "Target"
   ],
-  "origin": "anne-adapted",
+  "origin": "modified-community",
   "decoupled_from": null,
   "platform": "smx-cross-platform",
   "strict_warnings": true,
@@ -22,8 +22,8 @@
   ],
   "dependencies": [],
   "optional_dependencies": [
-    "ANNE-SRV-31",
-    "ANNE-SRV-32"
+    "SRV-31",
+    "SRV-32"
   ],
   "required_extensions": [
     "left4dhooks",
@@ -59,13 +59,13 @@
     "team-ready",
     "saferoom"
   ],
-  "summary": "Anne / Competitive Rework 10.3.1 模块化竞技准备面板系统，完整支持个人准备（1）、倒计时自动开局（2）与团队准备（3）三种模式。",
+  "summary": "基于 Competitive Rework 10.3.1 定制的 模块化竞技准备面板系统，完整支持个人准备（1）、倒计时自动开局（2）与团队准备（3）三种模式。",
   "author": "CanadaRox, Target",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-31",
-    "ANNE-SRV-32"
+    "SRV-31",
+    "SRV-32"
   ]
 }

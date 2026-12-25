@@ -1,0 +1,56 @@
+{
+  "id": "STA-03",
+  "slug": "rpg_system",
+  "name_cn": "全功能 MySQL RPG 天赋与商店系统",
+  "name_en": "Full MySQL RPG Progression & Shop",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "2.2.0",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "完整版 MySQL 持久化 RPG 商店与个人天赋/出门近战/人物轮廓/皮肤染色/角色偏好系统，所有外部外观与统计插件均为可选软依赖。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "rpg.sp",
+      "smx": "rpg.smx"
+    }
+  ],
+  "public_includes": [
+    "include/rpg.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/rpg.phrases.txt",
+    "translations/chi/rpg.phrases.txt",
+    "translations/zho/rpg.phrases.txt",
+    "translations/jp/rpg.phrases.txt",
+    "translations/ko/rpg.phrases.txt",
+    "translations/vi/rpg.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/databases.cfg.example",
+    "configs/sql/rpg.sql",
+    "configs/sql/rpg_migrations.sql"
+  ],
+  "required_extensions": [
+    "dbi.mysql"
+  ],
+  "optional_extensions": [
+    "SRV-01 (anne_db)",
+    "STA-01 (l4d_stats)",
+    "STA-06 (hextags_lite / hextags)",
+    "FUN-02 (l4d_hats)",
+    "FUN-05 (l4d_random_beam_item)"
+  ],
+  "related_items": [
+    "SRV-01",
+    "STA-01",
+    "STA-02",
+    "STA-04",
+    "STA-06"
+  ]
+}

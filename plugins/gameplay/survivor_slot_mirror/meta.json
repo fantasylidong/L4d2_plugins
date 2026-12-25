@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-GP-45",
+  "id": "GP-45",
   "slug": "survivor_slot_mirror",
   "name_cn": "一代地图脚本选择器跨代生还者槽位镜像传送",
   "name_en": "L4D1 Map Character Selector Slot Mirror (l4d2_survivor_slot_mirror)",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.0.0",
-  "author": "Easy, DeepSeek, AnneHappy (东)",
+  "author": "Easy, DeepSeek, 东 (fantasylidong)",
   "origin": "self-authored",
   "summary": "解决一代官图或三方图仅通过 !bill/!zoey/!louis/!francis 传送全队时二代角色被遗留原地卡关的问题，按 0↔4/1↔5/2↔6/3↔7 槽位镜像并兜底补传。",
   "platform": "smx-cross-platform-gamedata",
@@ -30,8 +30,8 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-41",
-    "ANNE-GP-42",
-    "ANNE-GP-44"
+    "GP-41",
+    "GP-42",
+    "GP-44"
   ]
 }

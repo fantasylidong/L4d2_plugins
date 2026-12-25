@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-GP-06",
+  "id": "GP-06",
   "slug": "getup_time_control",
   "name_cn": "被控起身硬直时长自定义控制",
   "name_en": "L4D2 Get-Up Time Control",
@@ -28,7 +28,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-23",
-    "ANNE-GP-29"
+    "GP-23",
+    "GP-29"
   ]
 }

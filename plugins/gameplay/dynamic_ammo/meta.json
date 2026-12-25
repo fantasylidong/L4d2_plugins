@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-GP-17",
+  "id": "GP-17",
   "slug": "dynamic_ammo",
   "name_cn": "按多特强度动态缩放枪械备弹上限",
   "name_en": "L4D2 Dynamic Ammo",
@@ -25,10 +25,10 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [
-    "ANNE-AI-17 (dirspawn)"
+    "AI-17 (dirspawn)"
   ],
   "related_items": [
-    "ANNE-GP-11",
-    "ANNE-GP-18"
+    "GP-11",
+    "GP-18"
   ]
 }

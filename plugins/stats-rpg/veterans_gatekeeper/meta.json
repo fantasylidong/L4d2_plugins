@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-09",
+  "id": "STA-09",
   "slug": "veterans_gatekeeper",
   "name_cn": "Veterans 玩家游戏时长准入与旁观门禁",
   "name_en": "Veterans Playtime Admission Gatekeeper",
@@ -31,14 +31,14 @@
   ],
   "configs": [],
   "required_extensions": [
-    "ANNE-STA-08 (veterans_core) 或 ANNE-STA-10 (veterans_steamworks)"
+    "STA-08 (veterans_core) 或 STA-10 (veterans_steamworks)"
   ],
   "optional_extensions": [
-    "ANNE-STA-01 (l4d_stats)"
+    "STA-01 (l4d_stats)"
   ],
   "related_items": [
-    "ANNE-STA-01",
-    "ANNE-STA-08",
-    "ANNE-STA-10"
+    "STA-01",
+    "STA-08",
+    "STA-10"
   ]
 }

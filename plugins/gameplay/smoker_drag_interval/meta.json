@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-GP-28",
+  "id": "GP-28",
   "slug": "smoker_drag_interval",
   "name_cn": "Smoker 拖拽伤害间隔与首跳伤害控制",
   "name_en": "L4D2 Smoker Drag Damage Interval (Zone + Alone Adapted)",
@@ -28,8 +28,8 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-07",
-    "ANNE-GP-27",
-    "ANNE-GP-29"
+    "AI-07",
+    "GP-27",
+    "GP-29"
   ]
 }

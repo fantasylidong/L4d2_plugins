@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-GP-05",
+  "id": "GP-05",
   "slug": "slowdown_control",
   "name_cn": "枪械受击与涉水减速精细控制（适配让克）",
   "name_en": "L4D2 Slowdown Control",
@@ -34,10 +34,10 @@
     "left4dhooks (dhooks)"
   ],
   "optional_extensions": [
-    "ANNE-GP-03 (tankswap)"
+    "GP-03 (tankswap)"
   ],
   "related_items": [
-    "ANNE-GP-03",
-    "ANNE-GP-11"
+    "GP-03",
+    "GP-11"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-07",
+  "id": "STA-07",
   "slug": "hextags",
   "name_cn": "HexTags 完整版多维度聊天称号系统",
   "name_en": "HexTags (Full Edition with L4DStats Support)",
@@ -36,18 +36,18 @@
     "configs/sourcemod/hextags.cfg.example"
   ],
   "required_extensions": [
-    "ANNE-STA-05 (chat-processor)",
+    "STA-05 (chat-processor)",
     "clientprefs",
     "geoip"
   ],
   "optional_extensions": [
     "SteamWorks",
-    "ANNE-STA-01 (l4d_stats)"
+    "STA-01 (l4d_stats)"
   ],
   "related_items": [
-    "ANNE-STA-01",
-    "ANNE-STA-04",
-    "ANNE-STA-05",
-    "ANNE-STA-06"
+    "STA-01",
+    "STA-04",
+    "STA-05",
+    "STA-06"
   ]
 }

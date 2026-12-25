@@ -1,14 +1,14 @@
 {
-  "id": "ANNE-FIX-09",
+  "id": "FIX-09",
   "slug": "anne_thirdperson_fix",
   "name_cn": "药役对抗基底第三人称越肩视角解锁修复",
-  "name_en": "Anne Thirdperson Shoulder Fix",
+  "name_en": "Versus-Base Thirdperson Shoulder Fix",
   "category": "fixes",
   "type": "plugin",
   "version": "1.4.0",
   "author": "morzlee",
   "origin": "self-authored",
-  "summary": "在以 versus 为底层模式的合作多特/药役配置（如 AnneHappy）中，通过按客户端精准伪造 mp_gamemode 解锁 !tp / !3rd 第三人称越肩视角。",
+  "summary": "在以 versus 为底层模式的合作多特/药役配置中，通过按客户端精准伪造 mp_gamemode 解锁 !tp / !3rd 第三人称越肩视角。",
   "platform": "smx-cross-platform",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
@@ -26,6 +26,6 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-FIX-10"
+    "FIX-10"
   ]
 }

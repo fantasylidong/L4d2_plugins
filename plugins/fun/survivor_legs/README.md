@@ -1,4 +1,4 @@
-# [ANNE-FUN-06] 一代风格第一人称低头可见双腿 (`survivor_legs`)
+# [FUN-06] 一代风格第一人称低头可见双腿 (`survivor_legs`)
 
 > **一句话定位**：在 Left 4 Dead 2 中还原《求生之路 1》经典的沉浸式第一人称低头可见角色双腿与下半身动作效果，零配置即插即用。
 
@@ -8,10 +8,10 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-FUN-06` |
+| **插件编号** | `FUN-06` |
 | **所属分类** | 趣味娱乐与外观特效（`plugins/fun/survivor_legs`） |
 | **当前版本** | `1.5.2` |
-| **作者 / 来源** | Lux · Anne 多语言整理版 |
+| **作者 / 来源** | Lux · 多语言整理版 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **外部依赖** | 无额外扩展依赖（仅使用官方内置 `sdktools` / `sdkhooks`） |
 
@@ -21,7 +21,7 @@
 
 | 下载项 | 适用场景 | 下载直链 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx` + 多语种 `Survivor_Legs.phrases.txt`，解压至 `left4dead2/` 即可） | [`ANNE-FUN-06-survivor_legs.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FUN-06-survivor_legs.zip) |
+| **开箱即用完整包 (`.zip`)** | **推荐**（含 `.smx` + 多语种 `Survivor_Legs.phrases.txt`，解压至 `left4dead2/` 即可） | [`FUN-06-survivor_legs.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-06-survivor_legs.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`Survivor_Legs.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/survivor_legs/Survivor_Legs.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`Survivor_Legs.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/survivor_legs/Survivor_Legs.sp) |
 
@@ -37,7 +37,7 @@
 
 ## 四、安装步骤
 
-1. 下载 [`ANNE-FUN-06-survivor_legs.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-FUN-06-survivor_legs.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. 下载 [`FUN-06-survivor_legs.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-06-survivor_legs.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. 重启服务器或执行 `sm plugins load Survivor_Legs` 即可生效。
 
 ---

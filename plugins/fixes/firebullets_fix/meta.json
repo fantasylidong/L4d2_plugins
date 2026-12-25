@@ -1,14 +1,14 @@
 {
-  "id": "ANNE-FIX-25",
+  "id": "FIX-25",
   "slug": "firebullets_fix",
   "name_cn": "生还者开火射线起点滞后 1-Tick 修复",
   "name_en": "FireBullets ShootPosition 1-Tick Lag Fix",
   "category": "fixes",
   "type": "plugin",
   "version": "1.0.3",
-  "author": "xutaxkamay, Krevik, HarryPotter, AnneHappy",
-  "origin": "anne-enhanced",
-  "summary": "修复高移速或转身射击时客户端与服务端 Weapon_ShootPosition 相差 1 Tick 导致的命中偏移；检测到 ANNE-EXT-01 (anne_fixes) 原生模块激活时自动卸载钩子让权。",
+  "author": "xutaxkamay, Krevik, HarryPotter, 东 (fantasylidong)",
+  "origin": "modified-community",
+  "summary": "修复高移速或转身射击时客户端与服务端 Weapon_ShootPosition 相差 1 Tick 导致的命中偏移；检测到 EXT-01 (anne_fixes) 原生模块激活时自动卸载钩子让权。",
   "platform": "smx-cross-platform-gamedata",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
@@ -29,10 +29,10 @@
     "dhooks"
   ],
   "optional_extensions": [
-    "ANNE-EXT-01 (anne_fixes — 激活时本插件自动让权给 C++ 原生热路径)"
+    "EXT-01 (anne_fixes — 激活时本插件自动让权给 C++ 原生热路径)"
   ],
   "related_items": [
-    "ANNE-EXT-01",
-    "ANNE-FIX-26"
+    "EXT-01",
+    "FIX-26"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-38",
+  "id": "SRV-38",
   "slug": "chatlog",
   "name_cn": "聊天记录归档与全指令行为审计系统",
   "name_en": "Chat Log & Command Audit System",
@@ -31,14 +31,14 @@
     "dbi.mysql (SourceMod Built-in)"
   ],
   "optional_dependencies": [
-    "ANNE-SRV-01"
+    "SRV-01"
   ],
   "optional_extensions": [
-    "ANNE-SRV-01 (anne_db 异步数据库连接中心)",
+    "SRV-01 (anne_db 异步数据库连接中心)",
     "geoip (SourceMod Built-in，可选记录进服玩家国家代码)"
   ],
   "related_items": [
-    "ANNE-SRV-01",
-    "ANNE-SRV-39"
+    "SRV-01",
+    "SRV-39"
   ]
 }

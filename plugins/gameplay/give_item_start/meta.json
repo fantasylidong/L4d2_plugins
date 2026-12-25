@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-GP-19",
+  "id": "GP-19",
   "slug": "give_item_start",
   "name_cn": "开局全员回满实血与自动发包微插件",
   "name_en": "Simple Give Item on Start",
@@ -26,7 +26,7 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-18",
-    "ANNE-SRV-12"
+    "GP-18",
+    "SRV-12"
   ]
 }

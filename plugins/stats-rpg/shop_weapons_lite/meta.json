@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-STA-02",
+  "id": "STA-02",
   "slug": "shop_weapons_lite",
   "name_cn": "轻量免数据库局内武器补给商店",
   "name_en": "Shop Weapons Lite (Zero-DB In-Round Shop)",
@@ -26,7 +26,7 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-STA-03",
-    "ANNE-STA-04"
+    "STA-03",
+    "STA-04"
   ]
 }

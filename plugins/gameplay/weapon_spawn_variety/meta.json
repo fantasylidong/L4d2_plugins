@@ -1,13 +1,13 @@
 {
-  "id": "ANNE-GP-12",
+  "id": "GP-12",
   "slug": "weapon_spawn_variety",
   "name_cn": "T1 枪械刷新种类轮换与对抗半场镜像",
   "name_en": "T1 Weapon Spawn Variety",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.2-anne1",
-  "author": "Sir, AnneHappy",
-  "origin": "anne-adapted",
+  "author": "Sir, 东 (fantasylidong)",
+  "origin": "modified-community",
   "summary": "使地图 T1 冲锋枪与单发霰弹刷新点在同一武器池内多样化轮换（含 MP5 保留率调节），并严格保证对抗上下半场刷新结果一致。",
   "platform": "smx-cross-platform",
   "compiler": "spcomp64 1.12.0.7263",
@@ -26,8 +26,8 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-10",
-    "ANNE-GP-11",
-    "ANNE-GP-47"
+    "GP-10",
+    "GP-11",
+    "GP-47"
   ]
 }

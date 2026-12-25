@@ -1,14 +1,14 @@
 {
-  "id": "ANNE-GP-24",
+  "id": "GP-24",
   "slug": "air_abilities_patch",
   "name_cn": "特感空中技能补丁与舌头视线/梯子防护",
   "name_en": "L4D2 Air Abilities Patch & Smoker Ladder/LOS Guard",
   "category": "gameplay",
   "type": "plugin",
   "version": "1.2.0-anne",
-  "author": "东 (AnneHappy) / Crasher",
+  "author": "Crasher, 东 (fantasylidong)",
   "origin": "self-authored",
-  "summary": "支持按需开启 Anne-Neri 特感（Smoker/Boomer/Charger）空中释放技能内存补丁，同时封堵 Smoker 爬梯出舌与出舌爬梯，并基于多采样点几何射线校验舌头掩体遮挡。",
+  "summary": "支持按需开启 特感（Smoker/Boomer/Charger）空中释放技能内存补丁，同时封堵 Smoker 爬梯出舌与出舌爬梯，并基于多采样点几何射线校验舌头掩体遮挡。",
   "platform": "smx-cross-platform-gamedata",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
@@ -32,9 +32,9 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-04",
-    "ANNE-AI-05",
-    "ANNE-AI-07",
-    "ANNE-GP-25"
+    "AI-04",
+    "AI-05",
+    "AI-07",
+    "GP-25"
   ]
 }

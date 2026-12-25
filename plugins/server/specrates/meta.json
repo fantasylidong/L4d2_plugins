@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-32",
+  "id": "SRV-32",
   "slug": "specrates",
   "name_cn": "旁观与战役分级带宽降频控制器",
   "name_en": "Lightweight Spectating & Coop Bandwidth Limiter",
@@ -35,18 +35,18 @@
   "extra_files": [],
   "required_extensions": [],
   "optional_dependencies": [
-    "ANNE-STA-01",
-    "ANNE-SRV-43"
+    "STA-01",
+    "SRV-43"
   ],
   "optional_extensions": [
-    "ANNE-STA-01 (l4d_stats 积分联动分级提频)",
-    "ANNE-SRV-43 (confoglcompmod 竞技模式检测)",
+    "STA-01 (l4d_stats 积分联动分级提频)",
+    "SRV-43 (confoglcompmod 竞技模式检测)",
     "caster_system (解说白名单免降频)"
   ],
   "related_items": [
-    "ANNE-SRV-33",
-    "ANNE-SRV-34",
-    "ANNE-SRV-43",
-    "ANNE-STA-01"
+    "SRV-33",
+    "SRV-34",
+    "SRV-43",
+    "STA-01"
   ]
 }

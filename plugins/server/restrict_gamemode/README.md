@@ -1,4 +1,4 @@
-# [ANNE-SRV-19] 游戏模式黑白名单与难度锁定 (`restrict_gamemode`)
+# [SRV-19] 游戏模式黑白名单与难度锁定 (`restrict_gamemode`)
 
 > **定位**：防止玩家通过大厅带入错误模式（如战役服被带成对抗/清道夫）的游戏模式黑白名单拦截与战役难度锁定守护插件。
 
@@ -6,10 +6,10 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-SRV-19` |
+| **插件编号** | `SRV-19` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/restrict_gamemode`） |
 | **当前版本** | `1.3` |
-| **作者 / 来源** | 东 · 原创自研 (Anne / 东) |
+| **作者 / 来源** | 东 (fantasylidong) · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外强依赖（纯 SourceMod 原生运行） |
 | **可选协同模块** | 无（独立单功能运行） |
@@ -18,7 +18,7 @@
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`ANNE-SRV-19-restrict_gamemode.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-SRV-19-restrict_gamemode.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`SRV-19-restrict_gamemode.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-19-restrict_gamemode.zip) |
 | **预编译二进制 (`RestrictedGameModes.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`RestrictedGameModes.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/restrict_gamemode/RestrictedGameModes.smx) |
 | **插件源码 (`RestrictedGameModes.sp`)** | 代码审阅或二次开发（放入 `addons/sourcemod/scripting/`） | [`RestrictedGameModes.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/restrict_gamemode/RestrictedGameModes.sp) |
 
@@ -28,7 +28,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载上方 [`ANNE-SRV-19-restrict_gamemode.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-SRV-19-restrict_gamemode.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
+1. **完整包一键安装（推荐）**：下载上方 [`SRV-19-restrict_gamemode.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-19-restrict_gamemode.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
 2. **单文件手动安装**：下载 `RestrictedGameModes.smx` 放入 `left4dead2/addons/sourcemod/plugins/`；若上方下载表列出了配套的 `gamedata`、`translations` 或配置文件模板，请一并放入对应目录（首次使用 `.example` 配置模板时请复制并去掉 `.example` 后缀后按本服实际信息填写）。
 3. **加载验证**：重启服务器或在服务端控制台执行 `sm plugins load RestrictedGameModes`，随后通过 `sm plugins list` 确认状态为运行中。
 

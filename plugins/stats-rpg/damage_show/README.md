@@ -1,4 +1,4 @@
-# [ANNE-STA-12] 浮动伤害数字 HUD 显示 (`damage_show`)
+# [STA-12] 浮动伤害数字 HUD 显示 (MySQL + Cookie 持久化) (`damage_show`)
 
 > 一句话定位：支持屏幕自定义样式的个人实时伤害跳字反馈插件，采用按需挂载伤害监听（全服无人开启时 0 Hook 开销）与 MySQL + Cookie 双保险设置保存。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-STA-12` |
+| **插件编号** | `STA-12` |
 | **所属分类** | 积分统计、RPG 商店与称号 HUD（`plugins/stats-rpg/damage_show`） |
 | **当前版本** | `2.5` |
 | **作者 / 来源** | `Loqi`, `morzlee` · 性能优化与双端存储重构 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `clientprefs`（SourceMod 内置） |
-| **可选联动** | [`ANNE-SRV-01` (`anne_db`)](../../server/anne_db/README.md)（MySQL 跨服同步偏好，未配置数据库时自动退回本地 `clientprefs` Cookie） · [`ANNE-STA-03` (`anne_rpg`)](../anne_rpg/README.md) |
+| **可选联动** | [`SRV-01` (`anne_db`)](../../server/anne_db/README.md)（MySQL 跨服同步偏好，未配置数据库时自动退回本地 `clientprefs` Cookie） · [`STA-03` (`rpg_system`)](../rpg_system/README.md) |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx`、多语言翻译与数据库配置示例） | [`ANNE-STA-12-damage_show.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-STA-12-damage_show.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx`、多语言翻译与数据库配置示例） | [`STA-12-damage_show.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-12-damage_show.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件放入 `addons/sourcemod/plugins/` | [`l4d2_damage_show.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/damage_show/l4d2_damage_show.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`l4d2_damage_show.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/damage_show/l4d2_damage_show.sp) |
 
@@ -30,7 +30,7 @@
 
 ## 安装方法
 
-1. 下载 [`ANNE-STA-12-damage_show.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-STA-12-damage_show.zip) 解压覆盖至 `left4dead2/` 目录。
+1. 下载 [`STA-12-damage_show.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-12-damage_show.zip) 解压覆盖至 `left4dead2/` 目录。
 2. 执行 `sm plugins load l4d2_damage_show`。
 
 ## 核心参数与指令（ConVars & Commands）

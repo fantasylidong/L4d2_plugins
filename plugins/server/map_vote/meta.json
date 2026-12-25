@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-SRV-25",
+  "id": "SRV-25",
   "slug": "map_vote",
   "name_cn": "战役与三方图原生投票换图",
   "name_en": "L4D2 Native Campaign & Addon Map Vote",
@@ -8,9 +8,9 @@
   "version": "0.9.5-custom",
   "authors": [
     "fdxx",
-    "Anne Team"
+    "东 (fantasylidong)"
   ],
-  "origin": "anne-adapted",
+  "origin": "modified-community",
   "decoupled_from": null,
   "platform": "smx-cross-platform-gamedata",
   "strict_warnings": true,
@@ -21,7 +21,7 @@
     }
   ],
   "dependencies": [
-    "ANNE-SRV-24"
+    "SRV-24"
   ],
   "optional_dependencies": [],
   "required_extensions": [
@@ -60,11 +60,11 @@
     "campaign"
   ],
   "summary": "基于原生投票库与引擎任务解析的官图/三方图双分类可视化投票换图插件（支持多语种战役名与章节名本地化）。",
-  "author": "fdxx, Anne Team",
+  "author": "fdxx, 东 (fantasylidong)",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
   "related_items": [
-    "ANNE-SRV-24"
+    "SRV-24"
   ]
 }

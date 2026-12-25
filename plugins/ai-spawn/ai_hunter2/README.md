@@ -1,4 +1,4 @@
-# [ANNE-AI-08] Anne 3.0 Hunter 截击飞扑与空中姿态对齐 AI (`ai_hunter2`)
+# [AI-08] Actions 3.0 Hunter 截击飞扑与空中姿态对齐 AI (`ai_hunter2`)
 
 > **定位**：基于 Actions 状态机与运动学截击解算的第三代主力 Hunter AI：支持提前量高速飞扑、折线蹬墙/侧跳防空爆及可选 SourceScramble 空中扑击速度对齐。
 
@@ -6,34 +6,34 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-AI-08` |
+| **插件编号** | `AI-08` |
 | **所属分类** | 特感 AI 与导演刷特（`plugins/ai-spawn/ai_hunter2`） |
 | **当前版本** | `2026.12.06` |
-| **作者 / 来源** | 夜羽真白, AnneHappy (morzlee) · 原创自研 |
+| **作者 / 来源** | 夜羽真白, morzlee · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
-| **必需依赖** | `ANNE-EXT-04 (actions >= 3.7.6-anne.2)`、`left4dhooks (dhooks)` |
-| **可选加速 / 协同** | `sourcescramble (Linux 下启用 anne_ai_hunter_align 空中扑击速度对齐，Windows 或缺失时自动安全跳过)`、`ANNE-EXT-02 (anne_nextbot >= 1.4.1)` |
-| **关联模块** | `ANNE-EXT-02` · `ANNE-EXT-04` · `ANNE-AI-02` · `ANNE-AI-26` |
+| **必需依赖** | `EXT-04 (actions >= 3.7.6-anne.2)`、`left4dhooks (dhooks)` |
+| **可选加速 / 协同** | `sourcescramble (Linux 下启用 anne_ai_hunter_align 空中扑击速度对齐，Windows 或缺失时自动安全跳过)`、`EXT-02 (anne_nextbot >= 1.4.1)` |
+| **关联模块** | `EXT-02` · `EXT-04` · `AI-02` · `AI-26` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`ANNE-AI-08-ai_hunter2.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-AI-08-ai_hunter2.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-08-ai_hunter2.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-08-ai_hunter2.zip) |
 | **预编译二进制 (`ai_hunter_2.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`ai_hunter_2.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/ai_hunter2/ai_hunter_2.smx) |
 | **插件源码 (`ai_hunter_2.sp`)** | 代码审阅或二次开发 | [`ai_hunter_2.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/ai_hunter2/ai_hunter_2.sp) |
 | **配套 GameData (`anne_ai_hunter_align.txt`)** | 放入 `addons/sourcemod/gamedata/` | [`anne_ai_hunter_align.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/anne_ai_hunter_align.txt) |
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Anne 3.0 NextBot/Actions 状态机特感 AI 系列**（需搭配 [`ANNE-EXT-04 actions_anne`](../../../extensions/actions_anne/README.md)，推荐同装 [`ANNE-EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `ANNE-AI-19..27` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
+> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-19..27` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
 
 - **目标运动速度平滑外推截击（`ai_hunter_intercept.inc` + `ai_target_velocity.inc`）**：实时采样生还者移动速度矢量，解算三维飞扑提前量与俯仰角，大幅降低高速横移落空率。
-- **准星防空爆规避与跨平台优雅降级**：被生还者准星锁定时自动触发横向变向飞扑；可选的 `anne_ai_hunter_align` 内存补丁在 Windows 或未装 `sourcescramble` 时自动静默跳过，核心 AI 跨平台完整可用（无 `actions` 扩展环境请选 [`ANNE-AI-26 ai_hunter_classic`](../ai_hunter_classic/README.md)）。
+- **准星防空爆规避与跨平台优雅降级**：被生还者准星锁定时自动触发横向变向飞扑；可选的 `anne_ai_hunter_align` 内存补丁在 Windows 或未装 `sourcescramble` 时自动静默跳过，核心 AI 跨平台完整可用（无 `actions` 扩展环境请选 [`AI-26 ai_hunter_classic`](../ai_hunter_classic/README.md)）。
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`ANNE-AI-08-ai_hunter2.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-AI-08-ai_hunter2.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
+1. **完整包一键安装（推荐）**：下载 [`AI-08-ai_hunter2.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-08-ai_hunter2.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
 2. **单文件手动安装**：将 `ai_hunter_2.smx` 放入 `left4dead2/addons/sourcemod/plugins/`，并按上方下载表同步放入配套的 `gamedata` / `translations` / 配置文件。
 3. **加载生效**：重启服务端或通过控制台执行 `sm plugins load ai_hunter_2`。
 

@@ -1,4 +1,4 @@
-# [ANNE-STA-09] Veterans 玩家游戏时长准入与旁观门禁 (`veterans_gatekeeper`)
+# [STA-09] Veterans 玩家游戏时长准入与旁观门禁 (`veterans_gatekeeper`)
 
 > 一句话定位：消费 `Veterans_Get` 接口的独立游戏时长准入策略执行器，支持高手服最低门槛、萌新服最高上限、防挂机两周净时长、Steam 群组豁免以及“仅限旁观 / 踢出封禁”双模式。
 
@@ -6,25 +6,25 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `ANNE-STA-09` |
+| **插件编号** | `STA-09` |
 | **所属分类** | 积分统计、RPG 商店与称号 HUD（`plugins/stats-rpg/veterans_gatekeeper`） |
 | **当前版本** | `1.0.0` |
 | **作者 / 来源** | `Soroush Falahati`, 东 (`fantasylidong`) · 原创解耦模块 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
-| **必需前置插件** | [`ANNE-STA-08` (`veterans_core`)](../veterans_core/README.md) **或** [`ANNE-STA-10` (`veterans_steamworks`)](../veterans_steamworks/README.md)（二选一提供 `Veterans_Get` 数据源） |
-| **可选联动** | [`ANNE-STA-01` (`l4d_stats`)](../l4d_stats/README.md)（校验本服累计时长门槛） |
+| **必需前置插件** | [`STA-08` (`veterans_core`)](../veterans_core/README.md) **或** [`STA-10` (`veterans_steamworks`)](../veterans_steamworks/README.md)（二选一提供 `Veterans_Get` 数据源） |
+| **可选联动** | [`STA-01` (`l4d_stats`)](../l4d_stats/README.md)（校验本服累计时长门槛） |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `veterans_gatekeeper.smx` 与多语言翻译） | [`ANNE-STA-09-veterans_gatekeeper.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-STA-09-veterans_gatekeeper.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `veterans_gatekeeper.smx` 与多语言翻译） | [`STA-09-veterans_gatekeeper.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-09-veterans_gatekeeper.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件放入 `addons/sourcemod/plugins/` | [`veterans_gatekeeper.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/veterans_gatekeeper/veterans_gatekeeper.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`veterans_gatekeeper.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/veterans_gatekeeper/veterans_gatekeeper.sp) |
 
 ## 核心功能与解耦优势
 
-- **后端无关（同时兼容 `ripext` 与 `SteamWorks` 数据源）**：通过标准 `veterans.inc` Native 读取时长数据，无论底层选用 `ANNE-STA-08` 还是 `ANNE-STA-10` 均无缝工作。
+- **后端无关（同时兼容 `ripext` 与 `SteamWorks` 数据源）**：通过标准 `veterans.inc` Native 读取时长数据，无论底层选用 `STA-08` 还是 `STA-10` 均无缝工作。
 - **五维时长规则支持**：
   1. `sm_veterans_mintotal`：最低 Steam 总时长（分钟）；
   2. `sm_veterans_minreal`：最低 L4D2 实际对局时长（分钟，有效识别挂主界面刷时长账号）；
@@ -35,8 +35,8 @@
 
 ## 安装方法
 
-1. 先安装并配置好 [`ANNE-STA-08` (`veterans_core`)](../veterans_core/README.md) 或 [`ANNE-STA-10` (`veterans_steamworks`)](../veterans_steamworks/README.md)。
-2. 下载 [`ANNE-STA-09-veterans_gatekeeper.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/ANNE-STA-09-veterans_gatekeeper.zip) 解压覆盖至 `left4dead2/`。
+1. 先安装并配置好 [`STA-08` (`veterans_core`)](../veterans_core/README.md) 或 [`STA-10` (`veterans_steamworks`)](../veterans_steamworks/README.md)。
+2. 下载 [`STA-09-veterans_gatekeeper.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-09-veterans_gatekeeper.zip) 解压覆盖至 `left4dead2/`。
 3. 在 `cfg/server.cfg` 中设置你需要的时长门槛（单位为**分钟**，默认全为 `0` 不拦截）。
 
 ## 核心参数与指令（ConVars & Commands）

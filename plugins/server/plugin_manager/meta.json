@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-SRV-04",
+  "id": "SRV-04",
   "slug": "plugin_manager",
   "name_cn": "动态模式插件加载与锁定管理器",
-  "name_en": "Anne Dynamic Plugin Manager",
+  "name_en": "Dynamic Optional Plugin Manager",
   "category": "server",
   "type": "plugin",
   "version": "1.2.3",
-  "author": "AnneHappy / Confogl Team",
+  "author": "Confogl Team, 东 (fantasylidong)",
   "origin": "modified",
   "summary": "按竞技/药役模式配置动态按需加载、卸载与锁定子插件列表，跟踪未纳管 ConVar 并在退回默认模式时干净还原。",
   "platform": "smx-cross-platform",
@@ -25,11 +25,11 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [
-    "confoglcompmod (ANNE-SRV-43)"
+    "confoglcompmod (SRV-43)"
   ],
   "related_items": [
-    "ANNE-SRV-43",
-    "ANNE-SRV-02"
+    "SRV-43",
+    "SRV-02"
   ],
   "extra_files": []
 }

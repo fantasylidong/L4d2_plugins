@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-AI-14",
+  "id": "AI-14",
   "slug": "ai_ladder_boost",
   "name_cn": "特感爬梯速度增强与防堵梯卡死",
   "name_en": "Infected Ladder Speed Boost",
   "category": "ai-spawn",
   "type": "plugin",
   "version": "1.1.5",
-  "author": "AiMee, AnneHappy (morzlee)",
+  "author": "AiMee, morzlee",
   "origin": "self-authored",
   "summary": "按兵种提升 AI（及可选真人）特感爬梯速度并处理梯顶卡顿，缩短高台地图特感上下梯暴露活靶子时间。",
   "platform": "smx-cross-platform",
@@ -36,7 +36,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-01",
-    "ANNE-AI-13"
+    "AI-01",
+    "AI-13"
   ]
 }

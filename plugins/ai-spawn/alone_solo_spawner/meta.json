@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-AI-32",
+  "id": "AI-32",
   "slug": "alone_solo_spawner",
   "name_cn": "单人多特挑战模式独立刷特器 (Alone Solo Spawner)",
   "name_en": "Alone Solo Mode Dedicated Infected Spawner",
@@ -31,9 +31,9 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-AI-01",
-    "ANNE-AI-30",
-    "ANNE-AI-31",
-    "ANNE-GP-29"
+    "AI-01",
+    "AI-30",
+    "AI-31",
+    "GP-29"
   ]
 }

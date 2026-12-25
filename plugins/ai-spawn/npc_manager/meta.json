@@ -1,12 +1,12 @@
 {
-  "id": "ANNE-AI-15",
+  "id": "AI-15",
   "slug": "npc_manager",
   "name_cn": "NextBot 分兵种刷新率调度控制器",
   "name_en": "L4D2 NextBot Update Frequency Manager",
   "category": "ai-spawn",
   "type": "plugin",
   "version": "1.0",
-  "author": "洛琪, 小燐RM, AnneHappy (anne_nextbot 协同版)",
+  "author": "洛琪, 小燐RM, 东 (anne_nextbot 协同版)",
   "origin": "modified",
   "summary": "按普通感染者、各兵种特感、Witch、Tank 与生还者 Bot 精细调节 NextBot AI 思考 tick 间隔；已深度对接 anne_nextbot C++ 原生调度器消除 DHooks 虚拟机开销。",
   "platform": "smx-cross-platform-gamedata",
@@ -28,10 +28,10 @@
     "dhooks"
   ],
   "optional_extensions": [
-    "ANNE-EXT-02 (anne_nextbot >= 1.4.1，强烈推荐：将每帧每实体 ShouldUpdate 调度完全下沉至 C++，零 SP 回调开销)"
+    "EXT-02 (anne_nextbot >= 1.4.1，强烈推荐：将每帧每实体 ShouldUpdate 调度完全下沉至 C++，零 SP 回调开销)"
   ],
   "related_items": [
-    "ANNE-EXT-02",
-    "ANNE-AI-01"
+    "EXT-02",
+    "AI-01"
   ]
 }

@@ -1,14 +1,14 @@
 {
-  "id": "ANNE-FIX-16",
+  "id": "FIX-16",
   "slug": "isreachable_detour",
   "name_cn": "SurvivorBot::IsReachable 空指针崩服防护",
   "name_en": "SurvivorBot::IsReachable Null Pointer Crash Fix",
   "category": "fixes",
   "type": "plugin",
   "version": "1.1",
-  "author": "Dragokas, AnneHappy",
-  "origin": "anne-enhanced",
-  "summary": "拦截 Linux 服务端 SurvivorBot::IsReachable(NULL) 引擎空指针解引用崩溃；当检测到 ANNE-EXT-02 (anne_nextbot) 原生守护激活时自动卸载 DHooks 让权。",
+  "author": "Dragokas, 东 (fantasylidong)",
+  "origin": "modified-community",
+  "summary": "拦截 Linux 服务端 SurvivorBot::IsReachable(NULL) 引擎空指针解引用崩溃；当检测到 EXT-02 (anne_nextbot) 原生守护激活时自动卸载 DHooks 让权。",
   "platform": "smx-linux-only",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
@@ -29,10 +29,10 @@
     "dhooks"
   ],
   "optional_extensions": [
-    "ANNE-EXT-02 (anne_nextbot — 激活时本插件自动让权零开销)"
+    "EXT-02 (anne_nextbot — 激活时本插件自动让权零开销)"
   ],
   "related_items": [
-    "ANNE-EXT-02",
-    "ANNE-FIX-03"
+    "EXT-02",
+    "FIX-03"
   ]
 }

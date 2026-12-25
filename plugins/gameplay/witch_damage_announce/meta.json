@@ -1,5 +1,5 @@
 {
-  "id": "ANNE-GP-07",
+  "id": "GP-07",
   "slug": "witch_damage_announce",
   "name_cn": "多妹同场 Witch 伤害统计与残血结算",
   "name_en": "Multi-Witch Damage Announce",
@@ -33,7 +33,7 @@
   "required_extensions": [],
   "optional_extensions": [],
   "related_items": [
-    "ANNE-GP-01",
-    "ANNE-GP-37"
+    "GP-01",
+    "GP-37"
   ]
 }
