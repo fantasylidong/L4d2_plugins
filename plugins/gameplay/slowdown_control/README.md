@@ -12,7 +12,7 @@
 | **作者 / 来源** | Visor, Sir, darkid, Forgetest, A1m`, Derpduck, 东 · 旧仓 `2.7.2` 定制增强版（修复 `OnIsTankPass` 原型并软依赖 `tankswap`） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
-| **可选联动 / 配套模块** | [`GP-03` Tank 让克面板](../tankswap/README.md)（可选软联动） · [`GP-11` 枪械属性修改器](../weapon_attributes/README.md) |
+| **可选联动 / 配套模块** | [`GP-03` Tank 让克面板](../tankswap/README.md)（可选软联动） · `l4d2_weapon_attributes`（可选枪械属性插件） |
 
 ## 直接下载
 

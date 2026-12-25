@@ -1,4 +1,4 @@
-# [FIX-06] No Steam Logon 瞬断防踢保护 (`block_no_steam_logon`)
+# [FIX-05] No Steam Logon 瞬断防踢保护 (`block_no_steam_logon`)
 
 > 一句话定位：通过 `DHooks` 拦截 `CSteam3Server::OnValidateAuthTicketResponseHelper`，精准豁免因 Steam 社区接口瞬断引发的响应码 `1`（未连接 Steam）与 `6`（票据被取消）误踢掉线，同时完整保留 VAC 封禁、无授权许可及真实网络超时断线处理。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `FIX-06` |
+| **插件编号** | `FIX-05` |
 | **所属分类** | 漏洞修复与稳定防护（`plugins/fixes/block_no_steam_logon`） |
 | **插件文件名** | `l4d2_block_no_steam_logon.sp` → `l4d2_block_no_steam_logon.smx` |
 | **当前版本** | `1.2.4-anne` |
@@ -20,7 +20,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx` 与双端 `gamedata`，解压至 `left4dead2/`） | [`FIX-06-block_no_steam_logon.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-06-block_no_steam_logon.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx` 与双端 `gamedata`，解压至 `left4dead2/`） | [`FIX-05-block_no_steam_logon.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-05-block_no_steam_logon.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`l4d2_block_no_steam_logon.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/block_no_steam_logon/l4d2_block_no_steam_logon.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅或二次开发 | [`l4d2_block_no_steam_logon.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/block_no_steam_logon/l4d2_block_no_steam_logon.sp) |
 | **配套 GameData (`.txt` Raw)** | 必装签名文件（放入 `addons/sourcemod/gamedata/`） | [`l4d2_block_no_steam_logon.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/l4d2_block_no_steam_logon.txt) |
@@ -38,7 +38,7 @@
 ## 安装方法
 
 1. 确保服务器已启用 `DHooks` 扩展。
-2. 下载 [`FIX-06-block_no_steam_logon.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-06-block_no_steam_logon.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+2. 下载 [`FIX-05-block_no_steam_logon.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-05-block_no_steam_logon.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 3. 重启服务器或执行 `sm plugins load l4d2_block_no_steam_logon`。
 
 ## 核心参数与指令（ConVars & Commands）

@@ -14,7 +14,7 @@
 | **编译平台** | **跨平台 (`Linux / Windows`)** · Linux 启用 `SourceScramble` 内存补丁加速，Windows / 无扩展自动回退纯 SP `SDKHooks` \| `spcomp64 1.12.0.7263` |
 | **必需依赖** | SourceMod 内置 `sdktools`、`sdkhooks` |
 | **可选加速依赖** | `sourcescramble` 扩展 + [`gamedata/l4d2_ai_damagefix.txt`](../../../gamedata/l4d2_ai_damagefix.txt)（Linux `server_srv.so` 零开销主路径） |
-| **关联插件** | [`FIX-22` Hunter 飞扑机制内存补丁](../hunter_patch/README.md) |
+| **关联插件** | `l4d2_hunter_patch`（可选第三方 Hunter 飞扑补丁） |
 
 ## 直接下载
 

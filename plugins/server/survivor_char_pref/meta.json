@@ -40,13 +40,13 @@
   "optional_extensions": [
     "anne_db (SRV-01)",
     "rpg_system (STA-03)",
-    "survivor_identity_select (GP-41)"
+    "survivor_identity_select (GP-26)"
   ],
   "related_items": [
     "SRV-01",
     "SRV-05",
     "STA-03",
-    "GP-41"
+    "GP-26"
   ],
   "extra_files": []
 }

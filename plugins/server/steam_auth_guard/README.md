@@ -12,7 +12,7 @@
 | **作者 / 来源** | 东 (fantasylidong) · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
-| **可选协同模块** | `SteamWorks (家庭共享检测与 Steam 离线免踢保护)`、`basecomm / sourcecomms`、`SRV-05`、`FIX-06` |
+| **可选协同模块** | `SteamWorks (家庭共享检测与 Steam 离线免踢保护)`、`basecomm / sourcecomms`、`SRV-05`、`FIX-05` |
 
 ## 直接下载（双轨直链）
 

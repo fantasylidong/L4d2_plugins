@@ -1,4 +1,4 @@
-# [FIX-11] 进服黑屏与分阶段增量 FastDL 下载优化 (`blackscreen_fastdl_fix`)
+# [FIX-09] 进服黑屏与分阶段增量 FastDL 下载优化 (`blackscreen_fastdl_fix`)
 
 > 一句话定位：将服务器自定义 FastDL 资源拆分为“首次进服必下高优清单”与“章节过关换图洗牌增量批次清单”，彻底解决一次性向 `downloadables` 字符串表塞入上百个材质/音效/模型导致新进服玩家长时间黑屏卡死或断连的顽疾。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `FIX-11` |
+| **插件编号** | `FIX-09` |
 | **所属分类** | 漏洞修复与稳定防护（`plugins/fixes/blackscreen_fastdl_fix`） |
 | **插件文件名** | `l4d2_blackscreen_fix.sp` → `l4d2_blackscreen_fix.smx` |
 | **当前版本** | `1.3.0` |
@@ -19,7 +19,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx` 与两份 `.cfg.example` 模板，解压至 `left4dead2/`） | [`FIX-11-blackscreen_fastdl_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-11-blackscreen_fastdl_fix.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx` 与两份 `.cfg.example` 模板，解压至 `left4dead2/`） | [`FIX-09-blackscreen_fastdl_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-09-blackscreen_fastdl_fix.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`l4d2_blackscreen_fix.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/blackscreen_fastdl_fix/l4d2_blackscreen_fix.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅或二次开发 | [`l4d2_blackscreen_fix.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/blackscreen_fastdl_fix/l4d2_blackscreen_fix.sp) |
 | **高优列表模板 (`.example` Raw)** | 改名为 `addons/sourcemod/data/restrict_strings.cfg` | [`restrict_strings.cfg.example`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/blackscreen_fastdl_fix/restrict_strings.cfg.example) |
@@ -35,7 +35,7 @@
 
 ## 安装方法
 
-1. 下载 [`FIX-11-blackscreen_fastdl_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-11-blackscreen_fastdl_fix.zip)，解压至服务端 `left4dead2/` 目录。
+1. 下载 [`FIX-09-blackscreen_fastdl_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-09-blackscreen_fastdl_fix.zip)，解压至服务端 `left4dead2/` 目录。
 2. 进入 `left4dead2/addons/sourcemod/data/`：
    - 将 `restrict_strings.cfg.example` 复制为 `restrict_strings.cfg`，填入希望玩家首次进服即下载的优先文件路径（每行一个相对 `left4dead2/` 的路径，`//` 开头为注释）；
    - 将 `deferred_strings.cfg.example` 复制为 `deferred_strings.cfg`，填入希望平摊到每次换图分批下载的大体积资源路径。

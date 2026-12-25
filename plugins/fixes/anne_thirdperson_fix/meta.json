@@ -1,5 +1,5 @@
 {
-  "id": "FIX-09",
+  "id": "FIX-08",
   "slug": "anne_thirdperson_fix",
   "name_cn": "药役对抗基底第三人称越肩视角解锁修复",
   "name_en": "Versus-Base Thirdperson Shoulder Fix",
@@ -25,7 +25,5 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [],
-  "related_items": [
-    "FIX-10"
-  ]
+  "related_items": []
 }

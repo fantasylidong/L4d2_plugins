@@ -1,5 +1,5 @@
 {
-  "id": "STA-17",
+  "id": "STA-12",
   "slug": "scripted_hud",
   "name_cn": "动态 EMS 脚本路程与击杀信息流 HUD",
   "name_en": "L4D2 Scripted HUD & Kill Feed",
@@ -45,11 +45,10 @@
     "sendproxy (Linux 下支持每位玩家独立自定义开关各 HUD 槽位)",
     "SRV-01 (anne_db)",
     "AI-01 (infected_control)",
-    "witch_and_tankifier"
+    "witch_and_tankifier（可选静态 Boss 插件）"
   ],
   "related_items": [
     "SRV-01",
-    "AI-01",
-    "STA-18"
+    "AI-01"
   ]
 }

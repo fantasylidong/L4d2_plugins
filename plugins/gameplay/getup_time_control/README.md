@@ -12,7 +12,7 @@
 | **作者 / 来源** | Blade, ProdigySim, Die Teetasse, Stabby, Jahze, A1m`, 东 · 旧仓独有二改定制版（在经典起身修复基础上扩展四类起身秒数倍率控制） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
-| **可选联动 / 配套模块** | [`GP-23` 起身与友伤无敌帧控制](../godframes_control/README.md) · [`GP-29` 1vAI 秒起身训练辅助](../1vai_training/README.md) |
+| **可选联动 / 配套模块** | `l4d2_godframes_control_merge`（可选无敌帧控制插件） · [`GP-20` 1vAI 秒起身训练辅助](../1vai_training/README.md) |
 
 ## 直接下载
 

@@ -1,4 +1,4 @@
-# [FIX-12] 安全门加载等待锁与三方图终点门防误锁修复 (`door_lock`)
+# [FIX-10] 安全门加载等待锁与三方图终点门防误锁修复 (`door_lock`)
 
 > 一句话定位：在章节过关换图后自动锁定起点安全门（并仅冻结生还者 Bot，真人接管立解），等待所有连接中的玩家加载完毕或准备就绪后再开门；定制版 `2.14` 版引入 `anne_checkpoint_door` 路网与换图触发器几何校验，彻底攻克“无起点门三方图把终点安全门误判锁死导致全队无法进门过关”的致命缺陷。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `FIX-12` |
+| **插件编号** | `FIX-10` |
 | **所属分类** | 漏洞修复与稳定防护（`plugins/fixes/door_lock`） |
 | **插件文件名** | `l4d2_door_lock.sp` → `l4d2_door_lock.smx` |
 | **当前版本** | `2.14` |
@@ -15,13 +15,13 @@
 | **必需依赖** | `left4dhooks`（含 `dhooks`） |
 | **多语言翻译** | `translations/{.,chi,zho,jp,ko,vi}/l4d2_door_lock.phrases.txt`（共 6 语言） |
 | **配置文件** | 自动生成 `cfg/sourcemod/l4d2_door_lock.cfg` |
-| **关联推荐** | [`FIX-13` 安全门防频繁开关与三方图起点门倒塌保护 (`safe_door_spam`)](../safe_door_spam/README.md) |
+| **关联推荐** | `l4d_safe_door_spam`（可选第三方安全门防刷开关插件） |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx` 与 6 语种翻译文件，解压覆盖至 `left4dead2/`） | [`FIX-12-door_lock.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-12-door_lock.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx` 与 6 语种翻译文件，解压覆盖至 `left4dead2/`） | [`FIX-10-door_lock.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-10-door_lock.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`l4d2_door_lock.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/door_lock/l4d2_door_lock.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅或二次开发 | [`l4d2_door_lock.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/door_lock/l4d2_door_lock.sp) |
 | **中文翻译 (`.phrases.txt` Raw)** | 简体中文翻译文件（`addons/sourcemod/translations/chi/`） | [`chi/l4d2_door_lock.phrases.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/translations/chi/l4d2_door_lock.phrases.txt) |
@@ -39,7 +39,7 @@
 ## 安装方法
 
 1. 确保服务器已安装 `left4dhooks`。
-2. 下载 [`FIX-12-door_lock.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-12-door_lock.zip)，解压覆盖至 `left4dead2/` 目录。
+2. 下载 [`FIX-10-door_lock.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-10-door_lock.zip)，解压覆盖至 `left4dead2/` 目录。
 3. 重启服务器或执行 `sm plugins load l4d2_door_lock`，按需调整 `cfg/sourcemod/l4d2_door_lock.cfg`。
 
 ## 核心参数与指令（ConVars & Commands）

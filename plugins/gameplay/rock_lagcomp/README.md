@@ -12,7 +12,7 @@
 | **作者 / 来源** | Luckylockm, Harry, Silvers, 东 (fantasylidong) · 深度重构版（脱手检测无敌帧 + 枪械属性联动 + 零额外私有 gamedata） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
-| **可选联动 / 配套模块** | [`GP-09` AI Tank 智能投石修正](../smart_ai_rock/README.md) · [`GP-11` 枪械属性修改器](../weapon_attributes/README.md) |
+| **可选联动 / 配套模块** | `l4d2_tank_attack_control`（可选投石控制插件） · `l4d2_weapon_attributes`（可选枪械属性插件） |
 
 ## 直接下载
 

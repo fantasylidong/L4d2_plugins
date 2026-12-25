@@ -12,7 +12,7 @@
 | **作者 / 来源** | Sir, morzlee · 抢救自旧仓 `未分类/` 的 `morzlee` v1.3 多妹增强版（优于单妹版 `witch_announce.sp` v1.2） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外第三方扩展依赖（仅需 SourceMod 内置基础库） |
-| **可选联动 / 配套模块** | [`GP-01` 多人 Tank 伤害结算](../tank_damage_announce/README.md) · [`GP-37` Boss 固定刷新器](../witch_and_tankifier/README.md) |
+| **可选联动 / 配套模块** | [`GP-01` 多人 Tank 伤害结算](../tank_damage_announce/README.md) · `witch_and_tankifier`（可选静态 Boss 插件） |
 
 ## 直接下载
 

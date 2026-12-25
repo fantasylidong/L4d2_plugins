@@ -1,5 +1,5 @@
 {
-  "id": "GP-18",
+  "id": "GP-14",
   "slug": "saferoom_medkit_dynamic",
   "name_cn": "多人战役安全屋医疗包按人数动态发放",
   "name_en": "Saferoom Medkit Dynamic",
@@ -30,7 +30,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "GP-17",
-    "GP-19"
+    "GP-13",
+    "GP-15"
   ]
 }

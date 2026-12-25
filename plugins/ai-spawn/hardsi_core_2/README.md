@@ -1,4 +1,4 @@
-# [AI-19] HardSI 2.0 轻量特感 AI 总控与突袭连跳核心 (`hardsi_core_2`)
+# [AI-18] HardSI 2.0 轻量特感 AI 总控与突袭连跳核心 (`hardsi_core_2`)
 
 > **定位**：纯 SourcePawn 实现的 HardSI 2.0 特感增强总控（零 C++ actions 扩展依赖），负责全局特感攻击反应加速、爬梯/贴地突袭与各 2.0/Classic 分兵种协同。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `AI-19` |
+| **插件编号** | `AI-18` |
 | **所属分类** | 特感 AI 与导演刷特（`plugins/ai-spawn/hardsi_core_2`） |
 | **当前版本** | `2.0` |
 | **作者 / 来源** | def075, Caibiii, 夜羽真白, 东 (fantasylidong) · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
 | **可选加速 / 协同** | 无 |
-| **关联模块** | `AI-20` · `AI-21` · `AI-22` · `AI-23` · `AI-24` · `AI-25` · `AI-26` · `AI-27` |
+| **关联模块** | `AI-19` · `AI-20` · `AI-21` · `AI-22` · `AI-23` · `AI-24` · `AI-25` · `AI-26` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-19-hardsi_core_2.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-19-hardsi_core_2.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-18-hardsi_core_2.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-18-hardsi_core_2.zip) |
 | **预编译二进制 (`AI_HardSI_2.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`AI_HardSI_2.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/hardsi_core_2/AI_HardSI_2.smx) |
 | **插件源码 (`AI_HardSI_2.sp`)** | 代码审阅或二次开发 | [`AI_HardSI_2.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/hardsi_core_2/AI_HardSI_2.sp) |
 
@@ -28,11 +28,11 @@
 > **体系选型指引**：属于 **HardSI 2.0 / Classic 纯 SourcePawn 轻量特感 AI 系列**：**零自定义 C++ `actions`/`anne_nextbot` 扩展依赖**，仅需 `left4dhooks` 即可在任何 Linux / Windows 服运行（**同一兵种切勿与 `AI-03..09` 3.0 系列同时加载**）。
 
 - **零自定义 C++ 扩展门槛**：仅需标准 `SourceMod 1.12` + `left4dhooks` 即可在任何 Linux / Windows 虚拟主机或轻量租用服直接运行，无需安装 `actions` 或 `anne_nextbot` 原生扩展。
-- **自由混搭选装**：作为 **HardSI 2.0 / Classic 轻量体系 (`AI-19..28`)** 的总控模块，可与该系列任意单兵种插件组合使用（注意：同一兵种请勿与 `AI-03..09` 3.0 状态机版重复加载）。
+- **自由混搭选装**：作为 **HardSI 2.0 / Classic 轻量体系 (`AI-18..26`)** 的总控模块，可与该系列任意单兵种插件组合使用（注意：同一兵种请勿与 `AI-03..09` 3.0 状态机版重复加载）。
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`AI-19-hardsi_core_2.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-19-hardsi_core_2.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
+1. **完整包一键安装（推荐）**：下载 [`AI-18-hardsi_core_2.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-18-hardsi_core_2.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
 2. **单文件手动安装**：将 `AI_HardSI_2.smx` 放入 `left4dead2/addons/sourcemod/plugins/`，并按上方下载表同步放入配套的 `gamedata` / `translations` / 配置文件。
 3. **加载生效**：重启服务端或通过控制台执行 `sm plugins load AI_HardSI_2`。
 

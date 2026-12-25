@@ -1,5 +1,5 @@
 {
-  "id": "AI-31",
+  "id": "AI-29",
   "slug": "all_hunter_spawner",
   "name_cn": "1vHT 纯 Hunter 挑战模式独立刷特器",
   "name_en": "All Hunter (1vHT) Dedicated Infected Spawner",
@@ -32,8 +32,8 @@
   "optional_extensions": [],
   "related_items": [
     "AI-08",
-    "AI-26",
-    "AI-30",
-    "AI-32"
+    "AI-25",
+    "AI-28",
+    "AI-30"
   ]
 }

@@ -12,7 +12,7 @@
 | **作者 / 来源** | 东 (`fantasylidong`), Mikko Andersson (`muukis`) · 深度模块化重构 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks`（含 `dhooks`）、`clientprefs`、`dbi.mysql`（MySQL `databases.cfg` 中配置 `"l4dstats"`） |
-| **可选联动模块** | [`SRV-01` (`anne_db`)](../../server/anne_db/README.md)（共享数据库连接池，未加载时自动回退原生连接） · [`STA-03` (`rpg_system`)](../rpg_system/README.md) · [`STA-06` (`hextags_lite`)](../hextags_lite/README.md) · [`STA-08` (`veterans_core`)](../veterans_core/README.md) |
+| **可选联动模块** | [`SRV-01` (`anne_db`)](../../server/anne_db/README.md)（共享数据库连接池，未加载时自动回退原生连接） · [`STA-03` (`rpg_system`)](../rpg_system/README.md) · [`STA-05` (`hextags_lite`)](../hextags_lite/README.md) · [`STA-07` (`veterans_core`)](../veterans_core/README.md) |
 
 ## 直接下载
 

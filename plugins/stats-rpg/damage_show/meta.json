@@ -1,5 +1,5 @@
 {
-  "id": "STA-12",
+  "id": "STA-11",
   "slug": "damage_show",
   "name_cn": "浮动伤害数字 HUD 显示 (MySQL + Cookie 持久化)",
   "name_en": "L4D2 Damage Show HUD",
@@ -42,7 +42,6 @@
   ],
   "related_items": [
     "SRV-01",
-    "STA-03",
-    "STA-13"
+    "STA-03"
   ]
 }

@@ -13,7 +13,7 @@
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
 | **可选加速 / 协同** | `EXT-03 (anne_spawn_accel >= 1.7.2，强烈推荐，缺失时自动回退纯 SP 找点与射线)` |
-| **关联模块** | `EXT-03` · `AI-02` · `AI-03` · `AI-10` · `AI-11` · `GP-31` |
+| **关联模块** | `EXT-03` · `AI-02` · `AI-03` · `AI-10` · `AI-11` · `GP-22` |
 
 ## 直接下载（双轨直链）
 
@@ -29,11 +29,11 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **3.0 有向路网刷特与全局协同层**，可同时驱动 Actions 3.0 状态机 AI（`AI-03..09`）或 HardSI 2.0/Classic 轻量 AI（`AI-19..28`）。
+> **体系选型指引**：属于 **3.0 有向路网刷特与全局协同层**，可同时驱动 Actions 3.0 状态机 AI（`AI-03..09`）或 HardSI 2.0/Classic 轻量 AI（`AI-18..26`）。
 
 - **有向 Nav 路网距离场找点与防贴脸刷特**：基于生还者推进流向（Flow）、高度差加权、单次 `DropToGround` 落点安全检测与 `m_completeSurvivorVisibility` 视线遮挡评分选取伏击刷点；安装 `EXT-03 (anne_spawn_accel)` 后将后台有向图遍历与 Hull 射线卸载至双工作线程，未安装扩展时通过 `MarkNativeAsOptional` 自动降级回纯 SourcePawn 找点路径。
-- **高度模块化 33 子文件架构（`infected_control/*.inc`）**：内部按职责清晰解耦为波次决策（`wave_decider.inc`/`wave_control.inc`）、兵种队列（`class_queue.inc`）、反卡点/拖步外圈诱敌放波（`anti_baiter.inc`/`event_pressure.inc`）、真人内鬼参战模式（`traitor_mode.inc`，通过软依赖对接 `GP-31 anne_traitor_quota`）以及刷特性能分位遥测（`wave_spawn_report.inc`/`nav_debug.inc`），全部子系统均支持通过 ConVar 独立开关。
-- **与个体特感 AI 彻底解耦**：本插件仅负责「何时、在何处、以何种队列刷出特感及卡死传送监控」，刷出后的特感个体战斗逻辑可自由搭配 **Actions 3.0 系列 (`AI-03..09`)** 或 **HardSI 2.0/Classic 轻量系列 (`AI-19..28`)**。
+- **高度模块化 33 子文件架构（`infected_control/*.inc`）**：内部按职责清晰解耦为波次决策（`wave_decider.inc`/`wave_control.inc`）、兵种队列（`class_queue.inc`）、反卡点/拖步外圈诱敌放波（`anti_baiter.inc`/`event_pressure.inc`）、真人内鬼参战模式（`traitor_mode.inc`，通过软依赖对接 `GP-22 anne_traitor_quota`）以及刷特性能分位遥测（`wave_spawn_report.inc`/`nav_debug.inc`），全部子系统均支持通过 ConVar 独立开关。
+- **与个体特感 AI 彻底解耦**：本插件仅负责「何时、在何处、以何种队列刷出特感及卡死传送监控」，刷出后的特感个体战斗逻辑可自由搭配 **Actions 3.0 系列 (`AI-03..09`)** 或 **HardSI 2.0/Classic 轻量系列 (`AI-18..26`)**。
 
 ## 安装方法
 

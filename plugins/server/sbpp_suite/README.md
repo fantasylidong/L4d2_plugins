@@ -1,4 +1,4 @@
-# [SRV-45] SourceBans++ 增强版封禁与禁言管理套件 (`sbpp_suite`)
+# [SRV-38] SourceBans++ 增强版封禁与禁言管理套件 (`sbpp_suite`)
 
 > **定位**：面向多服集群统一权限、封禁、禁言与举报治理的 **SourceBans++ `1.6.4` 增强版五合一套件**，深度集成 `anne_db` 异步连接池复用，并扩展了**单 IP + `/24` + `/16` CIDR 网段封禁一次 SQL 联查拦截**。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `SRV-45` |
+| **插件编号** | `SRV-38` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/sbpp_suite`） |
 | **当前版本** | `1.6.4`（含数据库连接共享与 CIDR 网段封禁增强） |
 | **作者 / 来源** | SourceBans Development Team, SourceBans++ Dev Team, `AnneHappy` · 深度定制增强套件 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `dbi.mysql` / `dbi.sqlite`（SourceMod 内置数据库驱动） + `adminmenu` / `basecomm`（SourceMod 官方基础组件） |
-| **可选协同依赖** | [`SRV-01` (`anne_db`)](../anne_db/README.md)（共享 `sourcebans` 数据库连接句柄，消除单服多插件重复建连） · `FIX-28` (`lilac_anticheat` 自动反作弊封禁联动) |
-| **关联模块** | [`SRV-01` (`anne_db`)](../anne_db/README.md) · `FIX-28` |
+| **可选协同依赖** | [`SRV-01` (`anne_db`)](../anne_db/README.md)（共享 `sourcebans` 数据库连接句柄，消除单服多插件重复建连） · `FIX-12` (`lilac_anticheat` 自动反作弊封禁联动) |
+| **关联模块** | [`SRV-01` (`anne_db`)](../anne_db/README.md) · `FIX-12` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整套件包 (`.zip`)** | 推荐首次安装（一次性打包全部 5 个 `.smx`、公共 `.inc`、`databases.cfg.example` 与 35 份多语种翻译，解压覆盖至 `left4dead2/`） | [`SRV-45-sbpp_suite.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-45-sbpp_suite.zip) |
+| **开箱即用完整套件包 (`.zip`)** | 推荐首次安装（一次性打包全部 5 个 `.smx`、公共 `.inc`、`databases.cfg.example` 与 35 份多语种翻译，解压覆盖至 `left4dead2/`） | [`SRV-38-sbpp_suite.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-38-sbpp_suite.zip) |
 | **1. 封禁主核心 (`sbpp_main.smx` / `.sp`)** | 账号/IP/CIDR 封禁拦截、管理员 SQL 同步与离线缓存 | [`sbpp_main.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/sbpp_suite/sbpp_main.smx) · [`sbpp_main.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/sbpp_suite/sbpp_main.sp) |
 | **2. 语音文字禁言 (`sbpp_comms.smx` / `.sp`)** | 跨服持久化禁麦（Mute）与禁打字（Gag）管理 | [`sbpp_comms.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/sbpp_suite/sbpp_comms.smx) · [`sbpp_comms.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/sbpp_suite/sbpp_comms.sp) |
 | **3. 违规历史核查 (`sbpp_checker.smx` / `.sp`)** | 玩家进服自动播报历史封禁/禁言次数并支持 `!listbans` / `!listcomms` 查询 | [`sbpp_checker.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/sbpp_suite/sbpp_checker.smx) · [`sbpp_checker.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/sbpp_suite/sbpp_checker.sp) |
@@ -46,7 +46,7 @@
 1. **数据库与配置准备**：
    - 部署 SourceBans++ Web 面板并初始化数据库后，在服务端 `addons/sourcemod/configs/databases.cfg` 中添加 `"sourcebans"` 数据库连接段（参考 `databases.cfg.example`）。
    - 确保服务端 `addons/sourcemod/configs/sourcebans/sourcebans.cfg`（及使用 `sbpp_comms` 时的 `sourcecomms.cfg`）中的 `ServerID` 已按面板分配正确配置，并将 SourceMod 官方默认的 `basebans.smx` 移入 `plugins/disabled/` 以避免 `sm_ban` 指令冲突。
-2. **完整包一键安装（推荐）**：下载 [`SRV-45-sbpp_suite.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-45-sbpp_suite.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+2. **完整包一键安装（推荐）**：下载 [`SRV-38-sbpp_suite.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-38-sbpp_suite.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 3. **加载生效**：重启服务器，或依次执行 `sm plugins load sbpp_main`、`sbpp_comms`、`sbpp_checker`、`sbpp_admcfg`、`sbpp_report`。
 
 ## 核心参数与指令清单（ConVars & Commands）

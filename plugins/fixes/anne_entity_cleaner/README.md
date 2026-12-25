@@ -14,7 +14,7 @@
 | **编译平台** | **跨平台 (`Linux / Windows`)** · SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12.0` |
 | **必需依赖** | SourceMod 内置 `sdktools`、`sdkhooks`（无第三方扩展依赖） |
 | **配置文件** | 自动生成 `cfg/sourcemod/anne_entity_cleaner.cfg`；审计日志写入 `addons/sourcemod/logs/anne_entity_cleaner.log` |
-| **关联推荐** | [`FIX-07` 三方图补给柜过量展示模型预裁剪](../supply_box_fix/README.md) |
+| **关联推荐** | [`FIX-06` 三方图补给柜过量展示模型预裁剪](../supply_box_fix/README.md) |
 
 ## 直接下载
 

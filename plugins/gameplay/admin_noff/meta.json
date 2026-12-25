@@ -1,5 +1,5 @@
 {
-  "id": "GP-21",
+  "id": "GP-17",
   "slug": "admin_noff",
   "name_cn": "管理员自身对队友友伤开关（`!noff` 独立解耦版）",
   "name_en": "Admin Self Friendly-Fire Toggle (!noff)",
@@ -25,12 +25,11 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [
-    "GP-20 (rygive_menu)",
+    "GP-16 (rygive_menu)",
     "AI-01 (infected_control)",
-    "GP-33 (versus_coop_mode)"
+    "versus_coop_mode（可选内鬼对抗底座）"
   ],
   "related_items": [
-    "GP-20",
-    "GP-23"
+    "GP-16"
   ]
 }

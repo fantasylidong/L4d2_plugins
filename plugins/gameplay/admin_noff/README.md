@@ -1,4 +1,4 @@
-# [GP-21] 管理员自身对队友友伤开关（`!noff` 独立解耦版） (`admin_noff`)
+# [GP-17] 管理员自身对队友友伤开关（`!noff` 独立解耦版） (`admin_noff`)
 
 > 一句话定位：从 rygive 解耦独立的零依赖管理员会话级自身友伤免疫开关（!noff），支持枪械与投掷物归属溯源、按需动态挂卸伤害钩子与 PVP 模式安全锁。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `GP-21` |
+| **插件编号** | `GP-17` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/admin_noff`） |
 | **当前版本** | `1.1.0` |
 | **作者 / 来源** | morzlee · 从 `rygive.sp` 彻底解耦独立的原创微插件（零 RPG / 零数据库 / 零 GameData / 零 `left4dhooks` 依赖） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外第三方扩展依赖（仅需 SourceMod 内置基础库） |
-| **可选联动 / 配套模块** | [`GP-20` 管理员物资菜单 (`rygive`)](../rygive_menu/README.md)（可选联动，对外暴露 `AdminNoFF_IsEnabled` 供菜单同步状态） |
+| **可选联动 / 配套模块** | [`GP-16` 管理员物资菜单 (`rygive`)](../rygive_menu/README.md)（可选联动，对外暴露 `AdminNoFF_IsEnabled` 供菜单同步状态） |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-21-admin_noff.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-21-admin_noff.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-17-admin_noff.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-17-admin_noff.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`admin_noff.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/admin_noff/admin_noff.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅与二次开发 | [`admin_noff.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/admin_noff/admin_noff.sp) |
 
@@ -30,7 +30,7 @@
 
 ## 安装方法
 
-1. **推荐方式（完整包覆盖）**：下载上方 [`GP-21-admin_noff.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-21-admin_noff.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
+1. **推荐方式（完整包覆盖）**：下载上方 [`GP-17-admin_noff.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-17-admin_noff.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
 2. **单文件热更方式**：将 [`admin_noff.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/admin_noff/admin_noff.smx) 放入 `left4dead2/addons/sourcemod/plugins/`（若上方列有配套 `gamedata` 或 `translations`，请确保对应目录已存在该文件）。
 3. 重启服务器或在服务端控制台执行 `sm plugins load admin_noff` 即可生效。
 

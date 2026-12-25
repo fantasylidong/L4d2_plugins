@@ -1,4 +1,4 @@
-# [SRV-42] 服务器冷启动默认模式配置自动加载器 (`confogl_autoloader`)
+# [SRV-37] 服务器冷启动默认模式配置自动加载器 (`confogl_autoloader`)
 
 > **定位**：解决 L4D2 服务器进程冷启动（或经 `linux_auto_restart` 空服重启）后停留在原版无插件/无配置裸服状态的问题：在 `server.cfg` 末尾或控制台调用 `sm_startmode` 时自动检查 `sv_tags`，仅当尚未载入任何业务模式时自动执行 `sm_forcematch` 加载指定默认配置。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `SRV-42` |
+| **插件编号** | `SRV-37` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/confogl_autoloader`） |
 | **当前版本** | `1.1.0` |
 | **作者 / 来源** | 东 (`fantasylidong`) · 原创自研（SM 1.12 现代化重构版） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无编译期扩展硬依赖 |
-| **可选协同依赖** | [`SRV-43` (`confoglcompmod`)](../confoglcompmod/README.md)（运行期响应 `sm_forcematch <cfg>` 加载对应 `cfg/cfgogl/<cfg>/` 模式配置） |
-| **关联模块** | [`SRV-37` (`player_count_unload_mode`)](../player_count_unload_mode/README.md) · [`SRV-41` (`linux_auto_restart`)](../linux_auto_restart/README.md) · [`SRV-43` (`confoglcompmod`)](../confoglcompmod/README.md) |
+| **可选协同依赖** | `confoglcompmod`（可选对抗框架，运行期响应 `sm_forcematch <cfg>` 加载对应 `cfg/cfgogl/<cfg>/` 模式配置） |
+| **关联模块** | [`SRV-33` (`player_count_unload_mode`)](../player_count_unload_mode/README.md) |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（解压覆盖至 `left4dead2/` 目录） | [`SRV-42-confogl_autoloader.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-42-confogl_autoloader.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（解压覆盖至 `left4dead2/` 目录） | [`SRV-37-confogl_autoloader.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-37-confogl_autoloader.zip) |
 | **预编译二进制 (`confogl_autoloader.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`confogl_autoloader.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/confogl_autoloader/confogl_autoloader.smx) |
 | **插件源码 (`confogl_autoloader.sp`)** | 代码审阅或二次开发 | [`confogl_autoloader.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/confogl_autoloader/confogl_autoloader.sp) |
 
@@ -37,7 +37,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`SRV-42-confogl_autoloader.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-42-confogl_autoloader.zip)，解压覆盖至服务端 `left4dead2/` 目录（确保已安装 [`SRV-43` (`confoglcompmod`)](../confoglcompmod/README.md)）。
+1. **完整包一键安装（推荐）**：下载 [`SRV-37-confogl_autoloader.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-37-confogl_autoloader.zip)，解压覆盖至服务端 `left4dead2/` 目录（确保已安装 `confoglcompmod` 对抗框架）。
 2. **接入 `server.cfg`**：在 `left4dead2/cfg/server.cfg` 末尾添加一行：
    ```cfg
    sm_startmode

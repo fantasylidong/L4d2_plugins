@@ -1,4 +1,4 @@
-# [AI-22] HardSI 2.0 轻量 Charger 连跳与预判冲锋 AI (`ai_charger_2`)
+# [AI-21] HardSI 2.0 轻量 Charger 连跳与预判冲锋 AI (`ai_charger_2`)
 
 > **定位**：无需 C++ actions 扩展的第二代轻量 Charger AI：支持路径连跳拉近、血量阈值延后冲锋、准星闪避与转向微调。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `AI-22` |
+| **插件编号** | `AI-21` |
 | **所属分类** | 特感 AI 与导演刷特（`plugins/ai-spawn/ai_charger_2`） |
 | **当前版本** | `2.0` |
 | **作者 / 来源** | 夜羽真白 · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
 | **可选加速 / 协同** | 无 |
-| **关联模块** | `AI-04` · `AI-19` |
+| **关联模块** | `AI-04` · `AI-18` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-22-ai_charger_2.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-22-ai_charger_2.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-21-ai_charger_2.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-21-ai_charger_2.zip) |
 | **预编译二进制 (`ai_charger_2.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`ai_charger_2.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/ai_charger_2/ai_charger_2.smx) |
 | **插件源码 (`ai_charger_2.sp`)** | 代码审阅或二次开发 | [`ai_charger_2.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/ai_charger_2/ai_charger_2.sp) |
 
@@ -31,7 +31,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`AI-22-ai_charger_2.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-22-ai_charger_2.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
+1. **完整包一键安装（推荐）**：下载 [`AI-21-ai_charger_2.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-21-ai_charger_2.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
 2. **单文件手动安装**：将 `ai_charger_2.smx` 放入 `left4dead2/addons/sourcemod/plugins/`，并按上方下载表同步放入配套的 `gamedata` / `translations` / 配置文件。
 3. **加载生效**：重启服务端或通过控制台执行 `sm plugins load ai_charger_2`。
 

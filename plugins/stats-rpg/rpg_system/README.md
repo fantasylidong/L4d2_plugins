@@ -12,7 +12,7 @@
 | **作者 / 来源** | 东 (`fantasylidong`) · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `dbi.mysql`（推荐在 `databases.cfg` 中配置 `"rpg"` 数据库项；无库时亦可降级运行局内菜单） |
-| **可选软依赖 (`#undef REQUIRE_PLUGIN`)** | [`SRV-01` (`anne_db`)](../../server/anne_db/README.md) · [`STA-01` (`l4d_stats`)](../l4d_stats/README.md) · [`STA-06` (`hextags_lite`)](../hextags_lite/README.md) · `l4d_hats` · `l4d_random_beam_item` · `punch_angle` · `l4d2_hitsound` · `damage_show` |
+| **可选软依赖 (`#undef REQUIRE_PLUGIN`)** | [`SRV-01` (`anne_db`)](../../server/anne_db/README.md) · [`STA-01` (`l4d_stats`)](../l4d_stats/README.md) · [`STA-05` (`hextags_lite`)](../hextags_lite/README.md) · `l4d_hats` · `l4d_random_beam_item` · `punch_angle` · `l4d2_hitsound` · `damage_show` |
 
 ## 直接下载
 

@@ -1,5 +1,5 @@
 {
-  "id": "AI-17",
+  "id": "AI-16",
   "slug": "dirspawn",
   "name_cn": "战役导演多特刷特解锁器 (DirSpawn + MaxSpecial Unlock)",
   "name_en": "L4D2 Director Spawner & MaxSpecial Unlock",
@@ -40,6 +40,6 @@
   "optional_extensions": [],
   "related_items": [
     "AI-01",
-    "GP-17"
+    "GP-13"
   ]
 }

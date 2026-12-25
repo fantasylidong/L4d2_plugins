@@ -1,4 +1,4 @@
-# [GP-18] 多人战役安全屋医疗包按人数动态发放 (`saferoom_medkit_dynamic`)
+# [GP-14] 多人战役安全屋医疗包按人数动态发放 (`saferoom_medkit_dynamic`)
 
 > 一句话定位：回合开始清理起点安全屋内固定医疗包，并在生还者离开安全区域时按当前实际生还者人数动态分发对应数量的医疗包。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `GP-18` |
+| **插件编号** | `GP-14` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/saferoom_medkit_dynamic`） |
 | **当前版本** | `2.1.0` |
 | **作者 / 来源** | morzlee · 原创多人战役补给平衡插件（支持 KeyValues 分人数档位配置） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
-| **可选联动 / 配套模块** | [`GP-19` 开局满血发包微插件](../give_item_start/README.md) · [`GP-17` 动态枪械备弹](../dynamic_ammo/README.md) |
+| **可选联动 / 配套模块** | [`GP-15` 开局满血发包微插件](../give_item_start/README.md) · [`GP-13` 动态枪械备弹](../dynamic_ammo/README.md) |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-18-saferoom_medkit_dynamic.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-18-saferoom_medkit_dynamic.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-14-saferoom_medkit_dynamic.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-14-saferoom_medkit_dynamic.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d2_med_dynamic.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/saferoom_medkit_dynamic/l4d2_med_dynamic.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅与二次开发 | [`l4d2_med_dynamic.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/saferoom_medkit_dynamic/l4d2_med_dynamic.sp) |
 | **多语言翻译文件 (`.phrases.txt` Raw)** | 放入 `addons/sourcemod/translations/`（完整多语种随 `.zip` 打包） | [`sr_medkit.phrases.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/translations/sr_medkit.phrases.txt) |
@@ -30,7 +30,7 @@
 
 ## 安装方法
 
-1. **推荐方式（完整包覆盖）**：下载上方 [`GP-18-saferoom_medkit_dynamic.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-18-saferoom_medkit_dynamic.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
+1. **推荐方式（完整包覆盖）**：下载上方 [`GP-14-saferoom_medkit_dynamic.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-14-saferoom_medkit_dynamic.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
 2. **单文件热更方式**：将 [`l4d2_med_dynamic.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/saferoom_medkit_dynamic/l4d2_med_dynamic.smx) 放入 `left4dead2/addons/sourcemod/plugins/`（若上方列有配套 `gamedata` 或 `translations`，请确保对应目录已存在该文件）。
 3. 重启服务器或在服务端控制台执行 `sm plugins load l4d2_med_dynamic` 即可生效。
 

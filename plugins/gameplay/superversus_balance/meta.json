@@ -1,5 +1,5 @@
 {
-  "id": "GP-40",
+  "id": "GP-25",
   "slug": "superversus_balance",
   "name_cn": "多人服 Tank 血量与尸潮动态缩放平衡器",
   "name_en": "Super Versus Balance (No Survivor Management)",
@@ -27,7 +27,5 @@
   "optional_extensions": [
     "left4dhooks (dhooks)"
   ],
-  "related_items": [
-    "GP-39"
-  ]
+  "related_items": []
 }

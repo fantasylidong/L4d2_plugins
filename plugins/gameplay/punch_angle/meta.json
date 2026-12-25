@@ -1,5 +1,5 @@
 {
-  "id": "GP-22",
+  "id": "GP-18",
   "slug": "punch_angle",
   "name_cn": "玩家个人射击后坐力与受击视角去抖开关",
   "name_en": "L4D2 Punch Angle / Recoil Toggle",
@@ -40,7 +40,6 @@
     "STA-03 (rpg_system)"
   ],
   "related_items": [
-    "GP-11",
-    "GP-13"
+    "GP-10"
   ]
 }

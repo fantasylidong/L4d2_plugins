@@ -13,7 +13,7 @@
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `EXT-04 (actions >= 3.7.6-anne.2)`、`left4dhooks (dhooks)` |
 | **可选加速 / 协同** | `EXT-02 (anne_nextbot >= 1.4.1)` |
-| **关联模块** | `EXT-02` · `EXT-04` · `AI-02` · `AI-23` · `GP-25` |
+| **关联模块** | `EXT-02` · `EXT-04` · `AI-02` · `AI-22` · `GP-19` |
 
 ## 直接下载（双轨直链）
 
@@ -25,10 +25,10 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-19..27` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
+> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-18..26` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
 
 - **PathFollower 路径连跳与空投突袭**：接入 `anne_nextbot` 路径段快照（无扩展自动回退），在拐角与高差坠落前精准起跳切入人群，并在喷吐瞬间动态扫掠视角覆盖多名生还者。
-- **与真人喷吐判定插件自由组合**：可搭配 `GP-25 (boomer_human_vomit)` 与 `EXT-01 (anne_fixes)` 呕吐穿透倒地胆汁目标，或在不装 `actions` 扩展时换用轻量版 [`AI-23 ai_boomer_2`](../ai_boomer_2/README.md)。
+- **与真人喷吐判定插件自由组合**：可搭配 `GP-19 (boomer_human_vomit)` 与 `EXT-01 (anne_fixes)` 呕吐穿透倒地胆汁目标，或在不装 `actions` 扩展时换用轻量版 [`AI-22 ai_boomer_2`](../ai_boomer_2/README.md)。
 
 ## 安装方法
 

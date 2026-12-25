@@ -1,5 +1,5 @@
 {
-  "id": "SRV-37",
+  "id": "SRV-33",
   "slug": "player_count_unload_mode",
   "name_cn": "高峰期与低人数自动卸载单人/特殊模式控制器",
   "name_en": "High Peak Server Status & Mode Unload Controller",
@@ -42,12 +42,11 @@
   ],
   "optional_extensions": [
     "SRV-01 (anne_db 异步数据库连接中心)",
-    "SRV-43 (confoglcompmod 执行 sm_resetmatch 卸载模式)"
+    "confoglcompmod（可选对抗框架，执行 sm_resetmatch 卸载模式）"
   ],
   "related_items": [
     "SRV-01",
-    "SRV-42",
-    "SRV-43",
-    "AI-16"
+    "SRV-37",
+    "AI-15"
   ]
 }

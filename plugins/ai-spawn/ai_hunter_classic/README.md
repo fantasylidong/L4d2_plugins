@@ -1,4 +1,4 @@
-# [AI-26] HardSI Classic 轻量 Hunter 折线飞扑与防空爆 AI (`ai_hunter_classic`)
+# [AI-25] HardSI Classic 轻量 Hunter 折线飞扑与防空爆 AI (`ai_hunter_classic`)
 
 > **定位**：无需 C++ actions 扩展的经典款高机动 Hunter AI：支持快速爬行起扑、准星注视侧向交叉飞扑与随机高斯偏角防空爆。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `AI-26` |
+| **插件编号** | `AI-25` |
 | **所属分类** | 特感 AI 与导演刷特（`plugins/ai-spawn/ai_hunter_classic`） |
 | **当前版本** | `1.0` |
 | **作者 / 来源** | Breezy, 夜羽真白, 东 (fantasylidong) · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
 | **可选加速 / 协同** | 无 |
-| **关联模块** | `AI-08` · `AI-19` |
+| **关联模块** | `AI-08` · `AI-18` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-26-ai_hunter_classic.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-26-ai_hunter_classic.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-25-ai_hunter_classic.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-25-ai_hunter_classic.zip) |
 | **预编译二进制 (`ai_hunter_new.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`ai_hunter_new.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/ai_hunter_classic/ai_hunter_new.smx) |
 | **插件源码 (`ai_hunter_new.sp`)** | 代码审阅或二次开发 | [`ai_hunter_new.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/ai_hunter_classic/ai_hunter_new.sp) |
 
@@ -31,7 +31,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`AI-26-ai_hunter_classic.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-26-ai_hunter_classic.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
+1. **完整包一键安装（推荐）**：下载 [`AI-25-ai_hunter_classic.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-25-ai_hunter_classic.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
 2. **单文件手动安装**：将 `ai_hunter_new.smx` 放入 `left4dead2/addons/sourcemod/plugins/`，并按上方下载表同步放入配套的 `gamedata` / `translations` / 配置文件。
 3. **加载生效**：重启服务端或通过控制台执行 `sm plugins load ai_hunter_new`。
 

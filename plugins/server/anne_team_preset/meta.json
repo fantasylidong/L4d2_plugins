@@ -25,13 +25,12 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [
-    "confoglcompmod (SRV-43)",
+    "confoglcompmod（可选对抗框架）",
     "anne_cvar_shield (SRV-02)"
   ],
   "related_items": [
     "SRV-02",
-    "SRV-20",
-    "SRV-43"
+    "SRV-20"
   ],
   "extra_files": []
 }

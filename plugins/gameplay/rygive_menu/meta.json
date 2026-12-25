@@ -1,5 +1,5 @@
 {
-  "id": "GP-20",
+  "id": "GP-16",
   "slug": "rygive_menu",
   "name_cn": "管理员多功能物资刷取与调试菜单",
   "name_en": "RYGive Admin Item & Debug Menu",
@@ -36,13 +36,12 @@
     "left4dhooks (dhooks)"
   ],
   "optional_extensions": [
-    "GP-21 (admin_noff)",
+    "GP-17 (admin_noff)",
     "STA-03 (rpg_system)",
     "AI-01 (infected_control)",
-    "GP-33 (versus_coop_mode)"
+    "versus_coop_mode（可选内鬼对抗底座）"
   ],
   "related_items": [
-    "GP-21",
-    "GP-33"
+    "GP-17"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "id": "FIX-12",
+  "id": "FIX-10",
   "slug": "door_lock",
   "name_cn": "安全门加载等待锁与三方图终点门防误锁修复",
   "name_en": "L4D2 Saferoom Locker (Custom-Map Door Verified)",
@@ -34,7 +34,5 @@
     "left4dhooks (dhooks)"
   ],
   "optional_extensions": [],
-  "related_items": [
-    "FIX-13"
-  ]
+  "related_items": []
 }

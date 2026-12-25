@@ -1,4 +1,4 @@
-// Recommended configuration template for FIX-28 (lilac.smx)
+// Recommended configuration template for FIX-12 (lilac.smx)
 // Copy to left4dead2/cfg/sourcemod/lilac_config.cfg and adjust as needed.
 
 // Detect basic Aimbots (multi-evidence detections).

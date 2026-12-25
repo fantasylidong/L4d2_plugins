@@ -1,5 +1,5 @@
 {
-  "id": "AI-27",
+  "id": "AI-26",
   "slug": "ai_jockey_classic",
   "name_cn": "HardSI Classic 轻量 Jockey 连跳晃点骑乘 AI",
   "name_en": "HardSI Classic Jockey Enhance (ai_jockey_new)",
@@ -30,6 +30,6 @@
   "optional_extensions": [],
   "related_items": [
     "AI-09",
-    "AI-19"
+    "AI-18"
   ]
 }

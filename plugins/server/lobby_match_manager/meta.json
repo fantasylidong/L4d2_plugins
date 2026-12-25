@@ -1,5 +1,5 @@
 {
-  "id": "SRV-29",
+  "id": "SRV-25",
   "slug": "lobby_match_manager",
   "name_cn": "Steam 大厅匹配与预留槽位管理",
   "name_en": "L4D2 Lobby Match & Reservation Manager",
@@ -20,11 +20,10 @@
       "smx": "l4d2_lobby_match_manager.smx"
     }
   ],
-  "dependencies": [
-    "SRV-24"
-  ],
+  "dependencies": [],
   "optional_dependencies": [],
   "required_extensions": [
+    "l4d2_source_keyvalues（第三方前置插件）",
     "dhooks",
     "sourcescramble"
   ],
@@ -56,7 +55,5 @@
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
-  "related_items": [
-    "SRV-24"
-  ]
+  "related_items": []
 }

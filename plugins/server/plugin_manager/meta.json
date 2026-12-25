@@ -25,10 +25,9 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [
-    "confoglcompmod (SRV-43)"
+    "confoglcompmod（可选对抗框架）"
   ],
   "related_items": [
-    "SRV-43",
     "SRV-02"
   ],
   "extra_files": []

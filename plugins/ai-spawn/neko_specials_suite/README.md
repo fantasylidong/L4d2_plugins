@@ -1,4 +1,4 @@
-# [AI-36] Neko 多特刷特与玩家投票套件（冷启动 !ntg 修复版） (`neko_specials_suite`)
+# [AI-32] Neko 多特刷特与玩家投票套件（冷启动 !ntg 修复版） (`neko_specials_suite`)
 
 > **定位**：基于 BinHooks 的 Neko 多特战役五件套（刷特核心 NekoSpecials + 击杀统计 NekoKillHud + 玩家投票 NekoVote + 动态服名 NekoServerName + 管理菜单 NekoAdminMenu），已修复刚开服非管理员无法用 !ntg 投票修改特感配置的问题。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `AI-36` |
+| **插件编号** | `AI-32` |
 | **所属分类** | 特感 AI 与导演刷特（`plugins/ai-spawn/neko_specials_suite`） |
 | **当前版本** | `1.0-fix` |
 | **作者 / 来源** | Neko Channel, Mr Cheng (东 修复开服首次 !ntg 失效) · 社区二改与深度适配 |
@@ -19,7 +19,7 @@
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-36-neko_specials_suite.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-36-neko_specials_suite.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-32-neko_specials_suite.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-32-neko_specials_suite.zip) |
 | **预编译二进制 (`NekoSpecials.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`NekoSpecials.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/neko_specials_suite/NekoSpecials.smx) |
 | **插件源码 (`NekoSpecials.sp`)** | 代码审阅或二次开发 | [`NekoSpecials.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/neko_specials_suite/NekoSpecials.sp) |
 | **预编译二进制 (`NekoKillHud.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`NekoKillHud.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/neko_specials_suite/NekoKillHud.smx) |
@@ -44,7 +44,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`AI-36-neko_specials_suite.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-36-neko_specials_suite.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
+1. **完整包一键安装（推荐）**：下载 [`AI-32-neko_specials_suite.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-32-neko_specials_suite.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
 2. **单文件手动安装**：将 `NekoSpecials.smx`, `NekoKillHud.smx`, `NekoVote.smx`, `NekoServerName.smx`, `NekoAdminMenu.smx` 放入 `left4dead2/addons/sourcemod/plugins/`，并按上方下载表同步放入配套的 `gamedata` / `translations` / 配置文件。
 3. **加载生效**：重启服务端或通过控制台执行 `sm plugins load NekoSpecials`。
 

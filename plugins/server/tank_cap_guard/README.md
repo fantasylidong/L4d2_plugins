@@ -12,7 +12,7 @@
 | **作者 / 来源** | def075, Caibiii, 东 · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
-| **可选协同模块** | `witch_and_tankifier (GP-37)`、`SRV-11`、`SRV-12`、`GP-37` |
+| **可选协同模块** | `witch_and_tankifier`（可选静态 Boss 插件）、[`SRV-11` (`survivor_bot_cmds`)](../survivor_bot_cmds/README.md)、[`SRV-12` (`round_wipe_reset`)](../round_wipe_reset/README.md) |
 
 ## 直接下载（双轨直链）
 

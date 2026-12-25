@@ -29,7 +29,5 @@
   "optional_extensions": [
     "sourcescramble (Linux 0-CPU 内存补丁加速)"
   ],
-  "related_items": [
-    "FIX-22"
-  ]
+  "related_items": []
 }

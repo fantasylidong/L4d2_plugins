@@ -1,4 +1,4 @@
-# [GP-40] 多人服 Tank 血量与尸潮动态缩放平衡器 (`superversus_balance`)
+# [GP-25] 多人服 Tank 血量与尸潮动态缩放平衡器 (`superversus_balance`)
 
 > 一句话定位：由东（`fantasylidong`）剥离全部底层生还者接管 SDKCall 的无签名精简版 SuperVersus，零 GameData 专注于 5+ 多人服的 Tank/特感血量、尸潮规模频率与额外医疗包动态平衡。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **编号** | `GP-40` |
+| **编号** | `GP-25` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/superversus_balance`） |
 | **当前版本** | `3.0` |
 | **作者 / 来源** | DDRKhat, Marcus101RR, Merudo, Foxhound27, Senip, RainyDagger, Shao, 东 (`fantasylidong`) · 深度解耦精简版 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码，**零 GameData 依赖** \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外硬依赖（纯 SourceMod 标准库 `sourcemod` + `sdktools` 即可直接运行） |
-| **可选联动** | `left4dhooks`（仅开启 `l4d_killreservation 1` 清理大厅预留或 `director_si_more 1` VScript 增刷特感时按需调用） · [`GP-39` (`abm_multislot`)](../abm_multislot/README.md) |
+| **可选联动** | `left4dhooks`（仅开启 `l4d_killreservation 1` 清理大厅预留或 `director_si_more 1` VScript 增刷特感时按需调用） · `abm`（可选第三方多人生还者扩容插件） |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（无需任何 GameData 文件，直接解压覆盖至 `left4dead2/` 即可） | [`GP-40-superversus_balance.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-40-superversus_balance.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（无需任何 GameData 文件，直接解压覆盖至 `left4dead2/` 即可） | [`GP-25-superversus_balance.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-25-superversus_balance.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d_superversus_no_survivor_management.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/superversus_balance/l4d_superversus_no_survivor_management.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`l4d_superversus_no_survivor_management.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/superversus_balance/l4d_superversus_no_survivor_management.sp) |
 
@@ -32,7 +32,7 @@
 
 ## 安装方法
 
-1. **推荐完整包安装**：下载 [`GP-40-superversus_balance.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-40-superversus_balance.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. **推荐完整包安装**：下载 [`GP-25-superversus_balance.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-25-superversus_balance.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. **手动单文件安装**：将 `l4d_superversus_no_survivor_management.smx` 直接放入 `left4dead2/addons/sourcemod/plugins/`（**无需安装任何 `.txt` gamedata**）。
 3. 首次运行后自动生成 `cfg/sourcemod/l4d_superversus.cfg`；若服务器已有专门的进服选队插件（如 `join` 或 `ABM`），建议将 `l4d_autojoin 0`、`l4d_management 0` 关闭，仅保留 `director_*` 与 `l4d_extra_first_aid` 数值缩放功能。
 

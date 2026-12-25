@@ -1,5 +1,5 @@
 {
-  "id": "STA-11",
+  "id": "STA-10",
   "slug": "weapon_balance_stats",
   "name_cn": "枪械平衡低开销遥测与个人分武器统计",
   "name_en": "L4D2 Weapon Balance Stats",
@@ -35,11 +35,10 @@
   "optional_extensions": [
     "SRV-01 (anne_db)",
     "STA-01 (l4d_stats)",
-    "GP-11 (l4d2_weapon_attributes)"
+    "l4d2_weapon_attributes（可选枪械属性插件）"
   ],
   "related_items": [
     "SRV-01",
-    "STA-01",
-    "GP-11"
+    "STA-01"
   ]
 }

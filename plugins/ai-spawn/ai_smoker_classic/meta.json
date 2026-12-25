@@ -1,5 +1,5 @@
 {
-  "id": "AI-25",
+  "id": "AI-24",
   "slug": "ai_smoker_classic",
   "name_cn": "HardSI Classic 轻量 Smoker 连跳与秒拉增强 AI",
   "name_en": "HardSI Classic Smoker Enhance (ai_smoker_new)",
@@ -32,6 +32,6 @@
   "optional_extensions": [],
   "related_items": [
     "AI-07",
-    "AI-19"
+    "AI-18"
   ]
 }

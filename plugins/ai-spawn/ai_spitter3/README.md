@@ -13,7 +13,7 @@
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `EXT-04 (actions >= 3.7.6-anne.2)`、`left4dhooks (dhooks)` |
 | **可选加速 / 协同** | `EXT-02 (anne_nextbot >= 1.4.1)`、`EXT-03 (anne_spawn_accel)` |
-| **关联模块** | `EXT-02` · `EXT-04` · `AI-02` · `AI-24` |
+| **关联模块** | `EXT-02` · `EXT-04` · `AI-02` · `AI-23` |
 
 ## 直接下载（双轨直链）
 
@@ -26,7 +26,7 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-19..27` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
+> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-18..26` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
 
 - **高抛酸液弹道解算（`anne_ai_spitter_arc`）**：结合重力与初速度反推无直射视线时的抛物线仰角，可在矮墙/车辆掩体后精准将酸液投射到被控或狭窄通道内的生还者脚下。
 - **被控目标集火优先级与撤退**：联动 `anne_ai_blackboard` 优先对被 Charger/Hunter/Smoker/Jockey 控制的生还者吐痰，进入冷却期后自动借助伏击点隐藏存留。

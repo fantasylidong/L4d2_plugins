@@ -1,5 +1,5 @@
 {
-  "id": "FIX-11",
+  "id": "FIX-09",
   "slug": "blackscreen_fastdl_fix",
   "name_cn": "进服黑屏与分阶段增量 FastDL 下载优化",
   "name_en": "Additive Staged FastDL Blackscreen Fix",

@@ -1,4 +1,4 @@
-# [FIX-05] ClientPrintf 空通道与早期断连漏回调防崩修复 (`clientprintf_disconnect_fix`)
+# [FIX-04] ClientPrintf 空通道与早期断连漏回调防崩修复 (`clientprintf_disconnect_fix`)
 
 > 一句话定位：通过 `SourceScramble` 原地修补 Linux `engine_srv.so` 两处底层引擎缺陷——防止向无 `NetChannel` 假客户端调用 `CBaseClient::ClientPrintf` 引发 `0x0` 空指针段错误崩服，并修复客户端在 `SIGNONSTATE_CONNECTED` 握手阶段断连漏发 `ClientDisconnect` 导致的 Bot 槽位身份污染。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `FIX-05` |
+| **插件编号** | `FIX-04` |
 | **所属分类** | 漏洞修复与稳定防护（`plugins/fixes/clientprintf_disconnect_fix`） |
 | **插件文件名** | `l4d2_clientprintf_disconnect_fix.sp` → `l4d2_clientprintf_disconnect_fix.smx` |
 | **当前版本** | `1.0` |
@@ -14,13 +14,13 @@
 | **编译平台** | **仅 Linux (`Linux x86 SRCDS`)** · 针对 `engine_srv.so` 字节校验补丁 \| `spcomp64 1.12.0.7263` |
 | **必需依赖** | `sourcescramble` |
 | **配套 GameData** | [`gamedata/l4d2_clientprintf_disconnect_fix.txt`](../../../gamedata/l4d2_clientprintf_disconnect_fix.txt)（仅 Linux 引擎签名） |
-| **关联项目** | [`EXT-01` (`anne_fixes`)](../../../extensions/anne_fixes/README.md) · [`FIX-06` No Steam Logon 防踢](../block_no_steam_logon/README.md) |
+| **关联项目** | [`EXT-01` (`anne_fixes`)](../../../extensions/anne_fixes/README.md) · [`FIX-05` No Steam Logon 防踢](../block_no_steam_logon/README.md) |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx` 与 `gamedata`，解压至 Linux 服 `left4dead2/`） | [`FIX-05-clientprintf_disconnect_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-05-clientprintf_disconnect_fix.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx` 与 `gamedata`，解压至 Linux 服 `left4dead2/`） | [`FIX-04-clientprintf_disconnect_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-04-clientprintf_disconnect_fix.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`l4d2_clientprintf_disconnect_fix.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/clientprintf_disconnect_fix/l4d2_clientprintf_disconnect_fix.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅或二次开发 | [`l4d2_clientprintf_disconnect_fix.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/clientprintf_disconnect_fix/l4d2_clientprintf_disconnect_fix.sp) |
 | **配套 GameData (`.txt` Raw)** | 必装签名补丁配置（放入 `addons/sourcemod/gamedata/`） | [`l4d2_clientprintf_disconnect_fix.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/l4d2_clientprintf_disconnect_fix.txt) |
@@ -40,7 +40,7 @@
 ## 安装方法
 
 1. 确保 Linux 服务端已安装 `SourceScramble` 扩展。
-2. 下载 [`FIX-05-clientprintf_disconnect_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-05-clientprintf_disconnect_fix.zip) 解压覆盖至 `left4dead2/` 目录（或手动放置 `.smx` 与 `gamedata/l4d2_clientprintf_disconnect_fix.txt`）。
+2. 下载 [`FIX-04-clientprintf_disconnect_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-04-clientprintf_disconnect_fix.zip) 解压覆盖至 `left4dead2/` 目录（或手动放置 `.smx` 与 `gamedata/l4d2_clientprintf_disconnect_fix.txt`）。
 3. 重启服务器或执行 `sm plugins load l4d2_clientprintf_disconnect_fix`，查看日志出现 `Enabled patch "CBaseClient::ClientPrintf::NullNetChannel"` 与 `Enabled patch "CGameServer::RemoveClientFromGame::ConnectedCheck"` 即代表修补生效。
 
 ## 核心参数与指令（ConVars & Commands）

@@ -34,14 +34,14 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [
-    "confoglcompmod (SRV-43)",
+    "confoglcompmod（可选对抗框架）",
     "infected_control (AI-01)",
-    "dynamic_ai_difficulty (AI-16)"
+    "dynamic_ai_difficulty (AI-15)"
   ],
   "related_items": [
     "SRV-16",
     "AI-01",
-    "AI-16"
+    "AI-15"
   ],
   "extra_files": []
 }

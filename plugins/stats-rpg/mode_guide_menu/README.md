@@ -1,4 +1,4 @@
-# [STA-19] 配置驱动服务器玩法与模式引导菜单 (`mode_guide_menu`)
+# [STA-13] 配置驱动服务器玩法与模式引导菜单 (`mode_guide_menu`)
 
 > 一句话定位：原 `new_player_guide.sp` 通用化升级版，为同时提供“单人训练 / 多特合作 / 药役对抗”的综合服务器提供清晰的分级玩法引导菜单与未选模式防误出安全门保护。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `STA-19` |
+| **插件编号** | `STA-13` |
 | **所属分类** | 积分统计、RPG 商店与称号 HUD（`plugins/stats-rpg/mode_guide_menu`） |
 | **当前版本** | `2.2.1` |
 | **作者 / 来源** | `morzlee` · 原创自研（已移除私服专属条目并升级为 KeyValues 配置驱动） |
@@ -18,7 +18,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `new_player_guide.smx`、自定义菜单模板 `mode_guide_menu.cfg.example` 与 6 语种翻译） | [`STA-19-mode_guide_menu.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-19-mode_guide_menu.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `new_player_guide.smx`、自定义菜单模板 `mode_guide_menu.cfg.example` 与 6 语种翻译） | [`STA-13-mode_guide_menu.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-13-mode_guide_menu.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件放入 `addons/sourcemod/plugins/` | [`new_player_guide.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/mode_guide_menu/new_player_guide.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`new_player_guide.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/mode_guide_menu/new_player_guide.sp) |
 | **自定义菜单模板 (`.cfg.example` Raw)** | 复制重命名为 `addons/sourcemod/configs/mode_guide_menu.cfg` 自定义本服模式列表 | [`mode_guide_menu.cfg.example`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/mode_guide_menu/mode_guide_menu.cfg.example) |
@@ -33,7 +33,7 @@
 
 ## 安装方法
 
-1. 下载 [`STA-19-mode_guide_menu.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-19-mode_guide_menu.zip) 解压覆盖至 `left4dead2/` 目录。
+1. 下载 [`STA-13-mode_guide_menu.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-13-mode_guide_menu.zip) 解压覆盖至 `left4dead2/` 目录。
 2. *(可选)* 将 `addons/sourcemod/configs/mode_guide_menu.cfg.example` 复制为 `addons/sourcemod/configs/mode_guide_menu.cfg`，按本服实际拥有的 `cfgogl` 模式名称编辑条目。
 3. 执行 `sm plugins load new_player_guide`。
 

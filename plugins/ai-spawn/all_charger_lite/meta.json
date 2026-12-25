@@ -1,5 +1,5 @@
 {
-  "id": "AI-29",
+  "id": "AI-27",
   "slug": "all_charger_lite",
   "name_cn": "全牛冲锋突变轻量叠加层 (AllCharger Lite)",
   "name_en": "All Charger Mutation Lightweight Overlay",
@@ -31,8 +31,8 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "AI-30",
+    "AI-28",
     "AI-04",
-    "AI-22"
+    "AI-21"
   ]
 }

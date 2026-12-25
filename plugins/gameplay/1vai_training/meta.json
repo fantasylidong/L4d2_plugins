@@ -1,5 +1,5 @@
 {
-  "id": "GP-29",
+  "id": "GP-20",
   "slug": "1vai_training",
   "name_cn": "1vAI 单人训练瞬时起身辅助",
   "name_en": "L4D2 1vAI Solo Training Instant Standup",
@@ -28,7 +28,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "GP-04",
-    "GP-28"
+    "GP-06"
   ]
 }

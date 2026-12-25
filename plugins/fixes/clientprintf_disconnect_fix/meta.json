@@ -1,5 +1,5 @@
 {
-  "id": "FIX-05",
+  "id": "FIX-04",
   "slug": "clientprintf_disconnect_fix",
   "name_cn": "ClientPrintf 空通道与早期断连漏回调防崩修复",
   "name_en": "ClientPrintf & Early Disconnect Crash Fix",
@@ -31,6 +31,6 @@
   "optional_extensions": [],
   "related_items": [
     "EXT-01",
-    "FIX-06"
+    "FIX-05"
   ]
 }

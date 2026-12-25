@@ -1,4 +1,4 @@
-# [GP-15] 出门全图药丸路程分布提示 (`pill_hint`)
+# [GP-12] 出门全图药丸路程分布提示 (`pill_hint`)
 
 > 一句话定位：当生还者首次离开起点安全屋时，自动扫描全图沿途止痛药实体并按地图路程百分比（Flow %）汇总播报给生还者。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `GP-15` |
+| **插件编号** | `GP-12` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/pill_hint`） |
 | **当前版本** | `1.0.4` |
 | **作者 / 来源** | morzlee · 原创自研机制插件（支持 Confogl 与纯战役 Nav 安全屋双重识别） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
-| **可选联动 / 配套模块** | [`GP-14` 物资发光标记](../item_hint/README.md) · [`GP-36` Boss 路程投票](../boss_vote/README.md) |
+| **可选联动 / 配套模块** | [`GP-11` 物资发光标记](../item_hint/README.md) · `confoglcompmod`（可选对抗框架，自动复用 `LGO_IsEntityInSaferoom`） |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-15-pill_hint.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-15-pill_hint.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-12-pill_hint.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-12-pill_hint.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`anne_pill_hint.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/pill_hint/anne_pill_hint.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅与二次开发 | [`anne_pill_hint.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/pill_hint/anne_pill_hint.sp) |
 | **多语言翻译文件 (`.phrases.txt` Raw)** | 放入 `addons/sourcemod/translations/`（完整多语种随 `.zip` 打包） | [`anne_pill_hint.phrases.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/translations/anne_pill_hint.phrases.txt) |
@@ -31,7 +31,7 @@
 
 ## 安装方法
 
-1. **推荐方式（完整包覆盖）**：下载上方 [`GP-15-pill_hint.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-15-pill_hint.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
+1. **推荐方式（完整包覆盖）**：下载上方 [`GP-12-pill_hint.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-12-pill_hint.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
 2. **单文件热更方式**：将 [`anne_pill_hint.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/pill_hint/anne_pill_hint.smx) 放入 `left4dead2/addons/sourcemod/plugins/`（若上方列有配套 `gamedata` 或 `translations`，请确保对应目录已存在该文件）。
 3. 重启服务器或在服务端控制台执行 `sm plugins load anne_pill_hint` 即可生效。
 

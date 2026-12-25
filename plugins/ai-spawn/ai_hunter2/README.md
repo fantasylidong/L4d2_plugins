@@ -13,7 +13,7 @@
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `EXT-04 (actions >= 3.7.6-anne.2)`、`left4dhooks (dhooks)` |
 | **可选加速 / 协同** | `sourcescramble (Linux 下启用 anne_ai_hunter_align 空中扑击速度对齐，Windows 或缺失时自动安全跳过)`、`EXT-02 (anne_nextbot >= 1.4.1)` |
-| **关联模块** | `EXT-02` · `EXT-04` · `AI-02` · `AI-26` |
+| **关联模块** | `EXT-02` · `EXT-04` · `AI-02` · `AI-25` |
 
 ## 直接下载（双轨直链）
 
@@ -26,10 +26,10 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-19..27` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
+> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-18..26` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
 
 - **目标运动速度平滑外推截击（`ai_hunter_intercept.inc` + `ai_target_velocity.inc`）**：实时采样生还者移动速度矢量，解算三维飞扑提前量与俯仰角，大幅降低高速横移落空率。
-- **准星防空爆规避与跨平台优雅降级**：被生还者准星锁定时自动触发横向变向飞扑；可选的 `anne_ai_hunter_align` 内存补丁在 Windows 或未装 `sourcescramble` 时自动静默跳过，核心 AI 跨平台完整可用（无 `actions` 扩展环境请选 [`AI-26 ai_hunter_classic`](../ai_hunter_classic/README.md)）。
+- **准星防空爆规避与跨平台优雅降级**：被生还者准星锁定时自动触发横向变向飞扑；可选的 `anne_ai_hunter_align` 内存补丁在 Windows 或未装 `sourcescramble` 时自动静默跳过，核心 AI 跨平台完整可用（无 `actions` 扩展环境请选 [`AI-25 ai_hunter_classic`](../ai_hunter_classic/README.md)）。
 
 ## 安装方法
 

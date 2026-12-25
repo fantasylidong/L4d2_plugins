@@ -1,5 +1,5 @@
 {
-  "id": "FIX-06",
+  "id": "FIX-05",
   "slug": "block_no_steam_logon",
   "name_cn": "No Steam Logon 瞬断防踢保护",
   "name_en": "Block No Steam Logon",
@@ -30,6 +30,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "FIX-05"
+    "FIX-04"
   ]
 }

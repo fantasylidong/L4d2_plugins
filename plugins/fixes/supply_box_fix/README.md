@@ -1,4 +1,4 @@
-# [FIX-07] 三方图补给柜过量展示模型预裁剪修复 (`supply_box_fix`)
+# [FIX-06] 三方图补给柜过量展示模型预裁剪修复 (`supply_box_fix`)
 
 > 一句话定位：利用 SourceMod 1.12 原生 `EntityLump` 在地图 `CreateEdict` 分配实体前，预先将三方图标准补给柜（Footlocker）内成百上千个纯视觉陈列模型裁剪至每组最多 5 个，从根源消除回合重开 `CleanUpMap` 峰值 `ED_Alloc: no free edicts` 崩溃。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `FIX-07` |
+| **插件编号** | `FIX-06` |
 | **所属分类** | 漏洞修复与稳定防护（`plugins/fixes/supply_box_fix`） |
 | **插件文件名** | `l4d2_supply_box_fix.sp` → `l4d2_supply_box_fix.smx` |
 | **当前版本** | `1.1.0` |
@@ -19,7 +19,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（解压覆盖至服务端 `left4dead2/` 目录） | [`FIX-07-supply_box_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-07-supply_box_fix.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（解压覆盖至服务端 `left4dead2/` 目录） | [`FIX-06-supply_box_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-06-supply_box_fix.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`l4d2_supply_box_fix.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/supply_box_fix/l4d2_supply_box_fix.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅或二次开发 | [`l4d2_supply_box_fix.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/supply_box_fix/l4d2_supply_box_fix.sp) |
 
@@ -34,7 +34,7 @@
 
 ## 安装方法
 
-1. 下载 [`FIX-07-supply_box_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-07-supply_box_fix.zip) 解压至 `left4dead2/`（或将 `l4d2_supply_box_fix.smx` 放入 `addons/sourcemod/plugins/`）。
+1. 下载 [`FIX-06-supply_box_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-06-supply_box_fix.zip) 解压至 `left4dead2/`（或将 `l4d2_supply_box_fix.smx` 放入 `addons/sourcemod/plugins/`）。
 2. 加载插件后**需切换一次地图（`changelevel`）**以触发 `OnMapInit` 生效（仅重启当前回合不会重新解析地图 Lump）。
 
 ## 核心参数与指令（ConVars & Commands）

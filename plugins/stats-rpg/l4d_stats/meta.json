@@ -44,14 +44,14 @@
   "optional_extensions": [
     "SRV-01 (anne_db)",
     "STA-03 (rpg_system)",
-    "SRV-39 (global_chat)"
+    "SRV-35 (global_chat)"
   ],
   "related_items": [
     "SRV-01",
     "STA-03",
     "STA-04",
+    "STA-05",
     "STA-06",
-    "STA-07",
-    "STA-08"
+    "STA-07"
   ]
 }

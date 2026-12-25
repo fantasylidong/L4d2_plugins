@@ -1,5 +1,5 @@
 {
-  "id": "SRV-45",
+  "id": "SRV-38",
   "slug": "sbpp_suite",
   "name_cn": "SourceBans++ 增强版封禁与禁言管理套件",
   "name_en": "SourceBans++ Enhanced Suite",
@@ -92,6 +92,6 @@
   ],
   "related_items": [
     "SRV-01",
-    "FIX-28"
+    "FIX-12"
   ]
 }

@@ -1,4 +1,4 @@
-# [GP-13] 拾取切枪偏好记忆与倒地交互限制 (`pickup_changes`)
+# [GP-10] 拾取切枪偏好记忆与倒地交互限制 (`pickup_changes`)
 
 > 一句话定位：控制捡枪/接药时是否自动切出新物品（支持玩家个人 Cookie / RPG 偏好持久化），并可配置倒地吃酸/吃拳/吃石时打断捡物读条。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `GP-13` |
+| **插件编号** | `GP-10` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/pickup_changes`） |
 | **当前版本** | `4.5` |
 | **作者 / 来源** | Sir, Forgetest, A1m`, 东 (fantasylidong) · Anne 深度二改版（新增 `!primary` / `!secondary` 持久化与无 RPG 库自动回退 Cookie） |
@@ -18,7 +18,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-13-pickup_changes.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-13-pickup_changes.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-10-pickup_changes.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-10-pickup_changes.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d2_pickup.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/pickup_changes/l4d2_pickup.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅与二次开发 | [`l4d2_pickup.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/pickup_changes/l4d2_pickup.sp) |
 | **配套签名文件 (`gamedata` Raw)** | 必装，放入 `addons/sourcemod/gamedata/` | [`l4d2_pickup.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/l4d2_pickup.txt) |
@@ -32,7 +32,7 @@
 
 ## 安装方法
 
-1. **推荐方式（完整包覆盖）**：下载上方 [`GP-13-pickup_changes.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-13-pickup_changes.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
+1. **推荐方式（完整包覆盖）**：下载上方 [`GP-10-pickup_changes.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-10-pickup_changes.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
 2. **单文件热更方式**：将 [`l4d2_pickup.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/pickup_changes/l4d2_pickup.smx) 放入 `left4dead2/addons/sourcemod/plugins/`（若上方列有配套 `gamedata` 或 `translations`，请确保对应目录已存在该文件）。
 3. 重启服务器或在服务端控制台执行 `sm plugins load l4d2_pickup` 即可生效。
 

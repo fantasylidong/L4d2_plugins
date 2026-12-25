@@ -1,5 +1,5 @@
 {
-  "id": "FIX-28",
+  "id": "FIX-12",
   "slug": "lilac_anticheat",
   "name_cn": "Little Anti-Cheat 反作弊系统（共享数据库连接与防误封定制版）",
   "name_en": "Little Anti-Cheat (Shared-DB & Multi-Evidence Edition)",

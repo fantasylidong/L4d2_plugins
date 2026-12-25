@@ -1,5 +1,5 @@
 {
-  "id": "GP-15",
+  "id": "GP-12",
   "slug": "pill_hint",
   "name_cn": "出门全图药丸路程分布提示",
   "name_en": "Map Pill Flow Hint",
@@ -36,7 +36,7 @@
     "confogl (LGO_IsEntityInSaferoom)"
   ],
   "related_items": [
-    "GP-14",
-    "GP-18"
+    "GP-11",
+    "GP-14"
   ]
 }

@@ -34,12 +34,11 @@
     "left4dhooks (dhooks)"
   ],
   "optional_extensions": [
-    "witch_and_tankifier (GP-37)"
+    "witch_and_tankifier（可选静态 Boss 插件）"
   ],
   "related_items": [
     "SRV-11",
-    "SRV-12",
-    "GP-37"
+    "SRV-12"
   ],
   "extra_files": []
 }

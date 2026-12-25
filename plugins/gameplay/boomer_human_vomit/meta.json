@@ -1,5 +1,5 @@
 {
-  "id": "GP-25",
+  "id": "GP-19",
   "slug": "boomer_human_vomit",
   "name_cn": "AI Boomer 真人瞬时射线喷吐补丁",
   "name_en": "L4D2 AI Boomer Human Vomit Trace Patch",
@@ -30,8 +30,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "AI-05",
-    "GP-24",
-    "GP-26"
+    "AI-05"
   ]
 }

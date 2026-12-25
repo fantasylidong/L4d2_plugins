@@ -12,7 +12,7 @@
 | **作者 / 来源** | Caibiii, 夜羽真白, 东 · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外强依赖（纯 SourceMod 原生运行） |
-| **可选协同模块** | `confoglcompmod (SRV-43)`、`infected_control (AI-01)`、`dynamic_ai_difficulty (AI-16)`、`SRV-16`、`AI-01`、`AI-16` |
+| **可选协同模块** | `confoglcompmod`（可选对抗框架）、[`AI-01` (`infected_control`)](../../ai-spawn/infected_control/README.md)、[`AI-15` (`dynamic_ai_difficulty`)](../../ai-spawn/dynamic_ai_difficulty/README.md)、[`SRV-16` (`lobby_gamedesc`)](../lobby_gamedesc/README.md) |
 
 ## 直接下载（双轨直链）
 

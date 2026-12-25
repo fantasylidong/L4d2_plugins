@@ -1,5 +1,5 @@
 {
-  "id": "FIX-07",
+  "id": "FIX-06",
   "slug": "supply_box_fix",
   "name_cn": "三方图补给柜过量展示模型预裁剪修复",
   "name_en": "L4D2 Supply Box EntityLump Fix",

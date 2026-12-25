@@ -1,4 +1,4 @@
-# [GP-14] 物资发光标记与特感/位置战术标点 (`item_hint`)
+# [GP-11] 物资发光标记与特感/位置战术标点 (`item_hint`)
 
 > 一句话定位：使用语音菜单「看(Look)」准星对准地上物资、地图点位或特感时，自动触发高亮轮廓、屏幕导师图标与聊天距离播报（类似喋血复仇 Ping 标点）。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `GP-14` |
+| **插件编号** | `GP-11` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/item_hint`） |
 | **当前版本** | `2.0.1` |
 | **作者 / 来源** | BHaType, fdxx, HarryPotter, 东 (适配版) · 统一维护版（消除旧仓 `l4d2_item_hint_neko.sp` 分支分裂，软兼容有无 `l4d_stats` 环境） |
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData 签名 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外第三方扩展依赖（仅需 SourceMod 内置基础库） |
-| **可选联动 / 配套模块** | [`GP-15` 出门药丸路程播报](../pill_hint/README.md) · [`STA-01` 积分排行系统](../../stats-rpg/)（可选软联动） |
+| **可选联动 / 配套模块** | [`GP-12` 出门药丸路程播报](../pill_hint/README.md) · [`STA-01` 积分排行系统](../../stats-rpg/)（可选软联动） |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-14-item_hint.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-14-item_hint.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-11-item_hint.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-11-item_hint.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d2_item_hint.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/item_hint/l4d2_item_hint.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅与二次开发 | [`l4d2_item_hint.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/item_hint/l4d2_item_hint.sp) |
 | **配套签名文件 (`gamedata` Raw)** | 必装，放入 `addons/sourcemod/gamedata/` | [`l4d2_item_hint.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/l4d2_item_hint.txt) |
@@ -32,7 +32,7 @@
 
 ## 安装方法
 
-1. **推荐方式（完整包覆盖）**：下载上方 [`GP-14-item_hint.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-14-item_hint.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
+1. **推荐方式（完整包覆盖）**：下载上方 [`GP-11-item_hint.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-11-item_hint.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
 2. **单文件热更方式**：将 [`l4d2_item_hint.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/item_hint/l4d2_item_hint.smx) 放入 `left4dead2/addons/sourcemod/plugins/`（若上方列有配套 `gamedata` 或 `translations`，请确保对应目录已存在该文件）。
 3. 重启服务器或在服务端控制台执行 `sm plugins load l4d2_item_hint` 即可生效。
 

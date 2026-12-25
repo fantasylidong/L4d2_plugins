@@ -1,5 +1,5 @@
 {
-  "id": "STA-06",
+  "id": "STA-05",
   "slug": "hextags_lite",
   "name_cn": "HexTags Lite 轻量级积分与身份称号系统",
   "name_en": "HexTags Lite",
@@ -46,6 +46,6 @@
     "STA-01",
     "STA-03",
     "STA-04",
-    "STA-07"
+    "STA-06"
   ]
 }

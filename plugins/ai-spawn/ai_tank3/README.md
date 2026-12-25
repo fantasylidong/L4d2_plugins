@@ -13,7 +13,7 @@
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `EXT-04 (actions >= 3.7.6-anne.2，需开启 INCLUDE_ACTIONS_CONSTRUCTOR)`、`left4dhooks (dhooks)` |
 | **可选加速 / 协同** | `EXT-02 (anne_nextbot >= 1.4.1，原生 PathFollower 快照与跳跃射线)`、`EXT-03 (anne_spawn_accel >= 1.7.2，打铁顺路路网评估)` |
-| **关联模块** | `EXT-02` · `EXT-03` · `EXT-04` · `AI-02` · `AI-12` · `AI-20` · `AI-21` |
+| **关联模块** | `EXT-02` · `EXT-03` · `EXT-04` · `AI-02` · `AI-12` · `AI-19` · `AI-20` |
 
 ## 直接下载（双轨直链）
 
@@ -28,11 +28,11 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-19..27` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
+> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-18..26` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
 
 - **9 子模块精细架构（`ai_tank3/*.inc`）**：拆分为 `actions_reflex.inc`（原生 Behavior Action 躲火与集火规避反射）、`hit_prop.inc`（`AnneTankHitProp` 主动检索物理汽车/叉车/树干并计算击打角度状态机，可通过 ConVar 独立开关）、`overhead.inc`（高抛越障投石解算）、`movement.inc`（路径前瞻连跳与转向加速）、`combat.inc`、`path.inc`、`target.inc`、`command.inc` 与 `setup.inc`。
 - **C++ 扩展算力协同**：接入 `EXT-02 (anne_nextbot)` 的唯一 `PathFollower::Update` 快照 Broker 与 `EXT-03 (anne_spawn_accel)` 的路网可达距离判定，消除多插件重复挂 `PathFollower` Detour 引发的崩溃与主线程射线尖峰。
-- **版本选型提示**：本插件属于 **Actions 3.0 主力版**（需安装 `EXT-04 actions` 扩展）；若服务器不便安装自定义 C++ `actions` 扩展，请改用同目录下的纯 SourcePawn 轻量版 [`AI-20 ai_tank_2`](../ai_tank_2/README.md) 或 [`AI-21 ai_tank_classic`](../ai_tank_classic/README.md)（三者择一加载，勿同时启用）。
+- **版本选型提示**：本插件属于 **Actions 3.0 主力版**（需安装 `EXT-04 actions` 扩展）；若服务器不便安装自定义 C++ `actions` 扩展，请改用同目录下的纯 SourcePawn 轻量版 [`AI-19 ai_tank_2`](../ai_tank_2/README.md) 或 [`AI-20 ai_tank_classic`](../ai_tank_classic/README.md)（三者择一加载，勿同时启用）。
 
 ## 安装方法
 

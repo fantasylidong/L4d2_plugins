@@ -13,7 +13,7 @@
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `EXT-04 (actions >= 3.7.6-anne.2)`、`left4dhooks (dhooks)` |
 | **可选加速 / 协同** | `EXT-02 (anne_nextbot >= 1.4.1)`、`EXT-03 (anne_spawn_accel)` |
-| **关联模块** | `EXT-02` · `EXT-04` · `AI-02` · `AI-25` |
+| **关联模块** | `EXT-02` · `EXT-04` · `AI-02` · `AI-24` |
 
 ## 直接下载（双轨直链）
 
@@ -27,10 +27,10 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-19..27` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
+> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-18..26` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
 
 - **视野边缘出舌与断舌掩体撤退**：实时检测生还者准星朝向，通过横向连跳绕开直瞄火力线；出舌未中或被秒砍进入冷却时自动切入撤退躲藏状态而非原地罚站。
-- **双端 GameData 支持**：配套 `l4d2_ai_smoker3.txt` 与 `l4d2_ai_charger3.txt` 均含 Linux 与 Windows 签名；无 `actions` 扩展环境可选用 [`AI-25 ai_smoker_classic`](../ai_smoker_classic/README.md)。
+- **双端 GameData 支持**：配套 `l4d2_ai_smoker3.txt` 与 `l4d2_ai_charger3.txt` 均含 Linux 与 Windows 签名；无 `actions` 扩展环境可选用 [`AI-24 ai_smoker_classic`](../ai_smoker_classic/README.md)。
 
 ## 安装方法
 

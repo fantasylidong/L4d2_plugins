@@ -1,5 +1,5 @@
 {
-  "id": "AI-20",
+  "id": "AI-19",
   "slug": "ai_tank_2",
   "name_cn": "HardSI 2.0 Tank 增强（连跳 / 投石 / 战术消耗驻留）",
   "name_en": "HardSI 2.0 Tank Enhance (ai_tank_2)",
@@ -42,7 +42,7 @@
   "related_items": [
     "AI-01",
     "AI-03",
-    "AI-19",
-    "AI-21"
+    "AI-18",
+    "AI-20"
   ]
 }

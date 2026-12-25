@@ -1,5 +1,5 @@
 {
-  "id": "SRV-25",
+  "id": "SRV-23",
   "slug": "map_vote",
   "name_cn": "战役与三方图原生投票换图",
   "name_en": "L4D2 Native Campaign & Addon Map Vote",
@@ -20,11 +20,10 @@
       "smx": "l4d2_map_vote.smx"
     }
   ],
-  "dependencies": [
-    "SRV-24"
-  ],
+  "dependencies": [],
   "optional_dependencies": [],
   "required_extensions": [
+    "l4d2_nativevote + l4d2_source_keyvalues（第三方前置插件）",
     "left4dhooks"
   ],
   "public_includes": [],
@@ -64,7 +63,5 @@
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
-  "related_items": [
-    "SRV-24"
-  ]
+  "related_items": []
 }

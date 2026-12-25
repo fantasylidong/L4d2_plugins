@@ -1,4 +1,4 @@
-# [FIX-08] AI Smoker 吐舌起手动画对齐修复 (`smoker_anim_fix`)
+# [FIX-07] AI Smoker 吐舌起手动画对齐修复 (`smoker_anim_fix`)
 
 > 一句话定位：修复原版 AI Smoker 发射舌头时缺少真人玩家专属起手动作、导致生还者无法通过视觉前摇预判切舌/推舌的问题；定制版 `2.0` 版实现按需单客户端 `AnimHook` 动态挂载、抓人即刻放行与下一帧安全摘钩。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `FIX-08` |
+| **插件编号** | `FIX-07` |
 | **所属分类** | 漏洞修复与稳定防护（`plugins/fixes/smoker_anim_fix`） |
 | **插件文件名** | `smoker_anim_fix.sp` → `smoker_anim_fix.smx` |
 | **当前版本** | `2.0` |
@@ -19,7 +19,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（解压覆盖至服务端 `left4dead2/` 目录） | [`FIX-08-smoker_anim_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-08-smoker_anim_fix.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（解压覆盖至服务端 `left4dead2/` 目录） | [`FIX-07-smoker_anim_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-07-smoker_anim_fix.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`smoker_anim_fix.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/smoker_anim_fix/smoker_anim_fix.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅或二次开发 | [`smoker_anim_fix.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/smoker_anim_fix/smoker_anim_fix.sp) |
 
@@ -36,7 +36,7 @@
 ## 安装方法
 
 1. 确保服务器已安装 `left4dhooks`。
-2. 下载 [`FIX-08-smoker_anim_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-08-smoker_anim_fix.zip) 解压覆盖至 `left4dead2/` 目录（或将 `smoker_anim_fix.smx` 放入 `addons/sourcemod/plugins/`）。
+2. 下载 [`FIX-07-smoker_anim_fix.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-07-smoker_anim_fix.zip) 解压覆盖至 `left4dead2/` 目录（或将 `smoker_anim_fix.smx` 放入 `addons/sourcemod/plugins/`）。
 3. 重启服务器或执行 `sm plugins load smoker_anim_fix`。
 
 ## 核心参数与指令（ConVars & Commands）

@@ -1,5 +1,5 @@
 {
-  "id": "SRV-36",
+  "id": "SRV-32",
   "slug": "blacklist",
   "name_cn": "玩家双向黑名单与同服隔离系统",
   "name_en": "L4D2 Player Mutual Blacklist",
@@ -42,10 +42,10 @@
   ],
   "optional_extensions": [
     "SRV-01 (anne_db 异步数据库连接中心)",
-    "SRV-39 (global_chat 共享 player_blocks 表过滤跨服发言)"
+    "SRV-35 (global_chat 共享 player_blocks 表过滤跨服发言)"
   ],
   "related_items": [
     "SRV-01",
-    "SRV-39"
+    "SRV-35"
   ]
 }

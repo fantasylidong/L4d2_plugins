@@ -1,4 +1,4 @@
-# [GP-30] 战役内鬼特感接管独立整合包 (`neigui_traitor`)
+# [GP-21] 战役内鬼特感接管独立整合包 (`neigui_traitor`)
 
 > **一句话定位**：经典独立版战役内鬼模式一体化插件（`AnneServer v6.53.1`）——无需切换服务端 `mp_gamemode` 为对抗，即可通过客户端模式欺骗让真人玩家在纯合作战役服中切入特感阵营、菜单选特感、预约接管 Tank，并内聚救援关幽灵刷出修复与管理员强制旁观菜单。
 
@@ -8,13 +8,13 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **编号** | `GP-30` |
+| **编号** | `GP-21` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/neigui_traitor`） |
 | **当前版本** | `6.53.1` |
 | **作者 / 来源** | 彩笔, 我是派蒙啊 (`PaimonQwQ`), 东（SM 1.12 & `l4d2tools 1.3.4` 严格类型适配） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks`（含 `dhooks`） |
-| **可选联动** | SourceMod 官方 `adminmenu`（自动向管理员菜单 `PlayerCommands` 挂载 `ForceSpec player` 强制旁观项）；若需跨服 MySQL 每日配额与模块化刷特体系，可对比选装现代解耦方案 [`AI-01` (`infected_control`)](../../ai-spawn/infected_control/README.md) + [`GP-31` (`anne_traitor_quota`)](../anne_traitor_quota/README.md) + [`GP-33` (`versus_coop_mode`)](../versus_coop_mode/README.md) |
+| **可选联动** | SourceMod 官方 `adminmenu`（自动向管理员菜单 `PlayerCommands` 挂载 `ForceSpec player` 强制旁观项）；若需跨服 MySQL 每日配额与模块化刷特体系，可对比选装现代解耦方案 [`AI-01` (`infected_control`)](../../ai-spawn/infected_control/README.md) + [`GP-22` (`anne_traitor_quota`)](../anne_traitor_quota/README.md) + `versus_coop_mode`（可选内鬼对抗底座） |
 
 ---
 
@@ -22,7 +22,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（解压至 `left4dead2/` 即可） | [`GP-30-neigui_traitor.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-30-neigui_traitor.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（解压至 `left4dead2/` 即可） | [`GP-21-neigui_traitor.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-21-neigui_traitor.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件快速替换更新（放入 `addons/sourcemod/plugins/`） | [`NeiGuiserver.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/neigui_traitor/NeiGuiserver.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`NeiGuiserver.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/neigui_traitor/NeiGuiserver.sp) |
 
@@ -42,15 +42,15 @@
   - 内置出安全屋自动发药/回满血/生还者给近战/Bot 配喷子与马格南、秒杀 Witch 奖励 `+15 HP`、补子弹 `!ammo`、被控防恶意秒切旁观（`!s` 延迟 `2.5s`）、8 人生还者角色模型切换菜单、无人在线自动重启清内存及 `sm_admin` 强制玩家旁观菜单（`ForceSpec`）。
 
 ### 2. 与现代解耦方案的选型对比
-- **选装本插件 (`GP-30`)**：适合希望**单 `.smx` 文件零数据库开箱即用**搭建传统“战役内鬼娱乐服”的服主（注意：由于本插件内置了进出服提示、出安全屋发药发枪、`!jg`/`!s`/`!inf` 切队及秒妹回血逻辑，**请勿与 `server_core`、`join_manager` 等同类服管模块同时混装**，以免指令与发枪逻辑重复）。
-- **选装现代解耦套件 (`AI-01` + `GP-31` + `GP-33`)**：适合多服集群运营、需要精细模块化组合以及 MySQL 跨服每日内鬼配额管理的服务器。
+- **选装本插件 (`GP-21`)**：适合希望**单 `.smx` 文件零数据库开箱即用**搭建传统“战役内鬼娱乐服”的服主（注意：由于本插件内置了进出服提示、出安全屋发药发枪、`!jg`/`!s`/`!inf` 切队及秒妹回血逻辑，**请勿与 `server_core`、`join_manager` 等同类服管模块同时混装**，以免指令与发枪逻辑重复）。
+- **选装现代解耦套件 (`AI-01` + `GP-22` + `versus_coop_mode`)**：适合多服集群运营、需要精细模块化组合以及 MySQL 跨服每日内鬼配额管理的服务器。
 
 ---
 
 ## 四、安装步骤
 
 1. 确保服务器已安装 `left4dhooks`，且服务器运行在合作模式（存在 `l4d_infected_limit` 刷特 ConVar，如配合 `infected_control` 或其他多特刷特器）。
-2. 下载 [`GP-30-neigui_traitor.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-30-neigui_traitor.zip)，解压至服务端 `left4dead2/` 目录。
+2. 下载 [`GP-21-neigui_traitor.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-21-neigui_traitor.zip)，解压至服务端 `left4dead2/` 目录。
 3. 在 `server.cfg` 中设置 `sm_cvar l4d2_player_specials 1` 开启玩家内鬼特感准入，重启服务器或执行 `sm plugins load NeiGuiserver`。
 
 ---

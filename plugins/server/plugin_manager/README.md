@@ -12,7 +12,7 @@
 | **作者 / 来源** | Confogl Team, 东 (fantasylidong) · 定制改版 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外强依赖（纯 SourceMod 原生运行） |
-| **可选协同模块** | `confoglcompmod (SRV-43)`、`SRV-43`、`SRV-02` |
+| **可选协同模块** | `confoglcompmod`（可选对抗框架）、[`SRV-02` (`anne_cvar_shield`)](../anne_cvar_shield/README.md) |
 
 ## 直接下载（双轨直链）
 

@@ -1,4 +1,4 @@
-# [FUN-10] 系统闲置/断连/参数变更刷屏提示屏蔽器 (`shield_tips`)
+# [FUN-06] 系统闲置/断连/参数变更刷屏提示屏蔽器 (`shield_tips`)
 
 > **一句话定位**：轻量纯粹的聊天框降噪小插件——独立按需屏蔽 L4D2 引擎自带的“玩家进入闲置”、“玩家离开游戏”、“服务参数 `server_cvar` 变更”以及 SourceMod `[SM]` 系统提示刷屏。
 
@@ -8,7 +8,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `FUN-10` |
+| **插件编号** | `FUN-06` |
 | **所属分类** | 趣味娱乐与外观特效（`plugins/fun/shield_tips`） |
 | **当前版本** | `1.0.0` |
 | **作者 / 来源** | 东 (`AnneHappy`) · 原创自研微插件 |
@@ -21,7 +21,7 @@
 
 | 下载项 | 适用场景 | 下载直链 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 含 `ShieldTips.smx` 与说明文档，解压至 `left4dead2/` 即可 | [`FUN-10-shield_tips.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-10-shield_tips.zip) |
+| **开箱即用完整包 (`.zip`)** | 含 `ShieldTips.smx` 与说明文档，解压至 `left4dead2/` 即可 | [`FUN-06-shield_tips.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-06-shield_tips.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件安装（放入 `addons/sourcemod/plugins/`） | [`ShieldTips.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/shield_tips/ShieldTips.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`ShieldTips.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fun/shield_tips/ShieldTips.sp) |
 
@@ -39,7 +39,7 @@
 
 ## 四、安装步骤
 
-1. 下载 [`FUN-10-shield_tips.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-10-shield_tips.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. 下载 [`FUN-06-shield_tips.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FUN-06-shield_tips.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. 重启服务器或执行 `sm plugins load ShieldTips`，按需在 `server.cfg` 中调整下方 4 个 ConVar。
 
 ---

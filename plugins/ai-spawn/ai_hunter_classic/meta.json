@@ -1,5 +1,5 @@
 {
-  "id": "AI-26",
+  "id": "AI-25",
   "slug": "ai_hunter_classic",
   "name_cn": "HardSI Classic 轻量 Hunter 折线飞扑与防空爆 AI",
   "name_en": "HardSI Classic Hunter Enhance (ai_hunter_new)",
@@ -30,6 +30,6 @@
   "optional_extensions": [],
   "related_items": [
     "AI-08",
-    "AI-19"
+    "AI-18"
   ]
 }

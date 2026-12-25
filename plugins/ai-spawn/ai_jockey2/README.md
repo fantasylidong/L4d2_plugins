@@ -13,7 +13,7 @@
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `EXT-04 (actions >= 3.7.6-anne.2)`、`left4dhooks (dhooks)` |
 | **可选加速 / 协同** | `EXT-02 (anne_nextbot >= 1.4.1)` |
-| **关联模块** | `EXT-01` · `EXT-02` · `EXT-04` · `AI-02` · `AI-27` |
+| **关联模块** | `EXT-01` · `EXT-02` · `EXT-04` · `AI-02` · `AI-26` |
 
 ## 直接下载（双轨直链）
 
@@ -27,10 +27,10 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-19..27` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
+> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-18..26` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
 
 - **严格隔离真人特感与 AI Bot**：仅接管 AI Jockey 状态机与能力冷却，绝不污染内鬼或对抗模式下真人玩家操控 Jockey 的按键与跳跃手感。
-- **视线防抖变向与协同控场**：内置 `ai_watch_debounce.inc` 评估生还者注视时长，避免机械直冲吃推；骑乘成功后优先将目标向后方/危险区拖拽。无 `actions` 扩展环境可选用 [`AI-27 ai_jockey_classic`](../ai_jockey_classic/README.md)。
+- **视线防抖变向与协同控场**：内置 `ai_watch_debounce.inc` 评估生还者注视时长，避免机械直冲吃推；骑乘成功后优先将目标向后方/危险区拖拽。无 `actions` 扩展环境可选用 [`AI-26 ai_jockey_classic`](../ai_jockey_classic/README.md)。
 
 ## 安装方法
 

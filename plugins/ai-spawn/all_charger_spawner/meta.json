@@ -1,5 +1,5 @@
 {
-  "id": "AI-30",
+  "id": "AI-28",
   "slug": "all_charger_spawner",
   "name_cn": "牛牛冲刺大逃亡独立刷特器 (AllCharger Spawner)",
   "name_en": "All Charger Dedicated Infected Spawner",
@@ -32,8 +32,8 @@
   "optional_extensions": [],
   "related_items": [
     "AI-01",
+    "AI-27",
     "AI-29",
-    "AI-31",
-    "AI-32"
+    "AI-30"
   ]
 }

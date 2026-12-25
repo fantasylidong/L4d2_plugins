@@ -13,7 +13,7 @@
 | **拆解来源** | 自 `extend/vote.sp` 独立解耦拆分 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `builtinvotes`、`left4dhooks` |
-| **可选协同模块** | `SRV-20`、`SRV-22`、`SRV-29`、`SRV-43` |
+| **可选协同模块** | `SRV-20`、`SRV-22`、`SRV-25`、`confoglcompmod`（可选对抗框架） |
 
 ## 直接下载（双轨直链）
 
@@ -28,7 +28,7 @@
 ## 核心功能与解耦设计说明
 
 - **与封禁惩罚逻辑彻底解耦**：原版 `extend/vote.sp` 将配置投票与 `sourcebanspp` / `l4dstats` 强行绑死在一个文件里；拆分后本插件专注于读取 `configs/cfgs.txt` 发起配置与命令投票，任何未安装 SourceBans++ 的轻量服务器均可直接运行。
-- **完善的安全护栏**：内置离开安全屋后禁止投票重开当前地图（`sm_restartmap`）、归档版本 AI 参数保护、与 `SRV-29` 大厅解绑项自动联动、以及 Confogl 比赛模式卸载后自动恢复默认投票菜单文件。若 `cfgs.txt` 中配置了 `sm_spawnvote` / `sm_votekick` / `sm_voteban`，会自动无缝转发给对应独立模块。
+- **完善的安全护栏**：内置离开安全屋后禁止投票重开当前地图（`sm_restartmap`）、归档版本 AI 参数保护、与 `SRV-25` 大厅解绑项自动联动、以及 Confogl 比赛模式卸载后自动恢复默认投票菜单文件。若 `cfgs.txt` 中配置了 `sm_spawnvote` / `sm_votekick` / `sm_voteban`，会自动无缝转发给对应独立模块。
 
 ## 安装方法
 

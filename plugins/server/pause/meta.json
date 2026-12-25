@@ -1,5 +1,5 @@
 {
-  "id": "SRV-31",
+  "id": "SRV-27",
   "slug": "pause",
   "name_cn": "竞技安全暂停系统",
   "name_en": "Competitive Safe Pause System",
@@ -24,7 +24,7 @@
   ],
   "dependencies": [],
   "optional_dependencies": [
-    "SRV-30"
+    "SRV-26"
   ],
   "required_extensions": [
     "builtinvotes"
@@ -57,6 +57,6 @@
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
   "related_items": [
-    "SRV-30"
+    "SRV-26"
   ]
 }

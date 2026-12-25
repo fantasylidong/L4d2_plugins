@@ -1,5 +1,5 @@
 {
-  "id": "GP-14",
+  "id": "GP-11",
   "slug": "item_hint",
   "name_cn": "物资发光标记与特感/位置战术标点",
   "name_en": "L4D2 Item Hint & Spot Marker",
@@ -37,7 +37,6 @@
     "STA-01 (l4d_stats)"
   ],
   "related_items": [
-    "GP-15",
-    "GP-16"
+    "GP-12"
   ]
 }

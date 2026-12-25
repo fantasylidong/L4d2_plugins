@@ -1,4 +1,4 @@
-# [FIX-14] 多人同角色 Charger 冲锋碰撞与击飞修复 (`charger_collision_patch`)
+# [FIX-11] 多人同角色 Charger 冲锋碰撞与击飞修复 (`charger_collision_patch`)
 
 > 一句话定位：彻底修复 5+ 多人生还者服务器中因存在重复角色索引（`m_survivorCharacter` 相同）导致 Charger 冲锋只撞飞同角色第一人、穿过其余同名生还者的引擎位掩码缺陷，并拦截对被抓目标的非法二次撞击扣血与重复撞击音效刷屏。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `FIX-14` |
+| **插件编号** | `FIX-11` |
 | **所属分类** | 漏洞修复与稳定防护（`plugins/fixes/charger_collision_patch`） |
 | **插件文件名** | `Charger_Collision_patch.sp` → `Charger_Collision_patch.smx` |
 | **当前版本** | `2.0.1` |
@@ -14,13 +14,13 @@
 | **编译平台** | **跨平台 (`Linux / Windows` 含双端 GameData)** \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12.0` |
 | **必需依赖** | `dhooks`、`sourcescramble` |
 | **配套 GameData** | [`gamedata/charger_collision_patch.txt`](../../../gamedata/charger_collision_patch.txt)（含 Linux & Windows 双端签名） |
-| **多人服配套推荐** | [`FIX-15` 多人电击器修复 (`defib_fix`)](../defib_fix/README.md) · [`FIX-19` 多人闲置修复 (`survivor_afk_fix`)](../survivor_afk_fix/README.md) |
+| **多人服配套推荐** | `l4d_defib_fix`（可选多人电击器修复插件） · `l4d_survivor_afk_fix`（可选多人闲置修复插件） |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx` 与 `gamedata/charger_collision_patch.txt`，解压至 `left4dead2/`） | [`FIX-14-charger_collision_patch.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-14-charger_collision_patch.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx` 与 `gamedata/charger_collision_patch.txt`，解压至 `left4dead2/`） | [`FIX-11-charger_collision_patch.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-11-charger_collision_patch.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件更新（放入 `addons/sourcemod/plugins/`） | [`Charger_Collision_patch.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/charger_collision_patch/Charger_Collision_patch.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅或二次开发 | [`Charger_Collision_patch.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/charger_collision_patch/Charger_Collision_patch.sp) |
 | **配套 GameData (`.txt` Raw)** | 必装签名文件（放入 `addons/sourcemod/gamedata/`） | [`charger_collision_patch.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/charger_collision_patch.txt) |
@@ -38,7 +38,7 @@
 ## 安装方法
 
 1. 确保服务器已安装 `DHooks` 与 `SourceScramble` 扩展。
-2. 下载 [`FIX-14-charger_collision_patch.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-14-charger_collision_patch.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+2. 下载 [`FIX-11-charger_collision_patch.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-11-charger_collision_patch.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 3. 重启服务器或执行 `sm plugins load Charger_Collision_patch`。
 
 ## 核心参数与指令（ConVars & Commands）

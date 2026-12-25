@@ -1,4 +1,4 @@
-# [FIX-28] Little Anti-Cheat 反作弊系统（共享数据库连接与防误封定制版） (`lilac_anticheat`)
+# [FIX-12] Little Anti-Cheat 反作弊系统（共享数据库连接与防误封定制版） (`lilac_anticheat`)
 
 > 一句话定位：基于著名开源反作弊 Little Anti-Cheat (`Lilac 1.7.1` + 上游 `1.7.4` 核心修复) 深度定制版——全面接入 `anne_db` 异步共享数据库连接，引入“同 Tick 攻击者多杀去重 + 多独立证据自瞄判罚 + 双 Aim-Snap 强甩枪独立高阈值 + 60 秒限频多语言管理员预警”，在保持对暴力自瞄、锁头、连跳脚本、NoLerp 与作弊客户端变量（如 `r_drawothermodels` 透视）高压封禁的同时，将药役高强度近战/急转身拉枪的误封率降低 95% 以上。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `FIX-28` |
+| **插件编号** | `FIX-12` |
 | **所属分类** | 漏洞修复与稳定防护（`plugins/fixes/lilac_anticheat`） |
 | **插件文件名** | `lilac.sp`（含内部 `lilac/*.sp` 16 个子模块） → `lilac.smx` |
 | **当前版本** | `1.7.1-anne`（内核 `PLUGIN_VERSION "1.7.1"` + 多证据防误封策略与 `anne_db` 改造） |
@@ -19,7 +19,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `lilac.smx`、20 语种翻译、`lilac.inc` 及配置模板，解压至 `left4dead2/`） | [`FIX-28-lilac_anticheat.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-28-lilac_anticheat.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `lilac.smx`、20 语种翻译、`lilac.inc` 及配置模板，解压至 `left4dead2/`） | [`FIX-12-lilac_anticheat.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-12-lilac_anticheat.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更新（放入 `addons/sourcemod/plugins/`） | [`lilac.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/lilac_anticheat/lilac.smx) |
 | **主入口源码 (`.sp` Raw)** | 主源码审阅（子模块位于同目录 `lilac/*.sp`） | [`lilac.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/lilac_anticheat/lilac.sp) |
 | **推荐策略配置模板 (`.example` Raw)** | 复制为 `cfg/sourcemod/lilac_config.cfg` | [`lilac_config.cfg.example`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/fixes/lilac_anticheat/lilac_config.cfg.example) |
@@ -39,7 +39,7 @@
 
 ## 安装方法
 
-1. **推荐完整包安装**：下载 [`FIX-28-lilac_anticheat.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-28-lilac_anticheat.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. **推荐完整包安装**：下载 [`FIX-12-lilac_anticheat.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-12-lilac_anticheat.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. **启用 推荐反作弊配置**：
    - 进入 `left4dead2/cfg/sourcemod/`，将 `lilac_config.cfg.example` 复制并重命名为 `lilac_config.cfg`；
    - 若需要启用 MySQL / SQLite 数据库检测记录，请确保 `addons/sourcemod/configs/databases.cfg` 中存在 `lilac_database` 所指向的数据库配置项（默认 `"l4dstats"`；若不使用数据库记录，将 `lilac_database ""` 置空即可纯本地日志运行）。

@@ -13,7 +13,7 @@
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
 | **可选加速 / 协同** | `EXT-03 (anne_spawn_accel >= 1.7.2，替代单帧暴搜 Trace + A*，缺失时自动回退跨帧切片 SP 射线)` |
-| **关联模块** | `EXT-03` · `AI-03` · `AI-20` |
+| **关联模块** | `EXT-03` · `AI-03` · `AI-19` |
 
 ## 直接下载（双轨直链）
 
@@ -26,7 +26,7 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **3.0 有向路网刷特与全局协同层**，可同时驱动 Actions 3.0 状态机 AI（`AI-03..09`）或 HardSI 2.0/Classic 轻量 AI（`AI-19..28`）。
+> **体系选型指引**：属于 **3.0 有向路网刷特与全局协同层**，可同时驱动 Actions 3.0 状态机 AI（`AI-03..09`）或 HardSI 2.0/Classic 轻量 AI（`AI-18..26`）。
 
 - **跨帧切片零卡顿找点状态机**：当 AI Tank 因三方图复杂地形卡住或距生还者过远长期无进展时，分帧检索生还者前方不可见可达 Nav 候选点并验证 Hull 防卡模安全后执行传送。
 - **原生 C++ 加速无缝对接**：若服务器已安装 `EXT-03 (anne_spawn_accel)`，自动启用 `AnneSpawn_IsAreaCompletelyVisible` + `AnneSpawn_TestPointSafetyEx` + `AnneSpawn_PathExists` 高速通道；未安装时自动走纯 SourcePawn 跨帧回退。

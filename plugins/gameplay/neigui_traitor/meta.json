@@ -1,5 +1,5 @@
 {
-  "id": "GP-30",
+  "id": "GP-21",
   "slug": "neigui_traitor",
   "name_cn": "战役内鬼特感接管独立整合包",
   "name_en": "Standalone Coop Traitor Mode",
@@ -29,6 +29,6 @@
   "optional_extensions": [],
   "related_items": [
     "AI-01",
-    "GP-31"
+    "GP-22"
   ]
 }

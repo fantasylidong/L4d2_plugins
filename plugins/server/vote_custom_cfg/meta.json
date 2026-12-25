@@ -23,8 +23,7 @@
   "optional_dependencies": [
     "SRV-20",
     "SRV-22",
-    "SRV-29",
-    "SRV-43"
+    "SRV-25"
   ],
   "required_extensions": [
     "builtinvotes",
@@ -59,7 +58,6 @@
   "related_items": [
     "SRV-20",
     "SRV-22",
-    "SRV-29",
-    "SRV-43"
+    "SRV-25"
   ]
 }

@@ -22,7 +22,7 @@
   "dependencies": [],
   "optional_dependencies": [
     "SRV-21",
-    "SRV-45",
+    "SRV-38",
     "STA-01"
   ],
   "required_extensions": [
@@ -54,7 +54,7 @@
   "optional_extensions": [],
   "related_items": [
     "SRV-21",
-    "SRV-45",
+    "SRV-38",
     "STA-01"
   ]
 }

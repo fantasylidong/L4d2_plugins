@@ -1,4 +1,4 @@
-# [SRV-36] 玩家双向黑名单与同服隔离系统 (`blacklist`)
+# [SRV-32] 玩家双向黑名单与同服隔离系统 (`blacklist`)
 
 > **定位**：基于 MySQL / SQLite 自动适配持久化的玩家自助屏蔽与双向同服隔离插件，采用“当前会话不踢人、下次入服生效”防滥用机制，并与全服聊天共享 `player_blocks` 数据表。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `SRV-36` |
+| **插件编号** | `SRV-32` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/blacklist`） |
 | **当前版本** | `1.3.1` |
 | **作者 / 来源** | `morzlee` / `AnneHappy` · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `dbi.mysql` 或 `dbi.sqlite`（SourceMod 官方内置数据库驱动） |
-| **可选协同依赖** | [`SRV-01` (`anne_db`)](../anne_db/README.md)（共享数据库连接池，未安装时自动回退原生异步重连） · [`SRV-39` (`global_chat`)](../global_chat/README.md)（共享 `player_blocks` 表过滤跨服聊天发言） |
-| **关联模块** | [`SRV-01` (`anne_db`)](../anne_db/README.md) · [`SRV-39` (`global_chat`)](../global_chat/README.md) |
+| **可选协同依赖** | [`SRV-01` (`anne_db`)](../anne_db/README.md)（共享数据库连接池，未安装时自动回退原生异步重连） · [`SRV-35` (`global_chat`)](../global_chat/README.md)（共享 `player_blocks` 表过滤跨服聊天发言） |
+| **关联模块** | [`SRV-01` (`anne_db`)](../anne_db/README.md) · [`SRV-35` (`global_chat`)](../global_chat/README.md) |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx`、建表 SQL、数据库模板与 6 语种翻译文件，解压覆盖至 `left4dead2/`） | [`SRV-36-blacklist.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-36-blacklist.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx`、建表 SQL、数据库模板与 6 语种翻译文件，解压覆盖至 `left4dead2/`） | [`SRV-32-blacklist.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-32-blacklist.zip) |
 | **预编译二进制 (`l4d2_blacklist.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d2_blacklist.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/blacklist/l4d2_blacklist.smx) |
 | **插件源码 (`l4d2_blacklist.sp`)** | 代码审阅或二次开发 | [`l4d2_blacklist.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/blacklist/l4d2_blacklist.sp) |
 | **建表脚本 (`player_blocks.sql`)** | MySQL 手动预建表参考（插件亦支持连接后自动建表） | [`player_blocks.sql`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/configs/sql/player_blocks.sql) |
@@ -42,7 +42,7 @@
 ## 安装方法
 
 1. **数据库准备**：在 `addons/sourcemod/configs/databases.cfg` 中确认存在 `l4dstats` 配置段（或通过 `sm_bl_db_section` 指定其他 MySQL / SQLite 配置段，参考 `databases.cfg.example`）。
-2. **完整包一键安装（推荐）**：下载 [`SRV-36-blacklist.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-36-blacklist.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+2. **完整包一键安装（推荐）**：下载 [`SRV-32-blacklist.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-32-blacklist.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 3. **加载生效**：重启服务器或执行 `sm plugins load l4d2_blacklist`（首次连接数据库将自动初始化 `player_blocks` 表）。
 
 ## 参数与指令清单（ConVars & Commands）

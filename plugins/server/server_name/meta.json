@@ -21,9 +21,7 @@
     }
   ],
   "dependencies": [],
-  "optional_dependencies": [
-    "SRV-43"
-  ],
+  "optional_dependencies": [],
   "required_extensions": [],
   "public_includes": [],
   "gamedata": [],
@@ -43,7 +41,5 @@
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
-  "related_items": [
-    "SRV-43"
-  ]
+  "related_items": []
 }

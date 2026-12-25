@@ -1,5 +1,5 @@
 {
-  "id": "FIX-14",
+  "id": "FIX-11",
   "slug": "charger_collision_patch",
   "name_cn": "多人同角色 Charger 冲锋碰撞与击飞修复",
   "name_en": "Charger Duplicate Character Collision Patch",
@@ -30,8 +30,5 @@
     "sourcescramble"
   ],
   "optional_extensions": [],
-  "related_items": [
-    "FIX-15",
-    "FIX-19"
-  ]
+  "related_items": []
 }

@@ -1,4 +1,4 @@
-# [SRV-30] 竞技准备面板系统 (支持团队准备) (`readyup`)
+# [SRV-26] 竞技准备面板系统 (支持团队准备) (`readyup`)
 
 > **定位**：基于 Competitive Rework 10.3.1 定制的 模块化竞技准备面板系统，完整支持个人准备（1）、倒计时自动开局（2）与团队准备（3）三种模式。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `SRV-30` |
+| **插件编号** | `SRV-26` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/readyup`） |
 | **当前版本** | `10.3.1` |
 | **作者 / 来源** | CanadaRox, Target · 深度定制增强 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks`、`builtinvotes` |
-| **可选协同模块** | `SRV-31`、`SRV-32` |
+| **可选协同模块** | `SRV-27`、`SRV-28` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`SRV-30-readyup.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-30-readyup.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`SRV-26-readyup.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-26-readyup.zip) |
 | **预编译二进制 (`readyup.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`readyup.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/readyup/readyup.smx) |
 | **插件源码 (`readyup.sp`)** | 代码审阅或二次开发（放入 `addons/sourcemod/scripting/`） | [`readyup.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/readyup/readyup.sp) |
 | **公共头文件 (`readyup.inc`)** | 供其他插件编译引用（放入 `addons/sourcemod/scripting/include/`） | [`readyup.inc`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/include/readyup.inc) |
@@ -28,12 +28,12 @@
 ## 核心功能与解耦设计说明
 
 - **模块化 10.3.1 超集架构**：采用 `readyup.sp` + 10 个职责清晰的 `readyup/*.inc` 子模块构建，完整囊括旧版团队准备（`ReadyMode_TeamReady`）与多语种 `readyup.phrases.txt` 翻译。
-- **丰富的第三方页脚与状态挂钩**：对外暴露 `AddStringToReadyFooter`、`IsInReady`、`OnRoundIsLive` 等完整 Native 与 Forward，与 `SRV-31 (pause)`、`SRV-32 (specrates)` 及各类竞技插件无缝衔接。
+- **丰富的第三方页脚与状态挂钩**：对外暴露 `AddStringToReadyFooter`、`IsInReady`、`OnRoundIsLive` 等完整 Native 与 Forward，与 `SRV-27 (pause)`、`SRV-28 (specrates)` 及各类竞技插件无缝衔接。
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载上方 [`SRV-30-readyup.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-30-readyup.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
-2. **单文件手动安装**：下载 `readyup.smx` 放入 `left4dead2/addons/sourcemod/plugins/`，并**务必同时下载 `readyup.phrases.txt` 与 `pause.phrases.txt`**（及所需语种如 `chi/` 子目录同名文件）放入 `left4dead2/addons/sourcemod/translations/`（即使未安装 `SRV-31 pause`，本插件启动时亦需读取 `pause.phrases.txt` 中的面板显示/隐藏词条）。
+1. **完整包一键安装（推荐）**：下载上方 [`SRV-26-readyup.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-26-readyup.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
+2. **单文件手动安装**：下载 `readyup.smx` 放入 `left4dead2/addons/sourcemod/plugins/`，并**务必同时下载 `readyup.phrases.txt` 与 `pause.phrases.txt`**（及所需语种如 `chi/` 子目录同名文件）放入 `left4dead2/addons/sourcemod/translations/`（即使未安装 `SRV-27 pause`，本插件启动时亦需读取 `pause.phrases.txt` 中的面板显示/隐藏词条）。
 3. **加载验证**：重启服务器或在服务端控制台执行 `sm plugins load readyup`，随后通过 `sm plugins list` 确认状态为运行中。
 
 ## 核心参数与指令（ConVars & Commands）

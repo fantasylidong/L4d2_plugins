@@ -32,8 +32,5 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [],
-  "related_items": [
-    "FIX-16",
-    "FIX-19"
-  ]
+  "related_items": []
 }
