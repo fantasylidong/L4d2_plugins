@@ -1,0 +1,42 @@
+{
+  "id": "ANNE-GP-15",
+  "slug": "pill_hint",
+  "name_cn": "出门全图药丸路程分布提示",
+  "name_en": "Anne Pill Hint",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "1.0.4",
+  "author": "morzlee",
+  "origin": "self-authored",
+  "summary": "当生还者首次离开起点安全屋时，自动扫描全图沿途止痛药实体并按地图路程百分比（Flow %）汇总播报给生还者。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "anne_pill_hint.sp",
+      "smx": "anne_pill_hint.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/anne_pill_hint.phrases.txt",
+    "translations/chi/anne_pill_hint.phrases.txt",
+    "translations/jp/anne_pill_hint.phrases.txt",
+    "translations/ko/anne_pill_hint.phrases.txt",
+    "translations/zho/anne_pill_hint.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "confogl (LGO_IsEntityInSaferoom)"
+  ],
+  "related_items": [
+    "ANNE-GP-14",
+    "ANNE-GP-18"
+  ]
+}

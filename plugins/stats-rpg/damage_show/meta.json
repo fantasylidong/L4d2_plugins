@@ -1,0 +1,48 @@
+{
+  "id": "ANNE-STA-12",
+  "slug": "damage_show",
+  "name_cn": "浮动伤害数字 HUD 显示 (MySQL + Cookie 持久化)",
+  "name_en": "L4D2 Damage Show HUD",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "2.5",
+  "author": "Loqi, morzlee",
+  "origin": "heavily-modified",
+  "summary": "按需动态挂载 SDKHook 的玩家个人浮动伤害数字显示插件，支持 MySQL 优先 + 本地 Cookie 双层偏好持久化与自定义菜单。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_damage_show.sp",
+      "smx": "l4d2_damage_show.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/l4d2_damage_show.phrases.txt",
+    "translations/chi/l4d2_damage_show.phrases.txt",
+    "translations/zho/l4d2_damage_show.phrases.txt",
+    "translations/jp/l4d2_damage_show.phrases.txt",
+    "translations/ko/l4d2_damage_show.phrases.txt",
+    "translations/vi/l4d2_damage_show.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/databases.cfg.example"
+  ],
+  "required_extensions": [
+    "clientprefs"
+  ],
+  "optional_extensions": [
+    "ANNE-SRV-01 (anne_db)",
+    "dbi.mysql",
+    "ANNE-STA-03 (anne_rpg)"
+  ],
+  "related_items": [
+    "ANNE-SRV-01",
+    "ANNE-STA-03",
+    "ANNE-STA-13"
+  ]
+}

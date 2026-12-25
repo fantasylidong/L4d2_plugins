@@ -1,0 +1,99 @@
+"Phrases"
+{
+	"RYGive_TryingKickDeadInfectedRobot"
+	{
+		"jp"		"死んだ感染ボットを追い出してみてください..."
+	}
+	"RYGive_KickedBots"
+	{
+		"jp"		"%i ボットをキックします。"
+	}
+	"RYGive_AdminSpawnedInfected"
+	{
+		"jp"		"{lightgreen} 管理者 {default}[{olive}%N{default}] が {olive}%s を生成しました"
+	}
+	"RYGive_FriendlyDamageCoefficientResetDefault"
+	{
+		"jp"		"味方ダメージ係数がデフォルト値にリセットされました"
+	}
+	"RYGive_FriendlyDamageCoefficientSet"
+	{
+		"jp"		"{default} 味方ダメージ係数が {green}%.1f に設定されました"
+	}
+	"RYGive_FailedObtainCrosshairPositionTry"
+	{
+		"jp"		"十字線の位置を取得できませんでした。もう一度試してください。"
+	}
+	"RYGive_ImmuneDamage"
+	{
+		"jp"		"{green} は %s {olive}%N {default} によるダメージを受けません"
+	}
+	"RYGive_TargetPlayerExpired"
+	{
+		"jp"		"対象プレイヤーの有効期限が切れています"
+	}
+	"RYGive_ImmuneSpecialSenseControl"
+	{
+		"jp"		"{green}%s {olive}%N 特殊感覚制御に対する耐性"
+	}
+	"RYGive_OnlySurvivorsCanIdle"
+	{
+		"jp"		"生存者だけがアイドル状態にできる"
+	}
+	"RYGive_Survival"
+	{
+		"jp"		"サバイバルは終わった"
+	}
+	"RYGive_NumberInfectedPeopleFull"
+	{
+		"jp"		"感染者がいっぱいだ"
+	}
+	"RYGive_TraitorModeInfectedTeamRestricted"
+	{
+		"jp"		"裏切り者モードでは、免疫レベル90以下の管理者はプレイヤーを感染者チームへ移動できません。"
+	}
+	"RYGive_PlayerAlreadyTargetTeam"
+	{
+		"jp"		"プレーヤーはすでに対象チームに所属しています"
+	}
+	"RYGive_AllPlayersWeaponManeuverabilitySet"
+	{
+		"jp"		"{olive} 全プレイヤーの武器操作性 {default} が {green}%.1fx に設定されました"
+	}
+	"RYGive_WeaponManeuverabilitySet"
+	{
+		"jp"		"{olive}%N {default} の武器操作性は {green}%.1fx に設定されました"
+	}
+	"RYGive_SelfNoFFEnabled"
+	{
+		"jp"		"{default}[{green}RYGive{default}] 味方へのフレンドリーファイアを{green}無効{default}にしました（自傷は有効、現在のセッションのみ）。"
+	}
+	"RYGive_SelfNoFFDisabled"
+	{
+		"jp"		"{default}[{green}RYGive{default}] 味方へのフレンドリーファイアを{olive}元に戻しました{default}。"
+	}
+	"RYGive_SelfNoFFModeRestricted"
+	{
+		"jp"		"{default}[{green}RYGive{default}] 自身の味方ダメージ無効化は PVE/Coop/Anne モードのみ使用できます（対戦・スカベンジでは無効）。"
+	}
+	"RYGive_SelfNoFFNoAccess"
+	{
+		"jp"		"{default}[{green}RYGive{default}] 自身の味方ダメージを切り替える権限がありません。"
+	}
+	"RYGive_SelfNoFFUsage"
+	{
+		"jp"		"{default}[{green}RYGive{default}] 使用法：{olive}!noff [on|off]{default}"
+	}
+	"RYGive_UpgradePackRoundLimitReached"
+	{
+		"jp"		"{default}[{green}RYGive{default}] このラウンドのアップグレード弾薬パック生成上限（{olive}{1}{default} 回）に達しました。"
+	}
+	"RYGive_UpgradePackSingleTargetOnly"
+	{
+		"jp"		"{default}[{green}RYGive{default}] アップグレード弾薬パックは 1 人ずつにのみ配布できます。"
+	}
+	"RYGive_SpecialAmmoRestricted"
+	{
+		"jp"		"{default}[{green}RYGive{default}] 一般管理者は火炎弾・炸裂弾を直接付与できません。弾薬パックを使用してください。"
+	}
+}

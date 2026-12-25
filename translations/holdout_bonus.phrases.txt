@@ -1,0 +1,15 @@
+"Phrases"
+{
+	"HoldoutBonus_EventStartsBonusSecondsonds"
+	{
+		"en"		"{default}Holdout event starts... ({green}%i{default} bonus over {olive}%i{default} seconds)"
+	}
+	"HoldoutBonus_DynamicBonusSummary"
+	{
+		"en"		"{default}Holdout Bonus: %s"
+	}
+	"HoldoutBonus_DynamicBonusSummary_2"
+	{
+		"en"		"{default}Holdout Bonus: {green}%i{default} out of {olive}%i{default}."
+	}
+}

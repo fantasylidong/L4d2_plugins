@@ -1,0 +1,15 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{green}!{default}]"
+	}
+	"LoseFrustration"
+	{
+		"vi"		"{red}Tank{default} Khi tất cả những người sống sót đều ở trong phòng an toàn {olive} {default}, {green} vẫn sẽ dần mất quyền kiểm soát {default}."
+	}
+	"KeepFrustration"
+	{
+		"vi"		"{red}Tank{default} {green} sẽ không mất quyền kiểm soát {default} khi tất cả những người sống sót đều ở trong phòng an toàn {olive} {default}."
+	}
+}

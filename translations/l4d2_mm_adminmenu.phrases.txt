@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"Switch Map/Mission"
+	{
+		"en"		"Switch Map/Mission"
+	}
+	"Official Maps"
+	{
+		"en"		"Official Maps"
+	}
+	"Addon Maps"
+	{
+		"en"		"Addon Maps"
+	}
+	"Official Missions"
+	{
+		"en"		"Official Missions"
+	}
+	"Addon Missions"
+	{
+		"en"		"Addon Missions"
+	}
+	"L4D2MMAdminMenu_SMFailedGetMissionList"
+	{
+		"en"		"[SM] Failed to get mission list."
+	}
+	"L4D2MMAdminMenu_SMNoMapsFoundCurrent"
+	{
+		"en"		"[SM] No maps found for current game mode."
+	}
+	"L4D2MMAdminMenu_SMNoValidMapsFound"
+	{
+		"en"		"[SM] No valid maps found for this mission."
+	}
+	"L4D2MMAdminMenu_SMAdminForcingMapChange"
+	{
+		"en"		"{green}[SM]{default} Admin is forcing a map change to {lightgreen}%s{default}."
+	}
+	"L4D2MMAdminMenu_SMAdminReloadingVPKs"
+	{
+		"en"		"{green}[SM]{default} Admin is reloading VPKs and mission list..."
+	}
+}

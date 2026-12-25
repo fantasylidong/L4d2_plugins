@@ -1,0 +1,53 @@
+{
+  "id": "ANNE-FUN-02",
+  "slug": "hats",
+  "name_cn": "玩家头顶装饰帽子系统",
+  "name_en": "[L4D & L4D2] Hats (Anne Adapted)",
+  "category": "fun",
+  "type": "plugin",
+  "version": "1.47.0",
+  "author": "SilverShot, 东 (Anne 积分与数据库偏好适配)",
+  "origin": "modified-community",
+  "summary": "为生还者头顶挂载各类趣味模型装饰，支持第一/第三人称视角自动显隐、防穿墙发光暴露及与 l4d_stats / RPG 偏好联动。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "entries": [
+    {
+      "sp": "l4d_hats.sp",
+      "smx": "l4d_hats.smx"
+    }
+  ],
+  "public_includes": [
+    "include/l4d_hats.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/hatnames.phrases.txt",
+    "translations/chi/hats.phrases.txt",
+    "translations/de/hats.phrases.txt",
+    "translations/hatnames.phrases.txt",
+    "translations/hats.phrases.txt",
+    "translations/jp/hatnames.phrases.txt",
+    "translations/jp/hats.phrases.txt",
+    "translations/ko/hatnames.phrases.txt",
+    "translations/ko/hats.phrases.txt",
+    "translations/ru/hats.phrases.txt",
+    "translations/ua/hats.phrases.txt",
+    "translations/vi/hatnames.phrases.txt",
+    "translations/vi/hats.phrases.txt",
+    "translations/zho/hatnames.phrases.txt",
+    "translations/zho/hats.phrases.txt"
+  ],
+  "configs": [
+    "configs/data/l4d_hats.cfg"
+  ],
+  "extra_files": [],
+  "required_extensions": [
+    "clientprefs"
+  ],
+  "optional_extensions": [
+    "l4d_stats",
+    "ThirdPersonShoulder_Detect"
+  ]
+}

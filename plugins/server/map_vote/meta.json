@@ -1,0 +1,70 @@
+{
+  "id": "ANNE-SRV-25",
+  "slug": "map_vote",
+  "name_cn": "战役与三方图原生投票换图",
+  "name_en": "L4D2 Native Campaign & Addon Map Vote",
+  "category": "server",
+  "type": "plugin",
+  "version": "0.9.5-custom",
+  "authors": [
+    "fdxx",
+    "Anne Team"
+  ],
+  "origin": "anne-adapted",
+  "decoupled_from": null,
+  "platform": "smx-cross-platform-gamedata",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_map_vote.sp",
+      "smx": "l4d2_map_vote.smx"
+    }
+  ],
+  "dependencies": [
+    "ANNE-SRV-24"
+  ],
+  "optional_dependencies": [],
+  "required_extensions": [
+    "left4dhooks"
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_map_vote.txt"
+  ],
+  "translations": [
+    "translations/chapters.phrases.txt",
+    "translations/chi/chapters.phrases.txt",
+    "translations/chi/l4d2_map_vote.phrases.txt",
+    "translations/chi/missions.phrases.txt",
+    "translations/jp/chapters.phrases.txt",
+    "translations/jp/l4d2_map_vote.phrases.txt",
+    "translations/jp/missions.phrases.txt",
+    "translations/ko/chapters.phrases.txt",
+    "translations/ko/l4d2_map_vote.phrases.txt",
+    "translations/ko/missions.phrases.txt",
+    "translations/l4d2_map_vote.phrases.txt",
+    "translations/missions.phrases.txt",
+    "translations/vi/chapters.phrases.txt",
+    "translations/vi/l4d2_map_vote.phrases.txt",
+    "translations/vi/missions.phrases.txt",
+    "translations/zho/chapters.phrases.txt",
+    "translations/zho/l4d2_map_vote.phrases.txt",
+    "translations/zho/missions.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "tags": [
+    "map-vote",
+    "nativevote",
+    "custom-maps",
+    "campaign"
+  ],
+  "summary": "基于原生投票库与引擎任务解析的官图/三方图双分类可视化投票换图插件（支持多语种战役名与章节名本地化）。",
+  "author": "fdxx, Anne Team",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-SRV-24"
+  ]
+}

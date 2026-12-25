@@ -1,0 +1,337 @@
+"Phrases"
+{
+	"InfectedControl_ICFailedObtainCrosshairHit"
+	{
+		"vi"		"{green}[IC]{default} không lấy được điểm trúng tâm ngắm."
+	}
+	"InfectedControl_ICNoNavAreaNearby"
+	{
+		"vi"		"{green}[IC]{default} Không có NavArea nào gần đó."
+	}
+	"InfectedControl_ICNavidBucketCalculationReturn"
+	{
+		"vi"		"{green}[IC]{default} navid=%d xô=%d(tính) / %d(trả) cờ=%s"
+	}
+	"InfectedControl_ICNavidBucketReturnFlag"
+	{
+		"vi"		"{green}[IC]{default} navid=%d xô=N/A / %d(trả) cờ=%s"
+	}
+	"InfectedControl_ICNavCanGenerateTotal"
+	{
+		"vi"		"{green}[IC]{default} Nav %d {olive}có thể spawn{default} | Tổng điểm: {lightgreen}%.1f{default} | Xem console để biết chi tiết"
+	}
+	"InfectedControl_ICNavCannotGenerateSee"
+	{
+		"vi"		"{green}[IC]{default} Nav %d {lightgreen}không thể spawn{default} | Xem console để biết chi tiết"
+	}
+	"InfectedControl_TraitorUsage"
+	{
+		"vi"		"{green}[IC]{default} Cách dùng: !it mở menu loại nội gián; !it [random|smoker|boomer|hunter|spitter|jockey|charger] đăng ký trực tiếp; !itcancel hủy trước khi đợt được thả."
+	}
+	"InfectedControl_TraitorMenuTitle"
+	{
+		"vi"		"Chọn loại nội gián"
+	}
+	"InfectedControl_TraitorMenuRandom"
+	{
+		"vi"		"Ngẫu nhiên loại đang bật"
+	}
+	"InfectedControl_TraitorMenuCancel"
+	{
+		"vi"		"Hủy đăng ký"
+	}
+	"InfectedControl_TraitorLimitReached"
+	{
+		"vi"		"{green}[IC]{default} Bạn đã dùng hết lượt đăng ký nội gián trong vòng này (%d)."
+	}
+	"InfectedControl_TraitorClassLimitReached"
+	{
+		"vi"		"{green}[IC]{default} Bạn đã đạt giới hạn chơi {olive}%s{default} trong vòng này (%d lần)."
+	}
+	"InfectedControl_TraitorSameClassConsecutive"
+	{
+		"vi"		"{green}[IC]{default} Quản trị viên không thể chơi {olive}%s{default} liên tiếp. Hãy chọn loại SI khác."
+	}
+	"InfectedControl_TraitorQuotaDbUnavailable"
+	{
+		"vi"		"{green}[IC]{default} Cơ sở dữ liệu hạn ngạch nội gián không khả dụng."
+	}
+	"InfectedControl_TraitorPublicStatsUnavailable"
+	{
+		"vi"		"{green}[IC]{default} Điểm l4d_stats chưa sẵn sàng. Người chơi thường vui lòng thử đăng ký nội gián lại sau."
+	}
+	"InfectedControl_TraitorPublicScoreRequired"
+	{
+		"vi"		"{green}[IC]{default} Người chơi thường cần ít nhất {olive}%d{default} điểm để đăng ký nội gián; hiện bạn có {olive}%d{default} điểm."
+	}
+	"InfectedControl_TraitorQuotaExhausted"
+	{
+		"vi"		"{green}[IC]{default} Hạn ngạch nội gián hôm nay đã hết ({olive}%d{default}/{olive}%d{default}). Sẽ reset vào ngày mai."
+	}
+	"InfectedControl_TraitorRootCvarOnly"
+	{
+		"vi"		"{green}[IC]{default} Chỉ quản trị root mới được đổi {olive}%s{default}."
+	}
+	"InfectedControl_TraitorNoDamagePunished"
+	{
+		"vi"		"{green}[IC]{default} Không ghi nhận sát thương hoặc đòn tấn công hiệu quả trước khi đợt SI tiếp theo được thả. Vai trò nội gián bị hủy và AI tiếp quản SI này."
+	}
+	"InfectedControl_TraitorNoDamageBlockApplied"
+	{
+		"vi"		"{green}[IC]{default} Bạn không thể làm nội gián trong %d đợt SI tiếp theo."
+	}
+	"InfectedControl_TraitorDamageSummary"
+	{
+		"vi"		"{green}[IC]{default} Lần chơi nội gián này bạn đã gây {olive}%d{default} sát thương lên người sống sót."
+	}
+	"InfectedControl_TraitorWaveBlockedNoDamage"
+	{
+		"vi"		"{green}[IC]{default} Bạn phải chờ thêm %d đợt SI mới có thể làm nội gián vì lần trước không gây sát thương."
+	}
+	"InfectedControl_TraitorPenaltyNoDamageWarning"
+	{
+		"vi"		"{green}[IC]{default} Cảnh báo phạt: nội gián phải gây sát thương hoặc tấn công hiệu quả trước khi đợt SI tiếp theo được thả."
+	}
+	"InfectedControl_TraitorPenaltyNoDamageBlock"
+	{
+		"vi"		"{green}[IC]{default} Nếu không, vai trò sẽ bị hủy, AI tiếp quản và nội gián bị vô hiệu hóa trong %d đợt SI."
+	}
+	"InfectedControl_TraitorPenaltyTankDamageWarning"
+	{
+		"vi"		"{green}[IC]{default} Cảnh báo Tank: nội gián Tank phải gây ít nhất {olive}%d{default} sát thương lên người sống sót."
+	}
+	"InfectedControl_TraitorPenaltyTankDamageBlock"
+	{
+		"vi"		"{green}[IC]{default} Nếu không, nội gián Tank sẽ bị vô hiệu hóa trong {olive}%d{default} ngày."
+	}
+	"InfectedControl_TraitorTankBlocked"
+	{
+		"vi"		"{green}[IC]{default} Nội gián Tank của bạn còn bị chặn khoảng {olive}%d{default} phút."
+	}
+	"InfectedControl_TraitorTankDamagePunished"
+	{
+		"vi"		"{green}[IC]{default} Nội gián Tank của bạn đã gây {olive}%d{default}/{olive}%d{default} sát thương lên người sống sót."
+	}
+	"InfectedControl_TraitorTankBlockApplied"
+	{
+		"vi"		"{green}[IC]{default} Nội gián Tank bị vô hiệu hóa trong {olive}%d{default} ngày."
+	}
+	"InfectedControl_TraitorNextWaveRegistered"
+	{
+		"vi"		"{green}[IC]{default} Nội gián đợt sau: {olive}%s{default} đăng ký {olive}%s{default}."
+	}
+	"InfectedControl_TraitorNextWaveNone"
+	{
+		"vi"		"{green}[IC]{default} Đợt sau chưa có nội gián đăng ký."
+	}
+	"InfectedControl_TraitorBhopEnabled"
+	{
+		"vi"		"{green}[IC]{default} Nội gián đã bật auto-bhop. Giữ SPACE để nhảy liên tục."
+	}
+	"InfectedControl_TraitorDisabled"
+	{
+		"vi"		"{green}[IC]{default} Chế độ nội gián đang tắt."
+	}
+	"InfectedControl_TraitorSpectatorsOnly"
+	{
+		"vi"		"{green}[IC]{default} Chỉ khán giả hoặc người chơi đội nhiễm mới có thể đăng ký chế độ nội gián."
+	}
+	"InfectedControl_TraitorUnsupportedClass"
+	{
+		"vi"		"{green}[IC]{default} Loại nội gián không được hỗ trợ."
+	}
+	"InfectedControl_TraitorClassDisabled"
+	{
+		"vi"		"{green}[IC]{default} Loại SI này đang tắt trong cài đặt spawn hiện tại."
+	}
+	"InfectedControl_TraitorNoEnabledClass"
+	{
+		"vi"		"{green}[IC]{default} Không có loại SI nào khả dụng cho chế độ nội gián."
+	}
+	"InfectedControl_TraitorWindowClosed"
+	{
+		"vi"		"{green}[IC]{default} Đăng ký nội gián của đợt này đã đóng."
+	}
+	"InfectedControl_TraitorAlreadyRegistered"
+	{
+		"vi"		"{green}[IC]{default} Bạn đã đăng ký một loại nội gián. Hãy hủy đăng ký hiện tại trước khi chọn loại khác."
+	}
+	"InfectedControl_TraitorQueued"
+	{
+		"vi"		"{green}[IC]{default} Bạn đã đăng ký nội gián {olive}%s{default}."
+	}
+	"InfectedControl_TraitorNextQueued"
+	{
+		"vi"		"{green}[IC]{default} Bạn đã đăng ký nội gián tiếp theo là {olive}%s{default}; sẽ vào hàng chờ khi SI hiện tại chết."
+	}
+	"InfectedControl_TraitorWaiting"
+	{
+		"vi"		"{green}[IC]{default} Bạn đang chờ làm nội gián {olive}%s{default} (thứ tự %d)."
+	}
+	"InfectedControl_TraitorWaitPromoted"
+	{
+		"vi"		"{green}[IC]{default} Đã có slot nội gián trống. Bạn được đăng ký là {olive}%s{default}."
+	}
+	"InfectedControl_TraitorPending"
+	{
+		"vi"		"{green}[IC]{default} Bạn đã vào trạng thái ghost. Hãy chờ đợt SI tiếp theo."
+	}
+	"InfectedControl_TraitorTankWatching"
+	{
+		"vi"		"{green}[IC]{default} Đăng ký Tank đã có hiệu lực. Quyền điều khiển sẽ tự chuyển khi một AI Tank mới xuất hiện tự nhiên."
+	}
+	"InfectedControl_TraitorWaveCountdown"
+	{
+		"vi"		"{green}[IC]{default} AI SI sẽ làm mới sau khoảng {olive}%d{default} giây."
+	}
+	"InfectedControl_TraitorWaveMayExtend"
+	{
+		"vi"		"{green}[IC]{default} Hãy tìm vị trí spawn ngay. Người sống sót stall có thể làm chậm đợt này và lúc bạn được spawn."
+	}
+	"InfectedControl_TraitorReadyCountdown"
+	{
+		"vi"		"Spawn sớm nhất: %d giây (stall có thể kéo dài)"
+	}
+	"InfectedControl_TraitorWaveExtended"
+	{
+		"vi"		"{green}[IC]{default} Người sống sót đang stall ở vị trí có lợi. Bạn chưa được spawn cho đến khi đợt được thả."
+	}
+	"InfectedControl_TraitorWaveExtendedHint"
+	{
+		"vi"		"Spawn bị chậm vì người sống sót stall"
+	}
+	"InfectedControl_TraitorSpawnWindow"
+	{
+		"vi"		"{green}[IC]{default} Đã đến lúc SI làm mới. Bạn có {olive}%d{default} giây để tự spawn."
+	}
+	"InfectedControl_TraitorSpawnCountdown"
+	{
+		"vi"		"Spawn ngay: còn %d giây"
+	}
+	"InfectedControl_TraitorTankSpawnWindow"
+	{
+		"vi"		"{green}[IC]{default} Đã đến lúc Tank xuất hiện. Plugin sẽ thử tạo AI Tank và chuyển quyền điều khiển cho bạn trong {olive}%d{default} giây."
+	}
+	"InfectedControl_TraitorTankSpawnCountdown"
+	{
+		"vi"		"Đang chờ Tank: còn %d giây"
+	}
+	"InfectedControl_TraitorSpawnExpired"
+	{
+		"vi"		"{green}[IC]{default} Bạn không spawn kịp. AI SI sẽ chiếm slot này."
+	}
+	"InfectedControl_TraitorWaitForWave"
+	{
+		"vi"		"{green}[IC]{default} Hãy chờ đợt SI thường trước khi spawn."
+	}
+	"InfectedControl_TraitorSpawnAllowed"
+	{
+		"vi"		"{green}[IC]{default} Bạn có thể spawn theo luật ghost thông thường."
+	}
+	"InfectedControl_TraitorReghostBlocked"
+	{
+		"vi"		"{green}[IC]{default} Sau khi xuất hiện, nội gián phải chiến đấu cho đến khi chết. Không thể rời xa người sống sót để trở lại trạng thái ghost và xuất hiện lại."
+	}
+	"InfectedControl_TraitorNoSlot"
+	{
+		"vi"		"{green}[IC]{default} Không còn slot nội gián."
+	}
+	"InfectedControl_TraitorNotQueued"
+	{
+		"vi"		"{green}[IC]{default} Bạn chưa đăng ký nội gián."
+	}
+	"InfectedControl_TraitorCancelled"
+	{
+		"vi"		"{green}[IC]{default} Đã hủy đăng ký nội gián."
+	}
+	"InfectedControl_TraitorCancelledJoinedSurvivor"
+	{
+		"vi"		"{green}[IC]{default} Bạn đã tham gia đội Sống sót, vì vậy đăng ký nội gián đã bị hủy."
+	}
+	"InfectedControl_TraitorTankTookSlot"
+	{
+		"vi"		"{green}[IC]{default} Tank đã chiếm một slot nội gián dùng chung. AI đã tiếp quản {olive}%s{default} của bạn và hạn ngạch ngày đã dùng được hoàn lại."
+	}
+	"InfectedControl_TraitorTankCancelledSlot"
+	{
+		"vi"		"{green}[IC]{default} Tank đã chiếm một slot nội gián dùng chung. Đăng ký {olive}%s{default} chưa xuất hiện của bạn đã bị hủy và không trừ hạn ngạch ngày."
+	}
+	"InfectedControl_TraitorSpawned"
+	{
+		"vi"		"{green}[IC]{default} Bạn đã spawn thành nội gián {olive}%s{default}."
+	}
+	"InfectedControl_TraitorFailed"
+	{
+		"vi"		"{green}[IC]{default} Không thể tạo nội gián hoặc chuyển quyền điều khiển."
+	}
+	"InfectedControl_TraitorClassSmoker"
+	{
+		"vi"		"Smoker"
+	}
+	"InfectedControl_TraitorClassBoomer"
+	{
+		"vi"		"Boomer"
+	}
+	"InfectedControl_TraitorClassHunter"
+	{
+		"vi"		"Hunter"
+	}
+	"InfectedControl_TraitorClassSpitter"
+	{
+		"vi"		"Spitter"
+	}
+	"InfectedControl_TraitorClassJockey"
+	{
+		"vi"		"Jockey"
+	}
+	"InfectedControl_TraitorClassCharger"
+	{
+		"vi"		"Charger"
+	}
+	"InfectedControl_TraitorClassTank"
+	{
+		"vi"		"Tank"
+	}
+
+	"InfectedControl_TraitorWaveStatusReserved"
+	{
+		"vi"		"{green}[IC]{default} Slot nội gián đã giữ: %d"
+	}
+	"InfectedControl_NavCacheRebuildStarted"
+	{
+		"vi"		"[IC] Đang dựng lại đồ thị Nav và cache tiến độ từng khu vực."
+	}
+	"InfectedControl_WaveStatusNotStarted"
+	{
+		"vi"		"[IC] Hệ thống spawn chưa khởi động."
+	}
+	"InfectedControl_WaveStatusState"
+	{
+		"vi"		"[IC] Trạng thái bộ quyết định đợt: %s"
+	}
+	"InfectedControl_WaveStatusWaveIndex"
+	{
+		"vi"		"  Số thứ tự đợt: %d"
+	}
+	"InfectedControl_WaveStatusElapsed"
+	{
+		"vi"		"  Thời gian đã qua: %.1f giây"
+	}
+	"InfectedControl_WaveStatusSiCount"
+	{
+		"vi"		"  SI: %d/%d"
+	}
+	"InfectedControl_WaveStatusAntiBaitHold"
+	{
+		"vi"		"  Anti-Bait: đang giữ đợt"
+	}
+	"InfectedControl_WaveStatusAntiBaitRelease"
+	{
+		"vi"		"  Anti-Bait: đã thả đợt"
+	}
+	"InfectedControl_NavDebugNotCompiled"
+	{
+		"vi"		"[IC] Lệnh gỡ lỗi Nav chưa được biên dịch; khi cần hãy biên dịch lại với DEBUG_NAV."
+	}
+
+}

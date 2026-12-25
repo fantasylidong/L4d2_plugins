@@ -1,0 +1,21 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"<{olive}Làn sóng zombie{default}>"
+	}
+	"NoCommonRemaining"
+	{
+		"vi"		"{red} Không có {default} bị nhiễm thông thường!"
+	}
+	"CommonRemaining"
+	{
+		"#format"	"{1:i}"
+		"vi"		"{red}{1} {default} những người nhiễm bệnh thông thường vẫn còn.."
+	}
+	"FiniteEventStarted"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Làn sóng zombie giới hạn {blue} {default} đã bắt đầu! Có những người bị nhiễm {olive}{1}{default} bình thường trong vòng này! Vội vàng hay chờ đợi, bạn quyết định!"
+	}
+}

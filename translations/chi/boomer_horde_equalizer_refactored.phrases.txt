@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"BoomerHordeEqualizer_PassedBiledSurvivor"
+	{
+		"chi"		"%N 的胆汁状态已转移给 %N"
+	}
+	"BoomerHordeEqualizer_NoLongerBoomedSurvivorCount"
+	{
+		"chi"		"%N 的胆汁状态已结束（当前被喷中人数：%i）"
+	}
+	"BoomerHordeEqualizer_BoomedTotal"
+	{
+		"chi"		"%N 被胆汁喷中（总计：%d）"
+	}
+	"BoomerHordeEqualizer_BoomHordeEventBoomedSurvivor"
+	{
+		"chi"		"BoomHordeEvent[BoomedSurvivorCount]：%i"
+	}
+	"BoomerHordeEqualizer_UncoveredBileEvent"
+	{
+		"chi"		"检测到非幸存者胆汁事件"
+	}
+}

@@ -1,0 +1,38 @@
+"Phrases"
+{
+	"Announce_Title"
+	{
+		"#format"	"{1:s}"
+		"en"		"{default}[{green}!{default}] Facts of the {blue}Tank{default} ({olive}{1}{default})"
+		"chi"		"{default}[{green}!{default}] {blue}Tank{default} ({olive}{1}{default}) 战斗表现统计"
+		"zho"		"{default}[{green}!{default}] {blue}Tank{default} ({olive}{1}{default}) 戰鬥表現統計"
+	}
+	"Announce_TankAttack"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"en"		"{green}>{default} Punch: {olive}{1}{default} / Rock: {olive}{2}{default} / Hittable: {olive}{3}"
+		"chi"		"{green}>{default} 拳击: {olive}{1}{default} / 投石: {olive}{2}{default} / 打铁: {olive}{3}"
+		"zho"		"{green}>{default} 拳擊: {olive}{1}{default} / 投石: {olive}{2}{default} / 打鐵: {olive}{3}"
+	}
+	"Announce_AttackResult"
+	{
+		"#format"	"{1:d},{2:d}"
+		"en"		"{green}>{default} Incap: {olive}{1}{default} / Death: {olive}{2}{default} from Survivors"
+		"chi"		"{green}>{default} 击倒生还: {olive}{1}{default} / 击杀生还: {olive}{2}"
+		"zho"		"{green}>{default} 擊倒生還: {olive}{1}{default} / 擊殺生還: {olive}{2}"
+	}
+	"Announce_Summary"
+	{
+		"#format"	"{1:s},{2:d}"
+		"en"		"{green}>{default} Duration: {olive}{1}{default} / Total Damage: {olive}{2}"
+		"chi"		"{green}>{default} 存活时长: {olive}{1}{default} / 造成总伤害: {olive}{2}"
+		"zho"		"{green}>{default} 存活時長: {olive}{1}{default} / 造成總傷害: {olive}{2}"
+	}
+	"TankExchange"
+	{
+		"#format"	"{1:s}"
+		"en"		"{default}[{green}Tank Swap{default}] Previous Tank player disconnected; {olive}{1}{default} is now Tank."
+		"chi"		"{default}[{green}坦克交换{default}] 原 Tank 玩家退出游戏，当前由 {olive}{1}{default} 接管 Tank。"
+		"zho"		"{default}[{green}坦克交換{default}] 原 Tank 玩家退出遊戲，當前由 {olive}{1}{default} 接管 Tank。"
+	}
+}

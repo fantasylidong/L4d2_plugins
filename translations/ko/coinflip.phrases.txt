@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{olive}코인플립{default}]"
+	}
+	"Heads"
+	{
+		"ko"		"{lightgreen}%s{default}님이 동전을 던졌습니다!\n결과는 {green}앞면{default}!"
+	}
+	"Tails"
+	{
+		"ko"		"{lightgreen}%s{default}님이 동전을 던졌습니다!\n결과는 {green}뒷면{default}!"
+	}
+	"rolled"
+	{
+		"ko"		"{lightgreen}%s{default}님이 {green}%d{default}면 주사위를 굴렸습니다!\n결과는 {green}%d{default}!"
+	}
+	"Cooldown"
+	{
+		"ko"		"최소 {green}%d{default}초 후에 다시 시도하세요."
+	}
+}

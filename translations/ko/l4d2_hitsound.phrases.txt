@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"L4D2Hitsound_OverlayIcon"
+	{
+		"ko"		"오버레이 아이콘: %s(%s)"
+	}
+	"L4D2Hitsound_CurrentlyNoIconSetsAvailable"
+	{
+		"ko"		"현재 사용 가능한 아이콘 세트가 없습니다."
+	}
+	"L4D2Hitsound_SoundEffectRange"
+	{
+		"ko"		"음향 효과 범위: %s"
+	}
+	"L4D2Hitsound_IconRange"
+	{
+		"ko"		"아이콘 범위: %s"
+	}
+	"L4D2Hitsound_HitsoundSoundEffectPackageFour"
+	{
+		"ko"		"[Hitsound] 사운드 프리셋 %d을 적용했으며 없는 사운드 유형은 껐습니다."
+	}
+	"L4D2Hitsound_HitsoundIconSetThreeItems"
+	{
+		"ko"		"[Hitsound] 아이콘 세트(3개 항목)가 %d - %s로 설정되었습니다."
+	}
+	"L4D2Hitsound_SelectSetSoundEffectSet"
+	{
+		"ko"		"먼저 \"효과음 세트(플레이어)\"에서 세트를 선택해 주세요."
+	}
+	"L4D2Hitsound_HitSoundEffectTurnedSet"
+	{
+		"ko"		"타격음 효과 : 켜짐 (%d 설정)"
+	}
+	"L4D2Hitsound_HitSoundEffectTurnedOff"
+	{
+		"ko"		"타격음 : 꺼짐"
+	}
+	"L4D2Hitsound_KillSoundEffectTurnedSet"
+	{
+		"ko"		"킬 사운드 효과: 켜짐(%d 설정)"
+	}
+	"L4D2Hitsound_KillSoundEffectTurnedOff"
+	{
+		"ko"		"사운드 효과 제거: 끄기"
+	}
+	"L4D2Hitsound_HeadshotSoundEffectTurnedSet"
+	{
+		"ko"		"헤드샷 사운드 효과: 켜짐(%d 설정)"
+	}
+	"L4D2Hitsound_HeadshotSoundEffectTurnedOff"
+	{
+		"ko"		"헤드샷 음향 효과: 끄기"
+	}
+	"L4D2Hitsound_SelectSuitIconSuitPlayer"
+	{
+		"ko"		"먼저 \"아이콘 슈트(플레이어)\"에서 슈트를 선택해 주세요."
+	}
+	"L4D2Hitsound_HitIconTurnedSet"
+	{
+		"ko"		"히트 아이콘: 켜기(%d 설정)"
+	}
+	"L4D2Hitsound_HitIconClosed"
+	{
+		"ko"		"조회 아이콘: 종료됨"
+	}
+	"L4D2Hitsound_KillIconTurnedSet"
+	{
+		"ko"		"킬 아이콘: 켜짐(%d 설정)"
+	}
+	"L4D2Hitsound_KillIconClosed"
+	{
+		"ko"		"처치 아이콘: 닫힘"
+	}
+	"L4D2Hitsound_HeadshotIconTurnedSet"
+	{
+		"ko"		"얼굴 사진 아이콘: 켜짐(%d 설정)"
+	}
+	"L4D2Hitsound_HeadshotIconClosed"
+	{
+		"ko"		"얼굴 사진 아이콘: 꺼짐"
+	}
+	"L4D2Hitsound_NotPermissionUseMenu"
+	{
+		"ko"		"이 메뉴를 사용할 수 있는 권한이 없습니다."
+	}
+	"L4D2Hitsound_ThreeSoundEffectsAllTurned"
+	{
+		"ko"		"세 가지 음향 효과: 모두 꺼짐"
+	}
+	"L4D2Hitsound_HeadshotSoundEffectSet"
+	{
+		"ko"		"헤드샷 사운드 효과: %s로 설정"
+	}
+	"L4D2Hitsound_HitSoundEffectSet"
+	{
+		"ko"		"타격음 효과 : %s로 설정"
+	}
+	"L4D2Hitsound_KillSoundEffectSet"
+	{
+		"ko"		"킬 사운드 효과: %s로 설정"
+	}
+	"L4D2Hitsound_ThreeIconsAllClosed"
+	{
+		"ko"		"아이콘 3개: 모두 닫힘"
+	}
+	"L4D2Hitsound_HeadshotIconSet"
+	{
+		"ko"		"얼굴 사진 아이콘: %d로 설정"
+	}
+	"L4D2Hitsound_HitIconSet"
+	{
+		"ko"		"히트 아이콘: %d로 설정"
+	}
+	"L4D2Hitsound_KillIconSet"
+	{
+		"ko"		"킬 아이콘: %d로 설정"
+	}
+	"L4D2Hitsound_HeadKillSoundSet"
+	{
+		"ko"		"헤드샷 킬 사운드: %s로 설정"
+	}
+	"L4D2Hitsound_HeadKillSoundFollow"
+	{
+		"ko"		"헤드샷 킬 사운드: 일반 헤드샷 사운드를 따름"
+	}
+	"L4D2Hitsound_StackModeFollow"
+	{
+		"ko"		"사운드 재생 모드: 소스 따름(겹침 여부는 각 사운드 소스 설정이 결정)"
+	}
+	"L4D2Hitsound_StackModeStack"
+	{
+		"ko"		"사운드 재생 모드: 강제 겹침(타격/킬마다 개별로 울리며 같은 프레임에서 겹칠 수 있음)"
+	}
+	"L4D2Hitsound_StackModeMerge"
+	{
+		"ko"		"사운드 재생 모드: 강제 병합(프레임당 최대 1개, 킬>헤드샷>타격 우선)"
+	}
+	"L4D2Hitsound_LethalModeFollow"
+	{
+		"ko"		"마지막 일격 타격음: 사운드 세트 따름(lethal_hit=1 세트만 마지막 일격에 타격음을 함께 재생)"
+	}
+	"L4D2Hitsound_LethalModeOn"
+	{
+		"ko"		"마지막 일격 타격음: 강제 재생(마지막 일격에 타격/헤드샷음과 킬음이 함께 울림; 중첩 모드 필요)"
+	}
+	"L4D2Hitsound_LethalModeOff"
+	{
+		"ko"		"마지막 일격 타격음: 강제 끄기(마지막 일격에는 킬음만 울림)"
+	}
+	"L4D2Hitsound_SetPlaybackPreset"
+	{
+		"ko"		"[Hitsound] 이 세트의 사운드 범위를 적용했습니다."
+	}
+	"L4D2Hitsound_SoundEffectRangeSpecial"
+	{
+		"ko"		"사운드 범위: 특수 감염자/Tank만"
+	}
+	"L4D2Hitsound_SoundEffectRangeAll"
+	{
+		"ko"		"사운드 범위: 모든 감염자"
+	}
+	"L4D2Hitsound_IconRangeSpecial"
+	{
+		"ko"		"아이콘 범위: 특수 감염자/Tank만"
+	}
+	"L4D2Hitsound_IconRangeAll"
+	{
+		"ko"		"아이콘 범위: 모든 감염자"
+	}
+	"L4D2Hitsound_PreferencesLoading"
+	{
+		"ko"		"[Hitsound] 개인 설정을 불러오는 중입니다. 잠시 후 다시 시도하세요."
+	}
+	"L4D2Hitsound_ReloadRequested"
+	{
+		"ko"		"[Hitsound] 온라인 플레이어 전체의 설정을 다시 불러옵니다."
+	}
+}

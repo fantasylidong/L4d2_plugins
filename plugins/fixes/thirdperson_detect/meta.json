@@ -1,0 +1,33 @@
+{
+  "id": "ANNE-FIX-10",
+  "slug": "thirdperson_detect",
+  "name_cn": "客户端第三人称视角状态检测库",
+  "name_en": "ThirdPersonShoulder Detect",
+  "category": "fixes",
+  "type": "plugin",
+  "version": "1.5.4",
+  "author": "MasterMind420, Lux, AnneHappy",
+  "origin": "anne-enhanced",
+  "summary": "轮询客户端 c_thirdpersonshoulder 状态并向其他插件广播 TP_OnThirdPersonChanged 回调；Anne 版新增 versus 基底模式真实检测开关。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "ThirdPersonShoulder_Detect.sp",
+      "smx": "ThirdPersonShoulder_Detect.smx"
+    }
+  ],
+  "public_includes": [
+    "include/ThirdPersonShoulder_Detect.inc"
+  ],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-FIX-09"
+  ]
+}

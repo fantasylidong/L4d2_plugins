@@ -1,0 +1,36 @@
+{
+  "id": "ANNE-FIX-26",
+  "slug": "collision_adjustments",
+  "name_cn": "Tank 石头与被拉生还者小僵尸碰撞穿透调整",
+  "name_en": "L4D2 Collision Adjustments",
+  "category": "fixes",
+  "type": "plugin",
+  "version": "1.4",
+  "author": "Sir, AnneHappy",
+  "origin": "anne-enhanced",
+  "summary": "控制 Tank 石头穿透普通感染者/倒地生还者以及 Smoker 拉人穿透尸潮的物理碰撞过滤；当 ANNE-EXT-01 (anne_fixes) 激活时自动同步规则并将 CH_PassFilter 热路径让权给 C++ 原生聚合器。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_collision_adjustments.sp",
+      "smx": "l4d2_collision_adjustments.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "collisionhook"
+  ],
+  "optional_extensions": [
+    "ANNE-EXT-01 (anne_fixes — 激活时自动接管 PassServerEntityFilter 热路径)"
+  ],
+  "related_items": [
+    "ANNE-EXT-01",
+    "ANNE-FIX-25"
+  ]
+}

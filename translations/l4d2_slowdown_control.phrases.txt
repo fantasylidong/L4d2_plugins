@@ -1,0 +1,11 @@
+"Phrases"
+{
+	"L4D2SlowdownControl_WaterSlowdownWaterSlowdownEffect"
+	{
+		"en"		"{default}[{olive}Water Slowdown{default}] {green}Water Slowdown{default} has been reduced while Tank is in play."
+	}
+	"L4D2SlowdownControl_WaterSlowdownWaterSlowdownEffectRestored"
+	{
+		"en"		"{default}[{olive}Water Slowdown{default}] {green}Water Slowdown{default} has been restored to normal."
+	}
+}

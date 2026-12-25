@@ -1,0 +1,43 @@
+{
+  "id": "ANNE-GP-05",
+  "slug": "slowdown_control",
+  "name_cn": "枪械受击与涉水减速精细控制（适配让克）",
+  "name_en": "L4D2 Slowdown Control",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "2.7.2",
+  "author": "Visor, Sir, darkid, Forgetest, A1m`, Derpduck, 东",
+  "origin": "community-modified",
+  "summary": "精细接管生还者与特感/Tank 的涉水移速、单发枪械命中减速权重及下蹲移速，兼容 tankswap 让克防重复刷屏。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_slowdown_control.sp",
+      "smx": "l4d2_slowdown_control.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/l4d2_slowdown_control.phrases.txt",
+    "translations/jp/l4d2_slowdown_control.phrases.txt",
+    "translations/ko/l4d2_slowdown_control.phrases.txt",
+    "translations/l4d2_slowdown_control.phrases.txt",
+    "translations/vi/l4d2_slowdown_control.phrases.txt",
+    "translations/zho/l4d2_slowdown_control.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "ANNE-GP-03 (tankswap)"
+  ],
+  "related_items": [
+    "ANNE-GP-03",
+    "ANNE-GP-11"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ANNE-SRV-15",
+  "slug": "anne_status_banner",
+  "name_cn": "Anne 纯净版服务器特感与难度状态面板",
+  "name_en": "Anne Server Difficulty & SI Status Banner",
+  "category": "server",
+  "type": "plugin",
+  "version": "2.0.0",
+  "author": "Caibiii, 夜羽真白, 东 (Decoupled)",
+  "origin": "self-authored",
+  "summary": "从 text.sp 解耦的纯净状态播报插件：支持 !xx / 开局 / 进服按玩家语言显示特感波次、最小距离、AI 动态难度、内鬼槽位与武器档位，彻底剥离每帧回调与处死副作用。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "anne_status_banner.sp",
+      "smx": "anne_status_banner.smx"
+    }
+  ],
+  "public_includes": [
+    "include/anne_ai_version.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/text.phrases.txt",
+    "translations/jp/text.phrases.txt",
+    "translations/ko/text.phrases.txt",
+    "translations/text.phrases.txt",
+    "translations/vi/text.phrases.txt",
+    "translations/zho/text.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [
+    "confoglcompmod (ANNE-SRV-43)",
+    "infected_control (ANNE-AI-01)",
+    "dynamic_ai_difficulty (ANNE-AI-16)"
+  ],
+  "related_items": [
+    "ANNE-SRV-16",
+    "ANNE-AI-01",
+    "ANNE-AI-16"
+  ],
+  "extra_files": []
+}

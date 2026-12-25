@@ -1,0 +1,79 @@
+"Phrases"
+{
+	"ConfoglCompMod_KickedIllegalValue"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}] {olive}%L{default} は、「{green}%s{default}」の値が不正であるためキックされました {blue}({default}%f{blue})"
+	}
+	"ConfoglCompMod_MaximumSniperRifleEnforced"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} は、{blue}%d {olive} スナイパーライフル {default} までの制限を強制されました。"
+	}
+	"ConfoglCompMod_CompetitionModeLoaded"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} 競技モードがロードされました!"
+	}
+	"ConfoglCompMod_ChangeMap"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} マップを {green}%s{default} に変更します。"
+	}
+	"ConfoglCompMod_RestartMap"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} マップを再起動してください!"
+	}
+	"ConfoglCompMod_CompetitionConfigurationUninstalled"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} コンペティション構成がアンインストールされました。"
+	}
+	"ConfoglCompMod_LoadConfiguration"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} は構成 '{olive}%s{default}' をロードします。"
+	}
+	"ConfoglCompMod_ConfigurationNotFoundUseDefault"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} 構成 '{olive}%s{default}' が見つかりません。デフォルトの構成を使用してください。"
+	}
+	"ConfoglCompMod_SpecifyConfigLoad"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} ロードするには、{olive}config{default} を指定してください。"
+	}
+	"ConfoglCompMod_ConfigNotFound"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} 構成 \"{olive}%s{default}\" が見つかりません。"
+	}
+	"ConfoglCompMod_MapNotFound"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} マップ「{olive}%s{default}」が見つかりません。"
+	}
+	"ConfoglCompMod_Round1Bonus"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} ラウンド 1 ボーナスポイント: {olive}%d"
+	}
+	"ConfoglCompMod_CustomMaxDistance"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} カスタム最大距離: {olive}%d"
+	}
+	"ConfoglCompMod_Round2Bonus"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} ラウンド 2 ボーナスポイント: {olive}%d"
+	}
+	"ConfoglCompMod_AverageHealth"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} 平均血液量: {olive}%.02f"
+	}
+	"ConfoglCompMod_HealthBonus"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} HPボーナスポイント：{olive}%d"
+	}
+	"ConfoglCompMod_StaticSurvivalBonusPerSurvivor"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} 各生存者の固定生存ボーナスポイント: {olive}%d"
+	}
+	"ConfoglCompMod_InGameOnly"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} このコマンドはゲーム内のプレイヤーのみ使用できます。"
+	}
+	"ConfoglCompMod_PluginManagerRequired"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} 試合モードの読み込みや変更には {olive}plugin_manager.smx{default} が必要です。"
+	}
+}

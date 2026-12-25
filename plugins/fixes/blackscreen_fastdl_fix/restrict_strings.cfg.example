@@ -1,0 +1,5 @@
+// Priority files added to downloads table on initial map start (addons/sourcemod/data/restrict_strings.cfg)
+// Rename this file to restrict_strings.cfg and list small/essential HUD overlays or hit sounds here.
+// Example:
+// sound/hitsound/hit.mp3
+// sound/hitsound/headshot.mp3

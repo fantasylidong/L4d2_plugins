@@ -1,0 +1,31 @@
+{
+  "id": "ANNE-FIX-23",
+  "slug": "jockey_hitbox_fix",
+  "name_cn": "Jockey 骑乘姿态 Hitbox 偏移修复",
+  "name_en": "Fix Jockey Riding Hitbox",
+  "category": "fixes",
+  "type": "plugin",
+  "version": "2.2",
+  "author": "Forgetest, AnneHappy",
+  "origin": "anne-enhanced",
+  "summary": "清除被骑乘生还者的蹲伏碰撞盒标志并按各角色身高缩放动态校准 Jockey 的 m_flEstIkOffset，修复骑乘时子弹穿过头部模型不判定的顽疾。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_jockey_hitbox_fix.sp",
+      "smx": "l4d2_jockey_hitbox_fix.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": []
+}

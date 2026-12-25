@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"IncapSurSpawnAWitch"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{olive}{1} {default} rơi xuống đất và sinh ra Witch!"
+	}
+}

@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"NetworkQualityHint_CurrentNetworkPingMSLoss"
+	{
+		"ko"		"%s 현재 네트워크: ping {olive}%dms{default}, 손실 {olive}%.2f%%{default}, 초크 {olive}%.2f%%{default}."
+	}
+	"NetworkQualityHint_DetectionCaliberChokeUseDirection"
+	{
+		"ko"		"%s 측정 방향: 손실은 내가 서버로 보내는 패킷, 초크는 서버가 나에게 보내는 패킷 기준입니다. 내가 서버로 보내는 방향의 초크는 현재 {olive}%.2f%%{default}입니다."
+	}
+	"NetworkQualityHint_AbnormalDelayPacketLossOpen"
+	{
+		"ko"		"%s 비정상적인 지연 또는 패킷 손실이 있는 경우 IP 페이지를 열고 현재 서버 주소를 복사한 후 다시 연결하십시오: {green}%s{default}"
+	}
+	"NetworkQualityHint_AbnormalityNetworkStatusDetectedCurrent"
+	{
+		"ko"		"%s 네트워크 상태의 이상이 감지되었습니다: {olive}%s{default}. 현재 핑 {olive}%dms{default}, 손실 {olive}%.2f%%{default}, 초크 {olive}%.2f%%{default}."
+	}
+	"NetworkQualityHint_OpenIPPageCopyConnect"
+	{
+		"ko"		"%s IP 페이지를 열고 현재 서버에 해당하는 연결 명령을 복사한 후 콘솔에 붙여넣어 다시 연결하십시오: {green}%s{default}"
+	}
+	"NetworkQualityHint_ThirdLineServersGivePriority"
+	{
+		"ko"		"%s 3차 서버의 경우 컬렉션이나 이력 기록에서 잘못된 경로를 선택하지 않도록 웹 페이지에 표시된 전환 입구를 우선적으로 이용하시기 바랍니다."
+	}
+	"NetworkQualityHint_Tag"
+	{
+		"ko"		"{green}[네트워크]{default}"
+	}
+	"NetworkQualityHint_ReasonPing"
+	{
+		"ko"		"핑 높음"
+	}
+	"NetworkQualityHint_ReasonLoss"
+	{
+		"ko"		"패킷 손실 높음"
+	}
+	"NetworkQualityHint_ReasonChoke"
+	{
+		"ko"		"초크 높음"
+	}
+	"NetworkQualityHint_ReasonTimeout"
+	{
+		"ko"		"연결 시간 초과"
+	}
+}

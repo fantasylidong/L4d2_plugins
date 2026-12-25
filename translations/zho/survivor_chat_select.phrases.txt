@@ -1,0 +1,15 @@
+"Phrases"
+{
+	"SurvivorChatSelect_TeamUseCommand"
+	{
+		"zho"		"您必須在倖存者隊伍中才能使用此命令！"
+	}
+	"SurvivorChatSelect_DefaultCharacterSet"
+	{
+		"zho"		"%s 您的 {olive} 預設 {default} 字元現已設定為 {lightgreen}%s{default}。"
+	}
+	"SurvivorChatSelect_CouldnLoadDefaultCharacterType"
+	{
+		"zho"		"%s 無法載入您的預設字元。輸入 {olive}!csm {default} 選擇您的 {lightgreen} 預設 {default} 字元。"
+	}
+}

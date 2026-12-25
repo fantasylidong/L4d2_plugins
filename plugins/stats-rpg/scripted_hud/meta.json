@@ -1,0 +1,55 @@
+{
+  "id": "ANNE-STA-17",
+  "slug": "scripted_hud",
+  "name_cn": "Anne 动态 EMS 脚本路程与击杀信息流 HUD",
+  "name_en": "L4D2 Scripted HUD & Kill Feed",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "1.7.1",
+  "author": "Mart, 东 (fantasylidong), morzlee",
+  "origin": "heavily-modified",
+  "summary": "基于引擎 EMS 槽位与可选 SendProxy 分客户端过滤的路程进度、Boss 刷新百分比、多特参数及 CS 风格右上角击杀流 HUD。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_scripted_hud.sp",
+      "smx": "l4d2_scripted_hud.smx"
+    }
+  ],
+  "public_includes": [
+    "include/l4d2_ems_hud.inc"
+  ],
+  "gamedata": [
+    "gamedata/l4d2_ems_hud_sig.txt"
+  ],
+  "translations": [
+    "translations/l4d2_scripted_hud.phrases.txt",
+    "translations/chi/l4d2_scripted_hud.phrases.txt",
+    "translations/zho/l4d2_scripted_hud.phrases.txt",
+    "translations/jp/l4d2_scripted_hud.phrases.txt",
+    "translations/ko/l4d2_scripted_hud.phrases.txt",
+    "translations/vi/l4d2_scripted_hud.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/hostname/hostname.txt.example"
+  ],
+  "required_extensions": [
+    "left4dhooks (dhooks)",
+    "sourcescramble",
+    "clientprefs"
+  ],
+  "optional_extensions": [
+    "sendproxy (Linux 下支持每位玩家独立自定义开关各 HUD 槽位)",
+    "ANNE-SRV-01 (anne_db)",
+    "ANNE-AI-01 (infected_control)",
+    "witch_and_tankifier"
+  ],
+  "related_items": [
+    "ANNE-SRV-01",
+    "ANNE-AI-01",
+    "ANNE-STA-18"
+  ]
+}

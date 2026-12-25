@@ -1,0 +1,49 @@
+{
+  "id": "ANNE-AI-03",
+  "slug": "ai_tank3",
+  "name_cn": "Anne 3.0 Tank 智能状态机（打铁 / 躲火 / 投石 / 追击）",
+  "name_en": "Anne 3.0 Tank Behavior AI (ai_tank3)",
+  "category": "ai-spawn",
+  "type": "plugin",
+  "version": "2.4.1",
+  "author": "夜羽真白, AnneHappy (morzlee)",
+  "origin": "self-authored",
+  "summary": "基于 Actions 状态机与 anne_nextbot 路径快照的第三代 Tank AI：支持原生反射躲火/躲集火、主动寻找并击打场景铁器（AnneTankHitProp）、抛物线预判投石与连跳追击。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "ai_tank3.sp",
+      "smx": "ai_tank3.smx"
+    }
+  ],
+  "public_includes": [
+    "include/treeutil.inc"
+  ],
+  "gamedata": [
+    "gamedata/l4d2_ai_tank3.txt",
+    "gamedata/anne_ai_tank_actions.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "ANNE-EXT-04 (actions >= 3.7.6-anne.2，需开启 INCLUDE_ACTIONS_CONSTRUCTOR)",
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "ANNE-EXT-02 (anne_nextbot >= 1.4.1，原生 PathFollower 快照与跳跃射线)",
+    "ANNE-EXT-03 (anne_spawn_accel >= 1.7.2，打铁顺路路网评估)"
+  ],
+  "related_items": [
+    "ANNE-EXT-02",
+    "ANNE-EXT-03",
+    "ANNE-EXT-04",
+    "ANNE-AI-02",
+    "ANNE-AI-12",
+    "ANNE-AI-20",
+    "ANNE-AI-21"
+  ]
+}

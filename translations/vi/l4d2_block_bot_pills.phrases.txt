@@ -1,0 +1,11 @@
+"Phrases"
+{
+	"L4D2BlockBotPills_BotBlockPillsPreventedAccidental"
+	{
+		"vi"		"{green}[{default}Bot Thuốc chặn{green}]{default}: Đã chặn %N lạm dụng thuốc giảm đau"
+	}
+	"L4D2BlockBotPills_BotBlockPillsBotWants"
+	{
+		"vi"		"{green}[{default}Bot Block Pills{green}]{default}: Robot {blue}%N{default} muốn sử dụng thuốc giảm đau. Chặn hành động này..."
+	}
+}

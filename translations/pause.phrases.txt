@@ -1,0 +1,198 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"		"{default}[{green}!{default}]"
+	}
+	"ClientFullyLoaded"
+	{
+		"#format"	"{1:N}"
+		"en"		"{olive}%N {default}has fully loaded"
+	}
+	"PauseCommand"
+	{
+		"#format"	"{1:N},{2:s}"
+		"en"		"{olive}{1}{default} {blue}Paused{default}. {2}"
+	}
+	"PauseAction"
+	{
+		"en"		"{red}PAUSED"
+	}
+	"PauseDelay"
+	{
+		"#format"	"{1:d}"
+		"en"		"{blue}Pausing in{default}: {olive}%d"
+	}
+	"Crashed"
+	{
+		"en"		"{olive}Game {default}was {green}force paused {default}because a player has {blue}crashed{default}."
+	}
+	"ForcePause"
+	{
+		"#format"	"{1:N}"
+		"en"		"A {green}force pause {default}is issued by {blue}Admin {default}({olive}%N{default})"
+	}
+	"UnpauseSurvivors"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"en"		"{olive}%N %s{default}marked {blue}%s {default}ready."
+	}
+	"UnpauseInfected"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"en"		"{olive}%N %s{default}marked {red}%s {default}ready."
+	}
+	"UnpauseInitiator"
+	{
+		"#format"	"{1:N}"
+		"en"		"{olive}%N {default}marked {green}Initiator {default}ready."
+	}
+	"UnpauseAdminConfirm"
+	{
+		"en"		"{olive}Teams {default}are ready. Wait for {blue}Admin {default}to {green}confirm{default}."
+	}
+	"UnreadySurvivors"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"en"		"{olive}%N %s{default}marked {blue}%s {default}not ready."
+	}
+	"UnreadyInfected"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"en"		"{olive}%N %s{default}marked {red}%s {default}not ready."
+	}
+	"UnreadyInitiator"
+	{
+		"#format"	"{1:N}"
+		"en"		"{olive}%N {default}marked {green}Initiator {default}not ready."
+	}
+	"AsInitiator"
+	{
+		"en"		"{default}as {green}Initiator "
+	}
+	"ForceUnpause"
+	{
+		"#format"	"{1:N}"
+		"en"		"A {green}force unpause {default}is issued by {blue}Admin {default}({olive}%N{default})"
+	}
+	"PauseLimit"
+	{
+		"#format"	"{1:d}"
+		"en"		"You have reached your pause limit ({green}{1}{default})."
+	}
+	"PauseDeferred"
+	{
+		"en"		"{red}Pause has been delayed due to a pick-up in progress!"
+	}
+	"PausePreventSpawn"
+	{
+		"en"		"{default}Your {red}Spawn {default}has been prevented because of the Pause"
+	}
+	"PanelShow"
+	{
+		"en"		"Panel is now {blue}on{default}."
+	}
+	"PanelHide"
+	{
+		"en"		"Panel is now {red}off{default}."
+	}
+	"PanelSlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"en"		"▸ Server: %s\n▸ Slots: %d/%d"
+	}
+	"PanelDate"
+	{
+		"en"		"▸ %m/%d/%Y - %I:%M%p"
+	}
+	"PanelTitle"
+	{
+		"en"		"▸ Ready Status"
+	}
+	"RequireAdmin"
+	{
+		"en"		"->0. Require Admin to Unpause"
+	}
+	"SurvivorUnPaused"
+	{
+		"en"		"->1. Survivors: [√]"
+	}
+	"SurvivorPaused"
+	{
+		"en"		"->1. Survivors: [X]"
+	}
+	"InfectedUnPaused"
+	{
+		"en"		"->2. Infected: [√]"
+	}
+	"InfectedPaused"
+	{
+		"en"		"->2. Infected: [X]"
+	}
+	"InitiatorUnPaused"
+	{
+		"en"		"->0. Initiator: [√]"
+	}
+	"InitiatorPaused"
+	{
+		"en"		"->0. Initiator: [X]"
+	}
+	"AutoPauseCrash"
+	{
+		"en"		"▸ Forced AutoPause -> Crash"
+	}
+	"ForcePauseAdmin"
+	{
+		"#format"	"{1:s}"
+		"en"		"▸ Force Pause -> %s (Admin)"
+	}
+	"InitiatorPause"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"▸ Initiator -> %s (%s)"
+	}
+	"DurationPause"
+	{
+		"#format"	"{1:d},{2:d}"
+		"en"		"▸ Duration: %02d:%02d"
+	}
+	"CountdownCancelNotify"
+	{
+		"en"		"Say {olive}!unready {default}to cancel"
+	}
+	"GameisLive"
+	{
+		"en"		"Game is live!"
+	}
+	"CountdownReadyDelay"
+	{
+		"#format"	"{1:d}"
+		"en"		"{blue}Live in{default}: {olive}%d{default}..."
+	}
+	"CountdownCancelled"
+	{
+		"#format"	"{1:N}"
+		"en"		"{olive}%N {default}cancelled the countdown!"
+	}
+	"CallvoteNoSpec"
+	{
+		"en"		"You're unable to call votes as a spectator."
+	}
+	"CallvoteNoExploit"
+	{
+		"en"		"You've just switched Teams, you are unable to vote for a few seconds."
+	}
+	"CallvoteCannotTargetAdmin"
+	{
+		"en"		"You may not kick Admins."
+	}
+	"Pause_PauseChatMessage"
+	{
+		"en"		"(%s) {teamcolor}%N{default} : %s"
+	}
+	"PauseCountFormat"
+	{
+		"#format"	"{1:d},{2:d}"
+		"en"		" [{green}{1}{default}/{green}{2}{default}]."
+	}
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ANNE-SRV-35",
+  "slug": "network_quality_hint",
+  "name_cn": "玩家网络质量秒级采样提示与可选遥测上报",
+  "name_en": "Network Quality Hint",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.1.7",
+  "author": "Anne",
+  "origin": "self-authored",
+  "summary": "以 1 秒粒度持续采样玩家 Ping/Loss/Choke 峰值与 P95 分布，异常连续超标时主动发送切线诊断提示（!net/!ping/!loss）；外部 HTTP 遥测默认关闭且零私有域名。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "network_quality_hint.sp",
+      "smx": "network_quality_hint.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/network_quality_hint.phrases.txt",
+    "translations/jp/network_quality_hint.phrases.txt",
+    "translations/ko/network_quality_hint.phrases.txt",
+    "translations/network_quality_hint.phrases.txt",
+    "translations/vi/network_quality_hint.phrases.txt",
+    "translations/zho/network_quality_hint.phrases.txt"
+  ],
+  "configs": [
+    "configs/cfg_sourcemod/network_quality_hint.cfg.example"
+  ],
+  "extra_files": [],
+  "required_extensions": [
+    "SteamWorks"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-SRV-32"
+  ]
+}

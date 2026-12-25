@@ -1,0 +1,31 @@
+{
+  "id": "ANNE-FIX-01",
+  "slug": "anne_entity_cleaner",
+  "name_cn": "Anne 实体压力安全清理器",
+  "name_en": "Anne Entity Cleaner",
+  "category": "fixes",
+  "type": "plugin",
+  "version": "1.2.0",
+  "author": "Anne (morzlee)",
+  "origin": "self-authored",
+  "summary": "基于 Edict 槽位水位阈值的安全残留实体渐进清理与实体类名Top20诊断工具，严格保护地图逻辑与玩家近距装备。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "anne_entity_cleaner.sp",
+      "smx": "anne_entity_cleaner.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-FIX-07"
+  ]
+}

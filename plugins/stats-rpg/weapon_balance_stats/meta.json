@@ -1,0 +1,45 @@
+{
+  "id": "ANNE-STA-11",
+  "slug": "weapon_balance_stats",
+  "name_cn": "枪械平衡低开销遥测与个人分武器统计",
+  "name_en": "L4D2 Weapon Balance Stats",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "1.5.2",
+  "author": "morzlee",
+  "origin": "self-authored",
+  "summary": "低开销分桶聚合枪械命中率、爆头率、DPS 与个人按武器配置/按日战斗统计系统，为多特与对抗武器平衡调参提供数据支撑。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_weapon_balance_stats.sp",
+      "smx": "l4d2_weapon_balance_stats.smx"
+    }
+  ],
+  "public_includes": [
+    "include/l4d2_weapon_balance_stats.inc"
+  ],
+  "gamedata": [],
+  "translations": [],
+  "configs": [
+    "configs/sourcemod/databases.cfg.example",
+    "configs/sql/weapon_balance_stats.sql"
+  ],
+  "required_extensions": [
+    "left4dhooks (dhooks)",
+    "dbi.mysql"
+  ],
+  "optional_extensions": [
+    "ANNE-SRV-01 (anne_db)",
+    "ANNE-STA-01 (l4d_stats)",
+    "ANNE-GP-11 (l4d2_weapon_attributes)"
+  ],
+  "related_items": [
+    "ANNE-SRV-01",
+    "ANNE-STA-01",
+    "ANNE-GP-11"
+  ]
+}

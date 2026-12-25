@@ -1,0 +1,91 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"vi"		"{red}<{default}Tank điều khiển {red}>"
+	}
+	"Refilled"
+	{
+		"vi"		"Thanh điều khiển {olive} {red} của {default}({green}%N{default}) đã được khôi phục"
+	}
+	"RefilledBot"
+	{
+		"vi"		"Thanh điều khiển {olive} {red} đã được khôi phục"
+	}
+	"TagSelection"
+	{
+		"vi"		"{red}<{default}Tank Chọn {red}>"
+	}
+	"YouBecomeTank"
+	{
+		"vi"		"{green}You{default} sẽ trở thành {red}Tank{default}!"
+	}
+	"BecomeTank"
+	{
+		"vi"		"{olive}%s{default} sẽ trở thành {red}Tank{default}!"
+	}
+	"TagControl"
+	{
+		"vi"		"{green}[{olive}Tank điều khiển {green}]"
+	}
+	"InvalidTarget"
+	{
+		"vi"		"Mục tiêu {default} không hợp lệ và không thể phân bổ Tank"
+	}
+	"NoInfected"
+	{
+		"vi"		"{olive}%N {default} không thuộc nhóm bị nhiễm và không thể được chỉ định Tank"
+	}
+	"HintText"
+	{
+		"vi"		"Thanh điều khiển được lấp đầy"
+	}
+	"L4DTankControlEq_TankRageMeterRefilled"
+	{
+		"vi"		"Điều khiển {red}<{default}Tank {red}> Thanh điều khiển {olive} {red} đã được khôi phục"
+	}
+	"L4DTankControlEq_TankRageMeterRefilled_2"
+	{
+		"vi"		"Điều khiển {red}<{default}Tank {red}> {default}({green}%N{default}) Thanh điều khiển {olive} {red} đã được khôi phục"
+	}
+	"L4DTankControlEq_TankSelectionBecomeTank"
+	{
+		"vi"		"{red}<{default}Tank Chọn {red}> {green} và {default} của bạn sẽ trở thành {red}Tank{default}!"
+	}
+	"L4DTankControlEq_TankSelectionBecomeTank_2"
+	{
+		"vi"		"{red}<{default}Tank Chọn {red}> {olive}%N {default} sẽ trở thành {red}Tank{default}!"
+	}
+	"L4DTankControlEq_TankControlInvalidTargetUnable"
+	{
+		"vi"		"{green}[{olive}Tank Chọn {green}] {default} Mục tiêu không hợp lệ và không thể phân bổ Tank"
+	}
+	"L4DTankControlEq_TankControlNotInfectedTeam"
+	{
+		"vi"		"{green}[{olive}Tank Chọn {green}] {olive}%N {default} không thuộc nhóm bị nhiễm và không thể được chỉ định Tank"
+	}
+	"Hit_RageMeterRefilled"
+	{
+		"vi"		"Điều khiển đầu tiên kết thúc và điều khiển thứ hai bắt đầu"
+	}
+	"RageMeterRefilled"
+	{
+		"vi"		"({green}%N{default}) Quyền điều khiển đầu tiên của {olive} kết thúc, quyền điều khiển thứ hai của {red} bắt đầu"
+	}
+	"Tag_Rage"
+	{
+		"vi"		"{red}<{default}Tank Điều khiển {red}>{default}"
+	}
+	"Tag_Selecion"
+	{
+		"vi"		"{red}<{default}Tank Chọn hệ thống {red}>{default}"
+	}
+	"UnableGiveTank"
+	{
+		"vi"		"[{olive}SM{default}] %s không phải là người bị nhiễm bệnh. Không thể tặng Tank"
+	}
+	"YouRageMeterRefilled"
+	{
+		"vi"		"Quyền điều khiển đầu tiên của {olive} kết thúc, quyền điều khiển thứ hai của {red} bắt đầu {default}"
+	}
+}

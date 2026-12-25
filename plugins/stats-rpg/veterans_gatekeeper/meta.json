@@ -1,0 +1,44 @@
+{
+  "id": "ANNE-STA-09",
+  "slug": "veterans_gatekeeper",
+  "name_cn": "Veterans 玩家游戏时长准入与旁观门禁",
+  "name_en": "Veterans Playtime Admission Gatekeeper",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "1.0.0",
+  "author": "Soroush Falahati, 东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "消费 Veterans_Get Native 的独立时长准入门禁策略插件，支持最低/最高时长拦截、Steam 群组豁免、白名单以及踢出/强制旁观双模式。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "veterans_gatekeeper.sp",
+      "smx": "veterans_gatekeeper.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/veterans.phrases.txt",
+    "translations/chi/veterans.phrases.txt",
+    "translations/zho/veterans.phrases.txt",
+    "translations/jp/veterans.phrases.txt",
+    "translations/ko/veterans.phrases.txt",
+    "translations/vi/veterans.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "ANNE-STA-08 (veterans_core) 或 ANNE-STA-10 (veterans_steamworks)"
+  ],
+  "optional_extensions": [
+    "ANNE-STA-01 (l4d_stats)"
+  ],
+  "related_items": [
+    "ANNE-STA-01",
+    "ANNE-STA-08",
+    "ANNE-STA-10"
+  ]
+}

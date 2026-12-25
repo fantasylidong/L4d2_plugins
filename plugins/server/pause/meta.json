@@ -1,0 +1,62 @@
+{
+  "id": "ANNE-SRV-31",
+  "slug": "pause",
+  "name_cn": "竞技安全暂停系统",
+  "name_en": "Competitive Safe Pause System",
+  "category": "server",
+  "type": "plugin",
+  "version": "6.7",
+  "authors": [
+    "CanadaRox",
+    "Sir",
+    "Forgetest",
+    "Target"
+  ],
+  "origin": "anne-adapted",
+  "decoupled_from": null,
+  "platform": "smx-cross-platform",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "pause.sp",
+      "smx": "pause.smx"
+    }
+  ],
+  "dependencies": [],
+  "optional_dependencies": [
+    "ANNE-SRV-30"
+  ],
+  "required_extensions": [
+    "builtinvotes"
+  ],
+  "public_includes": [
+    "include/pause.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/pause.phrases.txt",
+    "translations/es/pause.phrases.txt",
+    "translations/jp/pause.phrases.txt",
+    "translations/ko/pause.phrases.txt",
+    "translations/pause.phrases.txt",
+    "translations/pt/pause.phrases.txt",
+    "translations/vi/pause.phrases.txt",
+    "translations/zho/pause.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "tags": [
+    "pause",
+    "unpause",
+    "competitive",
+    "builtinvotes"
+  ],
+  "summary": "竞技与多特通用的安全战术暂停插件（!pause / !unpause / !ready / !forcepause），内置防暂停期间特感偷刷保护。",
+  "author": "CanadaRox, Sir, Forgetest, Target",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-SRV-30"
+  ]
+}

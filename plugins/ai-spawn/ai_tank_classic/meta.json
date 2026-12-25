@@ -1,0 +1,46 @@
+{
+  "id": "ANNE-AI-21",
+  "slug": "ai_tank_classic",
+  "name_cn": "HardSI Classic 经典纯追击连跳 Tank AI",
+  "name_en": "HardSI Classic Tank Enhance (ai_tank_new)",
+  "category": "ai-spawn",
+  "type": "plugin",
+  "version": "1.0",
+  "author": "Breezy, High Cookie, Harry, Sorallll, PaimonQwQ, 夜羽真白, 东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "纯 left4dhooks 驱动的经典款高侵略性 Tank AI：专注直压连跳、视角加速挥拳与预判投石，不含复杂消耗驻留，适合快节奏战役与多特爽服。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "ai_tank_new.sp",
+      "smx": "ai_tank_new.smx"
+    }
+  ],
+  "public_includes": [
+    "include/treeutil.inc",
+    "include/vector_show.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/ai_tank_new.phrases.txt",
+    "translations/chi/ai_tank_new.phrases.txt",
+    "translations/jp/ai_tank_new.phrases.txt",
+    "translations/ko/ai_tank_new.phrases.txt",
+    "translations/vi/ai_tank_new.phrases.txt",
+    "translations/zho/ai_tank_new.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-AI-03",
+    "ANNE-AI-19",
+    "ANNE-AI-20"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ANNE-GP-04",
+  "slug": "tank_facts_announce",
+  "name_cn": "Tank 拳击/投石/打铁战绩统计播报（适配让克）",
+  "name_en": "L4D2 Tank Facts Announce (TankSwap Compatible)",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "1.7",
+  "author": "Forgetest, Griffin, Blade, 东 (tankswap 适配)",
+  "origin": "community-modified",
+  "summary": "统计并播报每只 Tank 存活期间的拳击、石头命中、打铁、击倒/击杀人数与总伤害，原生兼容 tankswap 让克不断统计。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_tank_facts_announce.sp",
+      "smx": "l4d2_tank_facts_announce.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [
+    {
+      "src": "translations/l4d2_tank_facts_announce.phrases.txt",
+      "dest": "addons/sourcemod/translations/l4d2_tank_facts_announce.phrases.txt"
+    }
+  ],
+  "required_extensions": [],
+  "optional_extensions": [
+    "ANNE-GP-03 (tankswap)"
+  ],
+  "related_items": [
+    "ANNE-GP-01",
+    "ANNE-GP-03",
+    "ANNE-GP-05"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ANNE-FUN-08",
+  "slug": "sceneprocessor",
+  "name_cn": "角色语音场景处理器基础库",
+  "name_en": "Scene Processor",
+  "category": "fun",
+  "type": "plugin",
+  "version": "1.0.1",
+  "author": "Buster \"Mr. Zero\" Nielsen",
+  "origin": "modified-community",
+  "summary": "拦截、解析与触发 L4D2 角色语音场景（instanced_scripted_scene）与 vocalize 指令的基础前置库插件，供恢复语音等趣味插件调用。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "entries": [
+    {
+      "sp": "sceneprocessor.sp",
+      "smx": "sceneprocessor.smx"
+    }
+  ],
+  "public_includes": [
+    "include/sceneprocessor.inc"
+  ],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [],
+  "optional_extensions": []
+}

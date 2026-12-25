@@ -1,0 +1,499 @@
+"Phrases"
+{
+	"Join_CrawlingServer"
+	{
+		"en"		"{green}Player %N {olive}is joining the game"
+	}
+	"Join_AdminJoinedGame"
+	{
+		"en"		"{green}Admin %N {olive}has joined the game"
+	}
+	"Join_LeftGameReason"
+	{
+		"en"		"{green}%N {olive} left the game - Reason: [{green}%s{olive}]"
+	}
+	"Join_ReasonConnectionRejected"
+	{
+		"en"		"Connection rejected"
+	}
+	"Join_ReasonTimedOut"
+	{
+		"en"		"Timed out"
+	}
+	"Join_ReasonKickedByConsole"
+	{
+		"en"		"Kicked by console"
+	}
+	"Join_ReasonDisconnectByUser"
+	{
+		"en"		"Disconnected by user"
+	}
+	"Join_ReasonPingTooHigh"
+	{
+		"en"		"Ping is too high"
+	}
+	"Join_ReasonNoSteamLogon"
+	{
+		"en"		"No Steam logon / Steam authentication failed"
+	}
+	"Join_ReasonSteamAccountInUse"
+	{
+		"en"		"Steam account is being used elsewhere"
+	}
+	"Join_ReasonSteamConnectionLost"
+	{
+		"en"		"Steam connection lost"
+	}
+	"Join_ReasonGameNotOwned"
+	{
+		"en"		"This Steam account does not own this game"
+	}
+	"Join_ReasonValidationRejected"
+	{
+		"en"		"Validation rejected"
+	}
+	"Join_ReasonCertificateLength"
+	{
+		"en"		"Certificate length"
+	}
+	"Join_ReasonPureServer"
+	{
+		"en"		"Pure server check failed"
+	}
+	"Join_AnneDonatePaymentMethodOnly"
+	{
+		"en"		"{green}[AnneDonate]{default} The payment method only supports wechat or alipay, please select again."
+	}
+	"Join_FinishRemindsAdministratorVerify"
+	{
+		"en"		"{green}[AnneDonate]{default} {olive}PAYMENT IS NOT RECORDED YET.{default} Return to the game and enter {olive}!wc user@example.com{default}, or the admin will not receive your sponsorship record."
+	}
+	"Join_AnneDonateCompletionHint"
+	{
+		"en"		"After paying: !wc user@example.com | Opened by mistake: !wccancel"
+	}
+	"Join_AnneDonatePaymentSubmitInProgress"
+	{
+		"en"		"{green}[AnneDonate]{default} Your payment completion notice is already being submitted. Please wait; do not submit again or change the amount."
+	}
+	"Join_AnneDonateCancelled"
+	{
+		"en"		"{green}[AnneDonate]{default} This sponsorship flow has been cancelled. No sponsorship record was submitted."
+	}
+	"Join_AnneDonateAmountMenuTitle"
+	{
+		"en"		"Select a sponsorship amount:"
+	}
+	"Join_AnneDonateAmountMenuWebOnly"
+	{
+		"en"		"Only open the sponsorship page"
+	}
+	"Join_AnneDonateMethodMenuTitle"
+	{
+		"en"		"Select a payment method:"
+	}
+	"Join_AnneDonateMethodWeChat"
+	{
+		"en"		"WeChat Pay"
+	}
+	"Join_AnneDonateMethodAlipay"
+	{
+		"en"		"Alipay"
+	}
+	"Join_AnneDonateEmailRequired"
+	{
+		"en"		"{green}[AnneDonate]{default} Please enter your email after the command, for example: {olive}!wc user@example.com{default}."
+	}
+	"Join_AnneDonateEmailInvalid"
+	{
+		"en"		"{green}[AnneDonate]{default} The email format looks invalid. Please enter it again, for example: {olive}!wc user@example.com{default}."
+	}
+	"Join_AnneDonateSponsorshipConfirmedNot"
+	{
+		"en"		"{green}[AnneDonate]{default} Your sponsorship to be confirmed has not been found yet. Please enter {olive}!donate{default} to select the gear and payment method."
+	}
+	"Join_AnneDonateRecordingPaymentCompletion"
+	{
+		"en"		"{green}[AnneDonate]{default} is recording your payment completion prompt, please wait for the administrator to verify the payment."
+	}
+	"Join_AnneDonateCurrentlyPeakPeriod"
+	{
+		"en"		"{green}[AnneDonate]{default} It is currently in the peak period and only administrators can play. Please support the administrator and continue playing."
+	}
+	"Join_AnneDonateUnableObtainSteam"
+	{
+		"en"		"{green}[AnneDonate]{default} Unable to obtain SteamID64, please try again later."
+	}
+	"Join_AnneDonateSteamWorksNot"
+	{
+		"en"		"{green}[AnneDonate]{default} SteamWorks is not available. The sponsorship page has been opened. Please scan the QR code to pay and contact the administrator for verification."
+	}
+	"Join_AnneDonateFailedCreateSponsorship"
+	{
+		"en"		"{green}[AnneDonate]{default} Failed to create sponsorship application, please try again later."
+	}
+	"Join_AnneDonateFailedSendSponsorship"
+	{
+		"en"		"{green}[AnneDonate]{default} Failed to send sponsorship application, please try again later."
+	}
+	"Join_AnneDonateSponsorshipRecordCreated"
+	{
+		"en"		"{green}[AnneDonate]{default} The sponsorship record is being created, and the corresponding receivable code will be directly displayed on the sponsorship page."
+	}
+	"Join_AnneDonateSponsorshipInformationSubmission"
+	{
+		"en"		"{green}[AnneDonate]{default} Sponsorship information submission failed, HTTP status: %d. Please scan the QR code to pay and contact the administrator for verification."
+	}
+	"Join_AnneDonateSponsorshipRecordCreatedScan"
+	{
+		"en"		"{green}[AnneDonate]{default} The sponsorship record has been created, please scan the QR code to pay on the page that opens."
+	}
+	"Join_AnneDonateUnableObtainSteamID64"
+	{
+		"en"		"{green}[AnneDonate]{default} Unable to obtain SteamID64, please contact the administrator for verification."
+	}
+	"Join_AnneDonateSteamWorksNotAvailable"
+	{
+		"en"		"{green}[AnneDonate]{default} SteamWorks is not available, please contact the administrator to verify the payment."
+	}
+	"Join_AnneDonatePaymentCompletionPrompt"
+	{
+		"en"		"{green}[AnneDonate]{default} The payment completion prompt failed to be sent, please contact the administrator for verification."
+	}
+	"Join_AnneDonatePaymentCompletionPrompts"
+	{
+		"en"		"{green}[AnneDonate]{default} Payment completion prompts synchronization failure, HTTP status: %d. Please contact the administrator to verify."
+	}
+	"Join_AnneDonatePaymentCompletionPromptSynchronized"
+	{
+		"en"		"{green}[AnneDonate]{default} The payment completion prompt has been synchronized. The administrator will activate the permission after verifying the payment."
+	}
+	"Join_UseCommandsTooFast"
+	{
+		"en"		"{lightgreen} You use commands too fast"
+	}
+	"Join_SurvivorTeamFullNoOther"
+	{
+		"en"		"{lightgreen} The survivor team is full and there are no other survivor bots available to take over."
+	}
+	"Join_TraitorRegistrationRequired"
+	{
+		"en"		"{green}[Join]{default} Register with {olive}!it{default} first. Unregistered players cannot join the infected team in traitor mode."
+	}
+	"Join_TraitorTeamManagedAutomatically"
+	{
+		"en"		"{green}[Join]{default} Your traitor registration is active. Wait for the system to move you to the infected team when your turn begins."
+	}
+	"Join_TraitorStateSynchronizing"
+	{
+		"en"		"{green}[Join]{default} Traitor mode is updating. Please wait until the next round before registering or changing teams."
+	}
+	"Join_AwayPinned"
+	{
+		"en"		"{green}[Join]{default} You are pinned and cannot switch to spectators. No team switch is scheduled."
+	}
+	"Join_AwayScheduled"
+	{
+		"en"		"{green}[Join]{default} You will switch to spectators in 3 seconds. Type /join to cancel."
+	}
+	"Join_AwayCancelled"
+	{
+		"en"		"{green}[Join]{default} The switch to spectators has been cancelled."
+	}
+	"Join_AwayPending"
+	{
+		"en"		"{green}[Join]{default} A switch to spectators is already pending. Type /join to cancel."
+	}
+	"Join_AwayGettingUp"
+	{
+		"en"		"{green}[Join]{default} You are getting up and cannot switch to spectators. No team switch is scheduled."
+	}
+	"Join_NoAvailableSurvivorBot"
+	{
+		"en"		"No living survivor bot is available to take over."
+		"chi"		"当前没有可接管的存活生还者 Bot。"
+		"zho"		"目前沒有可接管的存活倖存者 Bot。"
+		"jp"		"引き継げる生存者 Bot がいません。"
+		"ko"		"조종할 수 있는 살아 있는 생존자 봇이 없습니다."
+		"vi"		"Hiện không có bot sống sót còn sống để tiếp quản."
+	}
+	"Join_SurvivorBotTakeoverFailed"
+	{
+		"en"		"Could not take over that survivor bot."
+		"chi"		"未能接管该生还者 Bot。"
+		"zho"		"未能接管該倖存者 Bot。"
+		"jp"		"その生存者 Bot を引き継げませんでした。"
+		"ko"		"해당 생존자 봇을 조종할 수 없습니다."
+		"vi"		"Không thể tiếp quản bot sống sót đó."
+	}
+	"Join_CharacterAdminTitle"
+	{
+		"en"		"Survivor character management"
+		"chi"		"生还者角色管理"
+		"zho"		"倖存者角色管理"
+		"jp"		"生存者キャラクターの管理"
+		"ko"		"생존자 캐릭터 관리"
+		"vi"		"Quản lý nhân vật sống sót"
+	}
+	"Join_CharacterAdminSwap"
+	{
+		"en"		"Swap characters with a player"
+		"chi"		"与玩家互换角色"
+		"zho"		"與玩家互換角色"
+		"jp"		"プレイヤーとキャラクターを交換"
+		"ko"		"플레이어와 캐릭터 교환"
+		"vi"		"Đổi nhân vật với người chơi"
+	}
+	"Join_SwapCharMenuTitle"
+	{
+		"en"		"Choose a player to swap characters with"
+		"chi"		"选择要互换角色的玩家"
+		"zho"		"選擇要互換角色的玩家"
+		"jp"		"キャラクターを交換する相手を選択"
+		"ko"		"캐릭터를 교환할 플레이어 선택"
+		"vi"		"Chọn người chơi để đổi nhân vật"
+	}
+	"Join_SwapCharTooLate"
+	{
+		"en"		"Character swaps are only available before the first survivor leaves the starting area."
+		"chi"		"只能在本回合首名生还者离开起始区域前互换角色。"
+		"zho"		"只能在本回合首名倖存者離開起始區域前互換角色。"
+		"jp"		"キャラクター交換ができるのは、最初の生存者が開始エリアを出るまでです。"
+		"ko"		"첫 생존자가 시작 구역을 벗어나기 전에만 캐릭터를 교환할 수 있습니다."
+		"vi"		"Chỉ có thể đổi nhân vật trước khi người sống sót đầu tiên rời khu vực bắt đầu."
+	}
+	"Join_SwapCharInvalidState"
+	{
+		"en"		"You can only swap characters as a living survivor who can move freely."
+		"chi"		"只有存活且能自由行动的生还者才能互换角色。"
+		"zho"		"只有存活且能自由行動的倖存者才能互換角色。"
+		"jp"		"キャラクターを交換できるのは、自由に動ける生存者だけです。"
+		"ko"		"살아 있고 자유롭게 움직일 수 있는 생존자만 캐릭터를 교환할 수 있습니다."
+		"vi"		"Chỉ người sống sót còn sống và có thể di chuyển tự do mới được đổi nhân vật."
+	}
+	"Join_SwapCharNoTargets"
+	{
+		"en"		"No eligible survivor to swap characters with."
+		"chi"		"当前没有符合条件的生还者可以互换角色。"
+		"zho"		"目前沒有符合條件的倖存者可以互換角色。"
+		"jp"		"キャラクターを交換できる相手がいません。"
+		"ko"		"캐릭터를 교환할 수 있는 생존자가 없습니다."
+		"vi"		"Không có người sống sót nào đủ điều kiện để đổi nhân vật."
+	}
+	"Join_SwapCharTargetUnavailable"
+	{
+		"en"		"You can no longer swap characters with that player."
+		"chi"		"该玩家现在无法与你互换角色。"
+		"zho"		"該玩家現在無法與你互換角色。"
+		"jp"		"そのプレイヤーとは現在キャラクターを交換できません。"
+		"ko"		"현재 해당 플레이어와 캐릭터를 교환할 수 없습니다."
+		"vi"		"Hiện không thể đổi nhân vật với người chơi đó."
+	}
+	"Join_SwapCharFailed"
+	{
+		"en"		"The character swap could not be completed."
+		"chi"		"未能完成角色互换。"
+		"zho"		"未能完成角色互換。"
+		"jp"		"キャラクターを交換できませんでした。"
+		"ko"		"캐릭터 교환을 완료하지 못했습니다."
+		"vi"		"Không thể hoàn tất việc đổi nhân vật."
+	}
+	"Join_SwapCharDone"
+	{
+		"#format"	"{1:N}"
+		"en"		"You swapped characters with {1}."
+		"chi"		"你已与 {1} 互换角色。"
+		"zho"		"你已與 {1} 互換角色。"
+		"jp"		"{1} とキャラクターを交換しました。"
+		"ko"		"{1}님과 캐릭터를 교환했습니다."
+		"vi"		"Bạn đã đổi nhân vật với {1}."
+	}
+	"Join_ModelChoiceTitle"
+	{
+		"en"		"Choose a survivor model"
+		"chi"		"选择生还者模型"
+		"zho"		"選擇倖存者模型"
+		"jp"		"生存者モデルを選択"
+		"ko"		"생존자 모델 선택"
+		"vi"		"Chọn mẫu nhân vật sống sót"
+	}
+	"Join_ModelTargetTitle"
+	{
+		"en"		"Choose a survivor to change their model"
+		"chi"		"选择要更换模型的生还者"
+		"zho"		"選擇要更換模型的倖存者"
+		"jp"		"モデルを変更する生存者を選択"
+		"ko"		"모델을 변경할 생존자 선택"
+		"vi"		"Chọn người sống sót cần đổi mẫu nhân vật"
+	}
+	"Join_ModelAdminItem"
+	{
+		"en"		"Change a survivor's model"
+		"chi"		"更换生还者模型"
+		"zho"		"更換倖存者模型"
+		"jp"		"生存者モデルを変更"
+		"ko"		"생존자 모델 변경"
+		"vi"		"Đổi mẫu nhân vật sống sót"
+	}
+	"Join_ModelTooLate"
+	{
+		"en"		"Models can only be changed before the first survivor leaves the starting area."
+		"chi"		"只能在本回合首名生还者离开起始区域前更换模型。"
+		"zho"		"只能在本回合首名倖存者離開起始區域前更換模型。"
+		"jp"		"モデルを変更できるのは、最初の生存者が開始エリアを出るまでです。"
+		"ko"		"첫 생존자가 시작 구역을 벗어나기 전에만 모델을 변경할 수 있습니다."
+		"vi"		"Chỉ có thể đổi mẫu trước khi người sống sót đầu tiên rời khu vực bắt đầu."
+	}
+	"Join_SteamAuthPending"
+	{
+		"en"		"{green}[Join]{default} Your SteamID has not been verified by Steam yet. You can only spectate, and commands, chat, and voice are disabled until it is. If it still does not clear after a while, reconnect."
+	}
+	"Join_SteamAuthPassed"
+	{
+		"en"		"{green}[Join]{default} Your SteamID has been verified. You can now join a team and use commands, chat, and voice."
+	}
+	"Join_SteamAuthKick"
+	{
+		"en"		"Your SteamID could not be verified by Steam. Please reconnect."
+	}
+	"Join_SteamAuthCmdBlocked"
+	{
+		"en"		"{green}[Join]{default} Your SteamID has not been verified by Steam yet. Commands are disabled until verification completes, or reconnect."
+	}
+	"Join_SteamAuthChatBlocked"
+	{
+		"en"		"{green}[Join]{default} Your SteamID has not been verified by Steam yet. Chat and voice are disabled until verification completes, or reconnect."
+	}
+	"Join_PrefMenuEntry"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"★ Character Preferences [{1} | Force:{2}]"
+	}
+	"Join_PrefMenuEntryEmpty"
+	{
+		"en"		"★ Character Preferences [None]"
+	}
+	"Join_PrefMenuTitle"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"Character Preferences (Priority Order)\nCurrent: {1}\nForce Displace (Non-Admin / Lower Immunity): {2}"
+	}
+	"Join_PrefNone"
+	{
+		"en"		"None"
+	}
+	"Join_PrefStateOn"
+	{
+		"en"		"On"
+	}
+	"Join_PrefStateOff"
+	{
+		"en"		"Off"
+	}
+	"Join_PrefMenuToggleForce"
+	{
+		"#format"	"{1:s}"
+		"en"		"Force Displace Non-Admin / Lower Admin: [{1}]"
+	}
+	"Join_PrefMenuApplyNow"
+	{
+		"en"		"Apply Preference Now"
+	}
+	"Join_PrefMenuClear"
+	{
+		"en"		"Clear All Preferences"
+	}
+	"Join_PrefMenuCharRanked"
+	{
+		"#format"	"{1:d},{2:s}"
+		"en"		"[#{1}] {2} (Edit / Remove)"
+	}
+	"Join_PrefMenuCharAdd"
+	{
+		"#format"	"{1:s}"
+		"en"		"[+] {1}"
+	}
+	"Join_PrefItemTitle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"en"		"Edit Priority: {1} (Rank #{2})"
+	}
+	"Join_PrefItemTop"
+	{
+		"en"		"Move to #1"
+	}
+	"Join_PrefItemUp"
+	{
+		"en"		"Move Up"
+	}
+	"Join_PrefItemRemove"
+	{
+		"en"		"Remove from List"
+	}
+	"Join_PrefDisabled"
+	{
+		"en"		"{green}[Join]{default} Admin character preferences are currently disabled."
+	}
+	"Join_PrefDbUnavailable"
+	{
+		"en"		"{green}[Join]{default} RPG database is not ready yet; unable to save character preferences."
+	}
+	"Join_PrefSaved"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{green}[Join]{default} Character preferences submitted: {olive}{1}{default} (Force displace: {olive}{2}{default})."
+	}
+	"Join_PrefCleared"
+	{
+		"en"		"{green}[Join]{default} Your character preferences have been cleared."
+	}
+	"Join_PrefForceUpdated"
+	{
+		"#format"	"{1:s}"
+		"en"		"{green}[Join]{default} Force displace mode set to: {olive}{1}{default}."
+	}
+	"Join_PrefUsage"
+	{
+		"en"		"{green}[Join]{default} Usage: !cpref [character list | off | force [on|off] | apply], e.g. !cpref zoey rochelle nick"
+	}
+	"Join_PrefAppliedSelf"
+	{
+		"#format"	"{1:s}"
+		"en"		"{green}[Join]{default} Switched to your preferred character {olive}{1}{default}."
+	}
+	"Join_PrefAppliedSwap"
+	{
+		"#format"	"{1:s},{2:N}"
+		"en"		"{green}[Join]{default} Switched to your preferred character {olive}{1}{default} (swapped with {olive}{2}{default})."
+	}
+	"Join_PrefDisplacedByAdmin"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"en"		"{green}[Join]{default} Admin {olive}{1}{default} took {olive}{2}{default} via character preference; you are now playing {olive}{3}{default}."
+	}
+	"Join_PrefNoMatch"
+	{
+		"en"		"{green}[Join]{default} None of your preferred characters are currently available."
+	}
+	"Join_PrefAlreadyBest"
+	{
+		"#format"	"{1:s}"
+		"en"		"{green}[Join]{default} You are already playing your highest available preferred character {olive}{1}{default}."
+	}
+	"Join_PrefTooLate"
+	{
+		"en"		"{green}[Join]{default} Character preferences can only be applied before the first survivor leaves the starting area in this mode (settings are saved for the next round)."
+	}
+	"Join_PrefNeedSurvivor"
+	{
+		"en"		"{green}[Join]{default} Character preferences can only be applied while alive and able to move freely as a survivor (settings are saved and will apply automatically on join)."
+	}
+	"Join_ModelNeedSurvivor"
+	{
+		"en"		"{green}[Join]{default} You must be on the survivor team (or idle on a survivor bot) to change survivor models."
+	}
+	"Join_ModelAlreadyUsed"
+	{
+		"en"		"{green}[Join]{default} That survivor model is already in use by another survivor. Duplicate characters are disabled; use !c to swap instead."
+	}
+}

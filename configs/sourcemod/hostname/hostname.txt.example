@@ -1,0 +1,13 @@
+// server_name 动态服名端口映射配置示例
+// 复制为 addons/sourcemod/configs/hostname/hostname.txt，将键名改为实际服务器端口。
+"AnneHappy"
+{
+	"27015"
+	{
+		"servername"	"L4D2 多特合作服务器 #1"
+	}
+	"27016"
+	{
+		"servername"	"L4D2 多特合作服务器 #2"
+	}
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ANNE-SRV-23",
+  "slug": "slots_vote",
+  "name_cn": "服务器席位上限投票调整",
+  "name_en": "Server Max Slots Vote",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.1",
+  "authors": [
+    "Spirit_12",
+    "Target"
+  ],
+  "origin": "community-verbatim",
+  "decoupled_from": null,
+  "platform": "smx-cross-platform",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "slots_vote.sp",
+      "smx": "slots_vote.smx"
+    }
+  ],
+  "dependencies": [],
+  "optional_dependencies": [],
+  "required_extensions": [
+    "builtinvotes"
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/slots_vote.phrases.txt",
+    "translations/es/slots_vote.phrases.txt",
+    "translations/jp/slots_vote.phrases.txt",
+    "translations/ko/slots_vote.phrases.txt",
+    "translations/pt/slots_vote.phrases.txt",
+    "translations/slots_vote.phrases.txt",
+    "translations/vi/slots_vote.phrases.txt",
+    "translations/zho/slots_vote.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "tags": [
+    "slots",
+    "sv_maxplayers",
+    "vote",
+    "builtinvotes"
+  ],
+  "summary": "基于 BuiltinVotes 的房间最大玩家席位（sv_maxplayers）在线投票调整插件（!slots）。",
+  "author": "Spirit_12, Target",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "optional_extensions": [],
+  "related_items": []
+}

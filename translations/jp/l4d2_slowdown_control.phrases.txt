@@ -1,0 +1,11 @@
+"Phrases"
+{
+	"L4D2SlowdownControl_WaterSlowdownWaterSlowdownEffect"
+	{
+		"jp"		"{default}[{olive}Water Slowdown{default}] {green}水中減速{default} は Tank 出現中に弱まります。"
+	}
+	"L4D2SlowdownControl_WaterSlowdownWaterSlowdownEffectRestored"
+	{
+		"jp"		"{default}[{olive}Water Slowdown{default}] {green}水中減速{default} が通常の強さに戻りました。"
+	}
+}

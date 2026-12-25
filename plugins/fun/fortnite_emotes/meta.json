@@ -1,0 +1,45 @@
+{
+  "id": "ANNE-FUN-01",
+  "slug": "fortnite_emotes",
+  "name_cn": "堡垒之夜舞蹈与表情动作 (修复切队僵死 & ReadyUp 适配版)",
+  "name_en": "SM Fortnite Emotes Extended (Anne Fixed)",
+  "category": "fun",
+  "type": "plugin",
+  "version": "2020-anne",
+  "author": "Kodua, Franc1sco franug, TheBO$$, Foxhound, 东 (Anne 适配修复)",
+  "origin": "modified-community",
+  "summary": "在 L4D2 中播放堡垒之夜舞蹈与表情动画，已合入跳舞中途切换队伍导致原 Bot 无法移动的修复及 ReadyUp 开局倒计时自动终止防错位传送适配。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "entries": [
+    {
+      "sp": "fornite_l4d.sp",
+      "smx": "fornite_l4d.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/fnemotes.phrases.txt",
+    "translations/es/fnemotes.phrases.txt",
+    "translations/fnemotes.phrases.txt",
+    "translations/jp/fnemotes.phrases.txt",
+    "translations/ko/fnemotes.phrases.txt",
+    "translations/lv/fnemotes.phrases.txt",
+    "translations/tr/fnemotes.phrases.txt",
+    "translations/vi/fnemotes.phrases.txt",
+    "translations/zho/fnemotes.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [
+    {
+      "src": "models",
+      "dest": "models"
+    }
+  ],
+  "required_extensions": [],
+  "optional_extensions": [
+    "readyup (已内置无头文件软联动 OnRoundLiveCountdownPre)"
+  ]
+}

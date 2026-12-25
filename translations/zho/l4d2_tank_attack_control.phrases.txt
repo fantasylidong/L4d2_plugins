@@ -1,0 +1,19 @@
+"Phrases"
+{
+	"Title"
+	{
+		"zho"		"{blue}[{default}Tank 石頭選擇器{blue}]"
+	}
+	"Reload"
+	{
+		"zho"		"{olive}裝彈{default}/{olive}!overhand{default} = {blue}高拋磚{default}"
+	}
+	"Use"
+	{
+		"zho"		"{olive}使用鍵{default}/{olive}!underhand{default} = {blue}低拋磚{default}"
+	}
+	"M2"
+	{
+		"zho"		"{olive}滑鼠右鍵{default}/{olive}!overonehand{default} = {blue}右鍵磚{default}"
+	}
+}

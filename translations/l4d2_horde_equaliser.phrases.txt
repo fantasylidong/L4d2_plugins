@@ -1,0 +1,21 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"		"<{olive}Horde{default}>"
+	}
+	"NoCommonRemaining"
+	{
+		"en"		"{red}No {default}common remaining!"
+	}
+	"CommonRemaining"
+	{
+		"#format"	"{1:i}"
+		"en"		"{red}{1} {default}common remaining.."
+	}
+	"FiniteEventStarted"
+	{
+		"#format"	"{1:i}"
+		"en"		"A {blue}finite event{default} of {olive}{1}{default} commons has started! Rush or wait it out, the choice is yours!"
+	}
+}

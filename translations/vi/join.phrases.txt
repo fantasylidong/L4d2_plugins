@@ -1,0 +1,351 @@
+"Phrases"
+{
+	"Join_CrawlingServer"
+	{
+		"vi"		"{green}Người chơi %N {olive}đang vào trò chơi"
+	}
+	"Join_AdminJoinedGame"
+	{
+		"vi"		"{green}Quản trị viên %N {olive}đã vào trò chơi"
+	}
+	"Join_LeftGameReason"
+	{
+		"vi"		"{green}%N {olive} đã rời khỏi trò chơi - Lý do: [{green}%s{olive}]"
+	}
+	"Join_ReasonConnectionRejected"
+	{
+		"vi"		"Kết nối bị từ chối"
+	}
+	"Join_ReasonTimedOut"
+	{
+		"vi"		"Hết thời gian chờ"
+	}
+	"Join_ReasonKickedByConsole"
+	{
+		"vi"		"Bị console ngắt kết nối"
+	}
+	"Join_ReasonDisconnectByUser"
+	{
+		"vi"		"Người chơi tự ngắt kết nối"
+	}
+	"Join_ReasonPingTooHigh"
+	{
+		"vi"		"Ping quá cao"
+	}
+	"Join_ReasonNoSteamLogon"
+	{
+		"vi"		"No Steam logon / Xác thực Steam thất bại"
+	}
+	"Join_ReasonSteamAccountInUse"
+	{
+		"vi"		"Tài khoản Steam đang được dùng ở nơi khác"
+	}
+	"Join_ReasonSteamConnectionLost"
+	{
+		"vi"		"Mất kết nối Steam"
+	}
+	"Join_ReasonGameNotOwned"
+	{
+		"vi"		"Tài khoản Steam không sở hữu trò chơi này"
+	}
+	"Join_ReasonValidationRejected"
+	{
+		"vi"		"Xác thực bị từ chối"
+	}
+	"Join_ReasonCertificateLength"
+	{
+		"vi"		"Certificate length"
+	}
+	"Join_ReasonPureServer"
+	{
+		"vi"		"Không qua kiểm tra pure server"
+	}
+	"Join_AnneDonatePaymentMethodOnly"
+	{
+		"vi"		"{green}[AnneDonate]{default} Phương thức thanh toán chỉ hỗ trợ wechat hoặc alipay, vui lòng chọn lại."
+	}
+	"Join_FinishRemindsAdministratorVerify"
+	{
+		"vi"		"{green}[AnneDonate]{default} {olive}KHOẢN TÀI TRỢ CHƯA ĐƯỢC GHI NHẬN.{default} Quay lại trò chơi và nhập {olive}!wc user@example.com{default}, nếu không quản trị viên sẽ không nhận được bản ghi."
+	}
+	"Join_AnneDonateCompletionHint"
+	{
+		"vi"		"Đã thanh toán: !wc user@example.com | Mở nhầm: !wccancel"
+	}
+	"Join_AnneDonatePaymentSubmitInProgress"
+	{
+		"vi"		"{green}[AnneDonate]{default} Đang gửi thông báo hoàn tất thanh toán. Vui lòng đợi, đừng gửi lại hoặc chọn lại mức tài trợ."
+	}
+	"Join_AnneDonateCancelled"
+	{
+		"vi"		"{green}[AnneDonate]{default} Đã hủy quy trình tài trợ do thao tác nhầm. Không có bản ghi tài trợ nào được gửi."
+	}
+	"Join_AnneDonateAmountMenuTitle"
+	{
+		"vi"		"Chọn số tiền tài trợ:"
+	}
+	"Join_AnneDonateAmountMenuWebOnly"
+	{
+		"vi"		"Chỉ mở trang tài trợ"
+	}
+	"Join_AnneDonateMethodMenuTitle"
+	{
+		"vi"		"Chọn phương thức thanh toán:"
+	}
+	"Join_AnneDonateMethodWeChat"
+	{
+		"vi"		"WeChat Pay"
+	}
+	"Join_AnneDonateMethodAlipay"
+	{
+		"vi"		"Alipay"
+	}
+	"Join_AnneDonateEmailRequired"
+	{
+		"vi"		"{green}[AnneDonate]{default} Vui lòng nhập email sau lệnh, ví dụ: {olive}!wc user@example.com{default}."
+	}
+	"Join_AnneDonateEmailInvalid"
+	{
+		"vi"		"{green}[AnneDonate]{default} Định dạng email không hợp lệ. Vui lòng nhập lại, ví dụ: {olive}!wc user@example.com{default}."
+	}
+	"Join_AnneDonateSponsorshipConfirmedNot"
+	{
+		"vi"		"{green}[AnneDonate]{default} Tài trợ của bạn được xác nhận vẫn chưa được tìm thấy. Vui lòng nhập {olive}!donate{default} để chọn thiết bị và phương thức thanh toán."
+	}
+	"Join_AnneDonateRecordingPaymentCompletion"
+	{
+		"vi"		"{green}[AnneDonate]{default} đang ghi lại lời nhắc hoàn tất thanh toán của bạn, vui lòng đợi quản trị viên xác minh khoản thanh toán."
+	}
+	"Join_AnneDonateCurrentlyPeakPeriod"
+	{
+		"vi"		"{green}[AnneDonate]{default} Hiện tại đang trong thời kỳ cao điểm và chỉ quản trị viên mới có thể chơi. Hãy ủng hộ quản trị viên và tiếp tục chơi."
+	}
+	"Join_AnneDonateUnableObtainSteam"
+	{
+		"vi"		"{green}[AnneDonate]{default} Không thể tải SteamID64, vui lòng thử lại sau."
+	}
+	"Join_AnneDonateSteamWorksNot"
+	{
+		"vi"		"{green}[AnneDonate]{default} SteamWorks không có sẵn. Trang tài trợ đã được mở. Vui lòng quét mã QR để thanh toán và liên hệ với quản trị viên để xác minh."
+	}
+	"Join_AnneDonateFailedCreateSponsorship"
+	{
+		"vi"		"{green}[AnneDonate]{default} Không tạo được đơn đăng ký tài trợ, vui lòng thử lại sau."
+	}
+	"Join_AnneDonateFailedSendSponsorship"
+	{
+		"vi"		"{green}[AnneDonate]{default} Không gửi được đơn đăng ký tài trợ, vui lòng thử lại sau."
+	}
+	"Join_AnneDonateSponsorshipRecordCreated"
+	{
+		"vi"		"{green}[AnneDonate]{default} Bản ghi tài trợ đang được tạo và mã khoản phải thu tương ứng sẽ được hiển thị trực tiếp trên trang tài trợ."
+	}
+	"Join_AnneDonateSponsorshipInformationSubmission"
+	{
+		"vi"		"{green}[AnneDonate]{default} gửi thông tin tài trợ không thành công, trạng thái HTTP: %d. Vui lòng quét mã QR để thanh toán và liên hệ với quản trị viên để xác minh."
+	}
+	"Join_AnneDonateSponsorshipRecordCreatedScan"
+	{
+		"vi"		"{green}[AnneDonate]{default} Bản ghi tài trợ đã được tạo, vui lòng quét mã QR để thanh toán trên trang mở ra."
+	}
+	"Join_AnneDonateUnableObtainSteamID64"
+	{
+		"vi"		"{green}[AnneDonate]{default} Không thể lấy SteamID64, vui lòng liên hệ với quản trị viên để xác minh."
+	}
+	"Join_AnneDonateSteamWorksNotAvailable"
+	{
+		"vi"		"{green}[AnneDonate]{default} SteamWorks không khả dụng, vui lòng liên hệ với quản trị viên để xác minh thanh toán."
+	}
+	"Join_AnneDonatePaymentCompletionPrompt"
+	{
+		"vi"		"{green}[AnneDonate]{default} Không gửi được lời nhắc hoàn tất thanh toán, vui lòng liên hệ với quản trị viên để xác minh."
+	}
+	"Join_AnneDonatePaymentCompletionPrompts"
+	{
+		"vi"		"{green}[AnneDonate]{default} Thông báo hoàn tất thanh toán không đồng bộ hóa được, trạng thái HTTP: %d. Vui lòng liên hệ với quản trị viên để xác minh."
+	}
+	"Join_AnneDonatePaymentCompletionPromptSynchronized"
+	{
+		"vi"		"{green}[AnneDonate]{default} Lời nhắc hoàn tất thanh toán đã được đồng bộ hóa. Quản trị viên sẽ kích hoạt quyền sau khi xác minh thanh toán."
+	}
+	"Join_UseCommandsTooFast"
+	{
+		"vi"		"{lightgreen} Bạn dùng lệnh quá nhanh"
+	}
+	"Join_SurvivorTeamFullNoOther"
+	{
+		"vi"		"{lightgreen} Đội sống sót đã đầy đủ và không có bot sống sót nào khác để tiếp quản."
+	}
+	"Join_TraitorRegistrationRequired"
+	{
+		"vi"		"{green}[Join]{default} Hãy đăng ký nội gián bằng {olive}!it{default} trước. Người chưa đăng ký không thể vào đội infected."
+	}
+	"Join_TraitorTeamManagedAutomatically"
+	{
+		"vi"		"{green}[Join]{default} Bạn đã đăng ký nội gián. Hệ thống sẽ tự chuyển bạn sang đội infected khi đến lượt."
+	}
+	"Join_TraitorStateSynchronizing"
+	{
+		"vi"		"{green}[Join]{default} Chế độ nội gián đang được cập nhật. Hãy chờ đến vòng tiếp theo trước khi đăng ký hoặc đổi đội."
+	}
+	"Join_AwayPinned"
+	{
+		"vi"		"{green}[Join]{default} Bạn đang bị khống chế nên không thể chuyển sang khán giả. Yêu cầu chuyển đội đã bị hủy."
+	}
+	"Join_AwayScheduled"
+	{
+		"vi"		"{green}[Join]{default} Bạn sẽ chuyển sang khán giả sau 3 giây. Nhập /join để hủy."
+	}
+	"Join_AwayCancelled"
+	{
+		"vi"		"{green}[Join]{default} Đã hủy chuyển sang khán giả."
+	}
+	"Join_AwayPending"
+	{
+		"vi"		"{green}[Join]{default} Đang chờ chuyển sang khán giả. Nhập /join để hủy."
+	}
+	"Join_AwayGettingUp"
+	{
+		"vi"		"{green}[Join]{default} Bạn đang đứng dậy nên không thể chuyển sang khán giả. Yêu cầu chuyển đội đã bị hủy."
+	}
+	"Join_SteamAuthPending"
+	{
+		"vi"		"{green}[Join]{default} SteamID của bạn chưa được Steam xác minh. Trước khi xác minh bạn chỉ có thể xem và tạm thời không thể dùng lệnh, trò chuyện hay nói chuyện. Nếu sau một lúc vẫn chưa được, hãy kết nối lại."
+	}
+	"Join_SteamAuthPassed"
+	{
+		"vi"		"{green}[Join]{default} SteamID đã được xác minh. Bây giờ bạn có thể vào đội và sử dụng lệnh, trò chuyện, giọng nói."
+	}
+	"Join_SteamAuthKick"
+	{
+		"vi"		"SteamID của bạn không được Steam xác minh. Vui lòng kết nối lại."
+	}
+	"Join_SteamAuthCmdBlocked"
+	{
+		"vi"		"{green}[Join]{default} SteamID của bạn chưa được Steam xác minh nên tạm thời không thể dùng lệnh. Vui lòng đợi xác minh hoặc kết nối lại."
+	}
+	"Join_SteamAuthChatBlocked"
+	{
+		"vi"		"{green}[Join]{default} SteamID của bạn chưa được Steam xác minh nên tạm thời không thể trò chuyện hoặc nói chuyện. Vui lòng đợi xác minh hoặc kết nối lại."
+	}
+	"Join_PrefMenuEntry"
+	{
+		"vi"		"★ Nhân vật ưa thích [{1} | Cưỡng chế:{2}]"
+	}
+	"Join_PrefMenuEntryEmpty"
+	{
+		"vi"		"★ Nhân vật ưa thích [Chưa đặt]"
+	}
+	"Join_PrefMenuTitle"
+	{
+		"vi"		"Nhân vật ưa thích (Theo thứ tự ưu tiên)\nHiện tại: {1}\nCưỡng chế đổi (Người chơi/Admin thấp hơn): {2}"
+	}
+	"Join_PrefNone"
+	{
+		"vi"		"Chưa đặt"
+	}
+	"Join_PrefStateOn"
+	{
+		"vi"		"Bật"
+	}
+	"Join_PrefStateOff"
+	{
+		"vi"		"Tắt"
+	}
+	"Join_PrefMenuToggleForce"
+	{
+		"vi"		"Cưỡng chế đổi người chơi/Admin thấp hơn: [{1}]"
+	}
+	"Join_PrefMenuApplyNow"
+	{
+		"vi"		"Áp dụng ưu tiên ngay"
+	}
+	"Join_PrefMenuClear"
+	{
+		"vi"		"Xóa tất cả ưu tiên"
+	}
+	"Join_PrefMenuCharRanked"
+	{
+		"vi"		"[#{1}] {2} (Sửa/Xóa)"
+	}
+	"Join_PrefMenuCharAdd"
+	{
+		"vi"		"[+] {1}"
+	}
+	"Join_PrefItemTitle"
+	{
+		"vi"		"Chỉnh thứ tự: {1} (Hạng #{2})"
+	}
+	"Join_PrefItemTop"
+	{
+		"vi"		"Đưa lên #1"
+	}
+	"Join_PrefItemUp"
+	{
+		"vi"		"Đưa lên một bậc"
+	}
+	"Join_PrefItemRemove"
+	{
+		"vi"		"Xóa khỏi danh sách"
+	}
+	"Join_PrefDisabled"
+	{
+		"vi"		"{green}[Join]{default} Tính năng nhân vật ưa thích của admin hiện đang tắt."
+	}
+	"Join_PrefDbUnavailable"
+	{
+		"vi"		"{green}[Join]{default} Cơ sở dữ liệu RPG chưa sẵn sàng, chưa thể lưu nhân vật ưa thích."
+	}
+	"Join_PrefSaved"
+	{
+		"vi"		"{green}[Join]{default} Đã gửi tùy chọn nhân vật: {olive}{1}{default} (Cưỡng chế đổi: {olive}{2}{default})."
+	}
+	"Join_PrefCleared"
+	{
+		"vi"		"{green}[Join]{default} Đã xóa toàn bộ danh sách nhân vật ưa thích."
+	}
+	"Join_PrefForceUpdated"
+	{
+		"vi"		"{green}[Join]{default} Đã đặt chế độ cưỡng chế đổi thành: {olive}{1}{default}."
+	}
+	"Join_PrefUsage"
+	{
+		"vi"		"{green}[Join]{default} Cách dùng: !cpref [danh sách nhân vật | off | force [on|off] | apply], VD: !cpref zoey rochelle nick"
+	}
+	"Join_PrefAppliedSelf"
+	{
+		"vi"		"{green}[Join]{default} Đã chuyển sang nhân vật ưa thích {olive}{1}{default}."
+	}
+	"Join_PrefAppliedSwap"
+	{
+		"vi"		"{green}[Join]{default} Đã chuyển sang nhân vật ưa thích {olive}{1}{default} (đổi với {olive}{2}{default})."
+	}
+	"Join_PrefDisplacedByAdmin"
+	{
+		"vi"		"{green}[Join]{default} Admin {olive}{1}{default} đã chọn {olive}{2}{default} theo ưu tiên; nhân vật của bạn hiện là {olive}{3}{default}."
+	}
+	"Join_PrefNoMatch"
+	{
+		"vi"		"{green}[Join]{default} Hiện không thể chuyển sang bất kỳ nhân vật ưa thích nào."
+	}
+	"Join_PrefAlreadyBest"
+	{
+		"vi"		"{green}[Join]{default} Bạn đang dùng nhân vật ưu tiên cao nhất khả dụng là {olive}{1}{default}."
+	}
+	"Join_PrefTooLate"
+	{
+		"vi"		"{green}[Join]{default} Chế độ này chỉ áp dụng nhân vật ưa thích trước khi người sống sót đầu tiên rời khu vực bắt đầu (đã lưu cho vòng sau)."
+	}
+	"Join_PrefNeedSurvivor"
+	{
+		"vi"		"{green}[Join]{default} Chỉ có thể áp dụng khi còn sống và di chuyển tự do ở phe sống sót (cài đặt đã lưu và sẽ tự động áp dụng khi vào đội)."
+	}
+	"Join_ModelNeedSurvivor"
+	{
+		"vi"		"{green}[Join]{default} Bạn phải ở phe sống sót (hoặc đang treo máy trên bot sống sót) mới có thể đổi mẫu nhân vật."
+	}
+	"Join_ModelAlreadyUsed"
+	{
+		"vi"		"{green}[Join]{default} Mẫu nhân vật này đã có người khác dùng (cấm trùng nhân vật); hãy dùng !c để đổi chỗ."
+	}
+}

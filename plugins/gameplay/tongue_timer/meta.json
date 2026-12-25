@@ -1,0 +1,32 @@
+{
+  "id": "ANNE-GP-27",
+  "slug": "tongue_timer",
+  "name_cn": "Smoker 秒解/砍舌技能冷却控制",
+  "name_en": "L4D2 Smoker Tongue Quick-Clear Cooldown Timer",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "1.3-anne.1",
+  "author": "Sir, 东 (Anne 参数调优)",
+  "origin": "modified-community",
+  "summary": "修正原版 Smoker 刚拉到生还者即被队友秒解/砍断或被 Tank 拍飞时仅产生约 0.5 秒极短冷却的问题，支持分别自定义生还者秒解与 Tank 解控后的舌头 CD。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_tongue_timer.sp",
+      "smx": "l4d2_tongue_timer.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-AI-07",
+    "ANNE-GP-28"
+  ]
+}

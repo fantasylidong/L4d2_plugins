@@ -1,0 +1,87 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"{blue}[{default}MVP{blue}]{default}"
+	}
+	"TagLVP"
+	{
+		"ko"		"{blue}[{default}LVP{blue}]{default}"
+	}
+	"YourRankSI"
+	{
+		"ko"		"{blue}내 순위 {green}SI{default}: {olive}#%d {blue}({default}%d {green}데미지 {blue}[{default}%.0f%%{blue}]{default}, %d {green}킬 {blue}[{default}%.0f%%{blue}])"
+	}
+	"YourRankCI"
+	{
+		"ko"		"{blue}내 순위 {green}CI{default}: {olive}#%d {blue}({default}%d {green}킬 {blue}[{default}%.0f%%{blue}])"
+	}
+	"YourRankFF"
+	{
+		"ko"		"{blue}내 순위 {green}FF{default}: {olive}#%d {blue}({default}%d {green}아군 피해 {blue}[{default}%.0f%%{blue}])"
+	}
+	"BotName"
+	{
+		"ko"		"[BOT]"
+	}
+	"NobodyName"
+	{
+		"ko"		"{blue}({default}없음{blue})"
+	}
+	"NotEnoughAction"
+	{
+		"ko"		"{blue}({default}아직 충분한 기록이 없습니다{blue})"
+	}
+	"ReportSI_Absolute"
+	{
+		"ko"		"{green}SI: {olive}%s {blue}({default}%d {green}데미지{default}, %d {green}킬{blue})"
+	}
+	"ReportSI_Percent"
+	{
+		"ko"		"{green}SI: {olive}%s {blue}({green}데미지 {blue}[{default}%.0f%%{blue}]{default}, {green}킬 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportSI_Full"
+	{
+		"ko"		"{green}SI: {olive}%s {blue}({default}%d {green}데미지 {blue}[{default}%.0f%%{blue}]{default}, %d {green}킬 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportSI_Nobody"
+	{
+		"ko"		"{green}SI: {blue}({default}없음{blue})"
+	}
+	"ReportCI_Absolute"
+	{
+		"ko"		"{green}CI: {olive}%s {blue}({default}%d {green}킬{blue})"
+	}
+	"ReportCI_Percent"
+	{
+		"ko"		"{green}CI: {olive}%s {blue}({green}킬 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportCI_Full"
+	{
+		"ko"		"{green}CI: {olive}%s {blue}({default}%d {green}킬 {blue}[{default}%.0f%%{blue}])"
+	}
+	"NoFF"
+	{
+		"ko"		"{green}FF{default}: {blue}({default}이번 라운드에 아군 피해가 없습니다!{blue})"
+	}
+	"ReportFF_Absolute"
+	{
+		"ko"		"{green}FF: {olive}%s {blue}({default}%d {green}아군 피해{blue})"
+	}
+	"ReportFF_Percent"
+	{
+		"ko"		"{green}FF: {olive}%s {blue}({green}아군 피해 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportFF_Full"
+	{
+		"ko"		"{green}FF: {olive}%s {blue}({default}%d {green}아군 피해 {blue}[{default}%.0f%%{blue}])"
+	}
+	"SurvivorMVP_PharmacyMVPStatisticsHeader"
+	{
+		"ko"		"{blue}[{default}Anne MVP 통계{blue}]"
+	}
+	"SurvivorMVP_PharmacyMVPStatisticsLine"
+	{
+		"ko"		"{olive}SI{green}%2d {olive}CI{green}%3d {olive}FF/피격{green}%2d/%2d {olive}점수{green}%4d {default}%N"
+	}
+}

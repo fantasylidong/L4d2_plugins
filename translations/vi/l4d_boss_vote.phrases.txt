@@ -1,0 +1,159 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+	"NotAvailable"
+	{
+		"vi"		"Bạn không thể bỏ phiếu để thay đổi vị trí ông chủ trên bản đồ này."
+	}
+	"Available"
+	{
+		"vi"		"Việc bỏ phiếu vị trí ông chủ chỉ có thể được thực hiện trước khi bắt đầu chuẩn bị."
+	}
+	"FirstRound"
+	{
+		"vi"		"Việc bỏ phiếu vị trí Boss chỉ có thể được thực hiện ở vòng đầu tiên."
+	}
+	"NotAvailableForSpec"
+	{
+		"vi"		"Việc bình chọn vị trí ông chủ không được mở cho khán giả."
+	}
+	"CannotBeCalled"
+	{
+		"vi"		"Việc bỏ phiếu vị trí ông chủ tạm thời không khả dụng..."
+	}
+	"Usage"
+	{
+		"vi"		"Cách dùng: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+	"Usage2"
+	{
+		"vi"		"Sử dụng {default}\"{blue}0{default}\" để chỉ ra rằng {olive} không tạo ra {default} và \"{blue}-1{default}\" để chỉ ra rằng {olive} không thay đổi."
+	}
+	"Invalid"
+	{
+		"vi"		"Tỷ lệ phần trăm là {olive}, {default} không hợp lệ."
+	}
+	"DisableBossesRestricted"
+	{
+		"vi"		"Chỉ quản trị viên có cấp miễn nhiễm trên 90 mới có thể vô hiệu hóa Tank hoặc Witch."
+	}
+	"TankStatic"
+	{
+		"vi"		"Vị trí của Tank trên bản đồ này là cố định và không thể thay đổi."
+	}
+	"TankAlreadySpawned"
+	{
+		"vi"		"Tank của vòng này đã xuất hiện hoặc đã bị tiêu diệt, không thể thay đổi vị trí nữa."
+	}
+	"TankChangeCooldown"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Vị trí Tank vừa được thay đổi. Vui lòng đợi {blue}{1}{default} giây trước khi thay đổi lại."
+	}
+	"WitchStatic"
+	{
+		"vi"		"Vị trí của Witch trên bản đồ này là cố định và không thể thay đổi."
+	}
+	"TankBanned"
+	{
+		"vi"		"Tiến trình Tank này đã bị {blue} và {default} vô hiệu hóa."
+	}
+	"WitchBanned"
+	{
+		"vi"		"Tiến trình Witch này đã bị {blue} và {default} vô hiệu hóa."
+	}
+	"SetBosses"
+	{
+		"vi"		"Đặt tiến trình của Tank thành: %s và tiến trình của Witch thành: %s?"
+	}
+	"SetTank"
+	{
+		"vi"		"Đặt tiến trình Tank thành: %s và tắt Witch?"
+	}
+	"SetOnlyTank"
+	{
+		"vi"		"Đặt tiến trình Tank thành: %s?"
+	}
+	"SetWitch"
+	{
+		"vi"		"Tắt Tank và đặt tiến trình Witch thành: %s?"
+	}
+	"SetOnlyWitch"
+	{
+		"vi"		"Đặt tiến trình Witch thành: %s?"
+	}
+	"SetBossesDisabled"
+	{
+		"vi"		"Tắt cả thế hệ Tank và Witch?"
+	}
+	"SetTankDisabled"
+	{
+		"vi"		"Tắt thế hệ Tank?"
+	}
+	"SetWitchDisabled"
+	{
+		"vi"		"Tắt thế hệ Witch?"
+	}
+	"OnlyReadyUp"
+	{
+		"vi"		"Việc tạo xe tăng chỉ có thể được thiết lập trước khi chuẩn bị."
+	}
+	"SettingBoss"
+	{
+		"vi"		"Thiết lập sự xuất hiện của Boss..."
+	}
+	"SettingTank"
+	{
+		"vi"		"Đặt Tank để tạo..."
+	}
+	"SettingWitch"
+	{
+		"vi"		"Đặt Witch để tạo..."
+	}
+	"SettingBossDisabled"
+	{
+		"vi"		"Đặt Boss để tắt..."
+	}
+	"CommandNotAvailable"
+	{
+		"vi"		"Lệnh không thể được sử dụng cho hình ảnh này."
+	}
+	"InGameOnly"
+	{
+		"vi"		"Lệnh này chỉ có thể được dùng bởi người chơi đang ở trong game."
+	}
+	"TankSpawnStatic"
+	{
+		"vi"		"Vị trí của Tank trên bản đồ này là cố định và không thể thay đổi."
+	}
+	"PercentageInvalid"
+	{
+		"vi"		"Tiến trình này là {blue} và {default} không hợp lệ."
+	}
+	"Percentagebanned"
+	{
+		"vi"		"Tiến trình này bị vô hiệu hóa bởi {blue}{default}."
+	}
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"vi"		"Vị trí Tank được quản trị viên {blue}{2}{default} đặt thành: {olive}{1}%{default}."
+	}
+	"WitchSpawnStatic"
+	{
+		"vi"		"Vị trí của Witch trên bản đồ này là cố định và không thể thay đổi."
+	}
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"vi"		"Vị trí Witch được quản trị viên {blue}{2}{default} đặt thành: {olive}{1}%{default}."
+	}
+	"RoundNotReachLimit"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Độ khó này cũng không cho phép bạn bỏ qua hạn chế bầu chọn của Boss. Bạn cũng sẽ cần phải thử và thất bại {blue}{1}{default} nhiều lần trước khi có thể sử dụng tính năng bỏ phiếu {olive}Boss {default}."
+	}
+}

@@ -1,0 +1,87 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"{blue}[{default}MVP{blue}]{default}"
+	}
+	"TagLVP"
+	{
+		"jp"		"{blue}[{default}LVP{blue}]{default}"
+	}
+	"YourRankSI"
+	{
+		"jp"		"{blue}あなたの順位 {green}SI{default}: {olive}#%d {blue}({default}%d {green}ダメージ {blue}[{default}%.0f%%{blue}]{default}, %d {green}キル {blue}[{default}%.0f%%{blue}])"
+	}
+	"YourRankCI"
+	{
+		"jp"		"{blue}あなたの順位 {green}CI{default}: {olive}#%d {blue}({default}%d {green}キル {blue}[{default}%.0f%%{blue}])"
+	}
+	"YourRankFF"
+	{
+		"jp"		"{blue}あなたの順位 {green}FF{default}: {olive}#%d {blue}({default}%d {green}味方傷害 {blue}[{default}%.0f%%{blue}])"
+	}
+	"BotName"
+	{
+		"jp"		"[BOT]"
+	}
+	"NobodyName"
+	{
+		"jp"		"{blue}({default}なし{blue})"
+	}
+	"NotEnoughAction"
+	{
+		"jp"		"{blue}({default}まだ十分な戦績がありません{blue})"
+	}
+	"ReportSI_Absolute"
+	{
+		"jp"		"{green}SI: {olive}%s {blue}({default}%d {green}ダメージ{default}, %d {green}キル{blue})"
+	}
+	"ReportSI_Percent"
+	{
+		"jp"		"{green}SI: {olive}%s {blue}({green}ダメージ {blue}[{default}%.0f%%{blue}]{default}, {green}キル {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportSI_Full"
+	{
+		"jp"		"{green}SI: {olive}%s {blue}({default}%d {green}ダメージ {blue}[{default}%.0f%%{blue}]{default}, %d {green}キル {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportSI_Nobody"
+	{
+		"jp"		"{green}SI: {blue}({default}なし{blue})"
+	}
+	"ReportCI_Absolute"
+	{
+		"jp"		"{green}CI: {olive}%s {blue}({default}%d {green}キル{blue})"
+	}
+	"ReportCI_Percent"
+	{
+		"jp"		"{green}CI: {olive}%s {blue}({green}キル {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportCI_Full"
+	{
+		"jp"		"{green}CI: {olive}%s {blue}({default}%d {green}キル {blue}[{default}%.0f%%{blue}])"
+	}
+	"NoFF"
+	{
+		"jp"		"{green}FF{default}: {blue}({default}このラウンドに味方傷害はありません！{blue})"
+	}
+	"ReportFF_Absolute"
+	{
+		"jp"		"{green}FF: {olive}%s {blue}({default}%d {green}味方傷害{blue})"
+	}
+	"ReportFF_Percent"
+	{
+		"jp"		"{green}FF: {olive}%s {blue}({green}味方傷害 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportFF_Full"
+	{
+		"jp"		"{green}FF: {olive}%s {blue}({default}%d {green}味方傷害 {blue}[{default}%.0f%%{blue}])"
+	}
+	"SurvivorMVP_PharmacyMVPStatisticsHeader"
+	{
+		"jp"		"{blue}[{default}Anne MVP統計{blue}]"
+	}
+	"SurvivorMVP_PharmacyMVPStatisticsLine"
+	{
+		"jp"		"{olive}SI{green}%2d {olive}CI{green}%3d {olive}FF/被FF{green}%2d/%2d {olive}スコア{green}%4d {default}%N"
+	}
+}

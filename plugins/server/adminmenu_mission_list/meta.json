@@ -1,0 +1,68 @@
+{
+  "id": "ANNE-SRV-28",
+  "slug": "adminmenu_mission_list",
+  "name_cn": "管理员菜单三方图与战役列表",
+  "name_en": "Admin Menu Addon & Official Mission List",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.5.1",
+  "authors": [
+    "fdxx",
+    "Anne Team"
+  ],
+  "origin": "anne-adapted",
+  "decoupled_from": null,
+  "platform": "smx-cross-platform",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "adminmenu_mission_list.sp",
+      "smx": "adminmenu_mission_list.smx"
+    }
+  ],
+  "dependencies": [
+    "ANNE-SRV-24"
+  ],
+  "optional_dependencies": [],
+  "required_extensions": [
+    "left4dhooks"
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chapters.phrases.txt",
+    "translations/chi/chapters.phrases.txt",
+    "translations/chi/l4d2_mm_adminmenu.phrases.txt",
+    "translations/chi/missions.phrases.txt",
+    "translations/jp/chapters.phrases.txt",
+    "translations/jp/l4d2_mm_adminmenu.phrases.txt",
+    "translations/jp/missions.phrases.txt",
+    "translations/ko/chapters.phrases.txt",
+    "translations/ko/l4d2_mm_adminmenu.phrases.txt",
+    "translations/ko/missions.phrases.txt",
+    "translations/l4d2_mm_adminmenu.phrases.txt",
+    "translations/missions.phrases.txt",
+    "translations/vi/chapters.phrases.txt",
+    "translations/vi/l4d2_mm_adminmenu.phrases.txt",
+    "translations/vi/missions.phrases.txt",
+    "translations/zho/chapters.phrases.txt",
+    "translations/zho/l4d2_mm_adminmenu.phrases.txt",
+    "translations/zho/missions.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "tags": [
+    "adminmenu",
+    "mission-list",
+    "custom-maps",
+    "changelevel"
+  ],
+  "summary": "直接嵌入 SourceMod `!admin` 管理员菜单的官图与三方图分级换图列表插件，支持中文战役名与章节直达。",
+  "author": "fdxx, Anne Team",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-SRV-24"
+  ]
+}

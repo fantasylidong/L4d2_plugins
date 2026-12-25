@@ -1,0 +1,45 @@
+{
+  "id": "ANNE-STA-16",
+  "slug": "skill_detect",
+  "name_cn": "高阶操作技巧判定与播报系统 (空爆/砍牛/断舌/秒妹)",
+  "name_en": "L4D2 Skill Detection",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "1.1.3",
+  "author": "Tabun, AnneHappy",
+  "origin": "modified",
+  "summary": "精准识别空爆 Hunter、近战砍牛、断舌、推开自救、秒妹、打石头、高扑与撞铁等 30+ 项高光技巧并触发全局 Forward 与多语言播报。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_skill_detect.sp",
+      "smx": "l4d2_skill_detect.smx"
+    }
+  ],
+  "public_includes": [
+    "include/l4d2_skill_detect.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/l4d2_skill_detect.phrases.txt",
+    "translations/chi/l4d2_skill_detect.phrases.txt",
+    "translations/zho/l4d2_skill_detect.phrases.txt",
+    "translations/es/l4d2_skill_detect.phrases.txt",
+    "translations/jp/l4d2_skill_detect.phrases.txt",
+    "translations/ko/l4d2_skill_detect.phrases.txt",
+    "translations/pt/l4d2_skill_detect.phrases.txt",
+    "translations/vi/l4d2_skill_detect.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-STA-14",
+    "ANNE-STA-15"
+  ]
+}

@@ -1,0 +1,26 @@
+"Advertisements"
+{
+    "1"
+    {
+        "chat"          "{lightgreen}[章节信息]{default} 当前地图: {green}{currentmap}{default} | 服务器时间: {green}{time24} ({date})"
+        "chat_phrase"   "Advertisement_MapTime"
+    }
+    "2"
+    {
+        "chat"          "{lightgreen}[模式提示]{default} 输入 {green}!match{default} 加载模式；如需切换模式可先输入 {green}!rmatch{default} 卸载当前配置。"
+        "chat_phrase"   "Advertisement_LoadMode"
+    }
+    "3"
+    {
+        "chat"          "{lightgreen}[常用指令]{default} {green}!away{default} 旁观 | {green}!join{default} 加入生还 | {green}!slots{default} 调整人数 | {green}!net{default} 网络自检"
+    }
+    "4"
+    {
+        "hint"          "欢迎来到 L4D2 服务器！请文明游戏、友善配合。"
+    }
+    "5"
+    {
+        "chat"          "{olive}[管理员提示]{default} 你当前拥有管理员权限，可通过 {green}!admin{default} 打开管理菜单。"
+        "flags"         ""
+    }
+}

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"L4D2NoseyParker_DmgReportTookDamage"
+	{
+		"en"		"{green}[DmgReport]{default} {lightgreen}%N{default}({green}%s{default}) took {olive}%d{default} damage from you!"
+	}
+}

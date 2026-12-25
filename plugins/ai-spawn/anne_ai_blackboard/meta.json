@@ -1,0 +1,47 @@
+{
+  "id": "ANNE-AI-02",
+  "slug": "anne_ai_blackboard",
+  "name_cn": "Anne 3.0 特感跨兵种战术协同黑板",
+  "name_en": "AnneHappy AI Tactical Blackboard",
+  "category": "ai-spawn",
+  "type": "plugin",
+  "version": "1.0.2",
+  "author": "AnneHappy (morzlee)",
+  "origin": "self-authored",
+  "summary": "为 Anne 3.0 各兵种特感 AI 提供跨插件集火目标广播、控人意图预约、危险火区与胆汁状态共享的战术黑板中心。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "anne_ai_blackboard.sp",
+      "smx": "anne_ai_blackboard.smx"
+    }
+  ],
+  "public_includes": [
+    "include/anne_ai_blackboard.inc"
+  ],
+  "gamedata": [
+    "gamedata/anne_ai_blackboard.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "ANNE-EXT-03 (anne_spawn_accel)"
+  ],
+  "related_items": [
+    "ANNE-AI-01",
+    "ANNE-AI-03",
+    "ANNE-AI-04",
+    "ANNE-AI-05",
+    "ANNE-AI-06",
+    "ANNE-AI-07",
+    "ANNE-AI-08",
+    "ANNE-AI-09"
+  ]
+}

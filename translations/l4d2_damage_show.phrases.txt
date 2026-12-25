@@ -1,0 +1,51 @@
+"Phrases"
+{
+	"L4D2DamageShow_HUDSavedLocallyCookieQueued"
+	{
+		"en"		"{olive}[HUD]{default} has been saved locally (Cookie) and queued, and will be written to the database after loading is completed."
+	}
+	"L4D2DamageShow_HUDSettingsSavedLocallyCookie"
+	{
+		"en"		"{olive}[HUD]{default} Settings have been saved locally (Cookie). MySQL is not enabled or unavailable."
+	}
+	"L4D2DamageShow_HUDSettingsSavedLocallyCookieUnable"
+	{
+		"en"		"{olive}[HUD]{default} Settings have been saved locally (Cookie). Unable to get valid SteamID."
+	}
+	"L4D2DamageShow_HUDSettingsSavedLocalCookie"
+	{
+		"en"		"{olive}[HUD]{default} Settings saved (local cookie + database)."
+	}
+	"L4D2DamageShow_HUDMenuCannotUsedAdministrator"
+	{
+		"en"		"{olive}[HUD]{default} This menu cannot be used because the administrator Flag requirements are not met."
+	}
+	"L4D2DamageShow_HUDSettingsSaved"
+	{
+		"en"		"{olive}[HUD]{default} Settings saved."
+	}
+	"L4D2DamageShow_HUDOnlyAdministratorsCanModify"
+	{
+		"en"		"{olive}[HUD]{default} Only administrators can modify the sharing range."
+	}
+	"L4D2DamageShow_HUDAdministratorSharedExternally"
+	{
+		"en"		"{olive}[HUD]{default} The administrator has shared %s externally."
+	}
+	"L4D2DamageShow_HUDOnlyAdministratorsCanTurn"
+	{
+		"en"		"{olive}[HUD]{default} Only administrators can turn on this option."
+	}
+	"L4D2DamageShow_SpectatorDisplayToggled"
+	{
+		"en"		"{green}View display {default} switched: {olive}%s"
+	}
+	"L4D2DamageShow_OnlyAdministratorsWatchingCanUse"
+	{
+		"en"		"{lightgreen}Only administrators who are watching can use this switch."
+	}
+	"L4D2DamageShow_HUDFunctionDisabledAdministratorFlag"
+	{
+		"en"		"{olive}[HUD]{default} Function disabled: Administrator Flag requirement (%s) not met."
+	}
+}

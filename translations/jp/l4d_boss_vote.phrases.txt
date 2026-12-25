@@ -1,0 +1,159 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+	"NotAvailable"
+	{
+		"jp"		"このマップ上のボスの位置を変更するために投票することはできません。"
+	}
+	"Available"
+	{
+		"jp"		"ボスポジションの投票は準備が始まる前にのみ行うことができます。"
+	}
+	"FirstRound"
+	{
+		"jp"		"ボスポジションの投票は1回戦のみ可能です。"
+	}
+	"NotAvailableForSpec"
+	{
+		"jp"		"ボスポジションの投票は観客には公開されていません。"
+	}
+	"CannotBeCalled"
+	{
+		"jp"		"ボスポジションの投票は一時的に利用できません..."
+	}
+	"Usage"
+	{
+		"jp"		"使用法:!voteboss {olive} < {default} タンク {olive} > < {default} ウィッチ {olive} > {default} 。"
+	}
+	"Usage2"
+	{
+		"jp"		"{default}\"{blue}0{default}\" を使用して、{olive} が {default} を生成しないことを示し、\"{blue}-1{default}\" を使用して、{olive} が変更されないことを示します。"
+	}
+	"Invalid"
+	{
+		"jp"		"パーセンテージは {olive} ですが、これは無効な {default} です。"
+	}
+	"DisableBossesRestricted"
+	{
+		"jp"		"Immunity レベルが 90 を超える管理者のみ Tank または Witch を無効にできます。"
+	}
+	"TankStatic"
+	{
+		"jp"		"この地図上の Tank の位置は固定されており、変更できません。"
+	}
+	"TankAlreadySpawned"
+	{
+		"jp"		"このラウンドの Tank はすでに出現または撃破されているため、位置を変更できません。"
+	}
+	"TankChangeCooldown"
+	{
+		"#format"	"{1:i}"
+		"jp"		"Tank の位置は変更されたばかりです。再度変更するまで {blue}{1}{default} 秒お待ちください。"
+	}
+	"WitchStatic"
+	{
+		"jp"		"この地図上の Witch の位置は固定されており、変更できません。"
+	}
+	"TankBanned"
+	{
+		"jp"		"この Tank の進行状況は、{blue} および {default} によって無効になりました。"
+	}
+	"WitchBanned"
+	{
+		"jp"		"この Witch の進行状況は、{blue} および {default} によって無効になりました。"
+	}
+	"SetBosses"
+	{
+		"jp"		"Tank の進行状況を %s に設定し、Witch の進行状況を %s に設定しますか?"
+	}
+	"SetTank"
+	{
+		"jp"		"Tank の進行状況を %s に設定し、Witch を無効にしますか?"
+	}
+	"SetOnlyTank"
+	{
+		"jp"		"Tank の進行状況を %s に設定しますか?"
+	}
+	"SetWitch"
+	{
+		"jp"		"Tank を無効にし、Witch の進行状況を %s? に設定します。"
+	}
+	"SetOnlyWitch"
+	{
+		"jp"		"Witch の進行状況を %s に設定しますか?"
+	}
+	"SetBossesDisabled"
+	{
+		"jp"		"Tank と Witch の両方の世代をオフにしますか?"
+	}
+	"SetTankDisabled"
+	{
+		"jp"		"Tank 生成をオフに設定しますか?"
+	}
+	"SetWitchDisabled"
+	{
+		"jp"		"Witch 生成をオフに設定しますか?"
+	}
+	"OnlyReadyUp"
+	{
+		"jp"		"タンクの生成は準備前にのみ設定できます。"
+	}
+	"SettingBoss"
+	{
+		"jp"		"ボスのスポーンを設定..."
+	}
+	"SettingTank"
+	{
+		"jp"		"Tank を生成するように設定します..."
+	}
+	"SettingWitch"
+	{
+		"jp"		"Witch を生成するように設定します..."
+	}
+	"SettingBossDisabled"
+	{
+		"jp"		"ボスを無効に設定..."
+	}
+	"CommandNotAvailable"
+	{
+		"jp"		"このコマンドはこのイメージには使用できません。"
+	}
+	"InGameOnly"
+	{
+		"jp"		"このコマンドはゲーム内のプレイヤーのみ使用できます。"
+	}
+	"TankSpawnStatic"
+	{
+		"jp"		"この地図上の Tank の位置は固定されており、変更できません。"
+	}
+	"PercentageInvalid"
+	{
+		"jp"		"この進行状況は {blue} ですが、無効な {default} です。"
+	}
+	"Percentagebanned"
+	{
+		"jp"		"この進行状況は、{blue}{default} によって無効になります。"
+	}
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"jp"		"Tank の場所は、管理者 {blue}{2}{default} によって {olive}{1}%{default} に設定されます。"
+	}
+	"WitchSpawnStatic"
+	{
+		"jp"		"この地図上の Witch の位置は固定されており、変更できません。"
+	}
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"jp"		"Witch の場所は、管理者 {blue}{2}{default} によって {olive}{1}%{default} に設定されます。"
+	}
+	"RoundNotReachLimit"
+	{
+		"#format"	"{1:i}"
+		"jp"		"この難易度ではボスの投票制限をスキップすることもできません。また、{olive}Boss 投票機能 {default} を使用するには、{blue}{1}{default} 回試行して失敗する必要があります。"
+	}
+}

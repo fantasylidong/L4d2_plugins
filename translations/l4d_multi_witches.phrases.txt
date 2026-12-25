@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"L4DMultiWitches_WitchSpawnedMaxAlive"
+	{
+		"en"		"%s Witch spawned # %d, max = %d, alive: %i"
+	}
+	"L4DMultiWitches_L4DWitchesStartTimerMin"
+	{
+		"en"		"[l4d_witches]: Start_Timer. Min: %f, Max: %f"
+	}
+	"L4DMultiWitches_L4DWitchesAliveWitches"
+	{
+		"en"		"[l4d_witches]: Alive witches: %i"
+	}
+	"L4DMultiWitches_L4DWitchesTimerTriggered"
+	{
+		"en"		"[l4d_witches]: Timer triggered"
+	}
+	"L4DMultiWitches_L4DWitchesTrySpawn"
+	{
+		"en"		"[l4d_witches]: Try to spawn"
+	}
+}

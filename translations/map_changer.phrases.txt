@@ -1,0 +1,19 @@
+"Phrases"
+{
+	"MapChanger_VoteWhetherEnableRescueMap"
+	{
+		"en"		"{green}[MapChanger]{default} Vote: Whether to enable this rescue map failed {olive}%d{default} automatic map change?"
+	}
+	"MapChanger_Voted"
+	{
+		"en"		"{green}[MapChanger]{default} %N Voted."
+	}
+	"MapChanger_RescueMapEnabledFailedAutomatically"
+	{
+		"en"		"{green}[MapChanger]{default} This rescue map has been enabled and failed to automatically change maps {olive}%d{default} times."
+	}
+	"MapChanger_RescueMapTurnedOffAutomatically"
+	{
+		"en"		"{green}[MapChanger]{default} This rescue map has been turned off to automatically change the map after the number of failures."
+	}
+}

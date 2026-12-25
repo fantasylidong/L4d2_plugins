@@ -1,0 +1,43 @@
+{
+  "id": "ANNE-SRV-19",
+  "slug": "restrict_gamemode",
+  "name_cn": "游戏模式黑白名单与难度锁定",
+  "name_en": "Restricted Game Modes & Difficulty Lock",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.3",
+  "authors": [
+    "东"
+  ],
+  "origin": "anne-original",
+  "decoupled_from": null,
+  "platform": "smx-cross-platform",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "RestrictedGameModes.sp",
+      "smx": "RestrictedGameModes.smx"
+    }
+  ],
+  "dependencies": [],
+  "optional_dependencies": [],
+  "required_extensions": [],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "tags": [
+    "gamemode",
+    "difficulty",
+    "whitelist",
+    "blacklist",
+    "lock"
+  ],
+  "summary": "防止玩家通过大厅带入错误模式（如战役服被带成对抗/清道夫）的游戏模式黑白名单拦截与战役难度锁定守护插件。",
+  "author": "东",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "optional_extensions": [],
+  "related_items": []
+}

@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"BoomerHordeEqualizer_PassedBiledSurvivor"
+	{
+		"en"		"%N passed on bBiledSurvivor to %N"
+	}
+	"BoomerHordeEqualizer_NoLongerBoomedSurvivorCount"
+	{
+		"en"		"%N no longer it (BoomedSurvivorCount: %i)"
+	}
+	"BoomerHordeEqualizer_BoomedTotal"
+	{
+		"en"		"%N boomed (Total: %d)"
+	}
+	"BoomerHordeEqualizer_BoomHordeEventBoomedSurvivor"
+	{
+		"en"		"BoomHordeEvent[BoomedSurvivorCount] : %i"
+	}
+	"BoomerHordeEqualizer_UncoveredBileEvent"
+	{
+		"en"		"Uncovered Bile Event"
+	}
+}

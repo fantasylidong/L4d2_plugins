@@ -1,0 +1,35 @@
+"Phrases"
+{
+	"L4D2GhostWarp_CommandDisabled"
+	{
+		"en"		"%s This command is {green}disabled{default} now."
+	}
+	"L4D2GhostWarp_CanUseCommandOftenWait"
+	{
+		"en"		"%s You can't use this command that often, wait another {green}%.01f{default} sec."
+	}
+	"L4D2GhostWarp_NoSurvivorsFound"
+	{
+		"en"		"%s No {green}survivors{default} found!"
+	}
+	"L4D2GhostWarp_EnteredInvalidSurvivorIndex"
+	{
+		"en"		"%s You entered an {green}invalid{default} survivor index!%s"
+	}
+	"L4D2GhostWarp_Usage1"
+	{
+		"en"		"%s Usage: {green}%s{default} <1 - %d>"
+	}
+	"L4D2GhostWarp_EnteredWrongSurvivorName"
+	{
+		"en"		"%s You entered the {green}wrong{default} survivor name!%s"
+	}
+	"L4D2GhostWarp_UsageSurvivorName"
+	{
+		"en"		"%s Usage: {green}%s{default} <survivor name> "
+	}
+	"L4D2GhostWarp_SurvivorSpecifiedNotFound"
+	{
+		"en"		"%s The {green}survivor{default} you specified was {green}not found{default}!"
+	}
+}

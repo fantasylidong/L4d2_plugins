@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Server_WatchingChatBlue"
+	{
+		"zho"		"[{olive}旁觀{default}] {blue}%N{default}：%s"
+	}
+	"Server_WatchingChatRed"
+	{
+		"zho"		"[{olive}旁觀{default}] {red}%N{default}：%s"
+	}
+	"Server_PromptFirstGroupWipeoutContinue"
+	{
+		"zho"		"[{olive}提示{default}] 這是你們第 {blue}%d{default} 次團滅，請繼續努力"
+	}
+	"Server_StillUntakenBotsTakeThem"
+	{
+		"zho"		"{green}還有未接管的生還 Bot，請先接管或等生還隊滿再試。"
+	}
+	"Server_Not8PlayerSportHasn"
+	{
+		"zho"		"{green}當前不是 8 人模式，而且還沒達到人數上限！"
+	}
+	"Server_SurvivorBotGenerated"
+	{
+		"zho"		"{green}一個生還者Bot已生成。"
+	}
+	"Server_SurvivorBotCannotGeneratedMoment"
+	{
+		"zho"		"{green}暫時無法生成生還者Bot。"
+	}
+	"Server_NoBotNotTaken"
+	{
+		"zho"		"{green}沒有未接管的生還 Bot。"
+	}
+	"Server_EverythingNormalStillWantSkip"
+	{
+		"zho"		"{green}一切正常，還想跳過嗎？"
+	}
+	"Server_ExcessGramsKicked"
+	{
+		"zho"		"{green}已移出多餘玩家"
+	}
+	"Server_PromptsAlreadyBlackWhiteGive"
+	{
+		"zho"		"[{olive}提示{default}] {green}%N{default} 已經 {olive}黑白{default}（再倒地即死），請優先保護並治療！"
+	}
+	"Server_PromptBlackWhiteTreatSoon"
+	{
+		"zho"		"[{olive}提示{default}] 你現在 {green}黑白{default}（再倒地即死），請儘快治療！"
+	}
+	"Server_PromptBlackWhiteHintOther"
+	{
+		"zho"		"%N 已經黑白（再倒地即死）！"
+	}
+	"Server_PromptBlackWhiteHintSelf"
+	{
+		"zho"		"你現在黑白（再倒地即死）！"
+	}
+}

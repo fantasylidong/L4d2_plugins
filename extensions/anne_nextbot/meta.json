@@ -1,0 +1,32 @@
+{
+  "id": "ANNE-EXT-02",
+  "slug": "anne_nextbot",
+  "name_cn": "Anne NextBot 调度与路径快照守护拓展",
+  "name_en": "Anne NextBot Native Extension",
+  "category": "extensions",
+  "type": "extension",
+  "version": "1.4.1",
+  "author": "东 (AnneHappy)",
+  "origin": "self-authored",
+  "summary": "原生 C++ 提供 SurvivorBot::IsReachable 空指针防崩、Steam 详情上报节流、Bot 冗余实体扫描跳过、分兵种刷新频率调度、唯一 PathFollower 快照分发 Broker 与跳跃安全射线检测。",
+  "platform": "native-ext-dual-x86",
+  "compiler": "Clang 22 (Linux x86 -fPIC -gdwarf-4 -static-libgcc) / MSVC (Windows x86) | AMBuild + SM SDK 1.12 (API v8)",
+  "sm_min_version": "1.12.0",
+  "binaries": {
+    "linux": "bin/anne_nextbot.ext.2.l4d2.so",
+    "windows": "bin/anne_nextbot.ext.2.l4d2.dll",
+    "autoload": "anne_nextbot.autoload"
+  },
+  "public_includes": [
+    "include/anne_nextbot.inc"
+  ],
+  "gamedata": [
+    "gamedata/anne_nextbot.games.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "Metamod:Source >= 1.12",
+    "SourceMod >= 1.12"
+  ]
+}

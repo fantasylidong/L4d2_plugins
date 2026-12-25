@@ -1,0 +1,19 @@
+"Phrases"
+{
+	"L4DRockLagcomp_WeaponRange"
+	{
+		"en"		"Weapon: %s | Range: %.2f"
+	}
+	"L4DRockLagcomp_RockHealth"
+	{
+		"en"		"Rock health: %d\\%"
+	}
+	"L4DRockLagcomp_EntityLocation"
+	{
+		"en"		"Entity %s (%d) is at location: (%.2f, %.2f, %.2f)"
+	}
+	"L4DRockLagcomp_WeaponRangeDamageRockHealth"
+	{
+		"en"		"Weapon: %s | Range: %.2f | Damage: %.1f | Rock health: %.1f%%"
+	}
+}

@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"		"<{olive}Horde{default}>"
+	}
+	"TankPlay"
+	{
+		"en"		"Horde has {blue}paused{default} due to tank in play! Progressing by {blue}%0.1f%%{default} will start the horde."
+	}
+	"UntilHordeStarts"
+	{
+		"en"		"{blue}%0.1f%%{default} left until horde starts..."
+	}
+	"HordeResumed"
+	{
+		"en"		"Horde has {blue}resumed{default} at {green}%i%% strength{default}, pushing will increase the horde."
+	}
+	"HordeStrength"
+	{
+		"en"		"Horde is at {green}%i%% strength{default}..."
+	}
+	"HordeVeryStrength"
+	{
+		"en"		"{red}Survivors have pushed too far{default}, horde is at {green}100%% strength{default}!"
+	}
+	"L4D2TankHordeMonitor_HordeZombieWaveTemporarilySuspended"
+	{
+		"en"		"<{olive}Horde{default}> The zombie wave is temporarily suspended due to the presence of Tank {blue}{default}! If you continue forward {blue}%0.1f%%{default}, the zombie wave will start again."
+	}
+	"L4D2TankHordeMonitor_HordeNoteWaveZombiesStarted"
+	{
+		"en"		"<{olive}Horde{default}> Please note! The wave of zombies has started again with the remaining {blue}%0.1f%%{default} journey..."
+	}
+	"L4D2TankHordeMonitor_HordeZombieTideRestoredCurrent"
+	{
+		"en"		"<{olive}Horde{default}> The zombie tide has {blue} restored to {default}. The current strength is {green}%i%%. Continuing to advance will increase the intensity of the zombie tide."
+	}
+	"L4D2TankHordeMonitor_HordeCurrentZombieWaveIntensity"
+	{
+		"en"		"<{olive}Horde{default}> The current zombie wave is {green}%i%% intensity {default}..."
+	}
+	"L4D2TankHordeMonitor_HordeSurvivorsAdvancedTooFar"
+	{
+		"en"		"<{olive}Horde{default}> The survivors advanced too far, and the intensity of the zombie wave was changed to {green}100%% {default}!"
+	}
+}

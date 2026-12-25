@@ -1,0 +1,37 @@
+{
+  "id": "ANNE-AI-11",
+  "slug": "si_target_limit",
+  "name_cn": "单生还者特感集火与被控数量上限保护",
+  "name_en": "Special Infected Per-Survivor Target Limit",
+  "category": "ai-spawn",
+  "type": "plugin",
+  "version": "2.1",
+  "author": "东 (fantasylidong / morzlee)",
+  "origin": "self-authored",
+  "summary": "限制同一名生还者同时被多少只特感锁定追击，满额目标自动联动刷特器与选靶系统分流仇恨，避免多特模式下单人被十特瞬间蒸发。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "SI_Target_limit.sp",
+      "smx": "SI_Target_limit.smx"
+    }
+  ],
+  "public_includes": [
+    "include/si_target_limit.inc"
+  ],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-AI-01",
+    "ANNE-AI-10"
+  ]
+}

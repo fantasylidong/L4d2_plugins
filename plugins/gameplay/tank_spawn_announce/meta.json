@@ -1,0 +1,41 @@
+{
+  "id": "ANNE-GP-02",
+  "slug": "tank_spawn_announce",
+  "name_cn": "Tank 生成音效与多通道警告提示",
+  "name_en": "Tank Spawn Sound & Alert",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "1.0.1.1",
+  "author": "夜羽真白 (AnneHappy 多语言增强)",
+  "origin": "self-authored",
+  "summary": "在 Tank 刷新登场时向全服播放标志性警报音效并按指定 UI 通道推送真人/AI Tank 警告提示。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_tank_announce.sp",
+      "smx": "l4d2_tank_announce.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/l4d2_tank_announce.phrases.txt",
+    "translations/es/l4d2_tank_announce.phrases.txt",
+    "translations/jp/l4d2_tank_announce.phrases.txt",
+    "translations/ko/l4d2_tank_announce.phrases.txt",
+    "translations/l4d2_tank_announce.phrases.txt",
+    "translations/pt/l4d2_tank_announce.phrases.txt",
+    "translations/vi/l4d2_tank_announce.phrases.txt",
+    "translations/zho/l4d2_tank_announce.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-01",
+    "ANNE-GP-03"
+  ]
+}

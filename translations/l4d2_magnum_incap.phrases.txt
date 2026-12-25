@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"L4D2MagnumIncap_ClientWeapon"
+	{
+		"en"		"client %d -> weapon %s"
+	}
+}

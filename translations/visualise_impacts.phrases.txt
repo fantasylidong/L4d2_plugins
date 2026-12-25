@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"VisualiseImpacts_NoteUseCommandRemovedecalsClient"
+	{
+		"en"		"[Note] Clients can use `r_removedecals` to clean up old decals."
+	}
+}

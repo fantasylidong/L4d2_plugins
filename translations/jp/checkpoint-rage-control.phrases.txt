@@ -1,0 +1,15 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{green}!{default}]"
+	}
+	"LoseFrustration"
+	{
+		"jp"		"{red}Tank{default} すべての生存者が {olive} セーフ ルーム {default} にいる場合でも、{green} は徐々に {default} の制御を失います。"
+	}
+	"KeepFrustration"
+	{
+		"jp"		"{red}Tank{default} {green} は、生存者全員が {olive} セーフ ルーム {default} にいる場合、{default} の制御を失いません。"
+	}
+}

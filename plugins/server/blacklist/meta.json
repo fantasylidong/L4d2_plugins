@@ -1,0 +1,51 @@
+{
+  "id": "ANNE-SRV-36",
+  "slug": "blacklist",
+  "name_cn": "玩家双向黑名单与同服隔离系统",
+  "name_en": "L4D2 Player Mutual Blacklist",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.3.1",
+  "author": "morzlee / AnneHappy",
+  "origin": "self-authored",
+  "summary": "基于 MySQL/SQLite 持久化的玩家自助拉黑与双向同服隔离插件：支持普通玩家/管理员分级名额、加入自动检测踢出、可视化菜单 (!blmenu) 及与全服聊天屏蔽列表共享数据表。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_blacklist.sp",
+      "smx": "l4d2_blacklist.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/l4d2_blocklist.phrases.txt",
+    "translations/jp/l4d2_blocklist.phrases.txt",
+    "translations/ko/l4d2_blocklist.phrases.txt",
+    "translations/l4d2_blocklist.phrases.txt",
+    "translations/vi/l4d2_blocklist.phrases.txt",
+    "translations/zho/l4d2_blocklist.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/databases.cfg.example",
+    "configs/sql/player_blocks.sql"
+  ],
+  "extra_files": [],
+  "required_extensions": [
+    "dbi.mysql / dbi.sqlite (SourceMod Built-in)"
+  ],
+  "optional_dependencies": [
+    "ANNE-SRV-01"
+  ],
+  "optional_extensions": [
+    "ANNE-SRV-01 (anne_db 异步数据库连接中心)",
+    "ANNE-SRV-39 (global_chat 共享 player_blocks 表过滤跨服发言)"
+  ],
+  "related_items": [
+    "ANNE-SRV-01",
+    "ANNE-SRV-39"
+  ]
+}

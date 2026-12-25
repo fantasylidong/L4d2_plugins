@@ -1,0 +1,53 @@
+{
+  "id": "ANNE-AI-01",
+  "slug": "infected_control",
+  "name_cn": "Anne 有向路网智能刷特核心控制器",
+  "name_en": "Anne Directed-Nav Infected Spawn Controller",
+  "category": "ai-spawn",
+  "type": "plugin",
+  "version": "2.6.8",
+  "author": "东 (fantasylidong), Caibiii, 夜羽真白, Paimon-Kawaii, fdxx (inspiration)",
+  "origin": "self-authored",
+  "summary": "基于有向 Nav 路网距离场、视线遮挡与动态压力波次的多特智能刷特控制器，内置内鬼模式、反拖步外圈诱敌与性能遥测，缺 C++ 加速扩展时自动降级纯 SP 路径。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "infected_control.sp",
+      "smx": "infected_control.smx"
+    }
+  ],
+  "public_includes": [
+    "include/infected_control.inc",
+    "include/treeutil.inc"
+  ],
+  "gamedata": [
+    "gamedata/infected_control.txt"
+  ],
+  "translations": [
+    "translations/infected_control.phrases.txt",
+    "translations/chi/infected_control.phrases.txt",
+    "translations/jp/infected_control.phrases.txt",
+    "translations/ko/infected_control.phrases.txt",
+    "translations/vi/infected_control.phrases.txt",
+    "translations/zho/infected_control.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "ANNE-EXT-03 (anne_spawn_accel >= 1.7.2，强烈推荐，缺失时自动回退纯 SP 找点与射线)"
+  ],
+  "related_items": [
+    "ANNE-EXT-03",
+    "ANNE-AI-02",
+    "ANNE-AI-03",
+    "ANNE-AI-10",
+    "ANNE-AI-11",
+    "ANNE-GP-31"
+  ]
+}

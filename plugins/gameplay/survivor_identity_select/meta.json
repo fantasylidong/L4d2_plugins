@@ -1,0 +1,40 @@
+{
+  "id": "ANNE-GP-41",
+  "slug": "survivor_identity_select",
+  "name_cn": "八人跨代生还者角色选择、互换与管理员喜好系统",
+  "name_en": "All-Round Survivor Identity Select (sm_csm / sm_cpref)",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "1.0.0",
+  "author": "DeatChaos25, Mi123456, Merudo, Lux, SilverShot, $atanic $pirit, Easy, DeepSeek, AnneHappy (东)",
+  "origin": "adapted",
+  "summary": "模块化八人生还者选角核心，支持 !csm 安全区换角、Bot/真人双向角色互换申请、跨代角色权限限制及软联动 rpg 的管理员多优先级喜好自动分配。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "All_round_survivor_identity_select.sp",
+      "smx": "All_round_survivor_identity_select.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/All_round_survivor_identity_select.txt"
+  ],
+  "translations": [
+    "translations/All_round_survivor_identity_select.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-42",
+    "ANNE-GP-43",
+    "ANNE-GP-44",
+    "ANNE-GP-45"
+  ]
+}

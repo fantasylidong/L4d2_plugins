@@ -1,0 +1,44 @@
+{
+  "id": "ANNE-SRV-01",
+  "slug": "anne_db",
+  "name_cn": "Anne 异步数据库连接中心",
+  "name_en": "Anne DB Connection Hub",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.0.0",
+  "author": "morzlee",
+  "origin": "self-authored",
+  "summary": "全服 MySQL 数据库连接共享中心，按物理目标去重连接、统一 utf8mb4 字符集、异步代数重连与定时保活。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "anne_db.sp",
+      "smx": "anne_db.smx"
+    }
+  ],
+  "public_includes": [
+    "include/anne_db.inc"
+  ],
+  "gamedata": [],
+  "translations": [],
+  "configs": [
+    "configs/sourcemod/databases.cfg.example"
+  ],
+  "required_extensions": [
+    "dbi.mysql (SourceMod Built-in)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-SRV-07",
+    "ANNE-SRV-36",
+    "ANNE-SRV-38",
+    "ANNE-SRV-39",
+    "ANNE-SRV-45",
+    "ANNE-STA-01",
+    "ANNE-STA-03"
+  ],
+  "extra_files": []
+}

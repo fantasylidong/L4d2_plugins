@@ -1,0 +1,99 @@
+"Phrases"
+{
+	"RYGive_TryingKickDeadInfectedRobot"
+	{
+		"chi"		"尝试踢出死亡的感染机器人..."
+	}
+	"RYGive_KickedBots"
+	{
+		"chi"		"踢掉 %i 机器人。"
+	}
+	"RYGive_AdminSpawnedInfected"
+	{
+		"chi"		"{lightgreen}管理员{default}[{olive}%N{default}]刷出一只{olive}%s"
+	}
+	"RYGive_FriendlyDamageCoefficientResetDefault"
+	{
+		"chi"		"友伤系数已被重置为默认值"
+	}
+	"RYGive_FriendlyDamageCoefficientSet"
+	{
+		"chi"		"{default}友伤系数已被设置为 {green}%.1f"
+	}
+	"RYGive_FailedObtainCrosshairPositionTry"
+	{
+		"chi"		"获取准心处位置失败! 请重新尝试."
+	}
+	"RYGive_ImmuneDamage"
+	{
+		"chi"		"{green}已%s {olive}%N {default}的伤害免疫"
+	}
+	"RYGive_TargetPlayerExpired"
+	{
+		"chi"		"目标玩家已失效"
+	}
+	"RYGive_ImmuneSpecialSenseControl"
+	{
+		"chi"		"{green}%s {olive}%N 已免疫特感控制"
+	}
+	"RYGive_OnlySurvivorsCanIdle"
+	{
+		"chi"		"只有生还者才能进行闲置"
+	}
+	"RYGive_Survival"
+	{
+		"chi"		"生还已满"
+	}
+	"RYGive_NumberInfectedPeopleFull"
+	{
+		"chi"		"感染者已满"
+	}
+	"RYGive_TraitorModeInfectedTeamRestricted"
+	{
+		"chi"		"内鬼模式开启时，免疫等级小于等于 90 的管理员不能将玩家切换到感染者队伍。"
+	}
+	"RYGive_PlayerAlreadyTargetTeam"
+	{
+		"chi"		"玩家已在目标队伍中"
+	}
+	"RYGive_AllPlayersWeaponManeuverabilitySet"
+	{
+		"chi"		"{olive}所有玩家 {default}的武器操纵性已被设置为 {green}%.1fx"
+	}
+	"RYGive_WeaponManeuverabilitySet"
+	{
+		"chi"		"{olive}%N {default}的武器操纵性已被设置为 {green}%.1fx"
+	}
+	"RYGive_SelfNoFFEnabled"
+	{
+		"chi"		"{default}[{green}RYGive{default}] 已{green}关闭{default}你对队友的友伤（自伤保留，仅当前会话有效）。"
+	}
+	"RYGive_SelfNoFFDisabled"
+	{
+		"chi"		"{default}[{green}RYGive{default}] 已{olive}恢复{default}你对队友的友伤。"
+	}
+	"RYGive_SelfNoFFModeRestricted"
+	{
+		"chi"		"{default}[{green}RYGive{default}] 仅 PVE/合作/Anne 模式支持关闭自身友伤（对抗/清道夫模式已禁用）。"
+	}
+	"RYGive_SelfNoFFNoAccess"
+	{
+		"chi"		"{default}[{green}RYGive{default}] 你没有权限开关自身友伤。"
+	}
+	"RYGive_SelfNoFFUsage"
+	{
+		"chi"		"{default}[{green}RYGive{default}] 用法：{olive}!noff [on|off]{default}"
+	}
+	"RYGive_UpgradePackRoundLimitReached"
+	{
+		"chi"		"{default}[{green}RYGive{default}] 本回合刷弹药包次数已达上限 {olive}{1}{default} 次。"
+	}
+	"RYGive_UpgradePackSingleTargetOnly"
+	{
+		"chi"		"{default}[{green}RYGive{default}] 弹药包仅支持单人逐个发放。"
+	}
+	"RYGive_SpecialAmmoRestricted"
+	{
+		"chi"		"{default}[{green}RYGive{default}] 普通管理员不能直接刷燃烧/高爆子弹，请改用弹药包。"
+	}
+}

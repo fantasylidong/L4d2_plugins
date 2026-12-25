@@ -1,0 +1,58 @@
+"Phrases"
+{
+	"ERROR"
+	{
+		"en"		"Failed to retrieve your playtime"
+	}
+	"PRIVATEPROFILE"
+	{
+		"en"		"You need to make your steam community profile public so we can extract your playtime"
+	}
+	"REJECTED"
+	{
+		"#format"	"{1:.1f},{2:.1f},{3:.1f}"
+		"en"		"You need to have at least play {1} hours in myserverhours ,{2} hours  of total playtime and  total playtime minus your last two weeks playtime more than {3} hours  to be able to join this server"
+	}
+	"EXCLUDED"
+	{
+		"#format"	"{1:s}"
+		"en"		"SteamId {1} added to the exclude list"
+	}
+	"INCLUDED"
+	{
+		"#format"	"{1:s}"
+		"en"		"SteamId {1} removed from the exclude list"
+	}
+	"PRIMENEEDED"
+	{
+		"en"		"You need to have a prime status to be able to play on this server"
+	}
+	"Veterans_PlayerDurationDetectionNotMeet"
+	{
+		"en"		"{default}[{green}Playtime Check{default}] You do not meet the playtime requirement and may only spectate."
+	}
+	"Veterans_PlayerTimeDetectionPlayerTotal"
+	{
+		"en"		"{default}[{green}Playtime Check{default}] Player {blue}%N{default} total playtime: {green}%.1f hours{default} (actual: {green}%.1f hours{default}); playtime in this server group: {green}%.1f hours{default}."
+	}
+	"Veterans_PlayerTimeDetectionPlayerPlaying"
+	{
+		"en"		"{default}[{green}Playtime Check{default}] Player {blue}%N{default} playtime: {green}unknown{default}; playtime in this server group: {green}%.1f hours{default}."
+	}
+	"Veterans_PlayerDurationDetectionAdministratorExempt"
+	{
+		"en"		"{default}[{green} player duration detection {default}] Administrator {blue}%N {default} is exempt from duration detection."
+	}
+	"Veterans_PlayerDurationDetectionPlayerGame"
+	{
+		"en"		"{default}[{green}Playtime Check{default}] Player {blue}%N{default} does not meet the playtime requirement for this server group, but is in the Telecom server group and may play normally."
+	}
+	"Veterans_PlayerTimeDetectionPlayerGame"
+	{
+		"en"		"{default}[{green}Playtime Check{default}] Player {blue}%N{default} does not meet the playtime requirement for this server group, but is in the Telecom server group and may only spectate."
+	}
+	"Veterans_PlayerTimeDetectionPlayerGameTime"
+	{
+		"en"		"{default}[{green}Playtime Check{default}] Player {blue}%N{default} does not meet the playtime requirement for this server group and is not in the Telecom server group, so they have been moved out automatically."
+	}
+}

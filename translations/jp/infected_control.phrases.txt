@@ -1,0 +1,337 @@
+"Phrases"
+{
+	"InfectedControl_ICFailedObtainCrosshairHit"
+	{
+		"jp"		"{green}[IC]{default} 十字線のヒット位置を取得できませんでした。"
+	}
+	"InfectedControl_ICNoNavAreaNearby"
+	{
+		"jp"		"{green}[IC]{default} 近くに NavArea がありません。"
+	}
+	"InfectedControl_ICNavidBucketCalculationReturn"
+	{
+		"jp"		"{green}[IC]{default} navid=%d バケット=%d(計算) / %d(戻り) フラグ=%s"
+	}
+	"InfectedControl_ICNavidBucketReturnFlag"
+	{
+		"jp"		"{green}[IC]{default} navid=%d バケット=N/A / %d(戻り) フラグ=%s"
+	}
+	"InfectedControl_ICNavCanGenerateTotal"
+	{
+		"jp"		"{green}[IC]{default} Nav %d {olive}生成可能{default} | 合計スコア: {lightgreen}%.1f{default} | 詳細はコンソールを確認"
+	}
+	"InfectedControl_ICNavCannotGenerateSee"
+	{
+		"jp"		"{green}[IC]{default} Nav %d {lightgreen}生成不可{default} | 詳細はコンソールを確認"
+	}
+	"InfectedControl_TraitorUsage"
+	{
+		"jp"		"{green}[IC]{default} 使い方: !it でトレイター種類メニューを開く。!it [random|smoker|boomer|hunter|spitter|jockey|charger] で直接登録。!itcancel でウェーブ解放前に取り消せます。"
+	}
+	"InfectedControl_TraitorMenuTitle"
+	{
+		"jp"		"トレイターの種類を選択"
+	}
+	"InfectedControl_TraitorMenuRandom"
+	{
+		"jp"		"有効な種類からランダム"
+	}
+	"InfectedControl_TraitorMenuCancel"
+	{
+		"jp"		"登録を取り消す"
+	}
+	"InfectedControl_TraitorLimitReached"
+	{
+		"jp"		"{green}[IC]{default} このラウンドのトレイター登録回数を使い切りました（%d）。"
+	}
+	"InfectedControl_TraitorClassLimitReached"
+	{
+		"jp"		"{green}[IC]{default} このラウンドで {olive}%s{default} を使用できる上限（%d 回）に達しました。"
+	}
+	"InfectedControl_TraitorSameClassConsecutive"
+	{
+		"jp"		"{green}[IC]{default} 管理者は {olive}%s{default} を連続してプレイできません。別の特殊感染者を選んでください。"
+	}
+	"InfectedControl_TraitorQuotaDbUnavailable"
+	{
+		"jp"		"{green}[IC]{default} トレイター回数データベースを利用できません。"
+	}
+	"InfectedControl_TraitorPublicStatsUnavailable"
+	{
+		"jp"		"{green}[IC]{default} l4d_stats のスコアがまだ読み込まれていません。一般プレイヤーはしばらくしてから再試行してください。"
+	}
+	"InfectedControl_TraitorPublicScoreRequired"
+	{
+		"jp"		"{green}[IC]{default} 一般プレイヤーがトレイターに登録するには {olive}%d{default} ポイント以上必要です。現在は {olive}%d{default} ポイントです。"
+	}
+	"InfectedControl_TraitorQuotaExhausted"
+	{
+		"jp"		"{green}[IC]{default} 本日のトレイター回数を使い切りました（{olive}%d{default}/{olive}%d{default}）。明日リセットされます。"
+	}
+	"InfectedControl_TraitorRootCvarOnly"
+	{
+		"jp"		"{green}[IC]{default} {olive}%s{default} を変更できるのは root 管理者だけです。"
+	}
+	"InfectedControl_TraitorNoDamagePunished"
+	{
+		"jp"		"{green}[IC]{default} 次の特殊感染者ウェーブが解放されるまでに生存者へのダメージまたは有効な攻撃が記録されなかったため、トレイターの役割を解除し AI がこの SI を引き継ぎます。"
+	}
+	"InfectedControl_TraitorNoDamageBlockApplied"
+	{
+		"jp"		"{green}[IC]{default} 次の %d 回の特殊感染者ウェーブではトレイターになれません。"
+	}
+	"InfectedControl_TraitorDamageSummary"
+	{
+		"jp"		"{green}[IC]{default} 今回のトレイターで生存者に {olive}%d{default} ダメージを与えました。"
+	}
+	"InfectedControl_TraitorWaveBlockedNoDamage"
+	{
+		"jp"		"{green}[IC]{default} 前回のトレイターでダメージを与えなかったため、あと %d 回の特殊感染者ウェーブが終わるまでトレイターになれません。"
+	}
+	"InfectedControl_TraitorPenaltyNoDamageWarning"
+	{
+		"jp"		"{green}[IC]{default} ペナルティ警告：次の特殊感染者ウェーブが解放されるまでに生存者へダメージまたは有効な攻撃を与えてください。"
+	}
+	"InfectedControl_TraitorPenaltyNoDamageBlock"
+	{
+		"jp"		"{green}[IC]{default} できなければ役割を解除して AI が引き継ぎ、次の %d 回の特殊感染者ウェーブではトレイターになれません。"
+	}
+	"InfectedControl_TraitorPenaltyTankDamageWarning"
+	{
+		"jp"		"{green}[IC]{default} Tank 警告：トレイター Tank は生存者に少なくとも {olive}%d{default} ダメージを与えてください。"
+	}
+	"InfectedControl_TraitorPenaltyTankDamageBlock"
+	{
+		"jp"		"{green}[IC]{default} できなければ Tank トレイターは {olive}%d{default} 日間無効です。"
+	}
+	"InfectedControl_TraitorTankBlocked"
+	{
+		"jp"		"{green}[IC]{default} Tank トレイターはあと約 {olive}%d{default} 分ブロックされています。"
+	}
+	"InfectedControl_TraitorTankDamagePunished"
+	{
+		"jp"		"{green}[IC]{default} 今回のトレイター Tank は生存者に {olive}%d{default}/{olive}%d{default} ダメージを与えました。"
+	}
+	"InfectedControl_TraitorTankBlockApplied"
+	{
+		"jp"		"{green}[IC]{default} Tank トレイターは {olive}%d{default} 日間無効です。"
+	}
+	"InfectedControl_TraitorNextWaveRegistered"
+	{
+		"jp"		"{green}[IC]{default} 次ウェーブのトレイター：{olive}%s{default} が {olive}%s{default} で登録しています。"
+	}
+	"InfectedControl_TraitorNextWaveNone"
+	{
+		"jp"		"{green}[IC]{default} 次ウェーブに登録されたトレイターはいません。"
+	}
+	"InfectedControl_TraitorBhopEnabled"
+	{
+		"jp"		"{green}[IC]{default} トレイターの自動連続ジャンプが有効です。SPACE を押し続けて連続ジャンプできます。"
+	}
+	"InfectedControl_TraitorDisabled"
+	{
+		"jp"		"{green}[IC]{default} トレイターモードは無効です。"
+	}
+	"InfectedControl_TraitorSpectatorsOnly"
+	{
+		"jp"		"{green}[IC]{default} トレイターモードに登録できるのは観戦者または感染者チームのプレイヤーだけです。"
+	}
+	"InfectedControl_TraitorUnsupportedClass"
+	{
+		"jp"		"{green}[IC]{default} 未対応のトレイター種類です。"
+	}
+	"InfectedControl_TraitorClassDisabled"
+	{
+		"jp"		"{green}[IC]{default} 現在のスポーン設定では、その特殊感染者は無効です。"
+	}
+	"InfectedControl_TraitorNoEnabledClass"
+	{
+		"jp"		"{green}[IC]{default} トレイターに使える有効な特殊感染者がありません。"
+	}
+	"InfectedControl_TraitorWindowClosed"
+	{
+		"jp"		"{green}[IC]{default} このウェーブのトレイター登録は締め切られました。"
+	}
+	"InfectedControl_TraitorAlreadyRegistered"
+	{
+		"jp"		"{green}[IC]{default} すでにトレイターを 1 種類登録しています。変更する場合は、先に現在の登録を取り消してください。"
+	}
+	"InfectedControl_TraitorQueued"
+	{
+		"jp"		"{green}[IC]{default} トレイター {olive}%s{default} として登録しました。"
+	}
+	"InfectedControl_TraitorNextQueued"
+	{
+		"jp"		"{green}[IC]{default} 次回のトレイターとして {olive}%s{default} を登録しました。現在の特殊感染者が死亡すると待機列に入ります。"
+	}
+	"InfectedControl_TraitorWaiting"
+	{
+		"jp"		"{green}[IC]{default} トレイター {olive}%s{default} として待機中です（%d番目）。"
+	}
+	"InfectedControl_TraitorWaitPromoted"
+	{
+		"jp"		"{green}[IC]{default} トレイター枠が空きました。{olive}%s{default} として登録されました。"
+	}
+	"InfectedControl_TraitorPending"
+	{
+		"jp"		"{green}[IC]{default} ゴースト状態になりました。次の特殊感染者ウェーブ更新を待ってください。"
+	}
+	"InfectedControl_TraitorTankWatching"
+	{
+		"jp"		"{green}[IC]{default} Tank の登録が有効です。新しい AI Tank が自然出現すると操作権が自動的に移ります。"
+	}
+	"InfectedControl_TraitorWaveCountdown"
+	{
+		"jp"		"{green}[IC]{default} AI 特殊感染者は約 {olive}%d{default} 秒後に更新されます。"
+	}
+	"InfectedControl_TraitorWaveMayExtend"
+	{
+		"jp"		"{green}[IC]{default} 今のうちに出現位置を探してください。生存者の停滞でこのウェーブと出現解除が遅れることがあります。"
+	}
+	"InfectedControl_TraitorReadyCountdown"
+	{
+		"jp"		"最短出現：%d 秒（停滞で延長される場合あり）"
+	}
+	"InfectedControl_TraitorWaveExtended"
+	{
+		"jp"		"{green}[IC]{default} 生存者が有利な位置で停滞しています。ウェーブが解放されるまで出現できません。"
+	}
+	"InfectedControl_TraitorWaveExtendedHint"
+	{
+		"jp"		"生存者の停滞により出現が遅延中"
+	}
+	"InfectedControl_TraitorSpawnWindow"
+	{
+		"jp"		"{green}[IC]{default} 特殊感染者の更新時点です。{olive}%d{default} 秒以内に自分で出現してください。"
+	}
+	"InfectedControl_TraitorSpawnCountdown"
+	{
+		"jp"		"今すぐ出現：残り %d 秒"
+	}
+	"InfectedControl_TraitorTankSpawnWindow"
+	{
+		"jp"		"{green}[IC]{default} Tank の出現時間です。{olive}%d{default} 秒間、AI Tank の生成と操作権の移行を試みます。"
+	}
+	"InfectedControl_TraitorTankSpawnCountdown"
+	{
+		"jp"		"Tank の出現待ち：残り %d 秒"
+	}
+	"InfectedControl_TraitorSpawnExpired"
+	{
+		"jp"		"{green}[IC]{default} 時間内に出現しなかったため、AI 特殊感染者がこの枠を使います。"
+	}
+	"InfectedControl_TraitorWaitForWave"
+	{
+		"jp"		"{green}[IC]{default} 通常の特殊感染者ウェーブを待ってから出現してください。"
+	}
+	"InfectedControl_TraitorSpawnAllowed"
+	{
+		"jp"		"{green}[IC]{default} 通常のゴースト規則で出現できます。"
+	}
+	"InfectedControl_TraitorReghostBlocked"
+	{
+		"jp"		"{green}[IC]{default} トレイターは出現後、死亡するまで戦う必要があります。生存者から離れてゴースト状態に戻り、再出現することはできません。"
+	}
+	"InfectedControl_TraitorNoSlot"
+	{
+		"jp"		"{green}[IC]{default} 利用できるトレイター枠がありません。"
+	}
+	"InfectedControl_TraitorNotQueued"
+	{
+		"jp"		"{green}[IC]{default} トレイターとして登録していません。"
+	}
+	"InfectedControl_TraitorCancelled"
+	{
+		"jp"		"{green}[IC]{default} トレイター登録を取り消しました。"
+	}
+	"InfectedControl_TraitorCancelledJoinedSurvivor"
+	{
+		"jp"		"{green}[IC]{default} 生存者チームに参加したため、トレイター登録をキャンセルしました。"
+	}
+	"InfectedControl_TraitorTankTookSlot"
+	{
+		"jp"		"{green}[IC]{default} Tank が共有トレイター枠を使用しました。あなたの {olive}%s{default} は AI が引き継ぎ、消費済みの日次枠は返却されました。"
+	}
+	"InfectedControl_TraitorTankCancelledSlot"
+	{
+		"jp"		"{green}[IC]{default} Tank が共有トレイター枠を使用しました。未出現の {olive}%s{default} 登録は取り消され、日次枠は消費されていません。"
+	}
+	"InfectedControl_TraitorSpawned"
+	{
+		"jp"		"{green}[IC]{default} トレイター {olive}%s{default} として出現しました。"
+	}
+	"InfectedControl_TraitorFailed"
+	{
+		"jp"		"{green}[IC]{default} トレイターの生成または操作権の移行に失敗しました。"
+	}
+	"InfectedControl_TraitorClassSmoker"
+	{
+		"jp"		"Smoker"
+	}
+	"InfectedControl_TraitorClassBoomer"
+	{
+		"jp"		"Boomer"
+	}
+	"InfectedControl_TraitorClassHunter"
+	{
+		"jp"		"Hunter"
+	}
+	"InfectedControl_TraitorClassSpitter"
+	{
+		"jp"		"Spitter"
+	}
+	"InfectedControl_TraitorClassJockey"
+	{
+		"jp"		"Jockey"
+	}
+	"InfectedControl_TraitorClassCharger"
+	{
+		"jp"		"Charger"
+	}
+	"InfectedControl_TraitorClassTank"
+	{
+		"jp"		"Tank"
+	}
+
+	"InfectedControl_TraitorWaveStatusReserved"
+	{
+		"jp"		"{green}[IC]{default} トレイター予約枠: %d"
+	}
+	"InfectedControl_NavCacheRebuildStarted"
+	{
+		"jp"		"[IC] Nav グラフとエリア別進行度キャッシュを再構築しています。"
+	}
+	"InfectedControl_WaveStatusNotStarted"
+	{
+		"jp"		"[IC] スポーンシステムはまだ開始されていません。"
+	}
+	"InfectedControl_WaveStatusState"
+	{
+		"jp"		"[IC] ウェーブ決定器の状態: %s"
+	}
+	"InfectedControl_WaveStatusWaveIndex"
+	{
+		"jp"		"  ウェーブ番号: %d"
+	}
+	"InfectedControl_WaveStatusElapsed"
+	{
+		"jp"		"  経過時間: %.1f秒"
+	}
+	"InfectedControl_WaveStatusSiCount"
+	{
+		"jp"		"  特殊感染者: %d/%d"
+	}
+	"InfectedControl_WaveStatusAntiBaitHold"
+	{
+		"jp"		"  Anti-Bait: ホールド中"
+	}
+	"InfectedControl_WaveStatusAntiBaitRelease"
+	{
+		"jp"		"  Anti-Bait: ウェーブ解放"
+	}
+	"InfectedControl_NavDebugNotCompiled"
+	{
+		"jp"		"[IC] Nav デバッグコマンドはコンパイルされていません。必要な場合は DEBUG_NAV で再コンパイルしてください。"
+	}
+
+}

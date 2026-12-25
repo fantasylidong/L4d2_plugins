@@ -1,0 +1,41 @@
+{
+  "id": "ANNE-STA-15",
+  "slug": "realtime_stats",
+  "name_cn": "对抗实时高光与回合战况统计",
+  "name_en": "L4D2 Realtime Stats",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "1.2.3",
+  "author": "Griffin, Philogl, Sir, A1m`",
+  "origin": "adapted",
+  "summary": "药役与对抗模式下的空爆、秒妹、撞车与回合攻防高光数据实时统计播报插件（多语言支持）。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_stats.sp",
+      "smx": "l4d2_stats.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/l4d2_stats.phrases.txt",
+    "translations/chi/l4d2_stats.phrases.txt",
+    "translations/zho/l4d2_stats.phrases.txt",
+    "translations/es/l4d2_stats.phrases.txt",
+    "translations/jp/l4d2_stats.phrases.txt",
+    "translations/ko/l4d2_stats.phrases.txt",
+    "translations/pt/l4d2_stats.phrases.txt",
+    "translations/vi/l4d2_stats.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-STA-14",
+    "ANNE-STA-16"
+  ]
+}

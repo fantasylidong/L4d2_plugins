@@ -1,0 +1,16 @@
+"Phrases"
+{
+	"L4D2AILadderBoost_LadderAccelerationGetLadderAcceleration"
+	{
+		"en"		"[Ladder acceleration] %s Get ladder acceleration"
+	}
+	"L4D2AILadderBoost_LadderAccelerationRestoreOriginalSpeed"
+	{
+		"en"		"[Ladder acceleration] %s restore original speed"
+	}
+	"L4D2AILadderBoost_DebugTankMultiplier"
+	{
+		"#format"	"{1:.1f}"
+		"en"		"Tank multiplier: {1}x"
+	}
+}

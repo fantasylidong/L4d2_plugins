@@ -1,0 +1,19 @@
+"Phrases"
+{
+	"L4DRockLagcomp_WeaponRange"
+	{
+		"zho"		"武器：%s |範圍：%.2f"
+	}
+	"L4DRockLagcomp_RockHealth"
+	{
+		"zho"		"石頭血量: %d\\%"
+	}
+	"L4DRockLagcomp_EntityLocation"
+	{
+		"zho"		"實體 %s (%d) 位於以下位置：(%.2f、%.2f、%.2f)"
+	}
+	"L4DRockLagcomp_WeaponRangeDamageRockHealth"
+	{
+		"zho"		"武器: %s | 範圍: %.2f | 傷害: %.1f | 石頭血量: %.1f%%"
+	}
+}

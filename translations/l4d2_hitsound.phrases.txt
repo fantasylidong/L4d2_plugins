@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"L4D2Hitsound_OverlayIcon"
+	{
+		"en"		"Overlay icon: %s (%s)"
+	}
+	"L4D2Hitsound_CurrentlyNoIconSetsAvailable"
+	{
+		"en"		"There are currently no icon sets available."
+	}
+	"L4D2Hitsound_SoundEffectRange"
+	{
+		"en"		"Sound effect range: %s"
+	}
+	"L4D2Hitsound_IconRange"
+	{
+		"en"		"Icon range: %s"
+	}
+	"L4D2Hitsound_HitsoundSoundEffectPackageFour"
+	{
+		"en"		"[Hitsound] Sound preset %d applied; unavailable sound types were turned off."
+	}
+	"L4D2Hitsound_HitsoundIconSetThreeItems"
+	{
+		"en"		"[Hitsound] Icon set (three items) has been set to: %d - %s"
+	}
+	"L4D2Hitsound_SelectSetSoundEffectSet"
+	{
+		"en"		"Please select a set in \"Sound Effect Set (Player)\" first."
+	}
+	"L4D2Hitsound_HitSoundEffectTurnedSet"
+	{
+		"en"		"Hit sound effect: turned on (Set %d)"
+	}
+	"L4D2Hitsound_HitSoundEffectTurnedOff"
+	{
+		"en"		"Hit sound effect: turned off"
+	}
+	"L4D2Hitsound_KillSoundEffectTurnedSet"
+	{
+		"en"		"Kill sound effect: turned on (Set %d)"
+	}
+	"L4D2Hitsound_KillSoundEffectTurnedOff"
+	{
+		"en"		"Kill sound effect: turned off"
+	}
+	"L4D2Hitsound_HeadshotSoundEffectTurnedSet"
+	{
+		"en"		"Headshot sound effect: turned on (Set %d)"
+	}
+	"L4D2Hitsound_HeadshotSoundEffectTurnedOff"
+	{
+		"en"		"Headshot sound effect: turned off"
+	}
+	"L4D2Hitsound_SelectSuitIconSuitPlayer"
+	{
+		"en"		"Please select a suit in \"Icon Suit (Player)\" first."
+	}
+	"L4D2Hitsound_HitIconTurnedSet"
+	{
+		"en"		"Hit icon: turned on (Set %d)"
+	}
+	"L4D2Hitsound_HitIconClosed"
+	{
+		"en"		"Hit icon: Closed"
+	}
+	"L4D2Hitsound_KillIconTurnedSet"
+	{
+		"en"		"Kill icon: turned on (Set %d)"
+	}
+	"L4D2Hitsound_KillIconClosed"
+	{
+		"en"		"Kill icon: Closed"
+	}
+	"L4D2Hitsound_HeadshotIconTurnedSet"
+	{
+		"en"		"Headshot icon: turned on (Set %d)"
+	}
+	"L4D2Hitsound_HeadshotIconClosed"
+	{
+		"en"		"Headshot icon: Closed"
+	}
+	"L4D2Hitsound_NotPermissionUseMenu"
+	{
+		"en"		"You do not have permission to use this menu."
+	}
+	"L4D2Hitsound_ThreeSoundEffectsAllTurned"
+	{
+		"en"		"Three sound effects: all turned off"
+	}
+	"L4D2Hitsound_HeadshotSoundEffectSet"
+	{
+		"en"		"Headshot sound effect: set to %s"
+	}
+	"L4D2Hitsound_HitSoundEffectSet"
+	{
+		"en"		"Hit sound effect: set to %s"
+	}
+	"L4D2Hitsound_KillSoundEffectSet"
+	{
+		"en"		"Kill sound effect: set to %s"
+	}
+	"L4D2Hitsound_ThreeIconsAllClosed"
+	{
+		"en"		"Three icons: All closed"
+	}
+	"L4D2Hitsound_HeadshotIconSet"
+	{
+		"en"		"Headshot icon: set to %d"
+	}
+	"L4D2Hitsound_HitIconSet"
+	{
+		"en"		"Hit icon: set to %d"
+	}
+	"L4D2Hitsound_KillIconSet"
+	{
+		"en"		"Kill icon: set to %d"
+	}
+	"L4D2Hitsound_HeadKillSoundSet"
+	{
+		"en"		"Headshot-kill sound: set to %s"
+	}
+	"L4D2Hitsound_HeadKillSoundFollow"
+	{
+		"en"		"Headshot-kill sound: follows the regular headshot sound"
+	}
+	"L4D2Hitsound_StackModeFollow"
+	{
+		"en"		"Sound playback mode: follow source (each selected sound source decides whether feedback stacks)"
+	}
+	"L4D2Hitsound_StackModeStack"
+	{
+		"en"		"Sound playback mode: force stacking (every hit/kill rings separately and can overlap in the same frame)"
+	}
+	"L4D2Hitsound_StackModeMerge"
+	{
+		"en"		"Sound playback mode: force merging (at most one sound per frame, priority kill > headshot > hit)"
+	}
+	"L4D2Hitsound_LethalModeFollow"
+	{
+		"en"		"Lethal-frame hit sound: follow the sound set (only sets with lethal_hit=1 also ring the hit sound on the killing shot)"
+	}
+	"L4D2Hitsound_LethalModeOn"
+	{
+		"en"		"Lethal-frame hit sound: force on (the killing shot rings the hit/headshot sound and the kill sound together; needs stacking mode)"
+	}
+	"L4D2Hitsound_LethalModeOff"
+	{
+		"en"		"Lethal-frame hit sound: force off (the killing shot rings the kill sound only)"
+	}
+	"L4D2Hitsound_SetPlaybackPreset"
+	{
+		"en"		"[Hitsound] Applied this set's sound range."
+	}
+	"L4D2Hitsound_SoundEffectRangeSpecial"
+	{
+		"en"		"Sound effect range: Special Infected/Tank only"
+	}
+	"L4D2Hitsound_SoundEffectRangeAll"
+	{
+		"en"		"Sound effect range: all infected"
+	}
+	"L4D2Hitsound_IconRangeSpecial"
+	{
+		"en"		"Icon range: Special Infected/Tank only"
+	}
+	"L4D2Hitsound_IconRangeAll"
+	{
+		"en"		"Icon range: all infected"
+	}
+	"L4D2Hitsound_PreferencesLoading"
+	{
+		"en"		"[Hitsound] Your preferences are still loading. Please try again shortly."
+	}
+	"L4D2Hitsound_ReloadRequested"
+	{
+		"en"		"[Hitsound] Reloading preferences for all online players."
+	}
+}

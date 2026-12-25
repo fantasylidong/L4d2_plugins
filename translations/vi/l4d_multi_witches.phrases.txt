@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"L4DMultiWitches_WitchSpawnedMaxAlive"
+	{
+		"vi"		"%s Witch tạo # %d, giá trị tối đa = %d, còn sống: %i"
+	}
+	"L4DMultiWitches_L4DWitchesStartTimerMin"
+	{
+		"vi"		"[l4d_witches]: Bắt đầu hẹn giờ. Giá trị tối thiểu: %f, giá trị tối đa: %f"
+	}
+	"L4DMultiWitches_L4DWitchesAliveWitches"
+	{
+		"vi"		"[l4d_witches]: Witch còn sống: %i"
+	}
+	"L4DMultiWitches_L4DWitchesTimerTriggered"
+	{
+		"vi"		"[l4d_witches]: Hẹn giờ đã kích hoạt"
+	}
+	"L4DMultiWitches_L4DWitchesTrySpawn"
+	{
+		"vi"		"[l4d_witches]: Cố gắng tạo"
+	}
+}

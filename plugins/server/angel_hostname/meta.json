@@ -1,0 +1,50 @@
+{
+  "id": "ANNE-SRV-18",
+  "slug": "angel_hostname",
+  "name_cn": "Angel 风格服名与特感状态同步",
+  "name_en": "Angel Hostname & SI Status Sync",
+  "category": "server",
+  "type": "plugin",
+  "version": "2022.06.04-anne",
+  "authors": [
+    "我是派蒙啊",
+    "东"
+  ],
+  "origin": "anne-adapted",
+  "decoupled_from": null,
+  "platform": "smx-cross-platform",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "angel_hostname.sp",
+      "smx": "angel_hostname.smx"
+    }
+  ],
+  "dependencies": [],
+  "optional_dependencies": [],
+  "required_extensions": [
+    "SteamWorks"
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [
+    {
+      "src": "l4d2_hostname.txt.example",
+      "dest": "addons/sourcemod/configs/hostname/l4d2_hostname.txt.example"
+    }
+  ],
+  "tags": [
+    "hostname",
+    "angelbeats",
+    "steamworks",
+    "special-infected"
+  ],
+  "summary": "派蒙 AngelBeats 风格端口服名同步与 `[N特/M秒]` 标题后缀及 SteamWorks 游戏描述插件（已修复空指针、句柄泄漏与每帧调用问题）。",
+  "author": "我是派蒙啊, 东",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "optional_extensions": [],
+  "related_items": []
+}

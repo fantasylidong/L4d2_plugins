@@ -1,0 +1,114 @@
+"Phrases"
+{
+	"Usage_Block"
+	{
+		"en"		"Usage: sm_block <#userid|steam64|name>"
+	}
+	"Usage_Unblock"
+	{
+		"en"		"Usage: sm_unblock <#userid|steam64|name>"
+	}
+	"DB_NotReady"
+	{
+		"en"		"[BlockList] Database not ready."
+	}
+	"Resolve_Failed"
+	{
+		"en"		"[BlockList] Target resolve failed. Use #userid / steam64 / name."
+	}
+	"Self_Steam_Failed"
+	{
+		"en"		"[BlockList] Your SteamID cannot be resolved."
+	}
+	"Block_SelfDenied"
+	{
+		"en"		"[BlockList] You cannot block yourself."
+	}
+	"Block_LimitReached"
+	{
+		"#format"	"{1:i}"
+		"en"		"[BlockList] You have reached your block limit ({1})."
+	}
+	"Block_Added"
+	{
+		"#format"	"{1:s}"
+		"en"		"[BlockList] Added block: {1}"
+	}
+	"Block_Failed_Generic"
+	{
+		"en"		"[BlockList] Block operation failed."
+	}
+	"Unblock_Removed"
+	{
+		"en"		"[BlockList] Unblocked."
+	}
+	"Unblock_NotFound"
+	{
+		"en"		"[BlockList] No such block record."
+	}
+	"Unblock_Failed_Generic"
+	{
+		"en"		"[BlockList] Unblock operation failed."
+	}
+	"Query_Failed_Generic"
+	{
+		"en"		"[BlockList] Query failed."
+	}
+	"BlockList_Header"
+	{
+		"#format"	"{1:i}"
+		"en"		"[BlockList] {1} record(s):"
+	}
+	"BlockLimit_Info"
+	{
+		"#format"	"{1:i}"
+		"en"		"[BlockList] Your block limit: {1}"
+	}
+	"Notify_Blocker"
+	{
+		"#format"	"{1:N}"
+		"en"		"[BlockList] Your block prevented {1} from joining."
+	}
+	"Kick_By_Blocked"
+	{
+		"en"		"Someone in this server has blocked you. You cannot join."
+	}
+	"Kick_By_Blocked_With_Blocker"
+	{
+		"#format"	"{1:s}"
+		"en"		"You are blocked by a player in this server (ID: {1}). Join denied."
+	}
+	"Menu_Title"
+	{
+		"en"		"BlockList Menu"
+	}
+	"Menu_BlockOnline"
+	{
+		"en"		"Block/Unblock Online Players"
+	}
+	"Menu_MyBlockList"
+	{
+		"en"		"View/Remove My Blocklist"
+	}
+	"Menu_BlockOnline_Title"
+	{
+		"en"		"Online Players (select to toggle block)"
+	}
+	"Menu_MyBlockList_Title"
+	{
+		"en"		"My Blocklist (select to remove)"
+	}
+	"Target_Left"
+	{
+		"en"		"[BlockList] Target is no longer valid."
+	}
+	"Kick_By_SelfBlocked"
+	{
+		"en"		"You have blocked a player currently in this server. You cannot join."
+	}
+	"Kick_By_SelfBlocked_With_Target"
+	{
+		"#format"	"{1:s}"
+		"en"		"You have blocked a player currently in this server (ID: {1}). Join denied."
+	}
+}

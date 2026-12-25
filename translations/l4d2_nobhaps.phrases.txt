@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"L4D2Nobhaps_SpeedMaxSpeed"
+	{
+		"en"		"Speed: %f {%.02f, %.02f, %.02f}, MaxSpeed: %f"
+	}
+}

@@ -1,0 +1,35 @@
+"Phrases"
+{
+	"L4D2GhostWarp_CommandDisabled"
+	{
+		"vi"		"%s Lệnh này hiện đã bị vô hiệu hóa {green} {default}."
+	}
+	"L4D2GhostWarp_CanUseCommandOftenWait"
+	{
+		"vi"		"%s Bạn không thể sử dụng lệnh này thường xuyên, vui lòng đợi thêm {green}%.01f{default} giây nữa."
+	}
+	"L4D2GhostWarp_NoSurvivorsFound"
+	{
+		"vi"		"Không tìm thấy %s {green} người sống sót {default}!"
+	}
+	"L4D2GhostWarp_EnteredInvalidSurvivorIndex"
+	{
+		"vi"		"%s Bạn đã nhập {green} một chỉ số người sống sót {default} không hợp lệ! %s"
+	}
+	"L4D2GhostWarp_Usage1"
+	{
+		"vi"		"%s Cách sử dụng: {green}%s{default} <1 - %d>"
+	}
+	"L4D2GhostWarp_EnteredWrongSurvivorName"
+	{
+		"vi"		"%s {green} bạn nhập sai tên {default} Người sống sót! %s"
+	}
+	"L4D2GhostWarp_UsageSurvivorName"
+	{
+		"vi"		"%s Cách sử dụng: {green}%s{default} <tên người sống sót>"
+	}
+	"L4D2GhostWarp_SurvivorSpecifiedNotFound"
+	{
+		"vi"		"%s Người sống sót {green} mà bạn đã chỉ định, {default}, không được tìm thấy!"
+	}
+}

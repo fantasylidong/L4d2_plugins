@@ -1,0 +1,52 @@
+{
+  "id": "ANNE-SRV-32",
+  "slug": "specrates",
+  "name_cn": "旁观与战役分级带宽降频控制器",
+  "name_en": "Lightweight Spectating & Coop Bandwidth Limiter",
+  "category": "server",
+  "type": "plugin",
+  "version": "2.0.3",
+  "author": "Visor, lechuga, 东 (merge), morzlee",
+  "origin": "adapted",
+  "summary": "按阵营、旁观人数、中转入口与玩家积分动态调节每客户端 cl_cmdrate/cl_updaterate/rate 及战役 nb_update_frequency，显著降低多旁观与多特服带宽开销。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "specrates.sp",
+      "smx": "specrates.smx"
+    }
+  ],
+  "public_includes": [
+    "include/specrates.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/specrates.phrases.txt",
+    "translations/jp/specrates.phrases.txt",
+    "translations/ko/specrates.phrases.txt",
+    "translations/specrates.phrases.txt",
+    "translations/vi/specrates.phrases.txt",
+    "translations/zho/specrates.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [],
+  "optional_dependencies": [
+    "ANNE-STA-01",
+    "ANNE-SRV-43"
+  ],
+  "optional_extensions": [
+    "ANNE-STA-01 (l4d_stats 积分联动分级提频)",
+    "ANNE-SRV-43 (confoglcompmod 竞技模式检测)",
+    "caster_system (解说白名单免降频)"
+  ],
+  "related_items": [
+    "ANNE-SRV-33",
+    "ANNE-SRV-34",
+    "ANNE-SRV-43",
+    "ANNE-STA-01"
+  ]
+}

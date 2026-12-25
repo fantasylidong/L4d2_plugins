@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"L4D2StuckTankTeleport_RunningTooFastTeleportTank"
+	{
+		"en"		"{lightgreen}%N {green} Running too fast, teleport Tank according to the door threshold."
+	}
+}

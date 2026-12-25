@@ -1,0 +1,34 @@
+{
+  "id": "ANNE-FIX-04",
+  "slug": "fix_pill_pass",
+  "name_cn": "药丸与肾上腺素传递判定修复",
+  "name_en": "Fix Pill & Adrenaline Passing",
+  "category": "fixes",
+  "type": "plugin",
+  "version": "1.2",
+  "author": "Alan, A1m`, Forgetest, Sir, AnneHappy",
+  "origin": "anne-enhanced",
+  "summary": "通过 SourceScramble 消除“交战中无法递药”限制，并用 DHooks 拦截并发递药掉地丢失问题，支持手持药品按 R 键快捷传递。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "fix_pill_pass.sp",
+      "smx": "fix_pill_pass.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/fix_pill_pass.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "dhooks",
+    "sourcescramble"
+  ],
+  "optional_extensions": [],
+  "related_items": []
+}

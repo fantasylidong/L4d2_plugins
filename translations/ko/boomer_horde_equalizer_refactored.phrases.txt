@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"BoomerHordeEqualizer_PassedBiledSurvivor"
+	{
+		"ko"		"%N의 담즙 상태가 %N으로 전송되었습니다."
+	}
+	"BoomerHordeEqualizer_NoLongerBoomedSurvivorCount"
+	{
+		"ko"		"%N의 담즙 상태가 종료되었습니다. (현재 뿌린 사람 수: %i)"
+	}
+	"BoomerHordeEqualizer_BoomedTotal"
+	{
+		"ko"		"%N에 담즙을 뿌렸습니다(총계: %d)"
+	}
+	"BoomerHordeEqualizer_BoomHordeEventBoomedSurvivor"
+	{
+		"ko"		"BoomHorde이벤트[BoomedSurvivorCount]:%i"
+	}
+	"BoomerHordeEqualizer_UncoveredBileEvent"
+	{
+		"ko"		"비생존자 담즙 사건이 감지되었습니다."
+	}
+}

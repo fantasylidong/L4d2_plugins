@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"<{olive}좀비 웨이브{default}>"
+	}
+	"TankPlay"
+	{
+		"ko"		"Tank가 등장 중이라 좀비 웨이브가 {blue}일시 중지{default}되었습니다! {blue}%0.1f%%{default} 더 진행하면 좀비 웨이브가 시작됩니다."
+	}
+	"UntilHordeStarts"
+	{
+		"ko"		"좀비 웨이브 시작까지 {blue}%0.1f%%{default} 남았습니다..."
+	}
+	"HordeResumed"
+	{
+		"ko"		"좀비 웨이브가 {blue}재개{default}되었습니다. 현재 강도는 {green}%i%%{default}이며, 더 진행하면 강도가 증가합니다."
+	}
+	"HordeStrength"
+	{
+		"ko"		"좀비 웨이브 강도는 {green}%i%%{default}..."
+	}
+	"HordeVeryStrength"
+	{
+		"ko"		"{red}생존자들이 너무 멀리 전진했습니다{default}. 좀비 웨이브 강도는 {green}100%%{default}입니다!"
+	}
+	"L4D2TankHordeMonitor_HordeZombieWaveTemporarilySuspended"
+	{
+		"ko"		"<{olive}좀비 웨이브{default}> Tank가 있어서 좀비 웨이브가 일시적으로 {blue}중단{default}되었습니다! {blue}%0.1f%%{default} 더 진행하면 다시 시작됩니다."
+	}
+	"L4D2TankHordeMonitor_HordeNoteWaveZombiesStarted"
+	{
+		"ko"		"<{olive}좀비 웨이브{default}> 주의! 남은 진행도 {blue}%0.1f%%{default} 지점에서 좀비 웨이브가 다시 시작되었습니다..."
+	}
+	"L4D2TankHordeMonitor_HordeZombieTideRestoredCurrent"
+	{
+		"ko"		"<{olive}좀비 웨이브{default}> 좀비 웨이브가 {blue}재개{default}되었습니다. 현재 강도는 {green}%i%%{default}입니다. 계속 전진하면 강도가 증가합니다."
+	}
+	"L4D2TankHordeMonitor_HordeCurrentZombieWaveIntensity"
+	{
+		"ko"		"<{olive}좀비 웨이브{default}> 현재 강도는 {green}%i%%{default}..."
+	}
+	"L4D2TankHordeMonitor_HordeSurvivorsAdvancedTooFar"
+	{
+		"ko"		"<{olive}좀비 웨이브{default}> 생존자들이 너무 멀리 전진해 좀비 웨이브 강도가 {green}100%%{default}로 변경되었습니다!"
+	}
+}

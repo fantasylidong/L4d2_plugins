@@ -1,0 +1,45 @@
+{
+  "id": "ANNE-SRV-13",
+  "slug": "anne_tank_cap_guard",
+  "name_cn": "Anne 多克数量上限守卫与三方终章克规则",
+  "name_en": "Anne Excess AI Tank Guard & Finale Rule",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.1.0",
+  "author": "def075, Caibiii, 东 (Decoupled)",
+  "origin": "self-authored",
+  "summary": "从 server.sp 解耦的 AI Tank 数量守卫：支持同屏超额 AI Tank 自动或手动 (!kicktank) 随机踢除，并在三方图终章自动注入单事件克规则。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "anne_tank_cap_guard.sp",
+      "smx": "anne_tank_cap_guard.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/server.phrases.txt",
+    "translations/jp/server.phrases.txt",
+    "translations/ko/server.phrases.txt",
+    "translations/server.phrases.txt",
+    "translations/vi/server.phrases.txt",
+    "translations/zho/server.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "witch_and_tankifier (ANNE-GP-37)"
+  ],
+  "related_items": [
+    "ANNE-SRV-11",
+    "ANNE-SRV-12",
+    "ANNE-GP-37"
+  ],
+  "extra_files": []
+}

@@ -1,0 +1,11 @@
+"Phrases"
+{
+	"L4D2BlockBotPills_BotBlockPillsPreventedAccidental"
+	{
+		"ko"		"{green}[{default}Bot Block Pills{green}]{default}: 진통제 오용 %N 차단"
+	}
+	"L4D2BlockBotPills_BotBlockPillsBotWants"
+	{
+		"ko"		"{green}[{default}Bot 블록제{green}]{default}: 로봇 {blue}%N{default}는 진통제를 사용하고 싶어합니다. 이 작업을 차단합니다..."
+	}
+}

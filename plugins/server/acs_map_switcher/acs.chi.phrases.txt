@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"Choose a Map"
+	{
+		"chi"		"选择地图"
+	}
+	"Choose a Mission"
+	{
+		"chi"		"选择战役地图"
+	}
+	"I dont care"
+	{
+		"chi"		"随便 / 弃权"
+	}
+	"All maps"
+	{
+		"chi"		"全部地图"
+	}
+	"Mission"
+	{
+		"chi"		"战役"
+	}
+	"Map"
+	{
+		"chi"		"章节"
+	}
+	"Change Map To"
+	{
+		"chi"		"是否更换地图为 {1} ?"
+	}
+	"Mission is now winning the vote"
+	{
+		"chi"		"战役 {1} 当前票数领先。"
+	}
+	"Map is now winning the vote"
+	{
+		"chi"		"地图 {1} 当前票数领先。"
+	}
+	"Changing map"
+	{
+		"chi"		"正在切换地图至 {1} ..."
+	}
+	"Change map advertise"
+	{
+		"chi"		"聊天框输入 {1} 可发起换图投票。"
+	}
+	"Campaign finished"
+	{
+		"chi"		"战役通关！即将自动切换至 {1} ..."
+	}
+	"Switching to the vote winner"
+	{
+		"chi"		"正在切换至投票胜出地图：{1} ..."
+	}
+	"Switching campaign to"
+	{
+		"chi"		"正在切换战役至 {1} ..."
+	}
+	"Switching map to"
+	{
+		"chi"		"正在切换地图至 {1} ..."
+	}
+	"The next map is currently"
+	{
+		"chi"		"下一张地图当前为：{1}"
+	}
+	"The next map will be one of"
+	{
+		"chi"		"当前平票！下一张地图将从以下候选中随机选出：{1}"
+	}
+	"The next campaign is currently"
+	{
+		"chi"		"下一场战役当前为：{1}"
+	}
+	"The next campaign will be one of"
+	{
+		"chi"		"当前平票！下一场战役将从以下候选中随机选出：{1}"
+	}
+	"Voting is disable"
+	{
+		"chi"		"当前服务器已禁用下一张地图投票。"
+	}
+	"Voting is not available"
+	{
+		"chi"		"下一场战役投票仅在救援终局关开启。"
+	}
+	"No one has voted yet"
+	{
+		"chi"		"目前还没有玩家投票。"
+	}
+	"Votes"
+	{
+		"chi"		"票"
+	}
+	"Map vote advertise"
+	{
+		"chi"		"输入 {1} 投票选择下一张地图，输入 {2} 查看当前票数。"
+	}
+	"You did not vote"
+	{
+		"chi"		"你尚未投票！输入 {1} 参与下一张地图投票。"
+	}
+	"You voted for"
+	{
+		"chi"		"你已投票给 {1}（输入 {2} 改票，{3} 查看票数）"
+	}
+}

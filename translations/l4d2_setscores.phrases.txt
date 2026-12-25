@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"L4D2Setscores_ScoreVotingIsnAllowedSpectators"
+	{
+		"en"		"Score voting isn't allowed for spectators."
+	}
+	"L4D2Setscores_ScoreVoteCannotStartedNot"
+	{
+		"en"		"Score vote cannot be started. Not enough players."
+	}
+	"L4D2Setscores_ScoreVoteCannotStarted"
+	{
+		"en"		"Score vote cannot be started now."
+	}
+	"L4D2Setscores_ScoresSetSurInf"
+	{
+		"en"		"{default}Scores set to {olive}%d {default} ({green}Sur{default}) - {olive}%d {default} ({green}Inf{default}) by {lightgreen}%s{default}."
+	}
+	"L4D2Setscores_ScoresSetSurInfVote"
+	{
+		"en"		"{default}Scores set to {olive}%d {default} ({green}Sur{default}) - {olive}%d {default} ({green}Inf{default}) by vote."
+	}
+}

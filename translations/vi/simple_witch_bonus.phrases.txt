@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"SimpleWitchBonus_KillingWitchAwardedPoints"
+	{
+		"vi"		"{default} tiêu diệt Witch và nhận được: {olive}%d {default} điểm thưởng!"
+	}
+}

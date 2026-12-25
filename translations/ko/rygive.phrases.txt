@@ -1,0 +1,99 @@
+"Phrases"
+{
+	"RYGive_TryingKickDeadInfectedRobot"
+	{
+		"ko"		"죽은 감염된 봇을 쫓아내보세요..."
+	}
+	"RYGive_KickedBots"
+	{
+		"ko"		"%i 봇을 걷어차세요."
+	}
+	"RYGive_AdminSpawnedInfected"
+	{
+		"ko"		"{lightgreen} 관리자 {default}[{olive}%N{default}]가 {olive}%s를 생성했습니다."
+	}
+	"RYGive_FriendlyDamageCoefficientResetDefault"
+	{
+		"ko"		"아군 피해 계수가 기본값으로 재설정되었습니다."
+	}
+	"RYGive_FriendlyDamageCoefficientSet"
+	{
+		"ko"		"{default} 아군 피해 계수가 {green}%.1f로 설정되었습니다."
+	}
+	"RYGive_FailedObtainCrosshairPositionTry"
+	{
+		"ko"		"십자선 위치 획득에 실패했습니다! 다시 시도해 주세요."
+	}
+	"RYGive_ImmuneDamage"
+	{
+		"ko"		"{green}는 %s {olive}%N {default}의 피해에 면역입니다."
+	}
+	"RYGive_TargetPlayerExpired"
+	{
+		"ko"		"대상 플레이어가 만료되었습니다"
+	}
+	"RYGive_ImmuneSpecialSenseControl"
+	{
+		"ko"		"{green}%s {olive}%N 특수 감각 제어에 면역"
+	}
+	"RYGive_OnlySurvivorsCanIdle"
+	{
+		"ko"		"생존자만 유휴 상태일 수 있습니다."
+	}
+	"RYGive_Survival"
+	{
+		"ko"		"생존은 끝났다"
+	}
+	"RYGive_NumberInfectedPeopleFull"
+	{
+		"ko"		"감염된 사람이 가득 찼습니다."
+	}
+	"RYGive_TraitorModeInfectedTeamRestricted"
+	{
+		"ko"		"배신자 모드에서는 면역 레벨 90 이하의 관리자가 플레이어를 감염자 팀으로 이동할 수 없습니다."
+	}
+	"RYGive_PlayerAlreadyTargetTeam"
+	{
+		"ko"		"플레이어가 이미 대상 팀에 있습니다"
+	}
+	"RYGive_AllPlayersWeaponManeuverabilitySet"
+	{
+		"ko"		"{olive} 모든 플레이어 {default}의 무기 기동성이 {green}%.1fx로 설정되었습니다."
+	}
+	"RYGive_WeaponManeuverabilitySet"
+	{
+		"ko"		"{olive}%N {default}의 무기 기동성이 {green}%.1fx로 설정되었습니다."
+	}
+	"RYGive_SelfNoFFEnabled"
+	{
+		"ko"		"{default}[{green}RYGive{default}] 팀원에게 가하는 아군 피해를 {green}비활성화{default}했습니다(자해 피해는 유지, 현재 세션에서만 유효)."
+	}
+	"RYGive_SelfNoFFDisabled"
+	{
+		"ko"		"{default}[{green}RYGive{default}] 팀원에게 가하는 아군 피해를 {olive}복구{default}했습니다."
+	}
+	"RYGive_SelfNoFFModeRestricted"
+	{
+		"ko"		"{default}[{green}RYGive{default}] 자신의 아군 피해 비활성화는 PVE/협동/Anne 모드에서만 사용할 수 있습니다(대전/스캐빈지 비활성화)."
+	}
+	"RYGive_SelfNoFFNoAccess"
+	{
+		"ko"		"{default}[{green}RYGive{default}] 자신의 아군 피해를 전환할 권한이 없습니다."
+	}
+	"RYGive_SelfNoFFUsage"
+	{
+		"ko"		"{default}[{green}RYGive{default}] 사용법: {olive}!noff [on|off]{default}"
+	}
+	"RYGive_UpgradePackRoundLimitReached"
+	{
+		"ko"		"{default}[{green}RYGive{default}] 이번 라운드 탄약 팩 생성 한도({olive}{1}{default}회)에 도달했습니다."
+	}
+	"RYGive_UpgradePackSingleTargetOnly"
+	{
+		"ko"		"{default}[{green}RYGive{default}] 탄약 팩은 한 번에 한 명에게만 지급할 수 있습니다."
+	}
+	"RYGive_SpecialAmmoRestricted"
+	{
+		"ko"		"{default}[{green}RYGive{default}] 일반 관리자는 화염탄/폭발탄을 직접 지급할 수 없습니다. 탄약 팩을 사용해 주세요."
+	}
+}

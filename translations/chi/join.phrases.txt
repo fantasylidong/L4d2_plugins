@@ -1,0 +1,351 @@
+"Phrases"
+{
+	"Join_CrawlingServer"
+	{
+		"chi"		"{green}玩家 %N {olive}正在加入游戏"
+	}
+	"Join_AdminJoinedGame"
+	{
+		"chi"		"{green}管理员 %N {olive}已经加入游戏"
+	}
+	"Join_LeftGameReason"
+	{
+		"chi"		"{green}%N {olive}离开了游戏 - 理由: [{green}%s{olive}]"
+	}
+	"Join_ReasonConnectionRejected"
+	{
+		"chi"		"连接被拒绝"
+	}
+	"Join_ReasonTimedOut"
+	{
+		"chi"		"超时"
+	}
+	"Join_ReasonKickedByConsole"
+	{
+		"chi"		"控制台退出"
+	}
+	"Join_ReasonDisconnectByUser"
+	{
+		"chi"		"自己主动断开连接"
+	}
+	"Join_ReasonPingTooHigh"
+	{
+		"chi"		"ping 太高了"
+	}
+	"Join_ReasonNoSteamLogon"
+	{
+		"chi"		"no steam logon/ steam验证失败"
+	}
+	"Join_ReasonSteamAccountInUse"
+	{
+		"chi"		"steam账号被顶"
+	}
+	"Join_ReasonSteamConnectionLost"
+	{
+		"chi"		"steam断线"
+	}
+	"Join_ReasonGameNotOwned"
+	{
+		"chi"		"没有这款游戏"
+	}
+	"Join_ReasonValidationRejected"
+	{
+		"chi"		"验证失败"
+	}
+	"Join_ReasonCertificateLength"
+	{
+		"chi"		"certificate length"
+	}
+	"Join_ReasonPureServer"
+	{
+		"chi"		"纯净服务器"
+	}
+	"Join_AnneDonatePaymentMethodOnly"
+	{
+		"chi"		"{green}[AnneDonate]{default} 支付方式只支持 wechat 或 alipay，请重新选择。"
+	}
+	"Join_FinishRemindsAdministratorVerify"
+	{
+		"chi"		"{green}[AnneDonate]{default} {olive}【赞助尚未登记】{default}支付后必须回游戏输入 {olive}!wc 你的邮箱{default}，否则管理员收不到赞助记录。"
+	}
+	"Join_AnneDonateCompletionHint"
+	{
+		"chi"		"支付后输入 !wc 你的邮箱；误触输入 !wccancel"
+	}
+	"Join_AnneDonatePaymentSubmitInProgress"
+	{
+		"chi"		"{green}[AnneDonate]{default} 正在提交支付完成提示，请稍候，不要重复提交或重新选择档位。"
+	}
+	"Join_AnneDonateCancelled"
+	{
+		"chi"		"{green}[AnneDonate]{default} 已取消本次误触的赞助操作，没有提交赞助记录。"
+	}
+	"Join_AnneDonateAmountMenuTitle"
+	{
+		"chi"		"请选择赞助金额："
+	}
+	"Join_AnneDonateAmountMenuWebOnly"
+	{
+		"chi"		"只打开赞助网页"
+	}
+	"Join_AnneDonateMethodMenuTitle"
+	{
+		"chi"		"请选择支付方式："
+	}
+	"Join_AnneDonateMethodWeChat"
+	{
+		"chi"		"微信支付"
+	}
+	"Join_AnneDonateMethodAlipay"
+	{
+		"chi"		"支付宝"
+	}
+	"Join_AnneDonateEmailRequired"
+	{
+		"chi"		"{green}[AnneDonate]{default} 请在命令后输入邮箱，例如：{olive}!wc user@example.com{default}。"
+	}
+	"Join_AnneDonateEmailInvalid"
+	{
+		"chi"		"{green}[AnneDonate]{default} 邮箱格式不正确，请重新输入，例如：{olive}!wc user@example.com{default}。"
+	}
+	"Join_AnneDonateSponsorshipConfirmedNot"
+	{
+		"chi"		"{green}[AnneDonate]{default} 暂未找到你的待确认赞助，请先输入 {olive}!donate{default} 选择档位和支付方式。"
+	}
+	"Join_AnneDonateRecordingPaymentCompletion"
+	{
+		"chi"		"{green}[AnneDonate]{default} 正在记录你的支付完成提示，请等待管理员核实到账。"
+	}
+	"Join_AnneDonateCurrentlyPeakPeriod"
+	{
+		"chi"		"{green}[AnneDonate]{default} 当前属于高峰期，仅管理员可以游玩。请赞助管理员后继续游玩。"
+	}
+	"Join_AnneDonateUnableObtainSteam"
+	{
+		"chi"		"{green}[AnneDonate]{default} 无法获取 SteamID64，请稍后重试。"
+	}
+	"Join_AnneDonateSteamWorksNot"
+	{
+		"chi"		"{green}[AnneDonate]{default} SteamWorks 不可用，已打开赞助页面，请扫码支付后联系管理员核实。"
+	}
+	"Join_AnneDonateFailedCreateSponsorship"
+	{
+		"chi"		"{green}[AnneDonate]{default} 创建赞助申请失败，请稍后重试。"
+	}
+	"Join_AnneDonateFailedSendSponsorship"
+	{
+		"chi"		"{green}[AnneDonate]{default} 发送赞助申请失败，请稍后重试。"
+	}
+	"Join_AnneDonateSponsorshipRecordCreated"
+	{
+		"chi"		"{green}[AnneDonate]{default} 正在创建赞助记录，赞助页面将直接显示对应收款码。"
+	}
+	"Join_AnneDonateSponsorshipInformationSubmission"
+	{
+		"chi"		"{green}[AnneDonate]{default} 赞助信息提交失败，HTTP 状态: %d。请扫码支付后联系管理员核实。"
+	}
+	"Join_AnneDonateSponsorshipRecordCreatedScan"
+	{
+		"chi"		"{green}[AnneDonate]{default} 赞助记录已创建，请在打开的页面扫码支付。"
+	}
+	"Join_AnneDonateUnableObtainSteamID64"
+	{
+		"chi"		"{green}[AnneDonate]{default} 无法获取 SteamID64，请联系管理员核实。"
+	}
+	"Join_AnneDonateSteamWorksNotAvailable"
+	{
+		"chi"		"{green}[AnneDonate]{default} SteamWorks 不可用，请联系管理员核实到账。"
+	}
+	"Join_AnneDonatePaymentCompletionPrompt"
+	{
+		"chi"		"{green}[AnneDonate]{default} 支付完成提示发送失败，请联系管理员核实。"
+	}
+	"Join_AnneDonatePaymentCompletionPrompts"
+	{
+		"chi"		"{green}[AnneDonate]{default} 支付完成提示同步失败，HTTP 状态: %d。请联系管理员核实。"
+	}
+	"Join_AnneDonatePaymentCompletionPromptSynchronized"
+	{
+		"chi"		"{green}[AnneDonate]{default} 支付完成提示已同步，管理员核实到账后会开通权限。"
+	}
+	"Join_UseCommandsTooFast"
+	{
+		"chi"		"{lightgreen} 你使用命令的速度太快了"
+	}
+	"Join_SurvivorTeamFullNoOther"
+	{
+		"chi"		"{lightgreen} 生还者团队已满，无其他生还者bot可供接管"
+	}
+	"Join_TraitorRegistrationRequired"
+	{
+		"chi"		"{green}[Join]{default} 请先使用 {olive}!it{default} 登记内鬼；内鬼模式下未登记玩家不能加入特感方。"
+	}
+	"Join_TraitorTeamManagedAutomatically"
+	{
+		"chi"		"{green}[Join]{default} 你已登记内鬼，请等待系统在轮到你时自动切入特感方。"
+	}
+	"Join_TraitorStateSynchronizing"
+	{
+		"chi"		"{green}[Join]{default} 内鬼模式正在更新，请等待下一回合后再登记或切换队伍。"
+	}
+	"Join_AwayPinned"
+	{
+		"chi"		"{green}[Join]{default} 你正在被控，无法切换旁观，切队请求已取消。"
+	}
+	"Join_AwayScheduled"
+	{
+		"chi"		"{green}[Join]{default} 将在 3 秒后切换到旁观队伍，输入 /join 可取消。"
+	}
+	"Join_AwayCancelled"
+	{
+		"chi"		"{green}[Join]{default} 已取消切换旁观队伍。"
+	}
+	"Join_AwayPending"
+	{
+		"chi"		"{green}[Join]{default} 正在等待切换旁观队伍，输入 /join 可取消。"
+	}
+	"Join_AwayGettingUp"
+	{
+		"chi"		"{green}[Join]{default} 你正在起身，无法切换旁观，切队请求已取消。"
+	}
+	"Join_SteamAuthPending"
+	{
+		"chi"		"{green}[Join]{default} 你的 SteamID 还没通过 Steam 验证，验证前只能旁观，且无法使用指令、聊天和语音。若长时间仍未通过，请重新连接。"
+	}
+	"Join_SteamAuthPassed"
+	{
+		"chi"		"{green}[Join]{default} SteamID 已通过验证，现在可以加入队伍并正常使用指令、聊天和语音了。"
+	}
+	"Join_SteamAuthKick"
+	{
+		"chi"		"你的 SteamID 未能通过 Steam 验证，请重新连接。"
+	}
+	"Join_SteamAuthCmdBlocked"
+	{
+		"chi"		"{green}[Join]{default} 你的 SteamID 尚未通过 Steam 验证，暂不能使用指令，请等待验证通过或重新连接。"
+	}
+	"Join_SteamAuthChatBlocked"
+	{
+		"chi"		"{green}[Join]{default} 你的 SteamID 尚未通过 Steam 验证，暂不能聊天或语音，请等待验证通过或重新连接。"
+	}
+	"Join_PrefMenuEntry"
+	{
+		"chi"		"★ 角色喜好设置 [{1} | 强换:{2}]"
+	}
+	"Join_PrefMenuEntryEmpty"
+	{
+		"chi"		"★ 角色喜好设置 [未设置]"
+	}
+	"Join_PrefMenuTitle"
+	{
+		"chi"		"角色喜好设置 (按优先级)\n当前: {1}\n强制顶替(非管理/低级管理): {2}"
+	}
+	"Join_PrefNone"
+	{
+		"chi"		"未设置"
+	}
+	"Join_PrefStateOn"
+	{
+		"chi"		"开"
+	}
+	"Join_PrefStateOff"
+	{
+		"chi"		"关"
+	}
+	"Join_PrefMenuToggleForce"
+	{
+		"chi"		"强制顶替普通玩家/低级管理: [{1}]"
+	}
+	"Join_PrefMenuApplyNow"
+	{
+		"chi"		"立即按喜好切换"
+	}
+	"Join_PrefMenuClear"
+	{
+		"chi"		"清空全部喜好"
+	}
+	"Join_PrefMenuCharRanked"
+	{
+		"chi"		"[#{1}] {2} (调整/移除)"
+	}
+	"Join_PrefMenuCharAdd"
+	{
+		"chi"		"[+] {1}"
+	}
+	"Join_PrefItemTitle"
+	{
+		"chi"		"管理顺位: {1} (当前第 {2} 顺位)"
+	}
+	"Join_PrefItemTop"
+	{
+		"chi"		"移到第 1 顺位"
+	}
+	"Join_PrefItemUp"
+	{
+		"chi"		"上移一位"
+	}
+	"Join_PrefItemRemove"
+	{
+		"chi"		"从喜好列表移除"
+	}
+	"Join_PrefDisabled"
+	{
+		"chi"		"{green}[Join]{default} 管理员角色喜好功能当前已关闭。"
+	}
+	"Join_PrefDbUnavailable"
+	{
+		"chi"		"{green}[Join]{default} RPG 数据库尚未就绪，暂无法保存角色喜好。"
+	}
+	"Join_PrefSaved"
+	{
+		"chi"		"{green}[Join]{default} 角色喜好已提交：{olive}{1}{default}（强制顶替：{olive}{2}{default}）。"
+	}
+	"Join_PrefCleared"
+	{
+		"chi"		"{green}[Join]{default} 已清空你的角色喜好设置。"
+	}
+	"Join_PrefForceUpdated"
+	{
+		"chi"		"{green}[Join]{default} 强制顶替模式已设为：{olive}{1}{default}。"
+	}
+	"Join_PrefUsage"
+	{
+		"chi"		"{green}[Join]{default} 用法: !cpref [角色名列表 | off | force [on|off] | apply]，例: !cpref zoey rochelle nick"
+	}
+	"Join_PrefAppliedSelf"
+	{
+		"chi"		"{green}[Join]{default} 已按角色喜好切换为 {olive}{1}{default}。"
+	}
+	"Join_PrefAppliedSwap"
+	{
+		"chi"		"{green}[Join]{default} 已按角色喜好切换为 {olive}{1}{default}（已与 {olive}{2}{default} 互换）。"
+	}
+	"Join_PrefDisplacedByAdmin"
+	{
+		"chi"		"{green}[Join]{default} 管理员 {olive}{1}{default} 按角色喜好使用了 {olive}{2}{default}，你的角色已切换为 {olive}{3}{default}。"
+	}
+	"Join_PrefNoMatch"
+	{
+		"chi"		"{green}[Join]{default} 当前所有喜好角色均无法切换（可能已被同级或更高级管理员占用）。"
+	}
+	"Join_PrefAlreadyBest"
+	{
+		"chi"		"{green}[Join]{default} 你当前已经是最高可用顺位角色 {olive}{1}{default}。"
+	}
+	"Join_PrefTooLate"
+	{
+		"chi"		"{green}[Join]{default} 本模式只能在首名生还者离开起始区域前应用角色喜好（设置已保存，下回合自动生效）。"
+	}
+	"Join_PrefNeedSurvivor"
+	{
+		"chi"		"{green}[Join]{default} 仅在生还者阵营存活且可自由行动时才能应用角色喜好（设置已保存，进队后自动生效）。"
+	}
+	"Join_ModelNeedSurvivor"
+	{
+		"chi"		"{green}[Join]{default} 必须在生还者阵营（或闲置在生还者 Bot 上）才能更换生还者模型。"
+	}
+	"Join_ModelAlreadyUsed"
+	{
+		"chi"		"{green}[Join]{default} 该角色模型已被其他生还者占用，禁止重复角色；如需互换请使用 !c。"
+	}
+}

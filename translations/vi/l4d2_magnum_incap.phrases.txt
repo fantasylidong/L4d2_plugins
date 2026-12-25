@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"L4D2MagnumIncap_ClientWeapon"
+	{
+		"vi"		"Khách hàng %d -> Vũ khí %s"
+	}
+}

@@ -1,0 +1,99 @@
+"Phrases"
+{
+	"RYGive_TryingKickDeadInfectedRobot"
+	{
+		"zho"		"嘗試踢出死亡的感染機器人..."
+	}
+	"RYGive_KickedBots"
+	{
+		"zho"		"踢掉 %i 機器人。"
+	}
+	"RYGive_AdminSpawnedInfected"
+	{
+		"zho"		"{lightgreen}管理員{default}[{olive}%N{default}]刷出一隻{olive}%s"
+	}
+	"RYGive_FriendlyDamageCoefficientResetDefault"
+	{
+		"zho"		"友傷係數已被重設為預設值"
+	}
+	"RYGive_FriendlyDamageCoefficientSet"
+	{
+		"zho"		"{default}友傷係數已被設定為 {green}%.1f"
+	}
+	"RYGive_FailedObtainCrosshairPositionTry"
+	{
+		"zho"		"取得準心處位置失敗! 請重新嘗試."
+	}
+	"RYGive_ImmuneDamage"
+	{
+		"zho"		"{green}已%s {olive}%N {default}的傷害免疫"
+	}
+	"RYGive_TargetPlayerExpired"
+	{
+		"zho"		"目標玩家失效"
+	}
+	"RYGive_ImmuneSpecialSenseControl"
+	{
+		"zho"		"{green}%s {olive}%N 已免疫特感控制"
+	}
+	"RYGive_OnlySurvivorsCanIdle"
+	{
+		"zho"		"只有生還者才能閒置"
+	}
+	"RYGive_Survival"
+	{
+		"zho"		"生還已滿"
+	}
+	"RYGive_NumberInfectedPeopleFull"
+	{
+		"zho"		"感染者已滿"
+	}
+	"RYGive_TraitorModeInfectedTeamRestricted"
+	{
+		"zho"		"內鬼模式啟用時，免疫等級小於等於 90 的管理員不能將玩家切換到感染者隊伍。"
+	}
+	"RYGive_PlayerAlreadyTargetTeam"
+	{
+		"zho"		"玩家已在目標隊伍中"
+	}
+	"RYGive_AllPlayersWeaponManeuverabilitySet"
+	{
+		"zho"		"{olive}所有玩家 {default}的武器操控性已被設定為 {green}%.1fx"
+	}
+	"RYGive_WeaponManeuverabilitySet"
+	{
+		"zho"		"{olive}%N {default}的武器操控性已設定為 {green}%.1fx"
+	}
+	"RYGive_SelfNoFFEnabled"
+	{
+		"zho"		"{default}[{green}RYGive{default}] 已{green}關閉{default}你對隊友的友傷（自傷保留，僅當前會話有效）。"
+	}
+	"RYGive_SelfNoFFDisabled"
+	{
+		"zho"		"{default}[{green}RYGive{default}] 已{olive}恢復{default}你對隊友的友傷。"
+	}
+	"RYGive_SelfNoFFModeRestricted"
+	{
+		"zho"		"{default}[{green}RYGive{default}] 僅 PVE/合作/Anne 模式支援關閉自身友傷（對抗/清道夫模式已停用）。"
+	}
+	"RYGive_SelfNoFFNoAccess"
+	{
+		"zho"		"{default}[{green}RYGive{default}] 你沒有權限開關自身友傷。"
+	}
+	"RYGive_SelfNoFFUsage"
+	{
+		"zho"		"{default}[{green}RYGive{default}] 用法：{olive}!noff [on|off]{default}"
+	}
+	"RYGive_UpgradePackRoundLimitReached"
+	{
+		"zho"		"{default}[{green}RYGive{default}] 本回合刷彈藥包次數已達上限 {olive}{1}{default} 次。"
+	}
+	"RYGive_UpgradePackSingleTargetOnly"
+	{
+		"zho"		"{default}[{green}RYGive{default}] 彈藥包僅支援單人逐個發放。"
+	}
+	"RYGive_SpecialAmmoRestricted"
+	{
+		"zho"		"{default}[{green}RYGive{default}] 普通管理員不能直接刷燃燒/高爆子彈，請改用彈藥包。"
+	}
+}

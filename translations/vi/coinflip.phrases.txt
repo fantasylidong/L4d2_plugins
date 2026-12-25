@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{olive}Tung xu{default}]"
+	}
+	"Heads"
+	{
+		"vi"		"{lightgreen}%s{default} đã tung một đồng xu!\nKết quả là {green}mặt ngửa{default}!"
+	}
+	"Tails"
+	{
+		"vi"		"{lightgreen}%s{default} đã tung một đồng xu!\nKết quả là {green}mặt sấp{default}!"
+	}
+	"rolled"
+	{
+		"vi"		"{lightgreen}%s{default} đã gieo xúc xắc {green}%d{default} mặt!\nKết quả là {green}%d{default}!"
+	}
+	"Cooldown"
+	{
+		"vi"		"Vui lòng đợi ít nhất {green}%d{default} giây trước khi thử lại."
+	}
+}

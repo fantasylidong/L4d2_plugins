@@ -1,0 +1,47 @@
+{
+  "id": "ANNE-AI-10",
+  "slug": "l4d_target_override",
+  "name_cn": "特感目标选择覆盖与有向路网仇恨分配",
+  "name_en": "Special Infected Target Override (AnneHappy Edition)",
+  "category": "ai-spawn",
+  "type": "plugin",
+  "version": "3.3",
+  "author": "SilverShot, AnneHappy (morzlee)",
+  "origin": "modified",
+  "summary": "基于银色原版深度重构的 Anne 3.3 特感选靶引擎：支持按兵种配置目标优先级，并接入 anne_spawn_accel 真实有向 Nav 路网距离场替代隔墙直线距离选敌。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "l4d_target_override.sp",
+      "smx": "l4d_target_override.smx"
+    }
+  ],
+  "public_includes": [
+    "include/l4d_target_override.inc"
+  ],
+  "gamedata": [
+    "gamedata/l4d_target_override.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "extra_files": [
+    {
+      "src": "l4d_target_override.cfg",
+      "dest": "addons/sourcemod/data/l4d_target_override.cfg"
+    }
+  ],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "ANNE-EXT-03 (anne_spawn_accel >= 1.7.2，启用 O(1) 反向路网距离场选敌，缺失时自动回退直线距离)"
+  ],
+  "related_items": [
+    "ANNE-EXT-03",
+    "ANNE-AI-01",
+    "ANNE-AI-11"
+  ]
+}

@@ -1,0 +1,75 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{olive}SpecListener{default}]"
+	}
+	"OnlySpec"
+	{
+		"vi"		"Chỉ người ngoài cuộc mới có thể nghe được."
+	}
+	"PanelTitle"
+	{
+		"vi"		"SpecListener"
+	}
+	"PanelEnable"
+	{
+		"vi"		"Cho phép"
+	}
+	"PanelDisable"
+	{
+		"vi"		"Vô hiệu hóa"
+	}
+	"PanelStatus"
+	{
+		"vi"		"Trạng thái"
+	}
+	"Enable"
+	{
+		"vi"		"{green}Bật{default}"
+	}
+	"Disable"
+	{
+		"vi"		"{green}Tắt{default}"
+	}
+	"Usage"
+	{
+		"vi"		"Cách sử dụng: sm_listen <bật/tắt/trạng thái>"
+	}
+	"ErrorFlags"
+	{
+		"vi"		"Lỗi: phần cờ thoại."
+	}
+	"ErrorCookie"
+	{
+		"vi"		"Lỗi: Cookie chưa được lưu vào bộ nhớ đệm (vui lòng thử lại sau)."
+	}
+	"SpecListener_SelectedItemFoundInfo"
+	{
+		"vi"		"[SpecListener] Mục bạn đã chọn: %d (Đã tìm thấy? Thông tin về %d: %s)"
+	}
+	"SpecListener_ClientMenuCancelledReason"
+	{
+		"vi"		"[SpecListener] Menu cho máy khách %d đã bị hủy.  Lý do: %d"
+	}
+	"SpecListener_Enabled"
+	{
+		"vi"		"[SpecListener] đã bật"
+	}
+	"SpecListener_Cookie"
+	{
+		"vi"		"[SpecListener] Cookie: %d"
+	}
+	"SpecListener_Disable"
+	{
+		"vi"		"[SpecListener] vô hiệu hóa"
+	}
+	"SpecListener_ReEnableListenAllTalk"
+	{
+		"vi"		"[SpecListener] Tính năng nghe được bật lại do All-Talk"
+	}
+	"SpecListener_Executed"
+	{
+		"vi"		"[SpecListener] %s đã được thực thi"
+	}
+}

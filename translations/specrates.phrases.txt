@@ -1,0 +1,35 @@
+"Phrases"
+{
+	"Specrates_SpecRatesScoreLess30"
+	{
+		"en"		"{green}[SpecRates]{default} Your score is less than 30W and the viewing rate cannot be set."
+	}
+	"Specrates_SpecRatesNumberSpectatorsExceeds"
+	{
+		"en"		"{green}[SpecRates]{default} The number of spectators exceeds %d. Only 30 ticks are allowed when the crowd is full."
+	}
+	"Specrates_SpecRatesSet60tick"
+	{
+		"en"		"{green}[SpecRates]{default} has been set to {lightgreen}60tick{default}."
+	}
+	"Specrates_SpecRatesAdministratorMatchSet"
+	{
+		"en"		"{green}[SpecRates]{default} Administrator (match) has been set to {lightgreen}128tick{default}."
+	}
+	"Specrates_SpecRatesAdministratorSpectatorSet"
+	{
+		"en"		"{green}[SpecRates]{default} Administrator (spectator) has been set to {lightgreen}100tick{default}."
+	}
+	"Specrates_SpecRatesSpectatorOnly"
+	{
+		"en"		"{green}[SpecRates]{default} This command can only be used while spectating."
+	}
+	"Specrates_SpecRatesForceSpecEnabled"
+	{
+		"en"		"{green}[SpecRates]{default} Forced spectator rate limiting is enabled; only {lightgreen}30tick{default} is allowed."
+	}
+	"Specrates_SpecRatesRelaySpectatorLimited"
+	{
+		"en"		"{green}[SpecRates]{default} Relay entry spectators are limited to {lightgreen}30tick{default}."
+	}
+}

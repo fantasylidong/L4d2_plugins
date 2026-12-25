@@ -1,0 +1,73 @@
+// SourceMod 数据库连接配置模板（脱敏示例）
+// 使用方法：复制并重命名为 addons/sourcemod/configs/databases.cfg，按实际 MySQL 实例修改地址与凭据。
+"Databases"
+{
+	"driver_default"		"mysql"
+
+	"default"
+	{
+		"driver"			"mysql"
+		"host"				"127.0.0.1"
+		"database"			"l4d2stats"
+		"user"				"your_db_user"
+		"pass"				"your_db_password"
+		"port"				"3306"
+		"timeout"			"15"
+	}
+
+	"l4dstats"
+	{
+		"driver"			"mysql"
+		"host"				"127.0.0.1"
+		"database"			"l4d2stats"
+		"user"				"your_db_user"
+		"pass"				"your_db_password"
+		"port"				"3306"
+		"timeout"			"15"
+	}
+
+	"rpg"
+	{
+		"driver"			"mysql"
+		"host"				"127.0.0.1"
+		"database"			"l4d2stats"
+		"user"				"your_db_user"
+		"pass"				"your_db_password"
+		"port"				"3306"
+		"timeout"			"15"
+	}
+
+	"chatlog"
+	{
+		"driver"			"mysql"
+		"host"				"127.0.0.1"
+		"database"			"chat"
+		"user"				"your_db_user"
+		"pass"				"your_db_password"
+		"port"				"3306"
+		"timeout"			"15"
+	}
+
+	"globalchat"
+	{
+		"driver"			"mysql"
+		"host"				"127.0.0.1"
+		"database"			"chat"
+		"user"				"your_db_user"
+		"pass"				"your_db_password"
+		"port"				"3306"
+		"timeout"			"15"
+	}
+
+	"storage-local"
+	{
+		"driver"			"sqlite"
+		"database"			"sourcemod-local"
+	}
+
+	"clientprefs"
+	{
+		"driver"			"sqlite"
+		"database"			"clientprefs-sqlite"
+	}
+}

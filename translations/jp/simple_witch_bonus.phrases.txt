@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"SimpleWitchBonus_KillingWitchAwardedPoints"
+	{
+		"jp"		"{default} が Witch をキルすると、{olive}%d {default} ボーナス ポイントを獲得します。"
+	}
+}

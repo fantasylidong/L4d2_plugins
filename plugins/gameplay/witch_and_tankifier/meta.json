@@ -1,0 +1,36 @@
+{
+  "id": "ANNE-GP-37",
+  "slug": "witch_and_tankifier",
+  "name_cn": "全地图 Tank 与 Witch 固定路程刷新控制器",
+  "name_en": "Tank and Witch ifier! (witch_and_tankifier)",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "2.4.1",
+  "author": "CanadaRox, Sir, devilesk, Derpduck, Forgetest, AnneHappy (东)",
+  "origin": "adapted",
+  "summary": "统一管理每张地图的 Tank 与 Witch 合法路程刷新区间、静态禁刷表与巫克避让缓冲带，内置单回合防双克与改克冷却锁。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "witch_and_tankifier.sp",
+      "smx": "witch_and_tankifier.smx"
+    }
+  ],
+  "public_includes": [
+    "include/witch_and_tankifier.inc"
+  ],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-36",
+    "ANNE-GP-38"
+  ]
+}

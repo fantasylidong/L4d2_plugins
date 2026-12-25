@@ -1,0 +1,42 @@
+{
+  "id": "ANNE-FUN-04",
+  "slug": "hitsound",
+  "name_cn": "命中/爆头/击杀音效与准星图标反馈 Plus",
+  "name_en": "L4D2 Hit/Kill Feedback Plus",
+  "category": "fun",
+  "type": "plugin",
+  "version": "2.10.0",
+  "author": "TsukasaSato, Hesh233, morzlee (Anne 可靠声道与去重音库版)",
+  "origin": "modified-community",
+  "summary": "支持命中、爆头、击杀、致死独立选音与准星图标反馈；优先走 anne_fixes 可靠单播声道防连射丢音，支持零下载纯音效模式与 RPG 表持久化。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "entries": [
+    {
+      "sp": "l4d2_hitsound.sp",
+      "smx": "l4d2_hitsound.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/l4d2_hitsound.phrases.txt",
+    "translations/jp/l4d2_hitsound.phrases.txt",
+    "translations/ko/l4d2_hitsound.phrases.txt",
+    "translations/l4d2_hitsound.phrases.txt",
+    "translations/vi/l4d2_hitsound.phrases.txt",
+    "translations/zho/l4d2_hitsound.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/hitsound_sets.cfg",
+    "configs/sourcemod/hitsound_sounds.cfg",
+    "configs/sourcemod/hiticon_sets.cfg"
+  ],
+  "extra_files": [],
+  "required_extensions": [],
+  "optional_extensions": [
+    "ANNE-EXT-01 (anne_fixes 可靠单播音效)",
+    "ANNE-SRV-01 (anne_db / MySQL RPG 表持久化)"
+  ]
+}

@@ -1,0 +1,87 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"chi"		"{blue}[{default}MVP{blue}]{default}"
+	}
+	"TagLVP"
+	{
+		"chi"		"{blue}[{default}LVP{blue}]{default}"
+	}
+	"YourRankSI"
+	{
+		"chi"		"{blue}你的排名 {green}特感{default}: {olive}#%d {blue}({default}%d {green}伤害 {blue}[{default}%.0f%%{blue}]{default}, %d {green}击杀 {blue}[{default}%.0f%%{blue}])"
+	}
+	"YourRankCI"
+	{
+		"chi"		"{blue}你的排名 {green}小僵尸{default}: {olive}#%d {blue}({default}%d {green}击杀 {blue}[{default}%.0f%%{blue}])"
+	}
+	"YourRankFF"
+	{
+		"chi"		"{blue}你的排名 {green}友伤{default}: {olive}#%d {blue}({default}%d {green}友伤 {blue}[{default}%.0f%%{blue}])"
+	}
+	"BotName"
+	{
+		"chi"		"[机器人]"
+	}
+	"NobodyName"
+	{
+		"chi"		"{blue}({default}没有人{blue})"
+	}
+	"NotEnoughAction"
+	{
+		"chi"		"{blue}({default}当前数据不足，尚无法评选{blue})"
+	}
+	"ReportSI_Absolute"
+	{
+		"chi"		"{green}特感: {olive}%s {blue}({default}%d {green}伤害{default}, %d {green}击杀{blue})"
+	}
+	"ReportSI_Percent"
+	{
+		"chi"		"{green}特感: {olive}%s {blue}({green}伤害 {blue}[{default}%.0f%%{blue}]{default}, {green}击杀 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportSI_Full"
+	{
+		"chi"		"{green}特感: {olive}%s {blue}({default}%d {green}伤害 {blue}[{default}%.0f%%{blue}]{default}, %d {green}击杀 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportSI_Nobody"
+	{
+		"chi"		"{green}特感: {blue}({default}无{blue})"
+	}
+	"ReportCI_Absolute"
+	{
+		"chi"		"{green}小僵尸: {olive}%s {blue}({default}%d {green}击杀{blue})"
+	}
+	"ReportCI_Percent"
+	{
+		"chi"		"{green}小僵尸: {olive}%s {blue}({green}击杀 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportCI_Full"
+	{
+		"chi"		"{green}小僵尸: {olive}%s {blue}({default}%d {green}击杀 {blue}[{default}%.0f%%{blue}])"
+	}
+	"NoFF"
+	{
+		"chi"		"{green}友伤{default}: {blue}({default}本局没有任何友伤！{blue})"
+	}
+	"ReportFF_Absolute"
+	{
+		"chi"		"{green}友伤: {olive}%s {blue}({default}%d {green}友伤{blue})"
+	}
+	"ReportFF_Percent"
+	{
+		"chi"		"{green}友伤: {olive}%s {blue}({green}友伤 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportFF_Full"
+	{
+		"chi"		"{green}友伤: {olive}%s {blue}({default}%d {green}友伤 {blue}[{default}%.0f%%{blue}])"
+	}
+	"SurvivorMVP_PharmacyMVPStatisticsHeader"
+	{
+		"chi"		"{blue}[{default}药役MVP统计{blue}]"
+	}
+	"SurvivorMVP_PharmacyMVPStatisticsLine"
+	{
+		"chi"		"{olive}特感{green}%2d {olive}普感{green}%3d {olive}黑/被黑{green}%2d/%2d {olive}伤害{green}%4d {default}%N"
+	}
+}

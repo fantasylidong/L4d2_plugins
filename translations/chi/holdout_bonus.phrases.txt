@@ -1,0 +1,15 @@
+"Phrases"
+{
+	"HoldoutBonus_EventStartsBonusSecondsonds"
+	{
+		"chi"		"{default}Holdout 事件开始...（{green}%i{default} 奖励分，持续 {olive}%i{default} 秒）"
+	}
+	"HoldoutBonus_DynamicBonusSummary"
+	{
+		"chi"		"{default}Holdout 奖励分：%s"
+	}
+	"HoldoutBonus_DynamicBonusSummary_2"
+	{
+		"chi"		"{default}Holdout 奖励分：{green}%i{default}/{olive}%i{default}。"
+	}
+}

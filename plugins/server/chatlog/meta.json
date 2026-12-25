@@ -1,0 +1,44 @@
+{
+  "id": "ANNE-SRV-38",
+  "slug": "chatlog",
+  "name_cn": "聊天记录归档与全指令行为审计系统",
+  "name_en": "Chat Log & Command Audit System",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.5",
+  "author": "venus, 东",
+  "origin": "adapted",
+  "summary": "双表分离归档系统：纯聊天文本存入 chat_log（默认保留 12 个月），所有 !// 聊天指令、sm_ 控制台指令、投票踢人及进退服事件前置监听存入 chat_audit_log（默认保留 1 个月），支持数据库动态同步过滤规则。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "chatlog.sp",
+      "smx": "chatlog.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [
+    "configs/sourcemod/databases.cfg.example",
+    "configs/sql/chatlog.sql"
+  ],
+  "extra_files": [],
+  "required_extensions": [
+    "dbi.mysql (SourceMod Built-in)"
+  ],
+  "optional_dependencies": [
+    "ANNE-SRV-01"
+  ],
+  "optional_extensions": [
+    "ANNE-SRV-01 (anne_db 异步数据库连接中心)",
+    "geoip (SourceMod Built-in，可选记录进服玩家国家代码)"
+  ],
+  "related_items": [
+    "ANNE-SRV-01",
+    "ANNE-SRV-39"
+  ]
+}

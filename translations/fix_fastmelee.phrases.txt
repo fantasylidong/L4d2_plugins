@@ -1,0 +1,11 @@
+"Phrases"
+{
+	"FixFastMelee_EventWeaponFireWeaponTime"
+	{
+		"en"		"Event_WeaponFire: %N, weapon: %s, time: %f, iWeaponId: %d"
+	}
+	"FixFastMelee_WeaponSwitchedWeaponNextAttack"
+	{
+		"en"		"OnWeaponSwitched: %N, weapon: %d (%s), fNextAttack: %f"
+	}
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ANNE-GP-03",
+  "slug": "tankswap",
+  "name_cn": "Tank 让克面板与 AI 代打接管",
+  "name_en": "L4D2 Tank Swap (Anne Edition)",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "1.1.0",
+  "author": "AtomicStryker, 东 (fantasylidong)",
+  "origin": "community-modified",
+  "summary": "对抗与内鬼模式 Tank 让克菜单插件，支持指定让克、随机甩锅、移交加强 AI 代打与管理员接管，并提供 OnIsTankPass 全局联动通知。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_tankswap.sp",
+      "smx": "l4d2_tankswap.smx"
+    }
+  ],
+  "public_includes": [
+    "include/tankswap.inc"
+  ],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [
+    {
+      "src": "translations/l4d2_tankswap.phrases.txt",
+      "dest": "addons/sourcemod/translations/l4d2_tankswap.phrases.txt"
+    }
+  ],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-04",
+    "ANNE-GP-05"
+  ]
+}

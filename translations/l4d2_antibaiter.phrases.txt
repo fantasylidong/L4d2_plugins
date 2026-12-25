@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"L4D2Antibaiter_AntibaiterDebugEligiblePlayerZombieclass"
+	{
+		"en"		"{lightgreen}[Antibaiter DEBUG] Eligible player {green}%N{default} is a zombieclass {olive}%d{default} alive for {olive}%fs{default}"
+	}
+	"L4D2Antibaiter_AntibaiterDebugSpectatorBugDetected"
+	{
+		"en"		"{lightgreen}[Antibaiter DEBUG] Spectator bug detected: {green}eligibleZombies{default}={olive}%d{default}, {green}z_max_player_zombies{default}={olive}%d{default}"
+	}
+	"L4D2Antibaiter_AntibaiterDebugMinimumProgressUnsatisfied"
+	{
+		"en"		"{lightgreen}[Antibaiter DEBUG] Minimum progress unsatisfied during {olive}%d{default} checks: {green}initial{default}={olive}%f{default}, {green}current{default}={olive}%f{default}, {green}progress{default}={olive}%f{default}"
+	}
+	"L4D2Antibaiter_AntibaiterDebugCountdownRunning"
+	{
+		"en"		"{lightgreen}[Antibaiter DEBUG] Countdown is {olive}running{default}"
+	}
+	"L4D2Antibaiter_AntibaiterDebugCountdownElapsedLaunching"
+	{
+		"en"		"{lightgreen}[Antibaiter DEBUG] Countdown has {green}elapsed{default}! Launching horde and resetting checks counter"
+	}
+	"L4D2Antibaiter_AntiBaiterPrepareIncomingHorde"
+	{
+		"en"		"{blue}[{default}Anti-baiter{blue}]{default} Prepare for the incoming horde!"
+	}
+	"L4D2Antibaiter_AntibaiterDebugCountdownNotRunning"
+	{
+		"en"		"{lightgreen}[Antibaiter DEBUG] Countdown is {olive}not running{default}. Initiating it..."
+	}
+	"L4D2Antibaiter_AntibaiterDebugSurvivorProgressIncreased"
+	{
+		"en"		"{lightgreen}[Antibaiter DEBUG] Survivor progress has {olive}increased{default} beyond the minimum threshold. Resetting the algorithm..."
+	}
+	"L4D2Antibaiter_PanicTimerDurationTimestamp"
+	{
+		"en"		"m_PanicTimer - duration: %f, timestamp: %f"
+	}
+	"L4D2Antibaiter_PostMobDelayDurationTimestamp"
+	{
+		"en"		"m_PostMobDelay - duration: %f, timestamp: %f"
+	}
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ANNE-SRV-29",
+  "slug": "lobby_match_manager",
+  "name_cn": "Steam 大厅匹配与预留槽位管理",
+  "name_en": "L4D2 Lobby Match & Reservation Manager",
+  "category": "server",
+  "type": "plugin",
+  "version": "0.15",
+  "authors": [
+    "fdxx",
+    "Anne Team"
+  ],
+  "origin": "anne-adapted",
+  "decoupled_from": null,
+  "platform": "smx-cross-platform-gamedata",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_lobby_match_manager.sp",
+      "smx": "l4d2_lobby_match_manager.smx"
+    }
+  ],
+  "dependencies": [
+    "ANNE-SRV-24"
+  ],
+  "optional_dependencies": [],
+  "required_extensions": [
+    "dhooks",
+    "sourcescramble"
+  ],
+  "public_includes": [
+    "include/l4d2_lobby_match_manager_policy.inc"
+  ],
+  "gamedata": [
+    "gamedata/l4d2_lobby_match_manager.txt"
+  ],
+  "translations": [
+    "translations/chi/l4d2_lobby_match_manager.phrases.txt",
+    "translations/jp/l4d2_lobby_match_manager.phrases.txt",
+    "translations/ko/l4d2_lobby_match_manager.phrases.txt",
+    "translations/l4d2_lobby_match_manager.phrases.txt",
+    "translations/vi/l4d2_lobby_match_manager.phrases.txt",
+    "translations/zho/l4d2_lobby_match_manager.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "tags": [
+    "lobby",
+    "reservation",
+    "unreserve",
+    "matchmaking",
+    "dhooks"
+  ],
+  "summary": "基于 DHooks 与 SourceScramble 内存补丁的 Steam 大厅匹配预留锁精细管理器（支持手动/自动解绑大厅预留以突破 4/8 人直连限制）。",
+  "author": "fdxx, Anne Team",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-SRV-24"
+  ]
+}

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"AITank2_MapTotalLaddersInitializationDetection"
+	{
+		"en"		"This map has a total of: %d ladders %d initialization detection ladders"
+	}
+}

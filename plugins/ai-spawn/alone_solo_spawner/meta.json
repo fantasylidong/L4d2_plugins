@@ -1,0 +1,39 @@
+{
+  "id": "ANNE-AI-32",
+  "slug": "alone_solo_spawner",
+  "name_cn": "单人多特挑战模式独立刷特器 (Alone Solo Spawner)",
+  "name_en": "Alone Solo Mode Dedicated Infected Spawner",
+  "category": "ai-spawn",
+  "type": "plugin",
+  "version": "1.0",
+  "author": "Caibiii, 夜羽真白, 东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "面向「单人装逼 / 单通多特」模式的专属刷特控制器，针对单人生还者视野、安全距离与被控解围节奏专门调优。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "Alone.sp",
+      "smx": "Alone.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/anne_si_spawn.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-AI-01",
+    "ANNE-AI-30",
+    "ANNE-AI-31",
+    "ANNE-GP-29"
+  ]
+}

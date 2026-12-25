@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"SimpleWitchBonus_KillingWitchAwardedPoints"
+	{
+		"ko"		"{default}는 Witch를 죽이고 다음을 얻습니다: {olive}%d {default} 보너스 포인트!"
+	}
+}

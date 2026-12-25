@@ -1,0 +1,37 @@
+{
+  "id": "ANNE-AI-13",
+  "slug": "si_push_when_spawn",
+  "name_cn": "特感生成出击助推与起步加速",
+  "name_en": "Special Infected Spawn Push & Launch Boost",
+  "category": "ai-spawn",
+  "type": "plugin",
+  "version": "1.1.0.1",
+  "author": "夜羽真白, AnneHappy (morzlee)",
+  "origin": "self-authored",
+  "summary": "在特感刚刷出或跨高台切入时沿路径前瞻方向赋予受控初速度助推，缩短刷出后发呆起步窗口，强化多特同步压迫感。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "si_push_when_spawn.sp",
+      "smx": "si_push_when_spawn.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "ANNE-EXT-02 (anne_nextbot >= 1.4.1)"
+  ],
+  "related_items": [
+    "ANNE-AI-01",
+    "ANNE-AI-14"
+  ]
+}

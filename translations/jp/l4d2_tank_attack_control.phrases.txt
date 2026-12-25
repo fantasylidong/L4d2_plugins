@@ -1,0 +1,19 @@
+"Phrases"
+{
+	"Title"
+	{
+		"jp"		"{blue}[{default}Tankストーンセレクター {blue}]"
+	}
+	"Reload"
+	{
+		"jp"		"{olive} リロード {default}/{olive}!overhand{default} = {blue} 両手で高く投げる {default}"
+	}
+	"Use"
+	{
+		"jp"		"{olive} はキー {default}/{olive}!underhand{default} を使用します = {blue} は {default} を安く販売します"
+	}
+	"M2"
+	{
+		"jp"		"{olive} マウスの右ボタン {default}/{olive}!overonehand{default} = {blue} 片手ハイスロー {default}"
+	}
+}

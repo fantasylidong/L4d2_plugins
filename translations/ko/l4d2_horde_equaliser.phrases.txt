@@ -1,0 +1,21 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"<{olive}좀비 웨이브{default}>"
+	}
+	"NoCommonRemaining"
+	{
+		"ko"		"{red} 평범한 감염된 {default}는 없습니다!"
+	}
+	"CommonRemaining"
+	{
+		"#format"	"{1:i}"
+		"ko"		"{red}{1} {default} 일반 감염자는 남아있습니다.."
+	}
+	"FiniteEventStarted"
+	{
+		"#format"	"{1:i}"
+		"ko"		"{blue} 한정 좀비 웨이브 {default}가 시작되었습니다! 이번 라운드에는 {olive}{1}{default} 일반 감염자가 있습니다! 서두르거나 기다릴지 결정하세요!"
+	}
+}

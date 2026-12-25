@@ -1,0 +1,39 @@
+{
+  "id": "ANNE-AI-30",
+  "slug": "all_charger_spawner",
+  "name_cn": "牛牛冲刺大逃亡独立刷特器 (AllCharger Spawner)",
+  "name_en": "All Charger Dedicated Infected Spawner",
+  "category": "ai-spawn",
+  "type": "plugin",
+  "version": "1.0",
+  "author": "Caibiii, 夜羽真白, 东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "「牛牛冲刺大逃亡」特色模式完整独立刷特器：内置网格视线找点与全 Charger 波次队列控制（加载时无需同时启用 infected_control）。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "charger.sp",
+      "smx": "charger.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/anne_si_spawn.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-AI-01",
+    "ANNE-AI-29",
+    "ANNE-AI-31",
+    "ANNE-AI-32"
+  ]
+}

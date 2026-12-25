@@ -1,0 +1,45 @@
+{
+  "id": "ANNE-STA-14",
+  "slug": "survivor_mvp",
+  "name_cn": "生还者回合 MVP 伤害与友伤结算播报",
+  "name_en": "Survivor MVP Notification",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "0.3.5",
+  "author": "Tabun, Artifacial, morzlee",
+  "origin": "modified",
+  "summary": "回合结束与过关时自动统计并播报生还者特感伤害 MVP、清尸王与黑枪王（友伤统计），对外提供 survivor_mvp Native。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "survivor_mvp.sp",
+      "smx": "survivor_mvp.smx"
+    }
+  ],
+  "public_includes": [
+    "include/survivor_mvp.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/survivor_mvp.phrases.txt",
+    "translations/chi/survivor_mvp.phrases.txt",
+    "translations/zho/survivor_mvp.phrases.txt",
+    "translations/es/survivor_mvp.phrases.txt",
+    "translations/jp/survivor_mvp.phrases.txt",
+    "translations/ko/survivor_mvp.phrases.txt",
+    "translations/vi/survivor_mvp.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-STA-13",
+    "ANNE-STA-15",
+    "ANNE-STA-16"
+  ]
+}

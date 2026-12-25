@@ -1,0 +1,6 @@
+// Optional heavier assets split into shuffled batches across map transitions (addons/sourcemod/data/deferred_strings.cfg)
+// Rename this file to deferred_strings.cfg and list non-critical models/materials/sounds here.
+// Example:
+// models/infected/custom_hat_01.mdl
+// models/infected/custom_hat_01.vvd
+// models/infected/custom_hat_01.dx90.vtx

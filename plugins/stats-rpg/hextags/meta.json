@@ -1,0 +1,53 @@
+{
+  "id": "ANNE-STA-07",
+  "slug": "hextags",
+  "name_cn": "HexTags 完整版多维度聊天称号系统",
+  "name_en": "HexTags (Full Edition with L4DStats Support)",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "1.4.2-anne",
+  "author": "Hexah, 东 (fantasylidong)",
+  "origin": "modified",
+  "summary": "接入 l4d_stats #积分段位选择器的完整版 HexTags，支持 Chat-Processor、GeoIP 国家变量、Steam 群组与管理员匿名模式。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "hextags.sp",
+      "smx": "hextags.smx"
+    }
+  ],
+  "public_includes": [
+    "include/hextags.inc",
+    "include/hexstocks.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/hextags.phrases.txt",
+    "translations/chi/hextags.phrases.txt",
+    "translations/zho/hextags.phrases.txt",
+    "translations/jp/hextags.phrases.txt",
+    "translations/ko/hextags.phrases.txt",
+    "translations/vi/hextags.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/hextags.cfg.example"
+  ],
+  "required_extensions": [
+    "ANNE-STA-05 (chat-processor)",
+    "clientprefs",
+    "geoip"
+  ],
+  "optional_extensions": [
+    "SteamWorks",
+    "ANNE-STA-01 (l4d_stats)"
+  ],
+  "related_items": [
+    "ANNE-STA-01",
+    "ANNE-STA-04",
+    "ANNE-STA-05",
+    "ANNE-STA-06"
+  ]
+}

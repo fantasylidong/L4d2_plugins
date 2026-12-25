@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"L4D2BWRockHit_VictimAttackerInflictorDamageType"
+	{
+		"vi"		"Nạn nhân %d Kẻ tấn công %d Người bị thương %d Loại sát thương %d Vũ khí %d"
+	}
+	"L4D2BWRockHit_VictimAttackerClassname"
+	{
+		"vi"		"Nạn nhân %N(%i/%i) Kẻ tấn công %N Tên lớp %s"
+	}
+	"L4D2BWRockHit_TankRockDetonate"
+	{
+		"vi"		"CTankRock__kích nổ:%d"
+	}
+	"L4D2BWRockHit_OwnerTankRockDetonate"
+	{
+		"vi"		"Chủ sở hữu: %N (%d). Đá xe tăng %d đã phát nổ)"
+	}
+	"L4D2BWRockHit_UnknownOwnerTankRockDetonate"
+	{
+		"vi"		"Không rõ chủ sở hữu: %d. Đá xe tăng %d đã phát nổ)"
+	}
+}

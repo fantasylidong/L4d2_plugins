@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"BoomerHordeEqualizer_PassedBiledSurvivor"
+	{
+		"jp"		"%N の胆汁の状態は %N に転送されました"
+	}
+	"BoomerHordeEqualizer_NoLongerBoomedSurvivorCount"
+	{
+		"jp"		"%N の胆汁状態は終了しました (現在のスプレーされた人数: %i)"
+	}
+	"BoomerHordeEqualizer_BoomedTotal"
+	{
+		"jp"		"%N に胆汁が噴霧されました (合計: %d)"
+	}
+	"BoomerHordeEqualizer_BoomHordeEventBoomedSurvivor"
+	{
+		"jp"		"BoomHordeEvent[BoomedSurvivorCount]:%i"
+	}
+	"BoomerHordeEqualizer_UncoveredBileEvent"
+	{
+		"jp"		"非生存者胆汁イベントが検出されました"
+	}
+}

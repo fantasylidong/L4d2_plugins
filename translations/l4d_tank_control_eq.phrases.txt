@@ -1,0 +1,91 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"en"		"{red}<{default}Tank Rage{red}>"
+	}
+	"Refilled"
+	{
+		"en"		"{default}({green}%N{default}'s) {olive}Rage Meter {red}Refilled"
+	}
+	"RefilledBot"
+	{
+		"en"		"{olive}Rage Meter {red}Refilled"
+	}
+	"TagSelection"
+	{
+		"en"		"{red}<{default}Tank Selection{red}>"
+	}
+	"YouBecomeTank"
+	{
+		"en"		"{green}You {default}will become the {red}Tank{default}!"
+	}
+	"BecomeTank"
+	{
+		"en"		"{olive}%N {default}will become the {red}Tank!"
+	}
+	"TagControl"
+	{
+		"en"		"{green}[{olive}Tank Control{green}]"
+	}
+	"InvalidTarget"
+	{
+		"en"		"{default}Invalid Target. Unable to give tank"
+	}
+	"NoInfected"
+	{
+		"en"		"{olive}%N {default}is not on the infected team. Unable to give tank"
+	}
+	"HintText"
+	{
+		"en"		"Rage Meter Refilled"
+	}
+	"L4DTankControlEq_TankRageMeterRefilled"
+	{
+		"en"		"{red}<{default}Tank Rage{red}> {olive}Rage Meter {red}Refilled"
+	}
+	"L4DTankControlEq_TankRageMeterRefilled_2"
+	{
+		"en"		"{red}<{default}Tank Rage{red}> {default}({green}%N{default}'s) {olive}Rage Meter {red}Refilled"
+	}
+	"L4DTankControlEq_TankSelectionBecomeTank"
+	{
+		"en"		"{red}<{default}Tank Selection{red}> {green}You {default}will become the {red}Tank{default}!"
+	}
+	"L4DTankControlEq_TankSelectionBecomeTank_2"
+	{
+		"en"		"{red}<{default}Tank Selection{red}> {olive}%N {default}will become the {red}Tank!"
+	}
+	"L4DTankControlEq_TankControlInvalidTargetUnable"
+	{
+		"en"		"{green}[{olive}Tank Control{green}] {default}Invalid Target. Unable to give tank"
+	}
+	"L4DTankControlEq_TankControlNotInfectedTeam"
+	{
+		"en"		"{green}[{olive}Tank Control{green}] {olive}%N {default}is not on the infected team. Unable to give tank"
+	}
+	"Hit_RageMeterRefilled"
+	{
+		"en"		"First tank pass ended, second tank pass started"
+	}
+	"RageMeterRefilled"
+	{
+		"en"		"({green}%N{default}) {olive}First tank pass ended, {red}second tank pass started"
+	}
+	"Tag_Rage"
+	{
+		"en"		"{red}<{default}Tank Rage{red}>{default}"
+	}
+	"Tag_Selecion"
+	{
+		"en"		"{red}<{default}Tank Selection{red}>{default}"
+	}
+	"UnableGiveTank"
+	{
+		"en"		"[{olive}SM{default}] %s is not infected. Unable to give Tank"
+	}
+	"YouRageMeterRefilled"
+	{
+		"en"		"{olive}First tank pass ended, {red}second tank pass started{default}"
+	}
+}

@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"L4D2Hitsound_OverlayIcon"
+	{
+		"zho"		"覆蓋圖示：%s（%s）"
+	}
+	"L4D2Hitsound_CurrentlyNoIconSetsAvailable"
+	{
+		"zho"		"目前沒有可用的圖示套裝。"
+	}
+	"L4D2Hitsound_SoundEffectRange"
+	{
+		"zho"		"音效範圍：%s"
+	}
+	"L4D2Hitsound_IconRange"
+	{
+		"zho"		"圖示範圍：%s"
+	}
+	"L4D2Hitsound_HitsoundSoundEffectPackageFour"
+	{
+		"zho"		"[Hitsound] 已套用音效預設 %d；預設中缺少的音效已自動關閉"
+	}
+	"L4D2Hitsound_HitsoundIconSetThreeItems"
+	{
+		"zho"		"[Hitsound] 圖示套裝(三項)已設定為: %d - %s"
+	}
+	"L4D2Hitsound_SelectSetSoundEffectSet"
+	{
+		"zho"		"請先在『音效套裝（玩家）』裡選出一個套裝。"
+	}
+	"L4D2Hitsound_HitSoundEffectTurnedSet"
+	{
+		"zho"		"命中音效：已開啟（套裝 %d）"
+	}
+	"L4D2Hitsound_HitSoundEffectTurnedOff"
+	{
+		"zho"		"命中音效：已關閉"
+	}
+	"L4D2Hitsound_KillSoundEffectTurnedSet"
+	{
+		"zho"		"擊殺音效：已開啟（套裝 %d）"
+	}
+	"L4D2Hitsound_KillSoundEffectTurnedOff"
+	{
+		"zho"		"擊殺音效：已關閉"
+	}
+	"L4D2Hitsound_HeadshotSoundEffectTurnedSet"
+	{
+		"zho"		"爆頭音效：已開啟（套裝 %d）"
+	}
+	"L4D2Hitsound_HeadshotSoundEffectTurnedOff"
+	{
+		"zho"		"爆頭音效：已關閉"
+	}
+	"L4D2Hitsound_SelectSuitIconSuitPlayer"
+	{
+		"zho"		"請先在『圖示套裝（玩家）』裡選擇一個套裝。"
+	}
+	"L4D2Hitsound_HitIconTurnedSet"
+	{
+		"zho"		"命中圖示：已開啟（套裝 %d）"
+	}
+	"L4D2Hitsound_HitIconClosed"
+	{
+		"zho"		"命中圖示：已關閉"
+	}
+	"L4D2Hitsound_KillIconTurnedSet"
+	{
+		"zho"		"擊殺圖示：已開啟（套裝 %d）"
+	}
+	"L4D2Hitsound_KillIconClosed"
+	{
+		"zho"		"擊殺圖示：已關閉"
+	}
+	"L4D2Hitsound_HeadshotIconTurnedSet"
+	{
+		"zho"		"爆頭圖示：已開啟（套裝 %d）"
+	}
+	"L4D2Hitsound_HeadshotIconClosed"
+	{
+		"zho"		"爆頭圖示：已關閉"
+	}
+	"L4D2Hitsound_NotPermissionUseMenu"
+	{
+		"zho"		"你沒有權限使用此選單。"
+	}
+	"L4D2Hitsound_ThreeSoundEffectsAllTurned"
+	{
+		"zho"		"音效三項：已全部關閉"
+	}
+	"L4D2Hitsound_HeadshotSoundEffectSet"
+	{
+		"zho"		"爆頭音效：已設定為 %s"
+	}
+	"L4D2Hitsound_HitSoundEffectSet"
+	{
+		"zho"		"命中音效：已設定為 %s"
+	}
+	"L4D2Hitsound_KillSoundEffectSet"
+	{
+		"zho"		"擊殺音效：已設定為 %s"
+	}
+	"L4D2Hitsound_ThreeIconsAllClosed"
+	{
+		"zho"		"圖示三項：已全部關閉"
+	}
+	"L4D2Hitsound_HeadshotIconSet"
+	{
+		"zho"		"爆頭圖示：已設定為 %d"
+	}
+	"L4D2Hitsound_HitIconSet"
+	{
+		"zho"		"命中圖示：已設定為 %d"
+	}
+	"L4D2Hitsound_KillIconSet"
+	{
+		"zho"		"擊殺圖示：已設定為 %d"
+	}
+	"L4D2Hitsound_HeadKillSoundSet"
+	{
+		"zho"		"爆頭擊殺音效：已設定為 %s"
+	}
+	"L4D2Hitsound_HeadKillSoundFollow"
+	{
+		"zho"		"爆頭擊殺音效：跟隨普通爆頭音"
+	}
+	"L4D2Hitsound_StackModeFollow"
+	{
+		"zho"		"音效播放模式：跟隨來源（是否疊加由每項聲音的來源決定）"
+	}
+	"L4D2Hitsound_StackModeStack"
+	{
+		"zho"		"音效播放模式：強制疊加（每次命中/擊殺都獨立響一聲，同幀可疊加）"
+	}
+	"L4D2Hitsound_StackModeMerge"
+	{
+		"zho"		"音效播放模式：強制合併（同幀最多響一條，按 擊殺>爆頭>命中 優先）"
+	}
+	"L4D2Hitsound_LethalModeFollow"
+	{
+		"zho"		"致死幀命中音：跟隨套裝（只有 lethal_hit=1 的套裝才在致死那發補播命中音）"
+	}
+	"L4D2Hitsound_LethalModeOn"
+	{
+		"zho"		"致死幀命中音：強制補播（致死那發同時響命中/爆頭音和擊殺音，需搭配疊加模式）"
+	}
+	"L4D2Hitsound_LethalModeOff"
+	{
+		"zho"		"致死幀命中音：強制不補播（致死那發只響擊殺音）"
+	}
+	"L4D2Hitsound_SetPlaybackPreset"
+	{
+		"zho"		"[Hitsound] 已按該套裝套用音效範圍"
+	}
+	"L4D2Hitsound_SoundEffectRangeSpecial"
+	{
+		"zho"		"音效範圍：僅特殊感染者/Tank"
+	}
+	"L4D2Hitsound_SoundEffectRangeAll"
+	{
+		"zho"		"音效範圍：全部感染者"
+	}
+	"L4D2Hitsound_IconRangeSpecial"
+	{
+		"zho"		"圖示範圍：僅特殊感染者/Tank"
+	}
+	"L4D2Hitsound_IconRangeAll"
+	{
+		"zho"		"圖示範圍：全部感染者"
+	}
+	"L4D2Hitsound_PreferencesLoading"
+	{
+		"zho"		"[Hitsound] 個人設定仍在載入，請稍後再試。"
+	}
+	"L4D2Hitsound_ReloadRequested"
+	{
+		"zho"		"[Hitsound] 已要求重新載入所有線上玩家的設定。"
+	}
+}

@@ -1,0 +1,11 @@
+"Phrases"
+{
+	"L4D2SlowdownControl_WaterSlowdownWaterSlowdownEffect"
+	{
+		"vi"		"{default}[{olive}Water Slowdown{default}] {green}Làm chậm dưới nước{default} đã bị giảm khi Tank xuất hiện."
+	}
+	"L4D2SlowdownControl_WaterSlowdownWaterSlowdownEffectRestored"
+	{
+		"vi"		"{default}[{olive}Water Slowdown{default}] {green}Làm chậm dưới nước{default} đã được khôi phục về mức bình thường."
+	}
+}

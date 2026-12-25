@@ -1,0 +1,337 @@
+"Phrases"
+{
+	"InfectedControl_ICFailedObtainCrosshairHit"
+	{
+		"zho"		"{green}[IC]{default} 未能取得準星命中點。"
+	}
+	"InfectedControl_ICNoNavAreaNearby"
+	{
+		"zho"		"{green}[IC]{default} 附近沒有 NavArea。"
+	}
+	"InfectedControl_ICNavidBucketCalculationReturn"
+	{
+		"zho"		"{green}[IC]{default} navid=%d 桶=%d(算) / %d(歸) flag=%s"
+	}
+	"InfectedControl_ICNavidBucketReturnFlag"
+	{
+		"zho"		"{green}[IC]{default} navid=%d 桶=N/A / %d(歸) flag=%s"
+	}
+	"InfectedControl_ICNavCanGenerateTotal"
+	{
+		"zho"		"{green} [IC] {default} 導覽 %d {olive} 可以產生{default} |總分：{lightgreen} %.1f {default} |詳情請參閱控制台"
+	}
+	"InfectedControl_ICNavCannotGenerateSee"
+	{
+		"zho"		"{green}[IC]{default} Nav %d {lightgreen}不能產生{default} | 詳情請見控制台"
+	}
+	"InfectedControl_TraitorUsage"
+	{
+		"zho"		"{green}[IC]{default} 用法: !it 開啟內鬼類型選單；!it [random|smoker|boomer|hunter|spitter|jockey|charger] 直接登記；!itcancel 可在波次釋放前取消。"
+	}
+	"InfectedControl_TraitorMenuTitle"
+	{
+		"zho"		"選擇內鬼特感類型"
+	}
+	"InfectedControl_TraitorMenuRandom"
+	{
+		"zho"		"隨機可用類型"
+	}
+	"InfectedControl_TraitorMenuCancel"
+	{
+		"zho"		"取消內鬼登記"
+	}
+	"InfectedControl_TraitorLimitReached"
+	{
+		"zho"		"{green}[IC]{default} 你本回合的內鬼登記次數已用完（%d）。"
+	}
+	"InfectedControl_TraitorClassLimitReached"
+	{
+		"zho"		"{green}[IC]{default} 你本回合扮演 {olive}%s{default} 已達到上限（%d 次）。"
+	}
+	"InfectedControl_TraitorSameClassConsecutive"
+	{
+		"zho"		"{green}[IC]{default} 管理員不能連續兩次扮演 {olive}%s{default}，請選擇其他特感。"
+	}
+	"InfectedControl_TraitorQuotaDbUnavailable"
+	{
+		"zho"		"{green}[IC]{default} 內鬼次數資料庫不可用。"
+	}
+	"InfectedControl_TraitorPublicStatsUnavailable"
+	{
+		"zho"		"{green}[IC]{default} 積分資料尚未就緒，普通玩家暫時無法登記內鬼，請稍後重試。"
+	}
+	"InfectedControl_TraitorPublicScoreRequired"
+	{
+		"zho"		"{green}[IC]{default} 普通玩家至少需要 {olive}%d{default} 積分才能登記內鬼；你目前有 {olive}%d{default} 積分。"
+	}
+	"InfectedControl_TraitorQuotaExhausted"
+	{
+		"zho"		"{green}[IC]{default} 你今天的內鬼次數已用完（{olive}%d{default}/{olive}%d{default}），明天恢復。"
+	}
+	"InfectedControl_TraitorRootCvarOnly"
+	{
+		"zho"		"{green}[IC]{default} 只有 z 管理可以修改 {olive}%s{default}。"
+	}
+	"InfectedControl_TraitorNoDamagePunished"
+	{
+		"zho"		"{green}[IC]{default} 下一波特感正式釋放前沒有記錄到生還者傷害或有效攻擊，內鬼身份已取消，AI 已接管該特感。"
+	}
+	"InfectedControl_TraitorNoDamageBlockApplied"
+	{
+		"zho"		"{green}[IC]{default} 接下來 %d 個特感刷新波次不能再次扮演內鬼。"
+	}
+	"InfectedControl_TraitorDamageSummary"
+	{
+		"zho"		"{green}[IC]{default} 你本次扮演內鬼期間造成了 {olive}%d{default} 點生還者傷害。"
+	}
+	"InfectedControl_TraitorWaveBlockedNoDamage"
+	{
+		"zho"		"{green}[IC]{default} 還需經過 %d 個特感刷新波次才能再次扮演內鬼（上次內鬼沒有造成傷害）。"
+	}
+	"InfectedControl_TraitorPenaltyNoDamageWarning"
+	{
+		"zho"		"{green}[IC]{default} 懲罰提示：內鬼必須在下一波特感正式釋放前造成傷害或有效攻擊。"
+	}
+	"InfectedControl_TraitorPenaltyNoDamageBlock"
+	{
+		"zho"		"{green}[IC]{default} 否則會取消內鬼身份並由 AI 接管，接下來 %d 個特感刷新波次不能再次扮演內鬼。"
+	}
+	"InfectedControl_TraitorPenaltyTankDamageWarning"
+	{
+		"zho"		"{green}[IC]{default} Tank 提示：內鬼 Tank 至少要造成 {olive}%d{default} 點生還者傷害。"
+	}
+	"InfectedControl_TraitorPenaltyTankDamageBlock"
+	{
+		"zho"		"{green}[IC]{default} 否則 Tank 內鬼會被禁用 {olive}%d{default} 天。"
+	}
+	"InfectedControl_TraitorTankBlocked"
+	{
+		"zho"		"{green}[IC]{default} 你的 Tank 扮演仍被禁用，剩餘約 {olive}%d{default} 分鐘。"
+	}
+	"InfectedControl_TraitorTankDamagePunished"
+	{
+		"zho"		"{green}[IC]{default} 你的內鬼 Tank 傷害：{olive}%d{default}/{olive}%d{default}。"
+	}
+	"InfectedControl_TraitorTankBlockApplied"
+	{
+		"zho"		"{green}[IC]{default} Tank 內鬼已禁用 {olive}%d{default} 天。"
+	}
+	"InfectedControl_TraitorNextWaveRegistered"
+	{
+		"zho"		"{green}[IC]{default} 下一波內鬼：{olive}%s{default}，註冊類型：{olive}%s{default}。"
+	}
+	"InfectedControl_TraitorNextWaveNone"
+	{
+		"zho"		"{green}[IC]{default} 下一波沒有註冊內鬼。"
+	}
+	"InfectedControl_TraitorBhopEnabled"
+	{
+		"zho"		"{green}[IC]{default} 你的內鬼已開啟自動連跳，按住空格即可連續跳躍。"
+	}
+	"InfectedControl_TraitorDisabled"
+	{
+		"zho"		"{green}[IC]{default} 內鬼模式未啟用。"
+	}
+	"InfectedControl_TraitorSpectatorsOnly"
+	{
+		"zho"		"{green}[IC]{default} 只有旁觀者或感染者隊伍玩家可以登記內鬼。"
+	}
+	"InfectedControl_TraitorUnsupportedClass"
+	{
+		"zho"		"{green}[IC]{default} 不支援這個內鬼特感類型。"
+	}
+	"InfectedControl_TraitorClassDisabled"
+	{
+		"zho"		"{green}[IC]{default} 目前刷特設定未啟用這個特感類型。"
+	}
+	"InfectedControl_TraitorNoEnabledClass"
+	{
+		"zho"		"{green}[IC]{default} 目前沒有可用於內鬼的啟用特感類型。"
+	}
+	"InfectedControl_TraitorWindowClosed"
+	{
+		"zho"		"{green}[IC]{default} 本波內鬼登記視窗已關閉。"
+	}
+	"InfectedControl_TraitorAlreadyRegistered"
+	{
+		"zho"		"{green}[IC]{default} 你已經登記了一種內鬼；如需更換，請先取消目前登記。"
+	}
+	"InfectedControl_TraitorQueued"
+	{
+		"zho"		"{green}[IC]{default} 你已登記為內鬼 {olive}%s{default}。"
+	}
+	"InfectedControl_TraitorNextQueued"
+	{
+		"zho"		"{green}[IC]{default} 你已預先登記下一次內鬼 {olive}%s{default}；目前特感死亡後會進入等待佇列。"
+	}
+	"InfectedControl_TraitorWaiting"
+	{
+		"zho"		"{green}[IC]{default} 你正在等待成為內鬼 {olive}%s{default}（第 %d 位）。"
+	}
+	"InfectedControl_TraitorWaitPromoted"
+	{
+		"zho"		"{green}[IC]{default} 內鬼槽位已空出，你已登記為 {olive}%s{default}。"
+	}
+	"InfectedControl_TraitorPending"
+	{
+		"zho"		"{green}[IC]{default} 你已進入靈魂狀態，請等待下一波特感刷新時間。"
+	}
+	"InfectedControl_TraitorTankWatching"
+	{
+		"zho"		"{green}[IC]{default} Tank 登記已生效；新的 AI Tank 自然刷新後會自動轉交控制權。"
+	}
+	"InfectedControl_TraitorWaveCountdown"
+	{
+		"zho"		"{green}[IC]{default} AI 特感大約還有 {olive}%d{default} 秒刷新。"
+	}
+	"InfectedControl_TraitorWaveMayExtend"
+	{
+		"zho"		"{green}[IC]{default} 現在可以先尋找復活位置；生還者守點可能延長本波和你的復活等待。"
+	}
+	"InfectedControl_TraitorReadyCountdown"
+	{
+		"zho"		"最快可復活：%d 秒（守點可能延長）"
+	}
+	"InfectedControl_TraitorWaveExtended"
+	{
+		"zho"		"{green}[IC]{default} 生還者正在優勢位置守點；波次放行前你仍不能復活，請繼續尋找位置。"
+	}
+	"InfectedControl_TraitorWaveExtendedHint"
+	{
+		"zho"		"生還者守點：復活時間延長中"
+	}
+	"InfectedControl_TraitorSpawnWindow"
+	{
+		"zho"		"{green}[IC]{default} 特感刷新時間已到，你有 {olive}%d{default} 秒自己復活。"
+	}
+	"InfectedControl_TraitorSpawnCountdown"
+	{
+		"zho"		"立即復活：還剩 %d 秒"
+	}
+	"InfectedControl_TraitorTankSpawnWindow"
+	{
+		"zho"		"{green}[IC]{default} Tank 刷新時間已到，插件將在 {olive}%d{default} 秒內嘗試生成 AI Tank 並轉交給你控制。"
+	}
+	"InfectedControl_TraitorTankSpawnCountdown"
+	{
+		"zho"		"等待 Tank 生成：還剩 %d 秒"
+	}
+	"InfectedControl_TraitorSpawnExpired"
+	{
+		"zho"		"{green}[IC]{default} 你沒有及時復活，AI 特感將替代這個槽位。"
+	}
+	"InfectedControl_TraitorWaitForWave"
+	{
+		"zho"		"{green}[IC]{default} 請等待普通特感波次生成後再復活。"
+	}
+	"InfectedControl_TraitorSpawnAllowed"
+	{
+		"zho"		"{green}[IC]{default} 現在可以按正常靈魂規則尋找位置復活。"
+	}
+	"InfectedControl_TraitorReghostBlocked"
+	{
+		"zho"		"{green}[IC]{default} 內鬼出生後必須戰鬥至死亡，不能透過遠離生還者重新進入靈魂狀態再次復活。"
+	}
+	"InfectedControl_TraitorNoSlot"
+	{
+		"zho"		"{green}[IC]{default} 目前沒有可用內鬼槽位。"
+	}
+	"InfectedControl_TraitorNotQueued"
+	{
+		"zho"		"{green}[IC]{default} 你目前沒有登記內鬼。"
+	}
+	"InfectedControl_TraitorCancelled"
+	{
+		"zho"		"{green}[IC]{default} 已取消內鬼登記。"
+	}
+	"InfectedControl_TraitorCancelledJoinedSurvivor"
+	{
+		"zho"		"{green}[IC]{default} 你已加入生還者，內鬼登記已取消。"
+	}
+	"InfectedControl_TraitorTankTookSlot"
+	{
+		"zho"		"{green}[IC]{default} Tank 已佔用一個共享內鬼槽位，AI 已接管你的 {olive}%s{default}；本次扣除的每日配額已退回。"
+	}
+	"InfectedControl_TraitorTankCancelledSlot"
+	{
+		"zho"		"{green}[IC]{default} Tank 已佔用一個共享內鬼槽位，你尚未生成的 {olive}%s{default} 登記已取消；本次未扣除每日配額。"
+	}
+	"InfectedControl_TraitorSpawned"
+	{
+		"zho"		"{green}[IC]{default} 你已作為內鬼 {olive}%s{default} 復活。"
+	}
+	"InfectedControl_TraitorFailed"
+	{
+		"zho"		"{green}[IC]{default} 內鬼生成或控制權轉交失敗。"
+	}
+	"InfectedControl_TraitorClassSmoker"
+	{
+		"zho"		"舌頭"
+	}
+	"InfectedControl_TraitorClassBoomer"
+	{
+		"zho"		"胖子"
+	}
+	"InfectedControl_TraitorClassHunter"
+	{
+		"zho"		"獵人"
+	}
+	"InfectedControl_TraitorClassSpitter"
+	{
+		"zho"		"口水"
+	}
+	"InfectedControl_TraitorClassJockey"
+	{
+		"zho"		"猴子"
+	}
+	"InfectedControl_TraitorClassCharger"
+	{
+		"zho"		"牛"
+	}
+	"InfectedControl_TraitorClassTank"
+	{
+		"zho"		"坦克"
+	}
+
+	"InfectedControl_TraitorWaveStatusReserved"
+	{
+		"zho"		"{green}[IC]{default} 內鬼預留槽位: %d"
+	}
+	"InfectedControl_NavCacheRebuildStarted"
+	{
+		"zho"		"[IC] 正在重建 Nav 圖和逐區域進度快取。"
+	}
+	"InfectedControl_WaveStatusNotStarted"
+	{
+		"zho"		"[IC] 刷特系統尚未啟動。"
+	}
+	"InfectedControl_WaveStatusState"
+	{
+		"zho"		"[IC] 波決策器狀態: %s"
+	}
+	"InfectedControl_WaveStatusWaveIndex"
+	{
+		"zho"		"  波序號: %d"
+	}
+	"InfectedControl_WaveStatusElapsed"
+	{
+		"zho"		"  已用時: %.1f秒"
+	}
+	"InfectedControl_WaveStatusSiCount"
+	{
+		"zho"		"  特感: %d/%d"
+	}
+	"InfectedControl_WaveStatusAntiBaitHold"
+	{
+		"zho"		"  Anti-Bait: 攔截中"
+	}
+	"InfectedControl_WaveStatusAntiBaitRelease"
+	{
+		"zho"		"  Anti-Bait: 放行"
+	}
+	"InfectedControl_NavDebugNotCompiled"
+	{
+		"zho"		"[IC] Nav 除錯指令未編譯；需要時請用 DEBUG_NAV 重新編譯。"
+	}
+
+}

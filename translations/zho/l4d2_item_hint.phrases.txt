@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"L4D2ItemHint_MarkingSystemPointsLess5W"
+	{
+		"zho"		"{default}[{green}標記系統{default}]你的積分不足5w，無法使用標記系統"
+	}
+	"L4D2ItemHint_PlayerMarkedItem"
+	{
+		"zho"		"{default}[{green}標記系統{default}] {olive}%N{default}: %s"
+	}
+	"L4D2ItemHint_PlayerMarkedItemHighlighted"
+	{
+		"zho"		"{default}[{green}標記系統{default}] {olive}%N{default}: {green}%s"
+	}
+	"L4D2ItemHint_PlayerMarkedSpot"
+	{
+		"zho"		"{default}[{green}標記系統{default}] {olive}%N{default}: {green}標記了一個位置"
+	}
+	"L4D2ItemHint_HintPlayerMarkedItem"
+	{
+		"zho"		"[標記系統] %N: %s"
+	}
+	"L4D2ItemHint_HintPlayerMarkedSpot"
+	{
+		"zho"		"[標記系統] %N: 標記了一個位置"
+	}
+}

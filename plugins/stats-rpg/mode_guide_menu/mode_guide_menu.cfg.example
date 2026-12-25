@@ -1,0 +1,43 @@
+// 服务器玩法与模式引导菜单自定义配置模板
+// 复制并重命名为 addons/sourcemod/configs/mode_guide_menu.cfg 即可覆盖内置预设分类（无需重编译插件）。
+// 选中任意条目后会执行：<sm_anne_mode_guide_cmd> <配置名>（默认 sm_match <配置名>）。
+"ModeGuideMenu"
+{
+	"solo"
+	{
+		"title"		"单人训练与独狼模式"
+		"items"
+		{
+			"hunters"			"1vHunters 猎人反应训练"
+			"alone"				"Alone 单人特感试炼"
+			"purecoop_solo"		"纯净战役单人通"
+			"purerealism_solo"	"纯净写实单人通"
+		}
+	}
+	"coop"
+	{
+		"title"		"多人多特合作模式 (AnneHappy)"
+		"items"
+		{
+			"coop"					"休闲多特战役 (新手推荐)"
+			"annehappy"				"AnneHappy 标准药役多特"
+			"annehappy_shotgun"		"AnneHappy 单喷近战专场"
+			"annehappy_hardcore"	"AnneHappy 硬核极限多特"
+			"allcharger"			"全牛娱乐冲锋场"
+			"witchparty"			"女巫派对娱乐场"
+		}
+	}
+	"versus"
+	{
+		"title"		"竞技药役对抗模式 (ZoneMod / NextMod)"
+		"items"
+		{
+			"zm1v1"		"1v1 ZoneMod"
+			"zm2v2"		"2v2 ZoneMod"
+			"zm3v3"		"3v3 ZoneMod"
+			"zonemod"	"4v4 ZoneMod 标准对抗"
+			"nextmod"	"4v4 NextMod"
+			"acemodrv"	"4v4 Acemod RV"
+		}
+	}
+}

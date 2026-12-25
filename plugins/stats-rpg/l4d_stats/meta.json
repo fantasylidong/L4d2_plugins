@@ -1,0 +1,57 @@
+{
+  "id": "ANNE-STA-01",
+  "slug": "l4d_stats",
+  "name_cn": "玩家积分排行与季度/地图记录核心系统",
+  "name_en": "L4D2 Player Stats, Quarter Rank & Map Records",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "1.5.7",
+  "author": "东 (fantasylidong), Mikko Andersson (muukis)",
+  "origin": "heavily-modified",
+  "summary": "23 模块重构版玩家积分、时长、季度榜、地图通关记录与带新/无商店奖励核心系统，统一经 Stats_ApplyClientScore 记账。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d_stats.sp",
+      "smx": "l4d_stats.smx"
+    }
+  ],
+  "public_includes": [
+    "include/l4dstats.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/l4d_stats.phrases.txt",
+    "translations/chi/l4d_stats.phrases.txt",
+    "translations/zho/l4d_stats.phrases.txt",
+    "translations/jp/l4d_stats.phrases.txt",
+    "translations/ko/l4d_stats.phrases.txt",
+    "translations/vi/l4d_stats.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/l4d_stats_map_whitelist.cfg",
+    "configs/sourcemod/databases.cfg.example",
+    "configs/sql/l4d_stats.sql"
+  ],
+  "required_extensions": [
+    "left4dhooks (dhooks)",
+    "clientprefs",
+    "dbi.mysql"
+  ],
+  "optional_extensions": [
+    "ANNE-SRV-01 (anne_db)",
+    "ANNE-STA-03 (anne_rpg)",
+    "ANNE-SRV-39 (global_chat)"
+  ],
+  "related_items": [
+    "ANNE-SRV-01",
+    "ANNE-STA-03",
+    "ANNE-STA-04",
+    "ANNE-STA-06",
+    "ANNE-STA-07",
+    "ANNE-STA-08"
+  ]
+}

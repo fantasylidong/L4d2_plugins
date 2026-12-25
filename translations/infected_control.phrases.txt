@@ -1,0 +1,337 @@
+"Phrases"
+{
+	"InfectedControl_ICFailedObtainCrosshairHit"
+	{
+		"en"		"{green}[IC]{default} failed to obtain the crosshair hit point."
+	}
+	"InfectedControl_ICNoNavAreaNearby"
+	{
+		"en"		"{green}[IC]{default} There is no NavArea nearby."
+	}
+	"InfectedControl_ICNavidBucketCalculationReturn"
+	{
+		"en"		"{green}[IC]{default} navid=%d bucket=%d(calculation) / %d(return) flag=%s"
+	}
+	"InfectedControl_ICNavidBucketReturnFlag"
+	{
+		"en"		"{green}[IC]{default} navid=%d bucket=N/A / %d(return) flag=%s"
+	}
+	"InfectedControl_ICNavCanGenerateTotal"
+	{
+		"en"		"{green}[IC]{default} Nav %d {olive} can generate {default} | Total score: {lightgreen}%.1f{default} | See the console for details"
+	}
+	"InfectedControl_ICNavCannotGenerateSee"
+	{
+		"en"		"{green}[IC]{default} Nav %d {lightgreen} cannot generate {default} | See the console for details"
+	}
+	"InfectedControl_TraitorUsage"
+	{
+		"en"		"{green}[IC]{default} Usage: !it opens the traitor class menu; !it [random|smoker|boomer|hunter|spitter|jockey|charger] queues directly; !itcancel cancels before wave release."
+	}
+	"InfectedControl_TraitorMenuTitle"
+	{
+		"en"		"Select traitor class"
+	}
+	"InfectedControl_TraitorMenuRandom"
+	{
+		"en"		"Random enabled class"
+	}
+	"InfectedControl_TraitorMenuCancel"
+	{
+		"en"		"Cancel registration"
+	}
+	"InfectedControl_TraitorLimitReached"
+	{
+		"en"		"{green}[IC]{default} You have used all traitor entries for this round (%d)."
+	}
+	"InfectedControl_TraitorClassLimitReached"
+	{
+		"en"		"{green}[IC]{default} You have reached this round's limit for {olive}%s{default} (%d)."
+	}
+	"InfectedControl_TraitorSameClassConsecutive"
+	{
+		"en"		"{green}[IC]{default} Admins cannot play {olive}%s{default} in consecutive traitor lives. Choose another class."
+	}
+	"InfectedControl_TraitorQuotaDbUnavailable"
+	{
+		"en"		"{green}[IC]{default} Traitor quota database is unavailable."
+	}
+	"InfectedControl_TraitorPublicStatsUnavailable"
+	{
+		"en"		"{green}[IC]{default} Your l4d_stats score is not ready. Non-admin traitor registration is temporarily unavailable; try again shortly."
+	}
+	"InfectedControl_TraitorPublicScoreRequired"
+	{
+		"en"		"{green}[IC]{default} Non-admin players need at least {olive}%d{default} points to register as traitor; you currently have {olive}%d{default}."
+	}
+	"InfectedControl_TraitorQuotaExhausted"
+	{
+		"en"		"{green}[IC]{default} Your daily traitor quota is exhausted ({olive}%d{default}/{olive}%d{default}). It resets tomorrow."
+	}
+	"InfectedControl_TraitorRootCvarOnly"
+	{
+		"en"		"{green}[IC]{default} Only root admins may change {olive}%s{default}."
+	}
+	"InfectedControl_TraitorNoDamagePunished"
+	{
+		"en"		"{green}[IC]{default} No survivor damage or effective attack was recorded before the next SI wave was released. Your traitor role was removed and AI took over this SI."
+	}
+	"InfectedControl_TraitorNoDamageBlockApplied"
+	{
+		"en"		"{green}[IC]{default} You cannot play traitor again for the next %d SI waves."
+	}
+	"InfectedControl_TraitorDamageSummary"
+	{
+		"en"		"{green}[IC]{default} Your traitor dealt {olive}%d{default} survivor damage this life."
+	}
+	"InfectedControl_TraitorWaveBlockedNoDamage"
+	{
+		"en"		"{green}[IC]{default} You cannot play traitor again for %d more SI waves because your last traitor caused no damage."
+	}
+	"InfectedControl_TraitorPenaltyNoDamageWarning"
+	{
+		"en"		"{green}[IC]{default} Penalty warning: your traitor must damage or effectively attack a survivor before the next SI wave is released."
+	}
+	"InfectedControl_TraitorPenaltyNoDamageBlock"
+	{
+		"en"		"{green}[IC]{default} Otherwise, the role is removed, AI takes over, and traitor is disabled for %d SI waves."
+	}
+	"InfectedControl_TraitorPenaltyTankDamageWarning"
+	{
+		"en"		"{green}[IC]{default} Tank warning: your traitor Tank must deal at least {olive}%d{default} survivor damage."
+	}
+	"InfectedControl_TraitorPenaltyTankDamageBlock"
+	{
+		"en"		"{green}[IC]{default} Otherwise, Tank traitor will be disabled for {olive}%d{default} days."
+	}
+	"InfectedControl_TraitorTankBlocked"
+	{
+		"en"		"{green}[IC]{default} Your Tank traitor is blocked for about {olive}%d{default} more minutes."
+	}
+	"InfectedControl_TraitorTankDamagePunished"
+	{
+		"en"		"{green}[IC]{default} Your traitor Tank dealt {olive}%d{default}/{olive}%d{default} survivor damage."
+	}
+	"InfectedControl_TraitorTankBlockApplied"
+	{
+		"en"		"{green}[IC]{default} Tank traitor is now disabled for {olive}%d{default} days."
+	}
+	"InfectedControl_TraitorNextWaveRegistered"
+	{
+		"en"		"{green}[IC]{default} Next wave traitor: {olive}%s{default} registered as {olive}%s{default}."
+	}
+	"InfectedControl_TraitorNextWaveNone"
+	{
+		"en"		"{green}[IC]{default} No traitor is registered for the next wave."
+	}
+	"InfectedControl_TraitorBhopEnabled"
+	{
+		"en"		"{green}[IC]{default} Auto-bhop is enabled for your traitor. Hold SPACE to jump continuously."
+	}
+	"InfectedControl_TraitorDisabled"
+	{
+		"en"		"{green}[IC]{default} Traitor mode is disabled."
+	}
+	"InfectedControl_TraitorSpectatorsOnly"
+	{
+		"en"		"{green}[IC]{default} Only spectators or infected-team players may register for traitor mode."
+	}
+	"InfectedControl_TraitorUnsupportedClass"
+	{
+		"en"		"{green}[IC]{default} Unsupported traitor class."
+	}
+	"InfectedControl_TraitorClassDisabled"
+	{
+		"en"		"{green}[IC]{default} That infected class is disabled in the current spawn settings."
+	}
+	"InfectedControl_TraitorNoEnabledClass"
+	{
+		"en"		"{green}[IC]{default} No enabled infected class is available for traitor mode."
+	}
+	"InfectedControl_TraitorWindowClosed"
+	{
+		"en"		"{green}[IC]{default} Traitor registration is closed for this wave."
+	}
+	"InfectedControl_TraitorAlreadyRegistered"
+	{
+		"en"		"{green}[IC]{default} You already registered for one traitor role. Cancel it before choosing another."
+	}
+	"InfectedControl_TraitorQueued"
+	{
+		"en"		"{green}[IC]{default} You are queued as traitor {olive}%s{default}."
+	}
+	"InfectedControl_TraitorNextQueued"
+	{
+		"en"		"{green}[IC]{default} Your next traitor is registered as {olive}%s{default}; it will enter the waiting queue after your current SI dies."
+	}
+	"InfectedControl_TraitorWaiting"
+	{
+		"en"		"{green}[IC]{default} You are waiting as traitor {olive}%s{default} (position %d)."
+	}
+	"InfectedControl_TraitorWaitPromoted"
+	{
+		"en"		"{green}[IC]{default} A traitor slot opened. You are now queued as {olive}%s{default}."
+	}
+	"InfectedControl_TraitorPending"
+	{
+		"en"		"{green}[IC]{default} You entered ghost mode. Wait for the next SI wave refresh."
+	}
+	"InfectedControl_TraitorTankWatching"
+	{
+		"en"		"{green}[IC]{default} Your Tank registration is active. Control will transfer when a new AI Tank spawns naturally."
+	}
+	"InfectedControl_TraitorWaveCountdown"
+	{
+		"en"		"{green}[IC]{default} AI special infected will refresh in about {olive}%d{default} seconds."
+	}
+	"InfectedControl_TraitorWaveMayExtend"
+	{
+		"en"		"{green}[IC]{default} Find a spawn position now. Survivor stalling may delay this wave and your spawn unlock."
+	}
+	"InfectedControl_TraitorReadyCountdown"
+	{
+		"en"		"Earliest spawn: %d seconds (stalling may extend)"
+	}
+	"InfectedControl_TraitorWaveExtended"
+	{
+		"en"		"{green}[IC]{default} Survivors are stalling in an advantageous position. Your spawn stays locked until the wave is released."
+	}
+	"InfectedControl_TraitorWaveExtendedHint"
+	{
+		"en"		"Spawn delayed by survivor stalling"
+	}
+	"InfectedControl_TraitorSpawnWindow"
+	{
+		"en"		"{green}[IC]{default} The SI refresh point has arrived. You have {olive}%d{default} seconds to spawn yourself."
+	}
+	"InfectedControl_TraitorSpawnCountdown"
+	{
+		"en"		"Spawn now: %d seconds left"
+	}
+	"InfectedControl_TraitorTankSpawnWindow"
+	{
+		"en"		"{green}[IC]{default} Tank spawn time has arrived. The plugin will try for {olive}%d{default} seconds to create an AI Tank and transfer control to you."
+	}
+	"InfectedControl_TraitorTankSpawnCountdown"
+	{
+		"en"		"Waiting for Tank: %d seconds left"
+	}
+	"InfectedControl_TraitorSpawnExpired"
+	{
+		"en"		"{green}[IC]{default} You did not spawn in time. An AI special infected will take this slot."
+	}
+	"InfectedControl_TraitorWaitForWave"
+	{
+		"en"		"{green}[IC]{default} Wait for the normal SI wave before spawning."
+	}
+	"InfectedControl_TraitorSpawnAllowed"
+	{
+		"en"		"{green}[IC]{default} You may now spawn using normal ghost rules."
+	}
+	"InfectedControl_TraitorReghostBlocked"
+	{
+		"en"		"{green}[IC]{default} Once spawned, a traitor must fight until death. Moving away from the Survivors cannot return you to ghost mode for another spawn."
+	}
+	"InfectedControl_TraitorNoSlot"
+	{
+		"en"		"{green}[IC]{default} No traitor slot is available."
+	}
+	"InfectedControl_TraitorNotQueued"
+	{
+		"en"		"{green}[IC]{default} You are not queued as a traitor."
+	}
+	"InfectedControl_TraitorCancelled"
+	{
+		"en"		"{green}[IC]{default} Traitor queue cancelled."
+	}
+	"InfectedControl_TraitorCancelledJoinedSurvivor"
+	{
+		"en"		"{green}[IC]{default} You joined the Survivor team, so your traitor registration was cancelled."
+	}
+	"InfectedControl_TraitorTankTookSlot"
+	{
+		"en"		"{green}[IC]{default} Tank took a shared traitor slot. AI now controls your {olive}%s{default}, and the spent daily quota was refunded."
+	}
+	"InfectedControl_TraitorTankCancelledSlot"
+	{
+		"en"		"{green}[IC]{default} Tank took a shared traitor slot. Your pending {olive}%s{default} registration was cancelled; no daily quota was charged."
+	}
+	"InfectedControl_TraitorSpawned"
+	{
+		"en"		"{green}[IC]{default} You spawned as traitor {olive}%s{default}."
+	}
+	"InfectedControl_TraitorFailed"
+	{
+		"en"		"{green}[IC]{default} Failed to spawn the traitor or transfer control."
+	}
+	"InfectedControl_TraitorClassSmoker"
+	{
+		"en"		"Smoker"
+	}
+	"InfectedControl_TraitorClassBoomer"
+	{
+		"en"		"Boomer"
+	}
+	"InfectedControl_TraitorClassHunter"
+	{
+		"en"		"Hunter"
+	}
+	"InfectedControl_TraitorClassSpitter"
+	{
+		"en"		"Spitter"
+	}
+	"InfectedControl_TraitorClassJockey"
+	{
+		"en"		"Jockey"
+	}
+	"InfectedControl_TraitorClassCharger"
+	{
+		"en"		"Charger"
+	}
+	"InfectedControl_TraitorClassTank"
+	{
+		"en"		"Tank"
+	}
+
+	"InfectedControl_TraitorWaveStatusReserved"
+	{
+		"en"		"{green}[IC]{default} Traitor reserved slots: %d"
+	}
+	"InfectedControl_NavCacheRebuildStarted"
+	{
+		"en"		"[IC] Rebuilding the Nav graph and per-area progress cache."
+	}
+	"InfectedControl_WaveStatusNotStarted"
+	{
+		"en"		"[IC] The spawn system has not started yet."
+	}
+	"InfectedControl_WaveStatusState"
+	{
+		"en"		"[IC] Wave decider state: %s"
+	}
+	"InfectedControl_WaveStatusWaveIndex"
+	{
+		"en"		"  Wave index: %d"
+	}
+	"InfectedControl_WaveStatusElapsed"
+	{
+		"en"		"  Elapsed: %.1fs"
+	}
+	"InfectedControl_WaveStatusSiCount"
+	{
+		"en"		"  Specials: %d/%d"
+	}
+	"InfectedControl_WaveStatusAntiBaitHold"
+	{
+		"en"		"  Anti-Bait: hold active"
+	}
+	"InfectedControl_WaveStatusAntiBaitRelease"
+	{
+		"en"		"  Anti-Bait: wave released"
+	}
+	"InfectedControl_NavDebugNotCompiled"
+	{
+		"en"		"[IC] Nav debug commands are not compiled in; rebuild with DEBUG_NAV when needed."
+	}
+
+}

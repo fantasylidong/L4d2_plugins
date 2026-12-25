@@ -1,0 +1,45 @@
+{
+  "id": "ANNE-GP-16",
+  "slug": "gear_transfer",
+  "name_cn": "全物资互递交换与 Bot 自动捡递补给",
+  "name_en": "L4D2 Gear Transfer",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "2.36",
+  "author": "SilverShot (Anne 维护版)",
+  "origin": "anne-adapted",
+  "summary": "允许生还者之间自由传递、索取或互换急救包、电击器、投掷物、弹药包与药丸，并支持生还者 Bot 自动沿途捡物递给真人队友。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d_gear_transfer.sp",
+      "smx": "l4d_gear_transfer.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/gear_transfer.new.phrases.txt",
+    "translations/da/gear_transfer.new.phrases.txt",
+    "translations/de/gear_transfer.new.phrases.txt",
+    "translations/es/gear_transfer.new.phrases.txt",
+    "translations/gear_transfer.new.phrases.txt",
+    "translations/hu/gear_transfer.new.phrases.txt",
+    "translations/jp/gear_transfer.new.phrases.txt",
+    "translations/ko/gear_transfer.new.phrases.txt",
+    "translations/pt/gear_transfer.new.phrases.txt",
+    "translations/ru/gear_transfer.new.phrases.txt",
+    "translations/vi/gear_transfer.new.phrases.txt",
+    "translations/zho/gear_transfer.new.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-13",
+    "ANNE-GP-14"
+  ]
+}

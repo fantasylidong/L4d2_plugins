@@ -1,0 +1,43 @@
+{
+  "id": "ANNE-STA-05",
+  "slug": "chat_processor",
+  "name_cn": "Chat-Processor 聊天消息格式化底座",
+  "name_en": "Chat-Processor",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "2.2.9",
+  "author": "Drixevel",
+  "origin": "adapted",
+  "summary": "拦截并分发 SayText2 聊天消息的格式化与颜色处理底座，为完整版 HexTags 等聊天前缀插件提供 CP_OnChatMessage 接口。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "chat-processor.sp",
+      "smx": "chat-processor.smx"
+    }
+  ],
+  "public_includes": [
+    "include/chat-processor.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/chat-processor.phrases.txt",
+    "translations/chi/chat-processor.phrases.txt",
+    "translations/zho/chat-processor.phrases.txt",
+    "translations/jp/chat-processor.phrases.txt",
+    "translations/ko/chat-processor.phrases.txt",
+    "translations/vi/chat-processor.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/chat_processor.cfg"
+  ],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-STA-06",
+    "ANNE-STA-07"
+  ]
+}

@@ -1,0 +1,79 @@
+"Phrases"
+{
+	"ConfoglCompMod_KickedIllegalValue"
+	{
+		"en"		"{blue}[{default}Confogl{blue}] {olive}%L{default} was kicked for having an illegal value for '{green}%s{default}' {blue}({default}%f{blue})"
+	}
+	"ConfoglCompMod_MaximumSniperRifleEnforced"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Maximum {blue}%d {olive}sniping rifle(s) {default}is enforced."
+	}
+	"ConfoglCompMod_CompetitionModeLoaded"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Competition mode has been loaded!"
+	}
+	"ConfoglCompMod_ChangeMap"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Change the map to {green}%s{default}!"
+	}
+	"ConfoglCompMod_RestartMap"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Restart the map!"
+	}
+	"ConfoglCompMod_CompetitionConfigurationUninstalled"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Competition configuration has been uninstalled!"
+	}
+	"ConfoglCompMod_LoadConfiguration"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Load configuration '{olive}%s{default}'."
+	}
+	"ConfoglCompMod_ConfigurationNotFoundUseDefault"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} configuration '{olive}%s{default}' not found, use the default configuration!"
+	}
+	"ConfoglCompMod_SpecifyConfigLoad"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Please specify a {olive}config{default} to load."
+	}
+	"ConfoglCompMod_ConfigNotFound"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Config '{olive}%s{default}' not found!"
+	}
+	"ConfoglCompMod_MapNotFound"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Map '{olive}%s{default}' not found!"
+	}
+	"ConfoglCompMod_Round1Bonus"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Round 1 Bonus: {olive}%d"
+	}
+	"ConfoglCompMod_CustomMaxDistance"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Custom Max Distance: {olive}%d"
+	}
+	"ConfoglCompMod_Round2Bonus"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Round 2 Bonus: {olive}%d"
+	}
+	"ConfoglCompMod_AverageHealth"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Average Health: {olive}%.02f"
+	}
+	"ConfoglCompMod_HealthBonus"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Health Bonus: {olive}%d"
+	}
+	"ConfoglCompMod_StaticSurvivalBonusPerSurvivor"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} Static Survival Bonus Per Survivor: {olive}%d"
+	}
+	"ConfoglCompMod_InGameOnly"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} This command can only be used by an in-game player."
+	}
+	"ConfoglCompMod_PluginManagerRequired"
+	{
+		"en"		"{blue}[{default}Confogl{blue}]{default} {olive}plugin_manager.smx{default} is required to load or change match modes."
+	}
+}

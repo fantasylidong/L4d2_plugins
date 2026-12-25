@@ -1,0 +1,172 @@
+name: Build, Package & Release L4D2 Plugins
+
+permissions:
+  contents: write
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - 'v*'
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      rebuild_extensions:
+        description: 'Rebuild native C++ extensions from source via AMBuild (Linux + Windows x86)'
+        required: false
+        default: false
+        type: boolean
+
+env:
+  SOURCEMOD_COMMIT: e5de0a0cdef3eb2bc484b17ce63a4e14fcf3f221
+
+jobs:
+  detect-changes:
+    runs-on: ubuntu-latest
+    outputs:
+      rebuild_ext: ${{ steps.check.outputs.rebuild_ext }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - id: check
+        run: |
+          if ! compgen -G "extensions/*/AMBuilder" > /dev/null; then
+            echo "rebuild_ext=false" >> "$GITHUB_OUTPUT"
+          elif [ "${{ inputs.rebuild_extensions }}" = "true" ]; then
+            echo "rebuild_ext=true" >> "$GITHUB_OUTPUT"
+          elif git rev-parse HEAD~1 >/dev/null 2>&1 && git diff --name-only HEAD~1 HEAD | grep -Eq '^extensions/.+\.(cpp|h|rc)$|^extensions/.+/AMBuilder$'; then
+            echo "rebuild_ext=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "rebuild_ext=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  build-native-extensions:
+    needs: detect-changes
+    if: needs.detect-changes.outputs.rebuild_ext == 'true'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: linux
+            os: ubuntu-latest
+            container_image: ghcr.io/alliedmodders/build-containers/debian11-clang22:latest
+            suffix: so
+          - platform: windows
+            os: windows-latest
+            container_image: null
+            suffix: dll
+    runs-on: ${{ matrix.os }}
+    container: ${{ matrix.container_image }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install AMBuild
+        shell: bash
+        run: python3 -m pip install git+https://github.com/alliedmodders/ambuild
+      - name: Fetch SourceMod SDK & L4D2 HL2SDK
+        shell: bash
+        run: |
+          git init "$RUNNER_TEMP/sourcemod"
+          git -C "$RUNNER_TEMP/sourcemod" remote add origin https://github.com/alliedmodders/sourcemod
+          git -C "$RUNNER_TEMP/sourcemod" fetch --depth 1 origin "$SOURCEMOD_COMMIT"
+          git -C "$RUNNER_TEMP/sourcemod" checkout --detach FETCH_HEAD
+          git -C "$RUNNER_TEMP/sourcemod" submodule update --init --recursive --depth 1
+          grep -Eq '^[[:space:]]*#define[[:space:]]+SMINTERFACE_EXTENSIONAPI_VERSION[[:space:]]+8[[:space:]]*$' \
+            "$RUNNER_TEMP/sourcemod/public/IExtensionSys.h"
+          mkdir -p "$RUNNER_TEMP/dependencies/sourcemod"
+          cd "$RUNNER_TEMP/dependencies"
+          "$RUNNER_TEMP/sourcemod/tools/checkout-deps.sh" -m -s l4d2
+      - name: Configure & Build x86 Native Extensions
+        shell: bash
+        run: |
+          set -euo pipefail
+          ext_names=()
+          for amb in extensions/*/AMBuilder; do
+            ext="$(basename "$(dirname "$amb")")"
+            ext_names+=("$ext")
+            cp -R "extensions/$ext" "$RUNNER_TEMP/sourcemod/extensions/$ext"
+          done
+          python3 - "$RUNNER_TEMP/sourcemod/AMBuildScript" "${ext_names[@]}" <<'PY'
+          import sys
+          from pathlib import Path
+          p = Path(sys.argv[1])
+          exts = sys.argv[2:]
+          s = p.read_text()
+          b = s.index("builder.Build(BuildScripts")
+          entries = ",\n  ".join(f"'extensions/{e}/AMBuilder'" for e in exts)
+          p.write_text(s[:b] + f"BuildScripts = [\n  {entries},\n]\n\n" + s[b:])
+          PY
+          mkdir "$RUNNER_TEMP/sourcemod/build"
+          cd "$RUNNER_TEMP/sourcemod/build"
+          python3 ../configure.py --enable-optimize --no-mysql --sdks=l4d2 --targets=x86 \
+            "--mms-path=$RUNNER_TEMP/dependencies/mmsource-1.12" \
+            "--hl2sdk-root=$RUNNER_TEMP/dependencies"
+          ambuild
+          mkdir -p "$RUNNER_TEMP/ext-out"
+          for ext in "${ext_names[@]}"; do
+            bin_path=$(find "$RUNNER_TEMP/sourcemod/build" -type f -name "${ext}.ext.2.l4d2.${{ matrix.suffix }}" -print -quit)
+            test -n "$bin_path"
+            cp "$bin_path" "$RUNNER_TEMP/ext-out/"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-ext-${{ matrix.platform }}
+          path: ${{ runner.temp }}/ext-out/*
+          if-no-files-found: error
+
+  build-and-package:
+    needs: [detect-changes, build-native-extensions]
+    if: always() && (needs.build-native-extensions.result == 'success' || needs.build-native-extensions.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download freshly built C++ extension binaries (if rebuilt)
+        if: needs.build-native-extensions.result == 'success'
+        uses: actions/download-artifact@v4
+        with:
+          pattern: native-ext-*
+          path: /tmp/rebuilt-ext
+          merge-multiple: true
+
+      - name: Overlay freshly built extension binaries
+        if: needs.build-native-extensions.result == 'success'
+        run: |
+          for amb in extensions/*/AMBuilder; do
+            ext="$(basename "$(dirname "$amb")")"
+            mkdir -p "extensions/$ext/bin"
+            cp -f "/tmp/rebuilt-ext/${ext}.ext.2.l4d2.so" "extensions/$ext/bin/"
+            cp -f "/tmp/rebuilt-ext/${ext}.ext.2.l4d2.dll" "extensions/$ext/bin/"
+          done
+
+      - name: Validate catalog, compile all SourcePawn plugins & build Release archives
+        run: |
+          chmod +x tools/sourcemod-1.12/spcomp64 scripts/compile.sh
+          python3 scripts/generate_catalog.py --check
+          SPCOMP_BACKEND=local ./scripts/compile.sh --all --jobs "$(nproc)"
+          python3 scripts/validate_and_package.py \
+            --build-number "${{ github.run_number }}" \
+            --commit-sha "${{ github.sha }}" \
+            --out-dir dist/releases
+
+      - name: Upload CI release artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: l4d2-plugins-packages-b${{ github.run_number }}
+          path: dist/releases/*
+          if-no-files-found: error
+
+      - name: Publish drop-in packages to GitHub Releases
+        if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || format('build-{0}', github.run_number) }}
+          name: ${{ startsWith(github.ref, 'refs/tags/v') && format('Release {0}', github.ref_name) || format('Anne L4D2 Plugins & Extensions Build #{0}', github.run_number) }}
+          make_latest: true
+          generate_release_notes: true
+          files: |
+            dist/releases/*.zip
+            dist/releases/SHA256SUMS.txt

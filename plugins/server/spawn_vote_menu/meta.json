@@ -1,0 +1,69 @@
+{
+  "id": "ANNE-SRV-20",
+  "slug": "spawn_vote_menu",
+  "name_cn": "刷特参数与预设投票菜单",
+  "name_en": "Special Infected Spawn Vote Menu",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.0.8",
+  "authors": [
+    "Anne Team",
+    "东"
+  ],
+  "origin": "anne-original",
+  "decoupled_from": null,
+  "platform": "smx-cross-platform",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "spawn_vote_menu.sp",
+      "smx": "spawn_vote_menu.smx"
+    }
+  ],
+  "dependencies": [],
+  "optional_dependencies": [
+    "ANNE-SRV-01",
+    "ANNE-SRV-02",
+    "ANNE-AI-01"
+  ],
+  "required_extensions": [
+    "builtinvotes"
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/spawn_vote_menu.phrases.txt",
+    "translations/chi/vote.phrases.txt",
+    "translations/jp/spawn_vote_menu.phrases.txt",
+    "translations/jp/vote.phrases.txt",
+    "translations/ko/spawn_vote_menu.phrases.txt",
+    "translations/ko/vote.phrases.txt",
+    "translations/spawn_vote_menu.phrases.txt",
+    "translations/vi/spawn_vote_menu.phrases.txt",
+    "translations/vi/vote.phrases.txt",
+    "translations/vote.phrases.txt",
+    "translations/zho/spawn_vote_menu.phrases.txt",
+    "translations/zho/vote.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/databases.cfg.example"
+  ],
+  "extra_files": [],
+  "tags": [
+    "vote",
+    "spawn",
+    "special-infected",
+    "builtinvotes",
+    "annehappy"
+  ],
+  "summary": "专为多特战役设计的 BuiltinVotes 可视化刷特数量与刷新秒数分级投票菜单（!spawnvote / !sivote），原生联动护盾与预设持久化。",
+  "author": "Anne Team, 东",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-SRV-01",
+    "ANNE-SRV-02",
+    "ANNE-AI-01"
+  ]
+}

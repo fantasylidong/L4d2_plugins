@@ -1,0 +1,37 @@
+{
+  "id": "ANNE-AI-24",
+  "slug": "ai_spitter_2",
+  "name_cn": "HardSI 2.0 轻量 Spitter 被控优先集火与连跳 AI",
+  "name_en": "HardSI 2.0 Spitter Enhance (ai_spitter_2)",
+  "category": "ai-spawn",
+  "type": "plugin",
+  "version": "2.0",
+  "author": "夜羽真白, 东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "无需 C++ actions 扩展的第二代轻量 Spitter AI：支持自定义被控目标特感优先级（ai_SpitterPinnedPr）与连跳走位。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "ai_spitter_2.sp",
+      "smx": "ai_spitter_2.smx"
+    }
+  ],
+  "public_includes": [
+    "include/treeutil.inc"
+  ],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-AI-06",
+    "ANNE-AI-19"
+  ]
+}

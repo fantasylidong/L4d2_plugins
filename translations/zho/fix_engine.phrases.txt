@@ -1,0 +1,55 @@
+"Phrases"
+{
+	"FixEngine_IdrowndamageDamageTempHPRestore"
+	{
+		"zho"		"m_idrowndmg = %d，dmg = %d，要恢復的臨時血量 = %d"
+	}
+	"FixEngine_RestoringStartedPlayerUsingGlitch"
+	{
+		"zho"		"開始恢復（玩家在 1-10 HP 時使用了漏洞）"
+	}
+	"FixEngine_RestoreCountBeginningSeconds"
+	{
+		"zho"		"恢復計數 = %d（從 %.0f 秒開始）"
+	}
+	"FixEngine_RestoringStarted"
+	{
+		"zho"		"開始恢復"
+	}
+	"FixEngine_TempHealthLimitExceeded"
+	{
+		"zho"		"超出臨時血量上限"
+	}
+	"FixEngine_ResetDrownRestoredProp"
+	{
+		"zho"		"重置溺水恢復的血量 %N"
+	}
+	"FixEngine_TempGlitchFixed"
+	{
+		"zho"		"臨時血量漏洞已修復"
+	}
+	"FixEngine_StoppedTempGlitchFixTimer"
+	{
+		"zho"		"已停止臨時血量漏洞修復計時器"
+	}
+	"FixEngine_RestoringStopped"
+	{
+		"zho"		"已停止恢復"
+	}
+	"FixEngine_AttemptedUseLadderSpeedGlitch"
+	{
+		"zho"		"%N (%s) 嘗試使用梯子加速漏洞。"
+	}
+	"FixEngine_SuspectedUsingNoFallDamage"
+	{
+		"zho"		"%N（%s）疑似使用了無墜落傷害漏洞。"
+	}
+	"FixEngine_AttemptedUseHealthBoostGlitch"
+	{
+		"zho"		"%N (%s) 嘗試使用血量提升漏洞。"
+	}
+	"FixEngine_AttemptedUseLadderReloadGlitch"
+	{
+		"zho"		"%N (%s) 嘗試使用梯子換彈漏洞。"
+	}
+}

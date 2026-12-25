@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"<{olive}ゾンビの群れ{default}>"
+	}
+	"TankPlay"
+	{
+		"jp"		"Tank が出現中のため、ゾンビの群れは{blue}一時停止{default}しました！あと {blue}%0.1f%%{default} 進むとゾンビの群れが始まります。"
+	}
+	"UntilHordeStarts"
+	{
+		"jp"		"ゾンビの群れ開始まで残り {blue}%0.1f%%{default}..."
+	}
+	"HordeResumed"
+	{
+		"jp"		"ゾンビの群れが{blue}再開{default}しました。現在の強度は {green}%i%%{default}、進むほど強くなります。"
+	}
+	"HordeStrength"
+	{
+		"jp"		"ゾンビの群れの強度は {green}%i%%{default}..."
+	}
+	"HordeVeryStrength"
+	{
+		"jp"		"{red}生存者が進みすぎました{default}。ゾンビの群れは {green}100%%{default} の強度です！"
+	}
+	"L4D2TankHordeMonitor_HordeZombieWaveTemporarilySuspended"
+	{
+		"jp"		"<{olive}ゾンビの群れ{default}> Tank がいるため、ゾンビの群れは一時的に{blue}停止{default}しています。さらに {blue}%0.1f%%{default} 進むと再開します。"
+	}
+	"L4D2TankHordeMonitor_HordeNoteWaveZombiesStarted"
+	{
+		"jp"		"<{olive}ゾンビの群れ{default}> 注意！残り {blue}%0.1f%%{default} の地点でゾンビの群れが再開しました..."
+	}
+	"L4D2TankHordeMonitor_HordeZombieTideRestoredCurrent"
+	{
+		"jp"		"<{olive}ゾンビの群れ{default}> ゾンビの群れが{blue}再開{default}しました。現在の強度は {green}%i%%{default}。進むほど強度が上がります。"
+	}
+	"L4D2TankHordeMonitor_HordeCurrentZombieWaveIntensity"
+	{
+		"jp"		"<{olive}ゾンビの群れ{default}> 現在の強度は {green}%i%%{default}..."
+	}
+	"L4D2TankHordeMonitor_HordeSurvivorsAdvancedTooFar"
+	{
+		"jp"		"<{olive}ゾンビの群れ{default}> 生存者が進みすぎたため、ゾンビの群れの強度が {green}100%%{default} になりました！"
+	}
+}

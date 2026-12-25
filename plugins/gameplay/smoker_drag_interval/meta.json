@@ -1,0 +1,35 @@
+{
+  "id": "ANNE-GP-28",
+  "slug": "smoker_drag_interval",
+  "name_cn": "Smoker 拖拽伤害间隔与首跳伤害控制",
+  "name_en": "L4D2 Smoker Drag Damage Interval (Zone + Alone Adapted)",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "1.0-anne",
+  "author": "Visor, Sir, A1m`, 东 (Alone 单人模式联动适配)",
+  "origin": "modified-community",
+  "summary": "通过底层 CTerrorPlayer::m_tongueDragDamageTimer 偏移接管 Smoker 舌头拖拽阶段的扣血间隔与首跳伤害，并内置 alonemode 单人模式绞杀伤害联动锁定。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_smoker_drag_damage_interval_zone.sp",
+      "smx": "l4d2_smoker_drag_damage_interval_zone.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_si_ability.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-AI-07",
+    "ANNE-GP-27",
+    "ANNE-GP-29"
+  ]
+}

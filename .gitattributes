@@ -1,0 +1,20 @@
+# Normalize text files to LF across Linux / macOS / Windows checkouts
+* text=auto eol=lf
+
+# GitHub Linguist language classification
+*.sp linguist-language=SourcePawn
+*.inc linguist-language=SourcePawn
+*.cfg linguist-language=INI
+
+# Precompiled SourceMod / Metamod binaries
+*.smx binary
+*.so binary
+*.dll binary
+*.exe binary
+spcomp64 binary
+*.zip binary
+*.vpk binary
+*.mdl binary
+*.vtf binary
+*.mp3 binary
+*.wav binary

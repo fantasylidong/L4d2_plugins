@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"L4DMultiWitches_WitchSpawnedMaxAlive"
+	{
+		"chi"		"%s Witch 生成 # %d，最大值 = %d，存活中：%i"
+	}
+	"L4DMultiWitches_L4DWitchesStartTimerMin"
+	{
+		"chi"		"[l4d_witches]：开始计时器。最小值：%f，最大值：%f"
+	}
+	"L4DMultiWitches_L4DWitchesAliveWitches"
+	{
+		"chi"		"[l4d_witches]：存活中的 Witch：%i"
+	}
+	"L4DMultiWitches_L4DWitchesTimerTriggered"
+	{
+		"chi"		"[l4d_witches]：计时器已触发"
+	}
+	"L4DMultiWitches_L4DWitchesTrySpawn"
+	{
+		"chi"		"[l4d_witches]：尝试生成"
+	}
+}

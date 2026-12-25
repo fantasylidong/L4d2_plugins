@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"L4DTextureManagerBlock_MathackDetectorKickedUsingMathack"
+	{
+		"en"		"{green}[{default}Mathack Detector{green}] {lightgreen}%s {default}has been kicked for using mathack!"
+	}
+}

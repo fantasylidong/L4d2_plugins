@@ -1,0 +1,41 @@
+{
+  "id": "ANNE-GP-34",
+  "slug": "nav_variant_loader",
+  "name_cn": "地图 Nav 导航网格变体按需重定向加载器",
+  "name_en": "L4D2 Nav Variant Dynamic FileSystem Loader",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "0.2",
+  "author": "morzlee (东)",
+  "origin": "self-authored",
+  "summary": "通过 DHooks 拦截底层 IBaseFileSystem::ReadFile 并在配置切换时主动调用 CNavMesh::ReleaseCachedNavData 清空缓存，按当前 Stripper 路径与模式配置将官方地图 .nav 无缝重定向至定制导航变体（仅支持 Linux SRCDS）。",
+  "platform": "smx-linux-only",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_nav_variant.sp",
+      "smx": "l4d2_nav_variant.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_nav_variant.txt"
+  ],
+  "translations": [],
+  "configs": [
+    "configs/sourcemod/nav_variants.cfg"
+  ],
+  "required_extensions": [
+    "dhooks (仅 Linux server_srv.so 符号签名)"
+  ],
+  "optional_extensions": [
+    "Stripper:Source (stripper_cfg_path 自动匹配守卫)",
+    "readyup (l4d_ready_cfg_name 可选配置名匹配守卫)"
+  ],
+  "related_items": [
+    "ANNE-EXT-03",
+    "ANNE-AI-01"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ANNE-GP-09",
+  "slug": "smart_ai_rock",
+  "name_cn": "AI Tank 投石动作与准星粘滞修正",
+  "name_en": "Smart AI Rock",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "2.2",
+  "author": "Forgetest, CanadaRox, AnneHappy",
+  "origin": "anne-adapted",
+  "summary": "禁用 AI Tank 诡异的低手抛石动作，并修复投石出手后视角准星锁定残留导致的轨迹突变问题。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "smart_ai_rock.sp",
+      "smx": "smart_ai_rock.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-08"
+  ]
+}

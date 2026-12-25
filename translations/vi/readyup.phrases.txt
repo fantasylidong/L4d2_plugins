@@ -1,0 +1,120 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"vi"		"[{olive}Readyup{default}] Bảng chuẩn bị đã được đóng {red}{default}"
+	}
+	"PanelShow"
+	{
+		"vi"		"[{olive}Readyup{default}] Bảng chuẩn bị đã được mở {blue}{default}"
+	}
+	"PanelCommands"
+	{
+		"vi"		"▸ Lệnh:"
+	}
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"vi"		"[{green}!{default}] Quản trị viên {blue} {default}({olive}{1}{default}) {green} buộc trò chơi {default} {blue} bắt đầu"
+	}
+	"VoteInProgress"
+	{
+		"vi"		"[{olive}Readyup{default}] Hiện đang có {olive} bỏ phiếu {green}{default}"
+	}
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"vi"		"[{olive}Readyup{default}] Vui lòng đợi {blue}{1} giây {default} để bắt đầu vòng bỏ phiếu tiếp theo"
+	}
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{default}[{green}!{default}] Việc đếm ngược {green} đã bị hủy bỏ! {default}({teamcolor}{1} {green} đã hủy chuẩn bị {default})"
+	}
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{default}[{green}!{default}] Việc đếm ngược {green} đã bị hủy bỏ! {default}({teamcolor}{1} {olive} đã chuyển trại {default})"
+	}
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{default}[{green}!{default}] Việc đếm ngược {green} đã bị hủy bỏ! {default}({teamcolor}{1} {green} đã rời khỏi trò chơi {default})"
+	}
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{default}[{green}!{default}] {green} Dừng và buộc khởi động! {default}({green} do {olive}{1} {green}{default} khởi xướng)"
+	}
+	"HintReady"
+	{
+		"vi"		"Bạn đã chuẩn bị \n. Nhập !unready / nhấn F2 để hủy việc chuẩn bị."
+	}
+	"HintUnready"
+	{
+		"vi"		"Bạn chưa sẵn sàng \n Nhập !ready / Nhấn F1 để xác nhận chuẩn bị"
+	}
+	"LiveCountdownBegin"
+	{
+		"vi"		"Trò chơi sắp bắt đầu! \n nhập !unready / nhấn F2 để ngắt đếm ngược"
+	}
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Vui lòng đảm nhận vị trí của bạn: {1} \n Nhập !unready / Nhấn F2 để làm gián đoạn quá trình đếm ngược"
+	}
+	"LiveCountdownCancelled"
+	{
+		"vi"		"Việc đếm ngược bị đình chỉ!"
+	}
+	"RoundIsLive"
+	{
+		"vi"		"Trò chơi bắt đầu!"
+	}
+	"InitiateAutoStart"
+	{
+		"vi"		"Trò chơi sẽ tự động bắt đầu!"
+	}
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Trò chơi bắt đầu lúc: {1}"
+	}
+	"AutoStartWaiting"
+	{
+		"vi"		"Đang chờ người chơi tham gia..."
+	}
+	"AutoStartNotEnoughPlayers"
+	{
+		"vi"		"Không đủ người chơi..."
+	}
+	"Readyup_CanOnlyUnreadyTimesRound"
+	{
+		"vi"		"[{olive}Readyup{default}] Bạn chỉ có thể hủy việc chuẩn bị tối đa {blue}%d{default} lần trong vòng này."
+	}
+	"PanelSurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"vi"		"->{1}. Người sống sót{2}"
+	}
+	"PanelInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"vi"		"->{1}. Người nhiễm{2}"
+	}
+	"PanelCaster"
+	{
+		"#format"	"{1:d},{2:s}"
+		"vi"		"->{1}. Bình luận viên"
+	}
+	"PanelSpectator"
+	{
+		"#format"	"{1:d},{2:s}"
+		"vi"		"->{1}. Khán giả"
+	}
+	"PanelMany"
+	{
+		"#format"	"{1:d}"
+		"vi"		"**Nhiều người** ({1})"
+	}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ANNE-GP-36",
+  "slug": "boss_vote",
+  "name_cn": "Boss 路程百分比投票修改与管理员强设",
+  "name_en": "Vote Boss (l4d_boss_vote)",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "3.2.8",
+  "author": "Spoon, Forgetest, AnneHappy (东)",
+  "origin": "adapted",
+  "summary": "允许对抗玩家在准备阶段通过内置面板投票开启、禁用或修改本局 Tank 与 Witch 路程刷新百分比，含管理员强设与防一局多克保护。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d_boss_vote.sp",
+      "smx": "l4d_boss_vote.smx"
+    }
+  ],
+  "public_includes": [
+    "include/l4d_boss_vote.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/l4d_boss_vote.phrases.txt",
+    "translations/chi/l4d_boss_vote.phrases.txt",
+    "translations/es/l4d_boss_vote.phrases.txt",
+    "translations/jp/l4d_boss_vote.phrases.txt",
+    "translations/ko/l4d_boss_vote.phrases.txt",
+    "translations/pt/l4d_boss_vote.phrases.txt",
+    "translations/vi/l4d_boss_vote.phrases.txt",
+    "translations/zho/l4d_boss_vote.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "builtinvotes"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-37",
+    "ANNE-GP-38"
+  ]
+}

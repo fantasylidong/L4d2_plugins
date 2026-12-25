@@ -1,0 +1,67 @@
+"Phrases"
+{
+	"L4D2Playstats_UseStatsTypeRoundGame"
+	{
+		"en"		"{default}Use: /stats [<type>] [{olive}round{default}/{olive}game{default}/{olive}team{default}/{olive}all{default}/{olive}other{default}]"
+	}
+	"L4D2Playstats_StatsType"
+	{
+		"en"		"{default} or: /stats [<type>] [{olive}r{default}/{olive}g{default}/{olive}t{default}/{olive}a{default}/{olive}o{default}]"
+	}
+	"L4D2Playstats_TypeMVPSkillFFAcc"
+	{
+		"en"		"{default} where <type> is '{green}mvp{default}', '{green}skill{default}', '{green}ff{default}', '{green}acc{default}' or '{green}inf{default}'. (for more, see console)"
+	}
+	"L4D2Playstats_StatsCommandUnknownArgumentType"
+	{
+		"en"		"Stats command: unknown argument: '%s'. Type '/stats help' for possible arguments."
+	}
+	"L4D2Playstats_PlayerStatisticsReset"
+	{
+		"en"		"Player statistics reset."
+	}
+	"L4D2Playstats_UseStatsAutoFlagsType"
+	{
+		"en"		"{default}Use: {green}/stats_auto <flags>{default}. Type {green}/stats_auto help{default} for more info."
+	}
+	"L4D2Playstats_UseStatsAutoFlagsInteger"
+	{
+		"en"		"{default}Use: {green}/stats_auto <flags>{default}. Flags is an integer that is the sum of all printouts to be displayed at round-end."
+	}
+	"L4D2Playstats_SetFlags0UseServer"
+	{
+		"en"		"{default}Set flags to 0 to use server autoprint default; set to -1 to not display anything at all."
+	}
+	"L4D2Playstats_StatsPreviewNoFlagsSet"
+	{
+		"en"		"{default}Stats Preview: No flags set. First set flags with {green}/stats_auto <flags>{default}. Type {green}/stats_auto help{default} for more info."
+	}
+	"L4D2Playstats_StatsPrefInvalidValueType"
+	{
+		"en"		"Stats Pref.: invalid value: '%s'. Type '/stats_auto help' for more info."
+	}
+	"L4D2Playstats_StatsPrefNoRoundEnd"
+	{
+		"en"		"{default}Stats Pref.: {green}no round end prints at all{default}."
+	}
+	"L4D2Playstats_StatsPrefServerDefault"
+	{
+		"en"		"{default}Stats Pref.: {green}server default{default}."
+	}
+	"L4D2Playstats_StatsPrefFlagsSet"
+	{
+		"en"		"{default}Stats Pref.: Flags set for:"
+	}
+	"L4D2Playstats_UseStatsAutoTestGet"
+	{
+		"en"		"{default}Use {green}/stats_auto test{default} to get a report preview."
+	}
+	"L4D2Playstats_StatsPrefErrorCookieNot"
+	{
+		"en"		"Stats Pref.: Error: cookie not cached yet (try again in a bit)."
+	}
+	"L4D2Playstats_SeeURLListFlags"
+	{
+		"en"		"{default}See: {olive}https://github.com/Tabbernaut/L4D2-Plugins/blob/master/stats/README.md{default} for a list of flags."
+	}
+}

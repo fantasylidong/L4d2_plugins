@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"SurvivorLegs_ClientSequenceLegsSequence"
+	{
+		"en"		"Client(m_nSquence)[%i] Legs(m_nSequence)[%i]"
+	}
+}

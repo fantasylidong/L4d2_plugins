@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Vote_AdministratorCanceledCurrentVote"
+	{
+		"en"		"[{olive}vote{default}] {blue}The administrator canceled the current vote!"
+	}
+	"Vote_BystandersNotAllowedVoteExecute"
+	{
+		"en"		"[{olive}vote{default}] {blue} Bystanders are not allowed to vote to execute commands or cfg files!"
+	}
+	"Vote_NoRelatedFilesExist"
+	{
+		"en"		"[{olive}vote{default}] No related files for {red} exist."
+	}
+	"Vote_CannotVoteResetCurrentMap"
+	{
+		"en"		"[{olive}vote{default}] {red}You cannot vote to reset the current map after the game starts."
+	}
+	"Vote_InitiatedVote"
+	{
+		"en"		"[{olive}vote{default}] {blue}%N initiated a vote"
+	}
+	"Vote_AlreadyVoteProgress"
+	{
+		"en"		"[{olive}vote{default}] {red} There is already a vote in progress."
+	}
+	"Vote_NoVoteInProgress"
+	{
+		"en"		"[{olive}vote{default}] {red}There is no vote in progress."
+	}
+	"Vote_InitiatesVoteKick"
+	{
+		"en"		"[{olive}vote{default}] {blue}%N {default} initiates a vote to kick out {blue} %N"
+	}
+	"Vote_NotPreventBanMisusedRequires"
+	{
+		"en"		"[{olive}vote{default}] {red} does not prevent the ban from being misused and requires players with more than 100,000 points to use it."
+	}
+	"Vote_UsePowerCautionAbuseBans"
+	{
+		"en"		"[{olive}vote{default}] {red}Please use your power with caution. Abuse of bans will result in your account being banned (for 7 days for the first time, one month for the second time, and permanently for the third time)."
+	}
+	"Vote_InitiatesVoteBanOneDay"
+	{
+		"en"		"[{olive}vote{default}] {blue}%N {default} initiates a vote to ban {blue} %N one day"
+	}
+	"Vote_ArchivedAiPreset"
+	{
+		"en"		"[{olive}vote{default}] {red}This version uses a historical AI preset; AI parameter votes are unavailable."
+	}
+	"Vote_DynamicAiUnavailable"
+	{
+		"en"		"[{olive}vote{default}] {red}Dynamic AI difficulty is unavailable in this version."
+	}
+	"Vote_AiSettingsChanged"
+	{
+		"en"		"[{olive}vote{default}] {red}AI availability or the Anne version changed; this vote was canceled."
+	}
+}

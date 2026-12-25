@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"DynamicAIDifficulty_DynamicDifficultyRoundLocked"
+	{
+		"en"		"{green}[AnneHappyAI]{default} The dynamic difficulty of this round has been locked to {lightgreen}%s{default}."
+	}
+	"DynamicAIDifficulty_FixedDynamicDifficulty"
+	{
+		"en"		"{green}[AnneHappyAI]{default} Fixed dynamic difficulty: {lightgreen}%s{default}."
+	}
+	"DynamicAIDifficulty_SwitchedAutomaticDifficultyTakeEffect"
+	{
+		"en"		"{green}[AnneHappyAI]{default} Switched to automatic difficulty. It takes effect next round; this round stays unchanged."
+	}
+	"DynamicAIDifficulty_SwitchedAutomaticDifficulty"
+	{
+		"en"		"{green}[AnneHappyAI]{default} Switched to automatic difficulty."
+	}
+	"DynamicAIDifficulty_DifficultyNextRoundFixedDifficulty"
+	{
+		"en"		"{green}[AnneHappyAI]{default} The difficulty of the next round has been fixed to {lightgreen}%s{default}; the difficulty of the current round remains unchanged."
+	}
+	"DynamicAIDifficulty_DifficultyCurrentRoundFixed"
+	{
+		"en"		"{green}[AnneHappyAI]{default} The difficulty of the current round has been fixed to {lightgreen}%s{default}."
+	}
+	"DynamicAIDifficulty_L4DStatsAveragePersonalPPM"
+	{
+		"en"		"{green}[AnneHappyAI]{default} l4d_stats average personal PPM %.2f, %d players, %d points / %d minutes (%d quarterly / %d overall fallback), dynamic difficulty set to {lightgreen}%s{default}."
+	}
+	"DynamicAIDifficulty_LevelUnset"
+	{
+		"en"		"unassigned"
+	}
+	"DynamicAIDifficulty_LevelEasy"
+	{
+		"en"		"Easy"
+	}
+	"DynamicAIDifficulty_LevelNormal"
+	{
+		"en"		"Normal"
+	}
+	"DynamicAIDifficulty_LevelHard"
+	{
+		"en"		"Hard"
+	}
+	"DynamicAIDifficulty_LevelExpert"
+	{
+		"en"		"Expert"
+	}
+	"DynamicAIDifficulty_LevelExtreme"
+	{
+		"en"		"Extreme"
+	}
+	"DynamicAIDifficulty_LevelNeri"
+	{
+		"en"		"Neri"
+	}
+}

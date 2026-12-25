@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"<{olive}Làn sóng zombie{default}>"
+	}
+	"TankPlay"
+	{
+		"vi"		"Làn sóng zombie đã {blue}tạm dừng{default} vì Tank đang xuất hiện! Tiến thêm {blue}%0.1f%%{default} sẽ bắt đầu làn sóng zombie."
+	}
+	"UntilHordeStarts"
+	{
+		"vi"		"Còn {blue}%0.1f%%{default} cho đến khi làn sóng zombie bắt đầu..."
+	}
+	"HordeResumed"
+	{
+		"vi"		"Làn sóng zombie đã {blue}tiếp tục{default} ở cường độ {green}%i%%{default}; tiến lên sẽ làm tăng cường độ."
+	}
+	"HordeStrength"
+	{
+		"vi"		"Làn sóng zombie đang ở cường độ {green}%i%%{default}..."
+	}
+	"HordeVeryStrength"
+	{
+		"vi"		"{red}Người sống sót đã tiến quá xa{default}, làn sóng zombie đang ở cường độ {green}100%%{default}!"
+	}
+	"L4D2TankHordeMonitor_HordeZombieWaveTemporarilySuspended"
+	{
+		"vi"		"<{olive}Làn sóng zombie{default}> Làn sóng zombie tạm thời {blue}bị dừng{default} vì có Tank! Nếu tiếp tục tiến thêm {blue}%0.1f%%{default}, làn sóng zombie sẽ bắt đầu lại."
+	}
+	"L4D2TankHordeMonitor_HordeNoteWaveZombiesStarted"
+	{
+		"vi"		"<{olive}Làn sóng zombie{default}> Chú ý! Làn sóng zombie đã bắt đầu lại khi còn {blue}%0.1f%%{default} quãng đường..."
+	}
+	"L4D2TankHordeMonitor_HordeZombieTideRestoredCurrent"
+	{
+		"vi"		"<{olive}Làn sóng zombie{default}> Làn sóng zombie đã {blue}tiếp tục{default}. Cường độ hiện tại là {green}%i%%{default}. Tiếp tục tiến lên sẽ làm tăng cường độ."
+	}
+	"L4D2TankHordeMonitor_HordeCurrentZombieWaveIntensity"
+	{
+		"vi"		"<{olive}Làn sóng zombie{default}> Cường độ hiện tại là {green}%i%%{default}..."
+	}
+	"L4D2TankHordeMonitor_HordeSurvivorsAdvancedTooFar"
+	{
+		"vi"		"<{olive}Làn sóng zombie{default}> Người sống sót đã tiến quá xa, cường độ làn sóng zombie đã đổi thành {green}100%%{default}!"
+	}
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ANNE-GP-10",
+  "slug": "weapon_limits",
+  "name_cn": "战役安全屋与全局武器拾取数量限制",
+  "name_en": "L4D Weapon Limits (Coop Saferoom Edition)",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "2.2.2",
+  "author": "CanadaRox, Stabby, Forgetest, A1m`, robex, 东",
+  "origin": "community-modified",
+  "summary": "按单把或武器组精确限制全队可持有的枪械/近战/特殊武器数量，新增战役服开局安全屋限枪开关支持。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d_weapon_limits.sp",
+      "smx": "l4d_weapon_limits.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d_wlimits.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-11",
+    "ANNE-GP-12",
+    "ANNE-GP-13"
+  ]
+}

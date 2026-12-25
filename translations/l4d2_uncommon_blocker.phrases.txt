@@ -1,0 +1,15 @@
+"Phrases"
+{
+	"L4D2UncommonBlocker_UncommonInfectedSpawnedEntityModel"
+	{
+		"en"		"Uncommon infected spawned! Entity: %d, model: %s, gender: %d, plugin flag: %d, blocked: %s."
+	}
+	"L4D2UncommonBlocker_2BlockedUncommonInfectedEntity"
+	{
+		"en"		"2 Blocked uncommon infected! Entity: %d, location: %.0f %.0f %.0f, mobRush: %s."
+	}
+	"L4D2UncommonBlocker_SpawnedNewInfectedEntityLocation"
+	{
+		"en"		"Spawned new infected! Entity: %d, location: %.0f %.0f %.0f, mobRush: %s."
+	}
+}

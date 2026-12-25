@@ -1,0 +1,132 @@
+// HexTags / HexTags Lite 积分段位与定制称号配置模板（已脱敏）
+// 使用方法：复制为 addons/sourcemod/configs/hextags.cfg 或 hextags_lite.cfg。
+// 匹配顺序从上到下：个人 SteamID 专属称号 -> 管理员标志 -> #积分段位 -> Default 默认称号。
+"HexTags"
+{
+	"STEAM_1:0:00000000"
+	{
+		"TagName"	"<专属定制称号>"
+		"ScoreTag"	"<专属>"
+		"ChatTag"	"{green}<专属定制称号>"
+		"ChatColor"	"{teamcolor}"
+		"NameColor"	"{lightgreen}"
+		"Force"		"1"
+	}
+	"z"
+	{
+		"TagName"	"<服主>"
+		"ScoreTag"	"[OP]"
+		"ChatTag"	"{olive}<服主>"
+		"ChatColor"	"{teamcolor}"
+		"NameColor"	"{lightgreen}"
+		"Force"		"0"
+	}
+	"#900000" //#100000 -> 玩家排名积分超过100000分获取的权限
+	{
+		"TagName"	"<扫地僧>"
+		"ScoreTag" "<扫地僧>" //The scoreboard-tag
+		"ChatTag"	"{green}<扫地僧>" //The chat-tag
+		"ChatColor" "{green}" //The chat color
+		"NameColor" "{teamcolor}" //The name color
+		"Force"	"1"	
+	}
+	"#800000" //#100000 -> 玩家排名积分超过100000分获取的权限
+	{
+		"TagName"	"<天下无敌>"
+		"ScoreTag" "<天下无敌>" //The scoreboard-tag
+		"ChatTag"	"{green}<天下无敌>" //The chat-tag
+		"ChatColor" "{green}" //The chat color
+		"NameColor" "{green}" //The name color
+		"Force"	"1"	
+	}
+	"#700000" //#100000 -> 玩家排名积分超过100000分获取的权限
+	{
+		"TagName"	"<开宗立派>"
+		"ScoreTag" "<开宗立派>" //The scoreboard-tag
+		"ChatTag"	"{green}<开宗立派>" //The chat-tag
+		"ChatColor" "{teamcolor}" //The chat color
+		"NameColor" "{green}" //The name color
+		"Force"	"1"	
+	}
+	"#600000" //#100000 -> 玩家排名积分超过100000分获取的权限
+	{
+		"TagName"	"<横扫群雄>"
+		"ScoreTag" "<横扫群雄>" //The scoreboard-tag
+		"ChatTag"	"{green}<横扫群雄>" //The chat-tag
+		"ChatColor" "{lightgreen}" //The chat color
+		"NameColor" "{green}" //The name color
+		"Force"	"1"	
+	}
+	"#500000" //#100000 -> 玩家排名积分超过100000分获取的权限
+	{
+		"TagName"	"<威震一方>"
+		"ScoreTag" "<威震一方>" //The scoreboard-tag
+		"ChatTag"	"{green}<威震一方>" //The chat-tag
+		"ChatColor" "{lightgreen}" //The chat color
+		"NameColor" "{lightgreen}" //The name color
+		"Force"	"1"	
+	}
+	"#500000"
+	{
+		"TagName"	"<自定义称号>"
+		"ScoreTag" "<自定义称号>" //The scoreboard-tag
+		"ChatTag"	"{green}<自定义称号>" //The chat-tag
+		"ChatColor" "{teamcolor}" //The chat color
+		"NameColor" "{lightgreen}" //The name color
+		"Force"	"1"	
+	}
+	"#400000" //#100000 -> 玩家排名积分超过100000分获取的权限
+	{
+		"TagName"	"<小有名气>"
+		"ScoreTag" "<小有名气>" //The scoreboard-tag
+		"ChatTag"	"{green}<小有名气>" //The chat-tag
+		"ChatColor" "{lightgreen}" //The chat color
+		"NameColor" "{teamcolor}" //The name color
+		"Force"	"1"	
+	}
+	"#300000" //#100000 -> 玩家排名积分超过100000分获取的权限
+	{
+		"TagName"	"<初入江湖>"
+		"ScoreTag" "<初入江湖>" //The scoreboard-tag
+		"ChatTag"	"{green}<初入江湖>" //The chat-tag
+		"ChatColor" "{teamcolor}" //The chat color
+		"NameColor" "{teamcolor}" //The name color
+		"Force"	"1"	
+	}
+	"#200000" //#100000 -> 玩家排名积分超过100000分获取的权限
+	{
+		"TagName"	"<持剑下山>"
+		"ScoreTag" "<持剑下山>" //The scoreboard-tag
+		"ChatTag"	"{lightgreen}<持剑下山>" //The chat-tag
+		"ChatColor" "{teamcolor}" //The chat color
+		"NameColor" "{teamcolor}" //The name color
+		"Force"	"1"	
+	}
+	"#100000" //#100000 -> 玩家排名积分超过100000分获取的权限
+	{
+		"TagName"	"<拜师学艺>"
+		"ScoreTag" "<拜师学艺>" //The scoreboard-tag
+		"ChatTag"	"{lightgreen}< 拜师学艺>" //The chat-tag
+		"ChatColor" "{teamcolor}" //The chat color
+		"NameColor" "{teamcolor}" //The name color
+		"Force"	"1"	
+	}
+	"#50000" //#100000 -> 玩家排名积分超过100000分获取的权限
+	{
+		"TagName"	"<勤学苦练>"
+		"ScoreTag" "<勤学苦练>" //The scoreboard-tag
+		"ChatTag"	"{default}<勤学苦练>" //The chat-tag
+		"ChatColor" "{teamcolor}" //The chat color
+		"NameColor" "{teamcolor}" //The name color
+		"Force"	"1"	
+	}
+	"Default" //#100000 -> 玩家排名积分超过100000分获取的权限
+	{
+		"TagName"	"<无名小辈>"
+		"ScoreTag" "<无名小辈>" //The scoreboard-tag
+		"ChatTag"	"{default}<无名小辈>" //The chat-tag
+		"ChatColor" "{teamcolor}" //The chat color
+		"NameColor" "{default}" //The name color
+		"Force"	"1"	
+	}
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ANNE-STA-06",
+  "slug": "hextags_lite",
+  "name_cn": "HexTags Lite 轻量级积分与身份称号系统",
+  "name_en": "HexTags Lite",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "1.0.4",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "无需 Chat-Processor 与 SteamWorks 的轻量高性能称号插件，原生对接 l4d_stats / anne_rpg / rpg_cosmetics_tags 积分段位与自定义称号。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "hextags_lite.sp",
+      "smx": "hextags_lite.smx"
+    }
+  ],
+  "public_includes": [
+    "include/hextags.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/hextags.phrases.txt",
+    "translations/chi/hextags.phrases.txt",
+    "translations/zho/hextags.phrases.txt",
+    "translations/jp/hextags.phrases.txt",
+    "translations/ko/hextags.phrases.txt",
+    "translations/vi/hextags.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/hextags_lite.cfg.example"
+  ],
+  "required_extensions": [
+    "clientprefs"
+  ],
+  "optional_extensions": [
+    "ANNE-STA-01 (l4d_stats)",
+    "ANNE-STA-03 (anne_rpg)",
+    "ANNE-STA-04 (rpg_cosmetics_tags)"
+  ],
+  "related_items": [
+    "ANNE-STA-01",
+    "ANNE-STA-03",
+    "ANNE-STA-04",
+    "ANNE-STA-07"
+  ]
+}

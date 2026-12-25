@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{olive}コインフリップ{default}]"
+	}
+	"Heads"
+	{
+		"jp"		"{lightgreen}%s{default} がコインを投げました!\n結果は {green}表{default}!"
+	}
+	"Tails"
+	{
+		"jp"		"{lightgreen}%s{default} がコインを投げました!\n結果は {green}裏{default}!"
+	}
+	"rolled"
+	{
+		"jp"		"{lightgreen}%s{default} が {green}%d{default} 面ダイスを振りました!\n結果は {green}%d{default}!"
+	}
+	"Cooldown"
+	{
+		"jp"		"少なくとも {green}%d{default} 秒待ってからもう一度お試しください。"
+	}
+}

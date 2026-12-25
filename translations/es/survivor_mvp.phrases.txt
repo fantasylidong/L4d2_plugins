@@ -1,0 +1,87 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"es"		"{blue}[{default}MVP{blue}]{default}"
+	}
+	"TagLVP"
+	{
+		"es"		"{blue}[{default}LVP{blue}]{default}"
+	}
+	"YourRankSI"
+	{
+		"es"		"{blue}Tu rango {green}SI{default}: {olive}#%d {blue}({default}%d {green}daño {blue}[{default}%.0f%%{blue}]{default}, %d {green}bajas {blue}[{default}%.0f%%{blue}])"
+	}
+	"YourRankCI"
+	{
+		"es"		"{blue}Tu rango {green}CI{default}: {olive}#%d {blue}({default}%d {green}bajas {blue}[{default}%.0f%%{blue}])"
+	}
+	"YourRankFF"
+	{
+		"es"		"{blue}Tu rango {green}FF{default}: {olive}#%d {blue}({default}%d {green}fuego amigo {blue}[{default}%.0f%%{blue}])"
+	}
+	"BotName"
+	{
+		"es"		"[BOT]"
+	}
+	"NobodyName"
+	{
+		"es"		"{blue}({default}nadie{blue})"
+	}
+	"NotEnoughAction"
+	{
+		"es"		"{blue}({default}aún no hay suficiente acción{blue})"
+	}
+	"ReportSI_Absolute"
+	{
+		"es"		"{green}SI: {olive}%s {blue}({default}%d {green}daño{default}, %d {green}bajas{blue})"
+	}
+	"ReportSI_Percent"
+	{
+		"es"		"{green}SI: {olive}%s {blue}({green}daño {blue}[{default}%.0f%%{blue}]{default}, {green}bajas {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportSI_Full"
+	{
+		"es"		"{green}SI: {olive}%s {blue}({default}%d {green}daño {blue}[{default}%.0f%%{blue}]{default}, %d {green}bajas {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportSI_Nobody"
+	{
+		"es"		"{green}SI: {blue}({default}Nadie{blue})"
+	}
+	"ReportCI_Absolute"
+	{
+		"es"		"{green}CI: {olive}%s {blue}({default}%d {green}bajas{blue})"
+	}
+	"ReportCI_Percent"
+	{
+		"es"		"{green}CI: {olive}%s {blue}({green}bajas {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportCI_Full"
+	{
+		"es"		"{green}CI: {olive}%s {blue}({default}%d {green}bajas {blue}[{default}%.0f%%{blue}])"
+	}
+	"NoFF"
+	{
+		"es"		"{green}FF{default}: {blue}({default}¡no hubo fuego amigo esta ronda!{blue})"
+	}
+	"ReportFF_Absolute"
+	{
+		"es"		"{green}FF: {olive}%s {blue}({default}%d {green}fuego amigo{blue})"
+	}
+	"ReportFF_Percent"
+	{
+		"es"		"{green}FF: {olive}%s {blue}({green}fuego amigo {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportFF_Full"
+	{
+		"es"		"{green}FF: {olive}%s {blue}({default}%d {green}fuego amigo {blue}[{default}%.0f%%{blue}])"
+	}
+	"SurvivorMVP_PharmacyMVPStatisticsHeader"
+	{
+		"es"		"{blue}[{default}Estadísticas Anne MVP{blue}]"
+	}
+	"SurvivorMVP_PharmacyMVPStatisticsLine"
+	{
+		"es"		"{olive}SI{green}%2d {olive}CI{green}%3d {olive}FF/Recibido{green}%2d/%2d {olive}Puntos{green}%4d {default}%N"
+	}
+}

@@ -1,0 +1,100 @@
+"Phrases"
+{
+	"RYGive_TryingKickDeadInfectedRobot"
+	{
+		"en"		"Trying to kick out the dead infected robot..."
+	}
+	"RYGive_KickedBots"
+	{
+		"en"		"Kicked %i bots."
+	}
+	"RYGive_AdminSpawnedInfected"
+	{
+		"en"		"{lightgreen}admin{default}[{olive}%N{default}] spawned a {olive}%s"
+	}
+	"RYGive_FriendlyDamageCoefficientResetDefault"
+	{
+		"en"		"Friendly damage coefficient has been reset to default value"
+	}
+	"RYGive_FriendlyDamageCoefficientSet"
+	{
+		"en"		"{default} friendly damage coefficient has been set to {green}%.1f"
+	}
+	"RYGive_FailedObtainCrosshairPositionTry"
+	{
+		"en"		"Failed to obtain the crosshair position! Please try again."
+	}
+	"RYGive_ImmuneDamage"
+	{
+		"en"		"{green} is immune to damage from %s {olive}%N {default}"
+	}
+	"RYGive_TargetPlayerExpired"
+	{
+		"en"		"The target player has expired"
+	}
+	"RYGive_ImmuneSpecialSenseControl"
+	{
+		"en"		"{green} is immune to the special sense control of %s {olive}%N"
+	}
+	"RYGive_OnlySurvivorsCanIdle"
+	{
+		"en"		"Only survivors can idle"
+	}
+	"RYGive_Survival"
+	{
+		"en"		"Survival is over"
+	}
+	"RYGive_NumberInfectedPeopleFull"
+	{
+		"en"		"The number of infected people is full"
+	}
+	"RYGive_TraitorModeInfectedTeamRestricted"
+	{
+		"en"		"In traitor mode, administrators with immunity level 90 or lower cannot move players to the infected team."
+	}
+	"RYGive_PlayerAlreadyTargetTeam"
+	{
+		"en"		"The player is already in the target team"
+	}
+	"RYGive_AllPlayersWeaponManeuverabilitySet"
+	{
+		"en"		"{olive} All players The weapon maneuverability of {default} has been set to {green}%.1fx"
+	}
+	"RYGive_WeaponManeuverabilitySet"
+	{
+		"en"		"{olive}%N The weapon maneuverability of {default} has been set to {green}%.1fx"
+	}
+	"RYGive_SelfNoFFEnabled"
+	{
+		"en"		"{default}[{green}RYGive{default}] Friendly fire dealt by you is now {green}disabled{default} (self-damage still applies, current session only)."
+	}
+	"RYGive_SelfNoFFDisabled"
+	{
+		"en"		"{default}[{green}RYGive{default}] Friendly fire dealt by you is now {olive}restored{default}."
+	}
+	"RYGive_SelfNoFFModeRestricted"
+	{
+		"en"		"{default}[{green}RYGive{default}] Disabling self friendly fire is only available in PVE/Coop/Anne modes (disabled in Versus/Scavenge)."
+	}
+	"RYGive_SelfNoFFNoAccess"
+	{
+		"en"		"{default}[{green}RYGive{default}] You do not have permission to toggle self friendly fire."
+	}
+	"RYGive_SelfNoFFUsage"
+	{
+		"en"		"{default}[{green}RYGive{default}] Usage: {olive}!noff [on|off]{default}"
+	}
+	"RYGive_UpgradePackRoundLimitReached"
+	{
+		"#format"	"{1:d}"
+		"en"		"{default}[{green}RYGive{default}] You have reached the round limit of {olive}{1}{default} upgrade ammo packs."
+	}
+	"RYGive_UpgradePackSingleTargetOnly"
+	{
+		"en"		"{default}[{green}RYGive{default}] Upgrade ammo packs can only be given to one survivor at a time."
+	}
+	"RYGive_SpecialAmmoRestricted"
+	{
+		"en"		"{default}[{green}RYGive{default}] Regular admins cannot grant incendiary/explosive ammo directly; please use upgrade ammo packs instead."
+	}
+}

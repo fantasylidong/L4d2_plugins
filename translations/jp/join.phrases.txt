@@ -1,0 +1,351 @@
+"Phrases"
+{
+	"Join_CrawlingServer"
+	{
+		"jp"		"{green}プレイヤー %N {olive}がゲームに参加しています"
+	}
+	"Join_AdminJoinedGame"
+	{
+		"jp"		"{green}管理者 %N {olive}がゲームに参加しました"
+	}
+	"Join_LeftGameReason"
+	{
+		"jp"		"{green}%N {olive} がゲームから退出しました - 理由: [{green}%s{olive}]"
+	}
+	"Join_ReasonConnectionRejected"
+	{
+		"jp"		"接続が拒否されました"
+	}
+	"Join_ReasonTimedOut"
+	{
+		"jp"		"タイムアウト"
+	}
+	"Join_ReasonKickedByConsole"
+	{
+		"jp"		"コンソールによりキックされました"
+	}
+	"Join_ReasonDisconnectByUser"
+	{
+		"jp"		"自分で切断しました"
+	}
+	"Join_ReasonPingTooHigh"
+	{
+		"jp"		"Ping が高すぎます"
+	}
+	"Join_ReasonNoSteamLogon"
+	{
+		"jp"		"No Steam logon / Steam 認証に失敗"
+	}
+	"Join_ReasonSteamAccountInUse"
+	{
+		"jp"		"Steam アカウントが別の場所で使用されています"
+	}
+	"Join_ReasonSteamConnectionLost"
+	{
+		"jp"		"Steam 接続が切断されました"
+	}
+	"Join_ReasonGameNotOwned"
+	{
+		"jp"		"この Steam アカウントはこのゲームを所有していません"
+	}
+	"Join_ReasonValidationRejected"
+	{
+		"jp"		"検証が拒否されました"
+	}
+	"Join_ReasonCertificateLength"
+	{
+		"jp"		"Certificate length"
+	}
+	"Join_ReasonPureServer"
+	{
+		"jp"		"Pure サーバー検査に失敗"
+	}
+	"Join_AnneDonatePaymentMethodOnly"
+	{
+		"jp"		"{green}[AnneDonate]{default} 支払い方法はwechatまたはalipayのみをサポートしています。再度選択してください。"
+	}
+	"Join_FinishRemindsAdministratorVerify"
+	{
+		"jp"		"{green}[AnneDonate]{default} {olive}【スポンサー記録は未完了です】{default}ゲームに戻り、{olive}!wc user@example.com{default} と入力してください。入力しないと管理者に記録が届きません。"
+	}
+	"Join_AnneDonateCompletionHint"
+	{
+		"jp"		"支払い後: !wc user@example.com | 誤操作: !wccancel"
+	}
+	"Join_AnneDonatePaymentSubmitInProgress"
+	{
+		"jp"		"{green}[AnneDonate]{default} 支払い完了の通知を送信中です。重複送信や金額の再選択はしないでください。"
+	}
+	"Join_AnneDonateCancelled"
+	{
+		"jp"		"{green}[AnneDonate]{default} 誤操作によるスポンサー手続きをキャンセルしました。記録は送信されていません。"
+	}
+	"Join_AnneDonateAmountMenuTitle"
+	{
+		"jp"		"スポンサー金額を選択："
+	}
+	"Join_AnneDonateAmountMenuWebOnly"
+	{
+		"jp"		"スポンサーページのみ開く"
+	}
+	"Join_AnneDonateMethodMenuTitle"
+	{
+		"jp"		"支払い方法を選択："
+	}
+	"Join_AnneDonateMethodWeChat"
+	{
+		"jp"		"WeChat Pay"
+	}
+	"Join_AnneDonateMethodAlipay"
+	{
+		"jp"		"Alipay"
+	}
+	"Join_AnneDonateEmailRequired"
+	{
+		"jp"		"{green}[AnneDonate]{default} コマンドの後にメールアドレスを入力してください。例: {olive}!wc user@example.com{default}"
+	}
+	"Join_AnneDonateEmailInvalid"
+	{
+		"jp"		"{green}[AnneDonate]{default} メールアドレスの形式が正しくありません。例: {olive}!wc user@example.com{default}"
+	}
+	"Join_AnneDonateSponsorshipConfirmedNot"
+	{
+		"jp"		"{green}[AnneDonate]{default} 確認するスポンサーシップはまだ見つかりません。 {olive}!donate{default}と入力してギアと支払い方法を選択してください。"
+	}
+	"Join_AnneDonateRecordingPaymentCompletion"
+	{
+		"jp"		"{green}[AnneDonate]{default} は支払い完了プロンプトを記録しています。管理者が支払いを確認するまでお待ちください。"
+	}
+	"Join_AnneDonateCurrentlyPeakPeriod"
+	{
+		"jp"		"{green}[AnneDonate]{default} 現在繁忙期のため管理者のみプレイ可能です。管理者をサポートしてプレイを続けてください。"
+	}
+	"Join_AnneDonateUnableObtainSteam"
+	{
+		"jp"		"{green}[AnneDonate]{default} SteamID64 を取得できません。後でもう一度お試しください。"
+	}
+	"Join_AnneDonateSteamWorksNot"
+	{
+		"jp"		"{green}[AnneDonate]{default} SteamWorks は利用できません。協賛ページを開設しました。 QR コードをスキャンして支払いを行い、確認のために管理者に連絡してください。"
+	}
+	"Join_AnneDonateFailedCreateSponsorship"
+	{
+		"jp"		"{green}[AnneDonate]{default} スポンサーシップ アプリケーションの作成に失敗しました。後でもう一度お試しください。"
+	}
+	"Join_AnneDonateFailedSendSponsorship"
+	{
+		"jp"		"{green}[AnneDonate]{default} スポンサーシップ申請の送信に失敗しました。後でもう一度お試しください。"
+	}
+	"Join_AnneDonateSponsorshipRecordCreated"
+	{
+		"jp"		"{green}[AnneDonate]{default} スポンサーシップ レコードが作成されており、対応する受取可能コードがスポンサーシップ ページに直接表示されます。"
+	}
+	"Join_AnneDonateSponsorshipInformationSubmission"
+	{
+		"jp"		"{green}[AnneDonate]{default} スポンサー情報の送信に失敗しました。HTTP ステータス: %d。 QR コードをスキャンして支払いを行い、確認のために管理者に連絡してください。"
+	}
+	"Join_AnneDonateSponsorshipRecordCreatedScan"
+	{
+		"jp"		"{green}[AnneDonate]{default} スポンサーシップレコードが作成されました。開いたページでQRコードをスキャンして支払いを行ってください。"
+	}
+	"Join_AnneDonateUnableObtainSteamID64"
+	{
+		"jp"		"{green}[AnneDonate]{default} SteamID64 を取得できません。確認のために管理者に連絡してください。"
+	}
+	"Join_AnneDonateSteamWorksNotAvailable"
+	{
+		"jp"		"{green}[AnneDonate]{default} SteamWorks は利用できません。支払いを確認するには管理者に連絡してください。"
+	}
+	"Join_AnneDonatePaymentCompletionPrompt"
+	{
+		"jp"		"{green}[AnneDonate]{default} 支払い完了プロンプトの送信に失敗しました。確認のために管理者に連絡してください。"
+	}
+	"Join_AnneDonatePaymentCompletionPrompts"
+	{
+		"jp"		"{green}[AnneDonate]{default} 支払い完了時に同期エラーが表示されます。HTTP ステータス: %d。管理者に連絡して確認してください。"
+	}
+	"Join_AnneDonatePaymentCompletionPromptSynchronized"
+	{
+		"jp"		"{green}[AnneDonate]{default} 支払い完了プロンプトが同期されました。管理者は支払いを確認した後、権限を有効にします。"
+	}
+	"Join_UseCommandsTooFast"
+	{
+		"jp"		"{lightgreen} コマンドの使用が早すぎます"
+	}
+	"Join_SurvivorTeamFullNoOther"
+	{
+		"jp"		"{lightgreen} サバイバー チームは満員で、他に引き継ぐことができるサバイバー ボットはありません。"
+	}
+	"Join_TraitorRegistrationRequired"
+	{
+		"jp"		"{green}[Join]{default} 先に {olive}!it{default} で裏切り者登録してください。未登録のプレイヤーは感染者チームに参加できません。"
+	}
+	"Join_TraitorTeamManagedAutomatically"
+	{
+		"jp"		"{green}[Join]{default} 裏切り者登録済みです。順番になるとシステムが自動で感染者チームへ移動します。"
+	}
+	"Join_TraitorStateSynchronizing"
+	{
+		"jp"		"{green}[Join]{default} 裏切り者モードを更新中です。次のラウンドまで登録やチーム変更をお待ちください。"
+	}
+	"Join_AwayPinned"
+	{
+		"jp"		"{green}[Join]{default} 特殊感染者に拘束されているため観戦に切り替えられません。切り替え予約は取り消されました。"
+	}
+	"Join_AwayScheduled"
+	{
+		"jp"		"{green}[Join]{default} 3 秒後に観戦に切り替わります。/join でキャンセルできます。"
+	}
+	"Join_AwayCancelled"
+	{
+		"jp"		"{green}[Join]{default} 観戦への切り替えをキャンセルしました。"
+	}
+	"Join_AwayPending"
+	{
+		"jp"		"{green}[Join]{default} 観戦への切り替えを待機中です。/join でキャンセルできます。"
+	}
+	"Join_AwayGettingUp"
+	{
+		"jp"		"{green}[Join]{default} 起き上がり動作中は観戦に切り替えられません。切り替え予約は取り消されました。"
+	}
+	"Join_SteamAuthPending"
+	{
+		"jp"		"{green}[Join]{default} SteamID がまだ Steam で認証されていません。認証されるまでは観戦のみで、コマンド・チャット・ボイスは使用できません。しばらく経っても認証されない場合は再接続してください。"
+	}
+	"Join_SteamAuthPassed"
+	{
+		"jp"		"{green}[Join]{default} SteamID が認証されました。チーム参加とコマンド・チャット・ボイスが利用できます。"
+	}
+	"Join_SteamAuthKick"
+	{
+		"jp"		"SteamID を Steam で認証できませんでした。再接続してください。"
+	}
+	"Join_SteamAuthCmdBlocked"
+	{
+		"jp"		"{green}[Join]{default} SteamID がまだ Steam で認証されていないため、コマンドは使用できません。認証完了を待つか再接続してください。"
+	}
+	"Join_SteamAuthChatBlocked"
+	{
+		"jp"		"{green}[Join]{default} SteamID がまだ Steam で認証されていないため、チャットとボイスは使用できません。認証完了を待つか再接続してください。"
+	}
+	"Join_PrefMenuEntry"
+	{
+		"jp"		"★ キャラクター優先設定 [{1} | 強制:{2}]"
+	}
+	"Join_PrefMenuEntryEmpty"
+	{
+		"jp"		"★ キャラクター優先設定 [未設定]"
+	}
+	"Join_PrefMenuTitle"
+	{
+		"jp"		"キャラクター優先設定 (優先順)\n現在: {1}\n強制交代 (一般/下位管理者): {2}"
+	}
+	"Join_PrefNone"
+	{
+		"jp"		"未設定"
+	}
+	"Join_PrefStateOn"
+	{
+		"jp"		"オン"
+	}
+	"Join_PrefStateOff"
+	{
+		"jp"		"オフ"
+	}
+	"Join_PrefMenuToggleForce"
+	{
+		"jp"		"一般/下位管理者の強制交代: [{1}]"
+	}
+	"Join_PrefMenuApplyNow"
+	{
+		"jp"		"今すぐ優先設定を適用"
+	}
+	"Join_PrefMenuClear"
+	{
+		"jp"		"優先設定をすべて消去"
+	}
+	"Join_PrefMenuCharRanked"
+	{
+		"jp"		"[#{1}] {2} (変更/削除)"
+	}
+	"Join_PrefMenuCharAdd"
+	{
+		"jp"		"[+] {1}"
+	}
+	"Join_PrefItemTitle"
+	{
+		"jp"		"優先順位編集: {1} (現在 #{2})"
+	}
+	"Join_PrefItemTop"
+	{
+		"jp"		"1位に移動"
+	}
+	"Join_PrefItemUp"
+	{
+		"jp"		"1つ上げる"
+	}
+	"Join_PrefItemRemove"
+	{
+		"jp"		"リストから削除"
+	}
+	"Join_PrefDisabled"
+	{
+		"jp"		"{green}[Join]{default} 管理者キャラクター優先設定は現在無効です。"
+	}
+	"Join_PrefDbUnavailable"
+	{
+		"jp"		"{green}[Join]{default} RPGデータベースの準備ができていないため、優先設定を保存できません。"
+	}
+	"Join_PrefSaved"
+	{
+		"jp"		"{green}[Join]{default} キャラクター優先設定を送信しました：{olive}{1}{default}（強制交代：{olive}{2}{default}）。"
+	}
+	"Join_PrefCleared"
+	{
+		"jp"		"{green}[Join]{default} キャラクター優先設定を消去しました。"
+	}
+	"Join_PrefForceUpdated"
+	{
+		"jp"		"{green}[Join]{default} 強制交代モードを {olive}{1}{default} に設定しました。"
+	}
+	"Join_PrefUsage"
+	{
+		"jp"		"{green}[Join]{default} 使い方: !cpref [キャラクター一覧 | off | force [on|off] | apply] 例: !cpref zoey rochelle nick"
+	}
+	"Join_PrefAppliedSelf"
+	{
+		"jp"		"{green}[Join]{default} 優先設定に従い {olive}{1}{default} に変更しました。"
+	}
+	"Join_PrefAppliedSwap"
+	{
+		"jp"		"{green}[Join]{default} 優先設定に従い {olive}{1}{default} に変更しました（{olive}{2}{default} と交代）。"
+	}
+	"Join_PrefDisplacedByAdmin"
+	{
+		"jp"		"{green}[Join]{default} 管理者 {olive}{1}{default} が優先設定で {olive}{2}{default} を使用したため、あなたのキャラクターは {olive}{3}{default} に変更されました。"
+	}
+	"Join_PrefNoMatch"
+	{
+		"jp"		"{green}[Join]{default} 優先設定のキャラクターはいずれも現在変更できません。"
+	}
+	"Join_PrefAlreadyBest"
+	{
+		"jp"		"{green}[Join]{default} 現在すでに利用可能な最優先キャラクター {olive}{1}{default} を使用中です。"
+	}
+	"Join_PrefTooLate"
+	{
+		"jp"		"{green}[Join]{default} このモードでは最初の生存者が開始エリアを出る前のみ適用できます（設定は保存され次ラウンドで適用されます）。"
+	}
+	"Join_PrefNeedSurvivor"
+	{
+		"jp"		"{green}[Join]{default} 生存者として生存・行動可能なときのみ適用できます（設定は保存され、参加時に自動適用されます）。"
+	}
+	"Join_ModelNeedSurvivor"
+	{
+		"jp"		"{green}[Join]{default} 生存者モデルを変更するには生存者チームに所属（または生存者Botに待機）している必要があります。"
+	}
+	"Join_ModelAlreadyUsed"
+	{
+		"jp"		"{green}[Join]{default} その生存者モデルは他の生存者が使用中です（重複禁止）。交代するには !c を使用してください。"
+	}
+}

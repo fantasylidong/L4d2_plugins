@@ -1,0 +1,79 @@
+"Phrases"
+{
+	"ConfoglCompMod_KickedIllegalValue"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}] {olive}%L{default} đã bị kick vì '{green}%s{default}' có giá trị không hợp lệ {blue}({default}%f{blue})"
+	}
+	"ConfoglCompMod_MaximumSniperRifleEnforced"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} đã buộc phải giới hạn tối đa {blue}%d {olive} súng bắn tỉa {default}."
+	}
+	"ConfoglCompMod_CompetitionModeLoaded"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Chế độ thi đấu đã được tải!"
+	}
+	"ConfoglCompMod_ChangeMap"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Thay đổi bản đồ thành {green}%s{default}!"
+	}
+	"ConfoglCompMod_RestartMap"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Khởi động lại bản đồ!"
+	}
+	"ConfoglCompMod_CompetitionConfigurationUninstalled"
+	{
+		"vi"		"Cấu hình cuộc thi {blue}[{default}Confogl{blue}]{default} đã được gỡ cài đặt!"
+	}
+	"ConfoglCompMod_LoadConfiguration"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} tải cấu hình '{olive}%s{default}'."
+	}
+	"ConfoglCompMod_ConfigurationNotFoundUseDefault"
+	{
+		"vi"		"Không tìm thấy cấu hình {blue}[{default}Confogl{blue}]{default} '{olive}%s{default}', hãy sử dụng cấu hình mặc định!"
+	}
+	"ConfoglCompMod_SpecifyConfigLoad"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Vui lòng chỉ định {olive}config{default} để tải."
+	}
+	"ConfoglCompMod_ConfigNotFound"
+	{
+		"vi"		"Không tìm thấy {blue}[{default}Confogl{blue}]{default} Cấu hình \"{olive}%s{default}\"!"
+	}
+	"ConfoglCompMod_MapNotFound"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Không tìm thấy bản đồ '{olive}%s{default}'!"
+	}
+	"ConfoglCompMod_Round1Bonus"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Điểm thưởng vòng 1: {olive}%d"
+	}
+	"ConfoglCompMod_CustomMaxDistance"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Khoảng cách tối đa tùy chỉnh: {olive}%d"
+	}
+	"ConfoglCompMod_Round2Bonus"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Điểm thưởng vòng 2: {olive}%d"
+	}
+	"ConfoglCompMod_AverageHealth"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Lượng máu trung bình: {olive}%.02f"
+	}
+	"ConfoglCompMod_HealthBonus"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Điểm thưởng HP: {olive}%d"
+	}
+	"ConfoglCompMod_StaticSurvivalBonusPerSurvivor"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Điểm thưởng sinh tồn cố định cho mỗi người sống sót: {olive}%d"
+	}
+	"ConfoglCompMod_InGameOnly"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Lệnh này chỉ có thể được dùng bởi người chơi đang ở trong game."
+	}
+	"ConfoglCompMod_PluginManagerRequired"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Cần có {olive}plugin_manager.smx{default} để tải hoặc đổi chế độ trận đấu."
+	}
+}

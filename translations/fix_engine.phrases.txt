@@ -1,0 +1,55 @@
+"Phrases"
+{
+	"FixEngine_IdrowndamageDamageTempHPRestore"
+	{
+		"en"		"m_idrowndmg = %d, dmg = %d, temp HP to restore = %d"
+	}
+	"FixEngine_RestoringStartedPlayerUsingGlitch"
+	{
+		"en"		"Start recovery (player used exploit at 1-10 HP)"
+	}
+	"FixEngine_RestoreCountBeginningSeconds"
+	{
+		"en"		"Restore count = %d (starting in %.0f seconds)"
+	}
+	"FixEngine_RestoringStarted"
+	{
+		"en"		"Recovery started"
+	}
+	"FixEngine_TempHealthLimitExceeded"
+	{
+		"en"		"Temporary health limit exceeded"
+	}
+	"FixEngine_ResetDrownRestoredProp"
+	{
+		"en"		"Reset drown-restored health for %N"
+	}
+	"FixEngine_TempGlitchFixed"
+	{
+		"en"		"Temporary health bug fixed"
+	}
+	"FixEngine_StoppedTempGlitchFixTimer"
+	{
+		"en"		"Temporary health bug fix timer stopped"
+	}
+	"FixEngine_RestoringStopped"
+	{
+		"en"		"Recovery stopped"
+	}
+	"FixEngine_AttemptedUseLadderSpeedGlitch"
+	{
+		"en"		"%N (%s) attempted to use a ladder speed exploit."
+	}
+	"FixEngine_SuspectedUsingNoFallDamage"
+	{
+		"en"		"%N (%s) is suspected of using a no-fall-damage exploit."
+	}
+	"FixEngine_AttemptedUseHealthBoostGlitch"
+	{
+		"en"		"%N (%s) attempted to use a health boost exploit."
+	}
+	"FixEngine_AttemptedUseLadderReloadGlitch"
+	{
+		"en"		"%N (%s) attempted to use a ladder reload exploit."
+	}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ANNE-SRV-33",
+  "slug": "spec_listener",
+  "name_cn": "旁观者全队语音监听面板",
+  "name_en": "Spectator Voice Listener (SpecListener)",
+  "category": "server",
+  "type": "plugin",
+  "version": "3.0",
+  "author": "waertf, bear, bman, lechuga",
+  "origin": "adapted",
+  "summary": "允许旁观者在关闭全局语音 (sv_alltalk 0) 时自由开关收听生还者与特感双方队内语音，支持 ClientPrefs 偏好持久化并与 ReadyUp/Pause 面板自动避让。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "SpecListener.sp",
+      "smx": "SpecListener.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/SpecListener.phrases.txt",
+    "translations/chi/SpecListener.phrases.txt",
+    "translations/jp/SpecListener.phrases.txt",
+    "translations/ko/SpecListener.phrases.txt",
+    "translations/vi/SpecListener.phrases.txt",
+    "translations/zho/SpecListener.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "clientprefs (SourceMod Built-in)"
+  ],
+  "optional_extensions": [
+    "readyup (打开菜单时自动隐藏准备面板)",
+    "pause (打开菜单时自动隐藏暂停面板)"
+  ],
+  "related_items": [
+    "ANNE-SRV-32",
+    "ANNE-SRV-34"
+  ]
+}

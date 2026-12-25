@@ -1,0 +1,40 @@
+{
+  "id": "ANNE-GP-11",
+  "slug": "weapon_attributes",
+  "name_cn": "全枪械底层属性动态修改器",
+  "name_en": "L4D2 Weapon Attributes",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "3.1.1",
+  "author": "Jahze, A1m`, Forgetest (Anne 维护版)",
+  "origin": "anne-adapted",
+  "summary": "在服务端动态修改与查询所有枪械的单发伤害、弹匣容量、射速、散射、穿透、换弹耗时与Tank伤害倍率，并提供跨插件 Native 接口。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_weapon_attributes.sp",
+      "smx": "l4d2_weapon_attributes.smx"
+    }
+  ],
+  "public_includes": [
+    "include/l4d2_weapon_attributes.inc"
+  ],
+  "gamedata": [
+    "gamedata/l4d2_weapon_attributes.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "dhooks",
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-10",
+    "ANNE-GP-12",
+    "ANNE-GP-47"
+  ]
+}

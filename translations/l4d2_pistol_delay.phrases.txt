@@ -1,0 +1,11 @@
+"Phrases"
+{
+	"L4D2PistolDelay_EntityCreatedEntity"
+	{
+		"en"		"[OnEntityCreated] iEntity: %s (%d)"
+	}
+	"L4D2PistolDelay_WeaponOldFireTimeCurrent"
+	{
+		"en"		"Weapon: %s (%d), old fire time: %f, current fire time: %f, Diff: %f"
+	}
+}

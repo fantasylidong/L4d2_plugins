@@ -1,0 +1,52 @@
+{
+  "id": "ANNE-GP-35",
+  "slug": "mixmap",
+  "name_cn": "随机混合地图组投票与跨战役连打",
+  "name_en": "L4D2 Mixmap Random Map Pool & Campaign Stitcher",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "2.5.1-anne",
+  "author": "Bred, Hitomi, CMT, 东 (Anne VersusCoopMode 与 sm_nextmap 残留修复)",
+  "origin": "modified-community",
+  "summary": "支持玩家通过内置投票抽取官图/三方图/乱序五图混合赛程或管理员手动编排地图序列，跨章节保留对抗总比分并自动平衡换边，已深度适配战役、常规对抗及 versus_coop_mode 模式。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_mixmap.sp",
+      "smx": "l4d2_mixmap.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/left4dhooks.l4d2.txt"
+  ],
+  "translations": [
+    "translations/chi/l4d2_mixmap.phrases.txt",
+    "translations/jp/l4d2_mixmap.phrases.txt",
+    "translations/ko/l4d2_mixmap.phrases.txt",
+    "translations/l4d2_mixmap.phrases.txt",
+    "translations/vi/l4d2_mixmap.phrases.txt",
+    "translations/zho/l4d2_mixmap.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [
+    {
+      "src": "cfg/mixmap",
+      "dest": "cfg/mixmap"
+    }
+  ],
+  "required_extensions": [
+    "builtinvotes",
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "ANNE-GP-33 (versus_coop_mode 软联动换图判定)",
+    "l4d2_playstats"
+  ],
+  "related_items": [
+    "ANNE-GP-33"
+  ]
+}

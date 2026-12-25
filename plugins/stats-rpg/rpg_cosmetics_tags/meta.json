@@ -1,0 +1,42 @@
+{
+  "id": "ANNE-STA-04",
+  "slug": "rpg_cosmetics_tags",
+  "name_cn": "自定义称号与外观快捷桥接模块",
+  "name_en": "RPG Cosmetics & Custom Tags Bridge",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "1.0.0",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "独立解耦的 !setch / !unsetch / !applytags / !cosmetics 自定义称号与外观菜单桥接器，支持无 MySQL 本地 Cookie 与 RPG 库双向同步。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "rpg_cosmetics_tags.sp",
+      "smx": "rpg_cosmetics_tags.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "clientprefs"
+  ],
+  "optional_extensions": [
+    "ANNE-STA-06 (hextags_lite / hextags)",
+    "ANNE-STA-01 (l4d_stats)",
+    "ANNE-SRV-01 (anne_db)",
+    "ANNE-FUN-02 (l4d_hats)"
+  ],
+  "related_items": [
+    "ANNE-STA-01",
+    "ANNE-STA-02",
+    "ANNE-STA-03",
+    "ANNE-STA-06",
+    "ANNE-STA-07"
+  ]
+}

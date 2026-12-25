@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"L4D2BWRockHit_VictimAttackerInflictorDamageType"
+	{
+		"en"		"Victim %d attacker %d inflictor %d damageType %d weapon %d"
+	}
+	"L4D2BWRockHit_VictimAttackerClassname"
+	{
+		"en"		"Victim %N(%i/%i) attacker %N classname %s"
+	}
+	"L4D2BWRockHit_TankRockDetonate"
+	{
+		"en"		"CTankRock__Detonate: %d"
+	}
+	"L4D2BWRockHit_OwnerTankRockDetonate"
+	{
+		"en"		"Owner: %N (%d). Tank rock %d detonate)"
+	}
+	"L4D2BWRockHit_UnknownOwnerTankRockDetonate"
+	{
+		"en"		"Unknown owner: %d. Tank rock %d detonate)"
+	}
+}

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"L4D2JockeyUnteleport_VoidMonkeyRepairTeleportedBack"
+	{
+		"en"		"{blue}[Void Monkey Repair] {default} teleported back %N that was teleported by Void Monkey."
+	}
+}

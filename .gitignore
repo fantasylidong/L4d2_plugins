@@ -1,0 +1,27 @@
+# OS & Editor noise
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python & local build/packaging scratch
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.tmp
+*.bak
+
+# Never commit real server credential configs (only *.example templates belong in configs/)
+configs/sourcemod/databases.cfg
+configs/sourcemod/core.cfg
+configs/sourcemod/hextags.cfg
+configs/sourcemod/hextags_lite.cfg
+configs/sourcemod/anne_donate.cfg
+configs/sourcemod/hostname/hostname.txt

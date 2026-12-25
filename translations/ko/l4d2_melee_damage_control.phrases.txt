@@ -1,0 +1,19 @@
+"Phrases"
+{
+	"L4D2MeleeDamageControl_MeleeDmgFixInfectedClass"
+	{
+		"ko"		"[MeleeDmgFix] Infected: (%N) %d, 클래스: %s (%d), 공격자: (%N) %d, 유발자: %d, 데미지: %f, 데미지 유형: %d, 세트 데미지: %f"
+	}
+	"L4D2MeleeDamageControl_MeleeDmgControlChargerAttacker"
+	{
+		"ko"		"[MeleeDmgControl] Charger: (%N) %d, 공격자: (%N) %d, 적용자: %d, 데미지: %f, 데미지 유형: %d, 세트 데미지: %f"
+	}
+	"L4D2MeleeDamageControl_MeleeDmgControlTankAttacker"
+	{
+		"ko"		"[MeleeDmgControl] Tank: (%N) %d, 공격자: (%N) %d, 적용자: %d, 데미지: %f, 데미지 유형: %d, 세트 데미지: %f"
+	}
+	"L4D2MeleeDamageControl_ClassName"
+	{
+		"ko"		"sClassName: %s (%d)"
+	}
+}

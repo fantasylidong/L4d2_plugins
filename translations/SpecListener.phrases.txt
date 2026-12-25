@@ -1,0 +1,75 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"		"[{olive}SpecListener{default}]"
+	}
+	"OnlySpec"
+	{
+		"en"		"Only spectator can listen."
+	}
+	"PanelTitle"
+	{
+		"en"		"SpecListener"
+	}
+	"PanelEnable"
+	{
+		"en"		"Enable"
+	}
+	"PanelDisable"
+	{
+		"en"		"Disable"
+	}
+	"PanelStatus"
+	{
+		"en"		"Status"
+	}
+	"Enable"
+	{
+		"en"		"{green}Enable{default}"
+	}
+	"Disable"
+	{
+		"en"		"{green}Disable{default}"
+	}
+	"Usage"
+	{
+		"en"		"Usage: sm_listen <enable/disable/status>"
+	}
+	"ErrorFlags"
+	{
+		"en"		"Error: section voice flags."
+	}
+	"ErrorCookie"
+	{
+		"en"		"Error: cookie not cached yet (try again in a bit)."
+	}
+	"SpecListener_SelectedItemFoundInfo"
+	{
+		"en"		"[SpecListener] You selected item: %d (found? %d info: %s)"
+	}
+	"SpecListener_ClientMenuCancelledReason"
+	{
+		"en"		"[SpecListener] Client %d' menu was cancelled.  Reason: %d"
+	}
+	"SpecListener_Enabled"
+	{
+		"en"		"[SpecListener] Enabled"
+	}
+	"SpecListener_Cookie"
+	{
+		"en"		"[SpecListener] Cookie: %d"
+	}
+	"SpecListener_Disable"
+	{
+		"en"		"[SpecListener] disable"
+	}
+	"SpecListener_ReEnableListenAllTalk"
+	{
+		"en"		"[SpecListener] Re-Enable Listen Because of All-Talk"
+	}
+	"SpecListener_Executed"
+	{
+		"en"		"[SpecListener] %s was executed"
+	}
+}

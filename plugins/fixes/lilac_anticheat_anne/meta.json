@@ -1,0 +1,65 @@
+{
+  "id": "ANNE-FIX-28",
+  "slug": "lilac_anticheat_anne",
+  "name_cn": "Little Anti-Cheat 反作弊系统（Anne 共享库与防误封定制版）",
+  "name_en": "Little Anti-Cheat (Anne Shared-DB & Multi-Evidence Edition)",
+  "category": "fixes",
+  "type": "plugin",
+  "version": "1.7.1-anne",
+  "author": "J_Tanzanite, morzlee (AnneHappy)",
+  "origin": "anne-enhanced",
+  "summary": "开源反作弊 Lilac 的 Anne 深度定制版：接入 anne_db 共享数据库连接、按同 Tick 攻击者去重多杀计数、引入多证据自瞄判罚与双 Snap 独立阈值以大幅降低药役急转身误封，并收紧非法客户端 ConVar 封禁策略。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "lilac.sp",
+      "smx": "lilac.smx"
+    }
+  ],
+  "public_includes": [
+    "include/lilac.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/lilac.phrases.txt",
+    "translations/cze/lilac.phrases.txt",
+    "translations/da/lilac.phrases.txt",
+    "translations/de/lilac.phrases.txt",
+    "translations/es/lilac.phrases.txt",
+    "translations/fr/lilac.phrases.txt",
+    "translations/hu/lilac.phrases.txt",
+    "translations/jp/lilac.phrases.txt",
+    "translations/ko/lilac.phrases.txt",
+    "translations/lilac.phrases.txt",
+    "translations/nl/lilac.phrases.txt",
+    "translations/no/lilac.phrases.txt",
+    "translations/pl/lilac.phrases.txt",
+    "translations/pt/lilac.phrases.txt",
+    "translations/ru/lilac.phrases.txt",
+    "translations/sv/lilac.phrases.txt",
+    "translations/tr/lilac.phrases.txt",
+    "translations/ua/lilac.phrases.txt",
+    "translations/vi/lilac.phrases.txt",
+    "translations/zho/lilac.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/databases.cfg.example"
+  ],
+  "extra_files": [
+    {
+      "src": "lilac_config.cfg.example",
+      "dest": "cfg/sourcemod/lilac_config.cfg.example"
+    }
+  ],
+  "required_extensions": [],
+  "optional_extensions": [
+    "dbi.mysql / dbi.sqlite (配合 anne_db 记录 lilac_detections)",
+    "sourcebans++ / materialadmin (外部封禁联动)"
+  ],
+  "related_items": [
+    "ANNE-SRV-01"
+  ]
+}

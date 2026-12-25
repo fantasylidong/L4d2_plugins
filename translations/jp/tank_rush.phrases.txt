@@ -1,0 +1,19 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"{red} [ {default} ノータンクラッシュ {red} ]"
+	}
+	"freeze"
+	{
+		"jp"		"{red}Tank {default} が生成されました。 {olive} 凍結 {default} 距離ポイント!"
+	}
+	"unfreeze"
+	{
+		"jp"		"{red}Tank {default} が死亡しました。 {olive} 解凍 {default} 距離分!"
+	}
+	"saferoom"
+	{
+		"jp"		"{red} 生存者 {default} が安全ゲートに到着しました。 {olive} 解凍 {default} 距離分!"
+	}
+}

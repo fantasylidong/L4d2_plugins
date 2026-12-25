@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"IncapSurSpawnAWitch"
+	{
+		"#format"	"{1:N}"
+		"en"		"{olive}{1} {default}went down and spawned a witch!."
+	}
+}

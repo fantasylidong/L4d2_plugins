@@ -1,0 +1,46 @@
+{
+  "id": "ANNE-GP-22",
+  "slug": "punch_angle",
+  "name_cn": "玩家个人射击后坐力与受击视角去抖开关",
+  "name_en": "L4D2 Punch Angle / Recoil Toggle",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "1.4.1",
+  "author": "sorallll, blueblur, morzlee",
+  "origin": "community-modified",
+  "summary": "允许每位玩家通过 !recoil / !punch 独立开关开火垂直上跳与受击屏幕视角抖动，自动软适配 RPG 数据库或本地 Cookie 持久化。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "punch_angle.sp",
+      "smx": "punch_angle.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/punch_angle.txt"
+  ],
+  "translations": [
+    "translations/chi/punch_angle.phrases.txt",
+    "translations/jp/punch_angle.phrases.txt",
+    "translations/ko/punch_angle.phrases.txt",
+    "translations/punch_angle.phrases.txt",
+    "translations/vi/punch_angle.phrases.txt",
+    "translations/zho/punch_angle.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "dhooks",
+    "clientprefs"
+  ],
+  "optional_extensions": [
+    "ANNE-STA-03 (anne_rpg)"
+  ],
+  "related_items": [
+    "ANNE-GP-11",
+    "ANNE-GP-13"
+  ]
+}

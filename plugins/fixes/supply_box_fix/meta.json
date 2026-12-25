@@ -1,0 +1,31 @@
+{
+  "id": "ANNE-FIX-07",
+  "slug": "supply_box_fix",
+  "name_cn": "三方图补给柜过量展示模型预裁剪修复",
+  "name_en": "L4D2 Supply Box EntityLump Fix",
+  "category": "fixes",
+  "type": "plugin",
+  "version": "1.1.0",
+  "author": "Anne (morzlee)",
+  "origin": "self-authored",
+  "summary": "利用 SM 1.12 EntityLump 在地图分配 Edict 前预先裁剪标准补给柜中多余的纯展示道具模型（每组最多保留 5 个），防止多特三方图开局峰值 ED_Alloc 崩服。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_supply_box_fix.sp",
+      "smx": "l4d2_supply_box_fix.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-FIX-01"
+  ]
+}

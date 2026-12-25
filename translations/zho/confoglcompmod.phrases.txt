@@ -1,0 +1,79 @@
+"Phrases"
+{
+	"ConfoglCompMod_KickedIllegalValue"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}] {olive}%L{default} 因“{green}%s{default}”值非法而被踢出{blue}({default}%f{blue})"
+	}
+	"ConfoglCompMod_MaximumSniperRifleEnforced"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 已強制限制最多 {blue}%d {olive}把狙擊槍 {default}。"
+	}
+	"ConfoglCompMod_CompetitionModeLoaded"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 比賽模式已載入!"
+	}
+	"ConfoglCompMod_ChangeMap"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 更改地圖為 {green}%s{default}!"
+	}
+	"ConfoglCompMod_RestartMap"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 重啟地圖!"
+	}
+	"ConfoglCompMod_CompetitionConfigurationUninstalled"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 比賽配置已解除安裝!"
+	}
+	"ConfoglCompMod_LoadConfiguration"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 載入配置 '{olive}%s{default}'."
+	}
+	"ConfoglCompMod_ConfigurationNotFoundUseDefault"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 配置 '{olive}%s{default}' 沒找到, 使用預設配置!"
+	}
+	"ConfoglCompMod_SpecifyConfigLoad"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 請指定要載入的 {olive}config{default}。"
+	}
+	"ConfoglCompMod_ConfigNotFound"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 未找到配置“{olive}%s{default}”！"
+	}
+	"ConfoglCompMod_MapNotFound"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 地圖“{olive}%s{default}”未找到！"
+	}
+	"ConfoglCompMod_Round1Bonus"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 第 1 輪獎勵分：{olive}%d"
+	}
+	"ConfoglCompMod_CustomMaxDistance"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 自定義最大距離：{olive}%d"
+	}
+	"ConfoglCompMod_Round2Bonus"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 第 2 輪獎勵分：{olive}%d"
+	}
+	"ConfoglCompMod_AverageHealth"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 平均血量：{olive}%.02f"
+	}
+	"ConfoglCompMod_HealthBonus"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 血量獎勵分：{olive}%d"
+	}
+	"ConfoglCompMod_StaticSurvivalBonusPerSurvivor"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 每個倖存者的固定生還獎勵分：{olive}%d"
+	}
+	"ConfoglCompMod_InGameOnly"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 該命令只能由遊戲內玩家使用。"
+	}
+	"ConfoglCompMod_PluginManagerRequired"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 載入或切換比賽模式需要 {olive}plugin_manager.smx{default}。"
+	}
+}

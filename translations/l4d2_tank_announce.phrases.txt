@@ -1,0 +1,35 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"		"{red}[{default}!{red}]"
+	}
+	"Spawned"
+	{
+		"en"		"{olive}Tank {default}({red}Control: %s{default}) has spawned!"
+	}
+	"Spawned2"
+	{
+		"en"		"{olive}Tank {default}({red}Control: %N{default}) has spawned!"
+	}
+	"L4D2TankAnnounce_TankControllerGenerated"
+	{
+		"en"		"{default}[{red}!{default}] {green}Tank {default}({red}Control: %s{default}) has spawned!"
+	}
+	"L4D2TankAnnounce_TankControllerGenerated_2"
+	{
+		"en"		"{default}[{blue}!{default}] {green}Tank {default}({blue}Control: %s{default}) has spawned!"
+	}
+	"L4D2TankAnnounce_PlayerName"
+	{
+		"en"		"(Player) %N"
+	}
+	"L4D2TankAnnounce_AIName"
+	{
+		"en"		"(AI) %N"
+	}
+	"L4D2TankAnnounce_Hint"
+	{
+		"en"		"[Tank] Control: %s has spawned!"
+	}
+}

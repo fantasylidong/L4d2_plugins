@@ -1,0 +1,35 @@
+{
+  "id": "ANNE-FIX-02",
+  "slug": "ai_damage_fix",
+  "name_cn": "AI 特感空爆与冲锋减伤修复",
+  "name_en": "Bot SI Skeet & Charge Damage Fix",
+  "category": "fixes",
+  "type": "plugin",
+  "version": "2.0.0",
+  "author": "Tabun, dcx2, AnneHappy",
+  "origin": "anne-enhanced",
+  "summary": "修复 AI Hunter 飞扑无法被空爆打断及 AI Charger 冲锋自带 1/3 减伤问题；Linux 走 SourceScramble 0-CPU 内存补丁，无补丁环境自动回退按需 SDKHook。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_ai_damagefix.sp",
+      "smx": "l4d2_ai_damagefix.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_ai_damagefix.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [
+    "sourcescramble (Linux 0-CPU 内存补丁加速)"
+  ],
+  "related_items": [
+    "ANNE-FIX-22"
+  ]
+}

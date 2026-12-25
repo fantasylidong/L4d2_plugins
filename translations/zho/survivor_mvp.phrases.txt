@@ -1,0 +1,87 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"{blue}[{default}MVP{blue}]{default}"
+	}
+	"TagLVP"
+	{
+		"zho"		"{blue}[{default}LVP{blue}]{default}"
+	}
+	"YourRankSI"
+	{
+		"zho"		"{blue}你的排名 {green}特感{default}: {olive}#%d {blue}({default}%d {green}傷害 {blue}[{default}%.0f%%{blue}]{default}, %d {green}擊殺 {blue}[{default}%.0f%%{blue}])"
+	}
+	"YourRankCI"
+	{
+		"zho"		"{blue}你的排名 {green}小殭屍{default}: {olive}#%d {blue}({default}%d {green}擊殺 {blue}[{default}%.0f%%{blue}])"
+	}
+	"YourRankFF"
+	{
+		"zho"		"{blue}你的排名 {green}友傷{default}: {olive}#%d {blue}({default}%d {green}友傷 {blue}[{default}%.0f%%{blue}])"
+	}
+	"BotName"
+	{
+		"zho"		"[機器人]"
+	}
+	"NobodyName"
+	{
+		"zho"		"{blue}({default}沒有人{blue})"
+	}
+	"NotEnoughAction"
+	{
+		"zho"		"{blue}({default}目前資料不足，尚無法評選{blue})"
+	}
+	"ReportSI_Absolute"
+	{
+		"zho"		"{green}特感: {olive}%s {blue}({default}%d {green}傷害{default}, %d {green}擊殺{blue})"
+	}
+	"ReportSI_Percent"
+	{
+		"zho"		"{green}特感: {olive}%s {blue}({green}傷害 {blue}[{default}%.0f%%{blue}]{default}, {green}擊殺 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportSI_Full"
+	{
+		"zho"		"{green}特感: {olive}%s {blue}({default}%d {green}傷害 {blue}[{default}%.0f%%{blue}]{default}, %d {green}擊殺 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportSI_Nobody"
+	{
+		"zho"		"{green}特感: {blue}({default}無{blue})"
+	}
+	"ReportCI_Absolute"
+	{
+		"zho"		"{green}小殭屍: {olive}%s {blue}({default}%d {green}擊殺{blue})"
+	}
+	"ReportCI_Percent"
+	{
+		"zho"		"{green}小殭屍: {olive}%s {blue}({green}擊殺 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportCI_Full"
+	{
+		"zho"		"{green}小殭屍: {olive}%s {blue}({default}%d {green}擊殺 {blue}[{default}%.0f%%{blue}])"
+	}
+	"NoFF"
+	{
+		"zho"		"{green}友傷{default}: {blue}({default}本局沒有任何友傷！{blue})"
+	}
+	"ReportFF_Absolute"
+	{
+		"zho"		"{green}友傷: {olive}%s {blue}({default}%d {green}友傷{blue})"
+	}
+	"ReportFF_Percent"
+	{
+		"zho"		"{green}友傷: {olive}%s {blue}({green}友傷 {blue}[{default}%.0f%%{blue}])"
+	}
+	"ReportFF_Full"
+	{
+		"zho"		"{green}友傷: {olive}%s {blue}({default}%d {green}友傷 {blue}[{default}%.0f%%{blue}])"
+	}
+	"SurvivorMVP_PharmacyMVPStatisticsHeader"
+	{
+		"zho"		"{blue}[{default}藥役MVP統計{blue}]"
+	}
+	"SurvivorMVP_PharmacyMVPStatisticsLine"
+	{
+		"zho"		"{olive}特感{green}%2d {olive}普感{green}%3d {olive}黑/被黑{green}%2d/%2d {olive}傷害{green}%4d {default}%N"
+	}
+}

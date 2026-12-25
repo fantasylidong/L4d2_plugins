@@ -1,0 +1,73 @@
+"Phrases"
+{
+	"SurrenderPanelName"
+	{
+		"en"		"Who should play this Tank?"
+		"chi"		"谁应该操控这只 Tank？"
+		"zho"		"誰應該操控這隻 Tank？"
+	}
+	"SurrenderAnyoneTankButme"
+	{
+		"en"		"Anyone but me (Random Teammate)"
+		"chi"		"随机让克（不想背锅！）"
+		"zho"		"隨機讓克（不想背鍋！）"
+	}
+	"SystemChangeToAPlayer"
+	{
+		"#format"	"{1:s}"
+		"en"		"{green}[Tank Swap]{default} Tank control was randomly assigned to {olive}{1}{default}."
+		"chi"		"{green}[坦克交换]{default} Tank 的控制权被系统随机交给了：{olive}{1}"
+		"zho"		"{green}[坦克交換]{default} Tank 的控制權被系統隨機交給了：{olive}{1}"
+	}
+	"PlayerChangeToPlayer"
+	{
+		"#format"	"{1:s}"
+		"en"		"{green}[Tank Swap]{default} Tank control was handed over to {olive}{1}{default}."
+		"chi"		"{green}[坦克交换]{default} Tank 的控制权被玩家指定交给了：{olive}{1}"
+		"zho"		"{green}[坦克交換]{default} Tank 的控制權被玩家指定交給了：{olive}{1}"
+	}
+	"PanalName"
+	{
+		"en"		"Tank Swap Menu"
+		"chi"		"Tank 让克选择面板"
+		"zho"		"Tank 讓克選擇面板"
+	}
+	"MyselfBeTank"
+	{
+		"en"		"Keep Tank (I will play it!)"
+		"chi"		"不让！我要自己操刀！"
+		"zho"		"不讓！我要自己操刀！"
+	}
+	"GiveToAITank"
+	{
+		"en"		"Hand over to Enhanced AI Tank!"
+		"chi"		"交给加强 AI Tank 代打！"
+		"zho"		"交給加強 AI Tank 代打！"
+	}
+	"AnyoneTankButMe"
+	{
+		"en"		"Randomly pass to a teammate!"
+		"chi"		"随机让给其他特感队友！"
+		"zho"		"隨機讓給其他特感隊友！"
+	}
+	"ChangeToAI"
+	{
+		"en"		"{green}[Tank Swap]{default} Tank control was handed over to {olive}Enhanced AI Tank{default}!"
+		"chi"		"{green}[坦克交换]{default} Tank 的控制权已移交给 {olive}加强 AI Tank{default}！"
+		"zho"		"{green}[坦克交換]{default} Tank 的控制權已移交給 {olive}加強 AI Tank{default}！"
+	}
+	"ChangeToRandom"
+	{
+		"#format"	"{1:s}"
+		"en"		"{green}[Tank Swap]{default} Randomly selected {olive}{1}{default} to take over Tank!"
+		"chi"		"{green}[坦克交换]{default} 系统随机挑选了 {olive}{1}{default} 接管 Tank！"
+		"zho"		"{green}[坦克交換]{default} 系統隨機挑選了 {olive}{1}{default} 接管 Tank！"
+	}
+	"ChangeToPlayer"
+	{
+		"#format"	"{1:s}"
+		"en"		"{green}[Tank Swap]{default} Tank control was passed to {olive}{1}{default}!"
+		"chi"		"{green}[坦克交换]{default} Tank 控制权已让给 {olive}{1}{default}！"
+		"zho"		"{green}[坦克交換]{default} Tank 控制權已讓給 {olive}{1}{default}！"
+	}
+}

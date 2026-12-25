@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"BoomerHordeEqualizer_PassedBiledSurvivor"
+	{
+		"zho"		"%N 的膽汁狀態已轉移給 %N"
+	}
+	"BoomerHordeEqualizer_NoLongerBoomedSurvivorCount"
+	{
+		"zho"		"%N 的膽汁狀態已結束（當前被噴中人數：%i）"
+	}
+	"BoomerHordeEqualizer_BoomedTotal"
+	{
+		"zho"		"%N 被膽汁噴中（總計：%d）"
+	}
+	"BoomerHordeEqualizer_BoomHordeEventBoomedSurvivor"
+	{
+		"zho"		"BoomHordeEvent[BoomedSurvivorCount]：%i"
+	}
+	"BoomerHordeEqualizer_UncoveredBileEvent"
+	{
+		"zho"		"檢測到非倖存者膽汁事件"
+	}
+}

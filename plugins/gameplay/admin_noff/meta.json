@@ -1,0 +1,36 @@
+{
+  "id": "ANNE-GP-21",
+  "slug": "admin_noff",
+  "name_cn": "管理员自身对队友友伤开关（`!noff` 独立解耦版）",
+  "name_en": "Admin Self Friendly-Fire Toggle (!noff)",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "1.1.0",
+  "author": "morzlee",
+  "origin": "self-authored",
+  "summary": "从 rygive 解耦独立的零依赖管理员会话级自身友伤免疫开关（!noff），支持枪械与投掷物归属溯源、按需动态挂卸伤害钩子与 PVP 模式安全锁。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "admin_noff.sp",
+      "smx": "admin_noff.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [
+    "ANNE-GP-20 (rygive_menu)",
+    "ANNE-AI-01 (infected_control)",
+    "ANNE-GP-33 (versus_coop_mode)"
+  ],
+  "related_items": [
+    "ANNE-GP-20",
+    "ANNE-GP-23"
+  ]
+}

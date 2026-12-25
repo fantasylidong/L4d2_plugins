@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"AITankNew_TankLikesWalkAroundTrees"
+	{
+		"en"		"{R}<Tank>: {G} likes to walk around trees, right?"
+	}
+}

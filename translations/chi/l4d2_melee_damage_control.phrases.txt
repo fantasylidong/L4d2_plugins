@@ -1,0 +1,19 @@
+"Phrases"
+{
+	"L4D2MeleeDamageControl_MeleeDmgFixInfectedClass"
+	{
+		"chi"		"[MeleeDmgFix] Infected: (%N) %d, Class: %s (%d), attacker: (%N) %d, inflictor: %d, damage: %f, damagetype: %d, set damage: %f"
+	}
+	"L4D2MeleeDamageControl_MeleeDmgControlChargerAttacker"
+	{
+		"chi"		"[MeleeDmgControl] Charger: (%N) %d, attacker: (%N) %d, inflictor: %d, damage: %f, damagetype: %d, set damage: %f"
+	}
+	"L4D2MeleeDamageControl_MeleeDmgControlTankAttacker"
+	{
+		"chi"		"[MeleeDmgControl] Tank: (%N) %d, attacker: (%N) %d, inflictor: %d, damage: %f, damagetype: %d, set damage: %f"
+	}
+	"L4D2MeleeDamageControl_ClassName"
+	{
+		"chi"		"sClassName: %s (%d)"
+	}
+}

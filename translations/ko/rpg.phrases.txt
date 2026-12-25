@@ -1,0 +1,388 @@
+"Phrases"
+{
+	"RPG_ProfilePermissionExpiredAutomaticallyClosed"
+	{
+		"ko"		"{default}[{green}RPG{default}] {olive}귀하의 프로필 권한이 만료되어 자동으로 폐쇄되었습니다."
+	}
+	"RPG_Message"
+	{
+		"ko"		"{default} [ {green} RPG {default} ] %s"
+	}
+	"RPG_RANKVariablesRequiredDetermineExtra"
+	{
+		"ko"		"{default}[{green}RANK{default}]{green} 추가 포인트를 결정하는 데 필요한 변수가 변경되었습니다. 이번 라운드에서는 추가 점수를 얻을 수 없으며 레벨 통과에 대한 추가 점수도 부여되지 않습니다."
+	}
+	"RPG_TitleUnset"
+	{
+		"ko"		"{green}제목이 설정되지 않았습니다"
+	}
+	"RPG_TitleUpdatedSuccessfullyNewTitle"
+	{
+		"ko"		"{green} 귀하의 제목이 성공적으로 업데이트되었습니다. 새 제목은 {lightgreen}%s입니다."
+	}
+	"RPG_RANKCannotObtainAdditionalPoints"
+	{
+		"ko"		"{default}[{green}RANK{default}]{green}는 고급 인간 기계가 켜져 있기 때문에 추가 포인트를 얻을 수 없으며 지도 기록을 업데이트하지 않습니다."
+	}
+	"RPG_StoreClosedFunctionCannotUsed"
+	{
+		"ko"		"{lightgreen} 매장이 폐쇄되어 해당 기능을 사용할 수 없습니다."
+	}
+	"RPG_AddedBullets"
+	{
+		"ko"		"{green}%N {lightgreen}에 글머리 기호를 추가했습니다."
+	}
+	"RPG_FirstTimeRandomTrollFree"
+	{
+		"ko"		"{green}%N {lightgreen} 처음으로 트롤을 무료로 무작위로 얻었습니다"
+	}
+	"RPG_QuicklySpend50BuySingle"
+	{
+		"ko"		"{green}%N {lightgreen} 50B를 빠르게 지출하여 무작위로 단일 스프레이 구매"
+	}
+	"RPG_NotEnoughMoneyForShotgun"
+	{
+		"ko"		"{lightgreen} 돈이 없으면 똥 하나 사면 되는데, 아무 생각도 없어요."
+	}
+	"RPG_FirstTimeGotSecondsondGeneration"
+	{
+		"ko"		"{green}%N {lightgreen} 2세대 싱글스프레이를 무료로 받은 최초의 제품입니다."
+	}
+	"RPG_QuicklySpend50BuySecondsond"
+	{
+		"ko"		"{green}%N {lightgreen} 50B를 빨리 써서 2세대 단일 스프레이 구입"
+	}
+	"RPG_FirstGenerationSingleSpray"
+	{
+		"ko"		"{green}%N {lightgreen} 최초로 무료로 제공되는 1세대 싱글 스프레이"
+	}
+	"RPG_QuicklySpend50BuyFirst"
+	{
+		"ko"		"{green}%N {lightgreen} 50B를 빠르게 소비하여 1세대 단일 스프레이를 무작위로 구매하세요"
+	}
+	"RPG_FirstTimeBoughtSilencedSMG"
+	{
+		"ko"		"{green}%N {lightgreen} 처음으로 소음기 SMG 기관총을 무료로 샀을 때"
+	}
+	"RPG_QuicklySpend50BuySilenced"
+	{
+		"ko"		"{green}%N {lightgreen} 50B를 빠르게 소비하여 소음기 SMG 기관총 구입"
+	}
+	"RPG_DonMoneyCanBuyCrappy"
+	{
+		"ko"		"{lightgreen}돈이 없으면 형편없는 기관총을 사면 됩니다. 당신은 전혀 모른다."
+	}
+	"RPG_FirstTimeFreeUzi"
+	{
+		"ko"		"{green}%N {lightgreen}우지와 처음으로 괜히 섹스를 했을 때"
+	}
+	"RPG_QuicklySpend50RandomlyBuy"
+	{
+		"ko"		"{green}%N {lightgreen} 50B를 빠르게 지출하여 무작위로 Uzi 기관총을 구매하세요"
+	}
+	"RPG_QuicklySpent400BuyBottle"
+	{
+		"ko"		"{green}%N {lightgreen}는 약 한 병을 사기 위해 400B를 빨리 썼습니다."
+	}
+	"RPG_FirstUseSetchTitleName"
+	{
+		"ko"		"{green} 사용자 정의 제목을 설정하려면 먼저 {lightgreen}!setch \"원하는 제목 이름\" {green}를 사용해야 합니다."
+	}
+	"RPG_TitleModuleNotEnabledTitle"
+	{
+		"ko"		"{green} 타이틀 모듈이 활성화되지 않아 타이틀을 설정할 수 없습니다."
+	}
+	"RPG_CurrentlyProhibitedUseNumberPurchase"
+	{
+		"ko"		"{lightgreen} 현재 B번호를 사용하여 상품을 구매할 수 없습니다(0B 품목만 허용)."
+	}
+	"RPG_ShopSkillsCoolingDownCooling"
+	{
+		"ko"		"{lightgreen} 상점 스킬이 쿨링 중입니다. (쿨링 시간 15초)"
+	}
+	"RPG_ServerClosedCoinUsageChannel"
+	{
+		"ko"		"서버가 B코인 사용 채널을 폐쇄했습니다. 사용하고 싶으시면 투표해서 열어주세요."
+	}
+	"RPG_DonPointMind"
+	{
+		"ko"		"{lightgreen}아무 생각이 없나요?"
+	}
+	"RPG_SecondarySwitchSaveFailed"
+	{
+		"ko"		"{green}[RPG]{default} 무기 전환 설정을 저장하지 못했습니다. 다시 시도해 주세요."
+	}
+	"RPG_SurvivorPrefSaveFailed"
+	{
+		"ko"		"{green}[RPG]{default} 캐릭터 선호 설정을 저장하지 못했습니다. 다시 시도해 주세요."
+	}
+	"RPG_NewUserCreatingDatabase"
+	{
+		"ko"		"{green} 새 사용자, 데이터베이스 생성"
+	}
+	"RPG_ChangeOutlineColorGreen"
+	{
+		"ko"		"{olive} 당신은 {green} 윤곽선 색상을 {default}: {green} 녹색 {default}로 변경합니다!"
+	}
+	"RPG_SetOutlineColorBlue"
+	{
+		"ko"		"{olive} you {green} 윤곽선 색상을 {default}: {green} 파란색 {default}로 변경하세요!"
+	}
+	"RPG_SetOutlineColorBlueViolet"
+	{
+		"ko"		"{olive} 당신은 {green} 윤곽선 색상을 {default}: {green} 파란색 보라색 {default}로 변경합니다!"
+	}
+	"RPG_ChangeOutlineColorCyan"
+	{
+		"ko"		"{olive} you {green} 외곽선 색상을 {default}: {green} 청록색 {default}로 변경하세요!"
+	}
+	"RPG_SetOutlineColorOrange"
+	{
+		"ko"		"{olive} 당신은 {green} 윤곽선 색상을 {default}: {green} 주황색 {default}로 변경합니다!"
+	}
+	"RPG_SetOutlineColorRed"
+	{
+		"ko"		"{olive} 당신은 {green} 윤곽선 색상을 {default}: {green} 빨간색 {default}로 변경합니다!"
+	}
+	"RPG_SetOutlineColorGray"
+	{
+		"ko"		"{olive} 당신은 {green} 윤곽선 색상을 {default}: {green} 회색 {default}로 변경합니다!"
+	}
+	"RPG_SetOutlineColorYellow"
+	{
+		"ko"		"{olive} you {green} 윤곽선 색상을 {default}: {green} 노란색 {default}로 변경하세요!"
+	}
+	"RPG_SetOutlineColorLime"
+	{
+		"ko"		"{olive} you {green} 윤곽선 색상을 {default}: {green} 라임 오렌지 {default}로 변경하세요!"
+	}
+	"RPG_SetOutlineColorMaroon"
+	{
+		"ko"		"{olive} 당신은 {green} 윤곽선 색상을 {default}: {green} 적갈색 {default}로 변경합니다!"
+	}
+	"RPG_SetOutlineColorTeal"
+	{
+		"ko"		"{olive} 당신은 {green} 윤곽선 색상을 {default}: {green} 청록색 {default}로 변경합니다!"
+	}
+	"RPG_SetOutlineColorPink"
+	{
+		"ko"		"{olive} 당신은 {green} 윤곽선 색상을 {default}: {green} 분홍색 {default}로 변경합니다!"
+	}
+	"RPG_SetOutlineColorPurple"
+	{
+		"ko"		"{olive} you {green} 외곽선 색상을 {default}: {green} 보라색 {default}로 변경하세요!"
+	}
+	"RPG_SetOutlineColorWhite"
+	{
+		"ko"		"{olive} 당신은 {green} 윤곽선 색상을 {default}: {green} 흰색 {default}로 변경합니다!"
+	}
+	"RPG_SetOutlineColorGold"
+	{
+		"ko"		"{olive} 당신은 {green} 윤곽선 색상을 {default}: {green} 황금색 노란색 {default}로 변경합니다!"
+	}
+	"RPG_SetOutlineColorRainbow"
+	{
+		"ko"		"{olive} you {green} 외곽선 색상을 {default}: {green} 무지개 색상 {default}로 변경하세요!"
+	}
+	"RPG_SetOutlineColorCustomOutline"
+	{
+		"ko"		"{olive} You {green} 외곽선 색상을 {default}로 변경하세요. {green} 사용자 정의 색상 외곽선 {default}!"
+	}
+	"RPG_ClosedSurvivorProfile"
+	{
+		"ko"		"{olive}생존자 프로필을 폐쇄하셨습니다"
+	}
+	"RPG_ChangeSkinColorGreen"
+	{
+		"ko"		"{olive} 당신은 {green} 피부색을 {default}: {green} 녹색 {default}로 변경하세요!"
+	}
+	"RPG_SetSkinColorBlue"
+	{
+		"ko"		"{olive} you {green} 피부색을 {default}: {green} 파란색 {default}로 변경하세요!"
+	}
+	"RPG_SetSkinColorBlueViolet"
+	{
+		"ko"		"{olive} 당신은 {green} 피부색을 {default}: {green} 파란색 보라색 {default}로 변경하세요!"
+	}
+	"RPG_SetSkinColorCyan"
+	{
+		"ko"		"{olive} you {green} 피부색을 {default}: {green} 청록색 {default}로 변경하세요!"
+	}
+	"RPG_SetSkinColorOrange"
+	{
+		"ko"		"{olive} you {green} 피부색을 {default}로 변경하세요: {green} 주황색 {default}!"
+	}
+	"RPG_SetSkinColorRed"
+	{
+		"ko"		"{olive} 당신은 {green} 피부색을 {default}: {green} 빨간색 {default}로 변경하세요!"
+	}
+	"RPG_SetSkinColorGray"
+	{
+		"ko"		"{olive} 당신은 {green} 피부색을 {default}: {green} 회색 {default}로 변경하세요!"
+	}
+	"RPG_SetSkinColorYellow"
+	{
+		"ko"		"{olive} you {green} 피부색을 {default}로 변경하세요: {green} 노란색 {default}!"
+	}
+	"RPG_SetSkinColorLime"
+	{
+		"ko"		"{olive}you {green} 피부색을 {default}로 변경하세요: {green}라임 오렌지 {default}!"
+	}
+	"RPG_SetSkinColorMaroon"
+	{
+		"ko"		"{olive} you {green} 피부색을 {default}로 변경하세요: {green}maroon {default}!"
+	}
+	"RPG_SetSkinColorTeal"
+	{
+		"ko"		"{olive} 당신은 {green} 피부색을 {default}: {green} 청록색 {default}로 변경하세요!"
+	}
+	"RPG_SetSkinColorPink"
+	{
+		"ko"		"{olive} 당신은 {green} 피부색을 {default}: {green} 핑크 {default}로 변경하세요!"
+	}
+	"RPG_SetSkinColorPurple"
+	{
+		"ko"		"{olive} 당신은 {green} 피부색을 {default}: {green} 보라색 {default}로 변경하세요!"
+	}
+	"RPG_SetSkinColorBlack"
+	{
+		"ko"		"{olive} you {green} 피부색을 {default}: {green} 검정 {default}로 변경하세요!"
+	}
+	"RPG_SetSkinColorGold"
+	{
+		"ko"		"{olive} 당신은 {green} 피부색을 {default}로 변경하세요: {green} 황금색 {default}!"
+	}
+	"RPG_ChangeSkinColorTransparentColor"
+	{
+		"ko"		"{olive} you {green} 피부색을 {default}: {green} 투명색 {default}로 변경하세요!"
+	}
+	"RPG_SetSkinColorCustomSkin"
+	{
+		"ko"		"{olive} 귀하의 {green} 피부색을 {default}로 변경: {green} 귀하의 맞춤 피부 {default}!"
+	}
+	"RPG_FirstFreePurchase"
+	{
+		"ko"		"{green}%N{lightgreen}님이 처음으로 %s을(를) 무료로 받았습니다. B 포인트가 %d 남았습니다"
+	}
+	"RPG_BoughtItemWithPoints"
+	{
+		"ko"		"{green}%N{lightgreen}B 번호-%d, %s를 구매했는데 아직 B 번호의 %d가 있습니다."
+	}
+	"RPG_MeleeWeaponSetMacheteGo"
+	{
+		"ko"		"{green}근접 무기를 마체테로 설정하세요."
+	}
+	"RPG_MeleeWeaponSetFireAx"
+	{
+		"ko"		"{green}외출 시 근접 무기를 소방용 도끼로 설정하세요."
+	}
+	"RPG_SetMeleeWeaponKnifeGo"
+	{
+		"ko"		"{green}외출 시 근접 무기를 칼로 설정하세요."
+	}
+	"RPG_MeleeWeaponSetKatana"
+	{
+		"ko"		"{green}근접 무기를 카타나로 설정하세요."
+	}
+	"RPG_MeleeWeaponSetMagnum"
+	{
+		"ko"		"{green} 근접 무기가 매그넘으로 설정되어 있습니다."
+	}
+	"RPG_SetMeleeWeaponGoingElectric"
+	{
+		"ko"		"{green}근접 무기를 일렉트릭 기타로 설정하세요."
+	}
+	"RPG_SetMeleeWeaponGoingBaton"
+	{
+		"ko"		"{green}집을 떠날 때 근접 무기를 지휘봉에 설정하세요"
+	}
+	"RPG_SetOutgoingMeleeWeaponPitchfork"
+	{
+		"ko"		"{green}발신하는 근접 무기를 갈퀴로 설정하세요"
+	}
+	"RPG_SetExitMeleeWeaponShovel"
+	{
+		"ko"		"{green}근접 무기를 삽으로 설정하세요."
+	}
+	"RPG_SetMeleeWeaponGoingSmall"
+	{
+		"ko"		"{green}소형 권총으로 나갈 때 근접 무기를 설정하세요"
+	}
+	"RPG_SetExitMeleeWeaponPan"
+	{
+		"ko"		"{green} 출구 근접 무기를 팬에 설정하세요"
+	}
+	"RPG_SetMeleeWeaponGoingCrowbar"
+	{
+		"ko"		"{green}출구 근접 무기를 지렛대에 설정하세요"
+	}
+	"RPG_SetRandomMelee"
+	{
+		"ko"		"{green}시작 근접 무기를 무작위로 설정했습니다."
+	}
+	"RPG_SetMeleeWeaponCricketBat"
+	{
+		"ko"		"{green}귀뚜라미 방망이로 근접 무기를 설정하세요."
+	}
+	"RPG_CanceledMeleeWeaponGoing"
+	{
+		"ko"		"{green}외출 시 근접무기를 취소하셨습니다."
+	}
+	"RPG_MeleeWeaponSettingFailedExceeded"
+	{
+		"ko"		"{lightgreen} 근접 무기 설정에 실패하여 한도를 초과했습니다."
+	}
+	"RPG_TurnedBloodRecoveryFunctionKilling"
+	{
+		"ko"		"{green} 특별한 사람을 죽이기 위해 혈액 회복 기능을 켰습니다. 특별한 사람을 죽이면 혈액 2방울이 반환되며, 혈액량은 상한선을 초과하지 않습니다."
+	}
+	"RPG_TurnedOffBloodRecoverySpecial"
+	{
+		"ko"		"{green} 특수 처치에 대한 혈액 회복을 비활성화했습니다."
+	}
+	"RPG_AntiKickPlayerAdministratorAnti"
+	{
+		"ko"		"{green}[AntiKick]{default} 플레이어 {olive}%N{default}가 관리자이고 안티킥이 활성화되어 투표가 무효입니다."
+	}
+	"RPG_AntiKickNotPermissionKick"
+	{
+		"ko"		"{green}[AntiKick]{default} 보호된 관리자를 추방할 권한이 없습니다: {olive}%N{default}."
+	}
+	"RPG_TraitorCannotUseShop"
+	{
+		"ko"		"{green}[RPG]{default} 내귀로 등록된 동안에는 구매 기능을 사용할 수 없습니다."
+	}
+	"RPG_TitleInvalidClient"
+	{
+		"ko"		"{lightgreen}이 명령어는 게임 내 플레이어만 사용할 수 있습니다."
+	}
+	"RPG_TitleDataLoading"
+	{
+		"ko"		"{lightgreen}데이터를 불러오는 중입니다. 잠시 후 다시 시도해 주세요."
+	}
+	"RPG_TitleScoreRequired"
+	{
+		"ko"		"{lightgreen}포인트가 50만 미만이어서 사용자 지정 칭호를 설정할 수 없습니다."
+	}
+	"RPG_TitleUnsetScoreRequired"
+	{
+		"ko"		"{lightgreen}포인트가 50만 미만이어서 사용자 지정 칭호를 해제할 수 없습니다."
+	}
+	"RPG_SetchUsage"
+	{
+		"ko"		"{lightgreen}잘못된 인수입니다. 사용법: !setch 원하는 칭호 이름"
+	}
+	"RPG_TitleInvalidLength"
+	{
+		"ko"		"{lightgreen}칭호 길이가 올바르지 않습니다. 비워 둘 수 없습니다."
+	}
+	"RPG_TitleInvalidChars"
+	{
+		"ko"		"{lightgreen}칭호에 허용되지 않는 제어 문자가 포함되어 있습니다."
+	}
+	"RPG_TitleTooLong"
+	{
+		"#format"	"{1:d}"
+		"ko"		"{lightgreen}칭호가 너무 깁니다 (최대 {1}바이트, 한글 약 8자)."
+	}
+}

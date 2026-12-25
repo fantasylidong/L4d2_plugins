@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"{red} [ {default} Xe tăng hung hãn {red} ] {default}"
+	}
+	"SurvivorsRunBack"
+	{
+		"vi"		"Mỗi khi một người sống sót {olive}%i{green}%% {default} chạy trở lại, cơn giận dữ của Tank sẽ đóng băng {olive}%0.1f {green} giây{default}."
+	}
+	"L4D2Tankrage_Tank"
+	{
+		"vi"		"[%s]: %N là Tank"
+	}
+	"L4D2Tankrage_EverythingReset"
+	{
+		"vi"		"[%s]: Mọi thứ đã được thiết lập lại!"
+	}
+	"L4D2Tankrage_FlowDifferenceSinceLastCheck"
+	{
+		"vi"		"{green}[{lightgreen}%N{green}]{default}: Sự khác biệt về quy trình kể từ lần kiểm tra cuối cùng: %i"
+	}
+	"L4D2Tankrage_FrusGrace"
+	{
+		"vi"		"{green}[{lightgreen}%N{green}]{default}: Thịnh nộ: {lightgreen}%i {default}- Grace: {lightgreen}%f{green}s"
+	}
+	"L4D2Tankrage_SetGrace"
+	{
+		"vi"		"{green}[{lightgreen}%N{green}]{default}: Cài đặt gia hạn là: {lightgreen}%f{green}s"
+	}
+}

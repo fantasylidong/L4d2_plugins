@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"L4D2Hitsound_OverlayIcon"
+	{
+		"jp"		"オーバーレイアイコン: %s (%s)"
+	}
+	"L4D2Hitsound_CurrentlyNoIconSetsAvailable"
+	{
+		"jp"		"現在利用可能なアイコン セットはありません。"
+	}
+	"L4D2Hitsound_SoundEffectRange"
+	{
+		"jp"		"効果音範囲：%s"
+	}
+	"L4D2Hitsound_IconRange"
+	{
+		"jp"		"アイコン範囲: %s"
+	}
+	"L4D2Hitsound_HitsoundSoundEffectPackageFour"
+	{
+		"jp"		"[Hitsound] 効果音プリセット %d を適用し、存在しない種類は無効にしました。"
+	}
+	"L4D2Hitsound_HitsoundIconSetThreeItems"
+	{
+		"jp"		"[Hitsound] アイコンセット(3個)が%d～%sに設定されました"
+	}
+	"L4D2Hitsound_SelectSetSoundEffectSet"
+	{
+		"jp"		"まずは「効果音セット（プレーヤー）」でセットを選択してください。"
+	}
+	"L4D2Hitsound_HitSoundEffectTurnedSet"
+	{
+		"jp"		"ヒット音：ON（%d設定）"
+	}
+	"L4D2Hitsound_HitSoundEffectTurnedOff"
+	{
+		"jp"		"ヒット音：OFF"
+	}
+	"L4D2Hitsound_KillSoundEffectTurnedSet"
+	{
+		"jp"		"キル効果音：オン（%dを設定）"
+	}
+	"L4D2Hitsound_KillSoundEffectTurnedOff"
+	{
+		"jp"		"キル効果音: オフ"
+	}
+	"L4D2Hitsound_HeadshotSoundEffectTurnedSet"
+	{
+		"jp"		"ヘッドショット効果音：オン（%d設定）"
+	}
+	"L4D2Hitsound_HeadshotSoundEffectTurnedOff"
+	{
+		"jp"		"ヘッドショット効果音：オフ"
+	}
+	"L4D2Hitsound_SelectSuitIconSuitPlayer"
+	{
+		"jp"		"まずは「アイコンスーツ(プレイヤー)」でスーツを選択してください。"
+	}
+	"L4D2Hitsound_HitIconTurnedSet"
+	{
+		"jp"		"ヒットアイコン：オン（%dを設定）"
+	}
+	"L4D2Hitsound_HitIconClosed"
+	{
+		"jp"		"ヒットアイコン: クローズ"
+	}
+	"L4D2Hitsound_KillIconTurnedSet"
+	{
+		"jp"		"キルアイコン: オン (%d を設定)"
+	}
+	"L4D2Hitsound_KillIconClosed"
+	{
+		"jp"		"キルアイコン: 終了"
+	}
+	"L4D2Hitsound_HeadshotIconTurnedSet"
+	{
+		"jp"		"ヘッドショットアイコン：オン（%dに設定）"
+	}
+	"L4D2Hitsound_HeadshotIconClosed"
+	{
+		"jp"		"ヘッドショットアイコン: 閉じています"
+	}
+	"L4D2Hitsound_NotPermissionUseMenu"
+	{
+		"jp"		"このメニューを使用する権限がありません。"
+	}
+	"L4D2Hitsound_ThreeSoundEffectsAllTurned"
+	{
+		"jp"		"3 つの効果音: すべてオフ"
+	}
+	"L4D2Hitsound_HeadshotSoundEffectSet"
+	{
+		"jp"		"ヘッドショット効果音：%sに設定"
+	}
+	"L4D2Hitsound_HitSoundEffectSet"
+	{
+		"jp"		"ヒット音：%sに設定"
+	}
+	"L4D2Hitsound_KillSoundEffectSet"
+	{
+		"jp"		"キル効果音：%sに設定"
+	}
+	"L4D2Hitsound_ThreeIconsAllClosed"
+	{
+		"jp"		"3 つのアイコン: すべて閉じています"
+	}
+	"L4D2Hitsound_HeadshotIconSet"
+	{
+		"jp"		"ヘッドショットアイコン：%dに設定"
+	}
+	"L4D2Hitsound_HitIconSet"
+	{
+		"jp"		"ヒットアイコン：%dに設定"
+	}
+	"L4D2Hitsound_KillIconSet"
+	{
+		"jp"		"キルアイコン: %dに設定"
+	}
+	"L4D2Hitsound_HeadKillSoundSet"
+	{
+		"jp"		"ヘッドショットキル音：%s に設定"
+	}
+	"L4D2Hitsound_HeadKillSoundFollow"
+	{
+		"jp"		"ヘッドショットキル音：通常のヘッドショット音に追従"
+	}
+	"L4D2Hitsound_StackModeFollow"
+	{
+		"jp"		"効果音再生モード：音源に従う（重ねるかどうかは各効果音の音源設定で決定）"
+	}
+	"L4D2Hitsound_StackModeStack"
+	{
+		"jp"		"効果音再生モード：強制スタック（ヒット/キルごとに個別に鳴り、同フレームで重なります）"
+	}
+	"L4D2Hitsound_StackModeMerge"
+	{
+		"jp"		"効果音再生モード：強制マージ（1フレーム最大1音、キル＞ヘッドショット＞ヒットの優先順）"
+	}
+	"L4D2Hitsound_LethalModeFollow"
+	{
+		"jp"		"とどめのヒット音：セットに従う（lethal_hit=1 のセットのみ、とどめの一発でヒット音も鳴らす）"
+	}
+	"L4D2Hitsound_LethalModeOn"
+	{
+		"jp"		"とどめのヒット音：強制再生（とどめの一発でヒット/ヘッドショット音とキル音が同時に鳴る。重ね再生モードが必要）"
+	}
+	"L4D2Hitsound_LethalModeOff"
+	{
+		"jp"		"とどめのヒット音：強制オフ（とどめの一発はキル音のみ）"
+	}
+	"L4D2Hitsound_SetPlaybackPreset"
+	{
+		"jp"		"[Hitsound] このセットの効果音範囲を適用しました。"
+	}
+	"L4D2Hitsound_SoundEffectRangeSpecial"
+	{
+		"jp"		"効果音範囲：特殊感染者/Tankのみ"
+	}
+	"L4D2Hitsound_SoundEffectRangeAll"
+	{
+		"jp"		"効果音範囲：すべての感染者"
+	}
+	"L4D2Hitsound_IconRangeSpecial"
+	{
+		"jp"		"アイコン範囲：特殊感染者/Tankのみ"
+	}
+	"L4D2Hitsound_IconRangeAll"
+	{
+		"jp"		"アイコン範囲：すべての感染者"
+	}
+	"L4D2Hitsound_PreferencesLoading"
+	{
+		"jp"		"[Hitsound] 個人設定を読み込み中です。少し待ってから再試行してください。"
+	}
+	"L4D2Hitsound_ReloadRequested"
+	{
+		"jp"		"[Hitsound] オンラインプレイヤー全員の設定を再読み込みします。"
+	}
+}

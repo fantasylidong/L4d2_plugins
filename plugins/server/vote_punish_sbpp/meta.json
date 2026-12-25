@@ -1,0 +1,60 @@
+{
+  "id": "ANNE-SRV-22",
+  "slug": "vote_punish_sbpp",
+  "name_cn": "玩家投票踢人与 SourceBans++ 封禁",
+  "name_en": "Vote Kick & SourceBans++ Ban Punish",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.6.0",
+  "authors": [
+    "东"
+  ],
+  "origin": "anne-original",
+  "decoupled_from": "extend/vote.sp",
+  "platform": "smx-cross-platform",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "vote_punish_sbpp.sp",
+      "smx": "vote_punish_sbpp.smx"
+    }
+  ],
+  "dependencies": [],
+  "optional_dependencies": [
+    "ANNE-SRV-21",
+    "ANNE-SRV-45",
+    "ANNE-STA-01"
+  ],
+  "required_extensions": [
+    "builtinvotes"
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/vote.phrases.txt",
+    "translations/jp/vote.phrases.txt",
+    "translations/ko/vote.phrases.txt",
+    "translations/vi/vote.phrases.txt",
+    "translations/vote.phrases.txt",
+    "translations/zho/vote.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "tags": [
+    "vote",
+    "votekick",
+    "voteban",
+    "sourcebanspp",
+    "decoupled"
+  ],
+  "summary": "从 extend/vote.sp 解耦并加固的独立玩家投票踢人（!votekick）与投票封禁（!voteban）模块，支持 SourceBans++ 与 l4d_stats 积分门槛软联动。",
+  "author": "东",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-SRV-21",
+    "ANNE-SRV-45",
+    "ANNE-STA-01"
+  ]
+}

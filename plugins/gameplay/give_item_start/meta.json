@@ -1,0 +1,32 @@
+{
+  "id": "ANNE-GP-19",
+  "slug": "give_item_start",
+  "name_cn": "开局全员回满实血与自动发包微插件",
+  "name_en": "Simple Give Item on Start",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "2022.11.08",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "极简零依赖的战役开局补给微插件：每回合开始自动为全体生还者恢复 100 满实血、清空虚血并补发一个急救包。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "giveitem.sp",
+      "smx": "giveitem.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-18",
+    "ANNE-SRV-12"
+  ]
+}

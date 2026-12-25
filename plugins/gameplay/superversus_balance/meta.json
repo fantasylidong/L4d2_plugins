@@ -1,0 +1,33 @@
+{
+  "id": "ANNE-GP-40",
+  "slug": "superversus_balance",
+  "name_cn": "多人服 Tank 血量与尸潮动态缩放平衡器",
+  "name_en": "Super Versus Balance (No Survivor Management)",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "3.0",
+  "author": "DDRKhat, Marcus101RR, Merudo, Foxhound27, Senip, RainyDagger, Shao, 东 (fantasylidong)",
+  "origin": "adapted",
+  "summary": "剥离全部生还者接管 SDKCall 的零 GameData 精简版平衡器，专为 5+ 多人服按生还人数动态缩放 Tank/特感血量、尸潮规模频率与额外医疗包。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "l4d_superversus_no_survivor_management.sp",
+      "smx": "l4d_superversus_no_survivor_management.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "related_items": [
+    "ANNE-GP-39"
+  ]
+}

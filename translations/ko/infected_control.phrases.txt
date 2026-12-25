@@ -1,0 +1,337 @@
+"Phrases"
+{
+	"InfectedControl_ICFailedObtainCrosshairHit"
+	{
+		"ko"		"{green}[IC]{default} 십자선 적중점을 얻지 못했습니다."
+	}
+	"InfectedControl_ICNoNavAreaNearby"
+	{
+		"ko"		"{green}[IC]{default} 근처에 NavArea가 없습니다."
+	}
+	"InfectedControl_ICNavidBucketCalculationReturn"
+	{
+		"ko"		"{green}[IC]{default} navid=%d 버킷=%d(계산) / %d(반환) 플래그=%s"
+	}
+	"InfectedControl_ICNavidBucketReturnFlag"
+	{
+		"ko"		"{green}[IC]{default} navid=%d 버킷=N/A / %d(반환) 플래그=%s"
+	}
+	"InfectedControl_ICNavCanGenerateTotal"
+	{
+		"ko"		"{green}[IC]{default} Nav %d {olive}생성 가능{default} | 총점: {lightgreen}%.1f{default} | 자세한 내용은 콘솔을 확인하세요"
+	}
+	"InfectedControl_ICNavCannotGenerateSee"
+	{
+		"ko"		"{green}[IC]{default} Nav %d {lightgreen}생성 불가{default} | 자세한 내용은 콘솔을 확인하세요"
+	}
+	"InfectedControl_TraitorUsage"
+	{
+		"ko"		"{green}[IC]{default} 사용법: !it 로 트레이터 종류 메뉴를 엽니다. !it [random|smoker|boomer|hunter|spitter|jockey|charger] 로 바로 등록합니다. !itcancel 로 웨이브 해제 전에 취소합니다."
+	}
+	"InfectedControl_TraitorMenuTitle"
+	{
+		"ko"		"트레이터 종류 선택"
+	}
+	"InfectedControl_TraitorMenuRandom"
+	{
+		"ko"		"사용 가능한 종류 무작위"
+	}
+	"InfectedControl_TraitorMenuCancel"
+	{
+		"ko"		"등록 취소"
+	}
+	"InfectedControl_TraitorLimitReached"
+	{
+		"ko"		"{green}[IC]{default} 이번 라운드 트레이터 등록 횟수를 모두 사용했습니다(%d)."
+	}
+	"InfectedControl_TraitorClassLimitReached"
+	{
+		"ko"		"{green}[IC]{default} 이번 라운드의 {olive}%s{default} 플레이 제한(%d회)에 도달했습니다."
+	}
+	"InfectedControl_TraitorSameClassConsecutive"
+	{
+		"ko"		"{green}[IC]{default} 관리자는 {olive}%s{default}을(를) 연속으로 플레이할 수 없습니다. 다른 특수 감염자를 선택하세요."
+	}
+	"InfectedControl_TraitorQuotaDbUnavailable"
+	{
+		"ko"		"{green}[IC]{default} 트레이터 횟수 데이터베이스를 사용할 수 없습니다."
+	}
+	"InfectedControl_TraitorPublicStatsUnavailable"
+	{
+		"ko"		"{green}[IC]{default} l4d_stats 점수가 아직 준비되지 않았습니다. 일반 플레이어는 잠시 후 다시 시도해 주세요."
+	}
+	"InfectedControl_TraitorPublicScoreRequired"
+	{
+		"ko"		"{green}[IC]{default} 일반 플레이어가 트레이터로 등록하려면 최소 {olive}%d{default}점이 필요합니다. 현재 점수는 {olive}%d{default}점입니다."
+	}
+	"InfectedControl_TraitorQuotaExhausted"
+	{
+		"ko"		"{green}[IC]{default} 오늘의 트레이터 횟수를 모두 사용했습니다({olive}%d{default}/{olive}%d{default}). 내일 초기화됩니다."
+	}
+	"InfectedControl_TraitorRootCvarOnly"
+	{
+		"ko"		"{green}[IC]{default} {olive}%s{default} 는 root 관리자만 변경할 수 있습니다."
+	}
+	"InfectedControl_TraitorNoDamagePunished"
+	{
+		"ko"		"{green}[IC]{default} 다음 특수 감염자 웨이브가 시작될 때까지 생존자 피해나 유효한 공격이 기록되지 않아 트레이터 역할이 해제되고 AI가 이 특수 감염자를 이어받습니다."
+	}
+	"InfectedControl_TraitorNoDamageBlockApplied"
+	{
+		"ko"		"{green}[IC]{default} 다음 %d번의 특수 감염자 웨이브 동안 다시 트레이터가 될 수 없습니다."
+	}
+	"InfectedControl_TraitorDamageSummary"
+	{
+		"ko"		"{green}[IC]{default} 이번 트레이터 플레이에서 생존자에게 {olive}%d{default}의 피해를 입혔습니다."
+	}
+	"InfectedControl_TraitorWaveBlockedNoDamage"
+	{
+		"ko"		"{green}[IC]{default} 지난 트레이터 플레이에서 피해를 주지 않아 특수 감염자 웨이브가 %d번 더 지나야 다시 트레이터가 될 수 있습니다."
+	}
+	"InfectedControl_TraitorPenaltyNoDamageWarning"
+	{
+		"ko"		"{green}[IC]{default} 페널티 경고: 다음 특수 감염자 웨이브가 시작될 때까지 생존자에게 피해를 주거나 유효한 공격을 해야 합니다."
+	}
+	"InfectedControl_TraitorPenaltyNoDamageBlock"
+	{
+		"ko"		"{green}[IC]{default} 그렇지 않으면 역할이 해제되고 AI가 이어받으며, 다음 %d번의 특수 감염자 웨이브 동안 트레이터가 될 수 없습니다."
+	}
+	"InfectedControl_TraitorPenaltyTankDamageWarning"
+	{
+		"ko"		"{green}[IC]{default} Tank 경고: 트레이터 Tank는 생존자에게 최소 {olive}%d{default} 피해를 입혀야 합니다."
+	}
+	"InfectedControl_TraitorPenaltyTankDamageBlock"
+	{
+		"ko"		"{green}[IC]{default} 그렇지 않으면 Tank 트레이터가 {olive}%d{default}일 동안 비활성화됩니다."
+	}
+	"InfectedControl_TraitorTankBlocked"
+	{
+		"ko"		"{green}[IC]{default} Tank 트레이터는 약 {olive}%d{default}분 더 차단되어 있습니다."
+	}
+	"InfectedControl_TraitorTankDamagePunished"
+	{
+		"ko"		"{green}[IC]{default} 이번 트레이터 Tank가 생존자에게 {olive}%d{default}/{olive}%d{default} 피해를 입혔습니다."
+	}
+	"InfectedControl_TraitorTankBlockApplied"
+	{
+		"ko"		"{green}[IC]{default} Tank 트레이터가 {olive}%d{default}일 동안 비활성화됩니다."
+	}
+	"InfectedControl_TraitorNextWaveRegistered"
+	{
+		"ko"		"{green}[IC]{default} 다음 웨이브 트레이터: {olive}%s{default} 가 {olive}%s{default} 로 등록했습니다."
+	}
+	"InfectedControl_TraitorNextWaveNone"
+	{
+		"ko"		"{green}[IC]{default} 다음 웨이브에 등록된 트레이터가 없습니다."
+	}
+	"InfectedControl_TraitorBhopEnabled"
+	{
+		"ko"		"{green}[IC]{default} 트레이터 자동 연속점프가 켜졌습니다. SPACE를 누르면 연속으로 점프합니다."
+	}
+	"InfectedControl_TraitorDisabled"
+	{
+		"ko"		"{green}[IC]{default} 트레이터 모드가 꺼져 있습니다."
+	}
+	"InfectedControl_TraitorSpectatorsOnly"
+	{
+		"ko"		"{green}[IC]{default} 관전자 또는 감염자 팀 플레이어만 트레이터 모드에 등록할 수 있습니다."
+	}
+	"InfectedControl_TraitorUnsupportedClass"
+	{
+		"ko"		"{green}[IC]{default} 지원하지 않는 트레이터 종류입니다."
+	}
+	"InfectedControl_TraitorClassDisabled"
+	{
+		"ko"		"{green}[IC]{default} 현재 스폰 설정에서 해당 특수 감염자는 비활성화되어 있습니다."
+	}
+	"InfectedControl_TraitorNoEnabledClass"
+	{
+		"ko"		"{green}[IC]{default} 트레이터에 사용할 수 있는 특수 감염자가 없습니다."
+	}
+	"InfectedControl_TraitorWindowClosed"
+	{
+		"ko"		"{green}[IC]{default} 이번 웨이브의 트레이터 등록이 마감되었습니다."
+	}
+	"InfectedControl_TraitorAlreadyRegistered"
+	{
+		"ko"		"{green}[IC]{default} 이미 한 종류의 트레이터로 등록했습니다. 변경하려면 현재 등록을 먼저 취소하세요."
+	}
+	"InfectedControl_TraitorQueued"
+	{
+		"ko"		"{green}[IC]{default} 트레이터 {olive}%s{default}(으)로 등록했습니다."
+	}
+	"InfectedControl_TraitorNextQueued"
+	{
+		"ko"		"{green}[IC]{default} 다음 트레이터를 {olive}%s{default}(으)로 등록했습니다. 현재 특수 감염자가 죽으면 대기열에 들어갑니다."
+	}
+	"InfectedControl_TraitorWaiting"
+	{
+		"ko"		"{green}[IC]{default} 트레이터 {olive}%s{default}(으)로 대기 중입니다 (순번 %d)."
+	}
+	"InfectedControl_TraitorWaitPromoted"
+	{
+		"ko"		"{green}[IC]{default} 트레이터 슬롯이 비었습니다. 이제 {olive}%s{default}(으)로 등록되었습니다."
+	}
+	"InfectedControl_TraitorPending"
+	{
+		"ko"		"{green}[IC]{default} 고스트 상태가 되었습니다. 다음 특수 감염자 웨이브 갱신을 기다리세요."
+	}
+	"InfectedControl_TraitorTankWatching"
+	{
+		"ko"		"{green}[IC]{default} Tank 등록이 활성화되었습니다. 새 AI Tank가 자연 생성되면 조종권이 자동으로 이전됩니다."
+	}
+	"InfectedControl_TraitorWaveCountdown"
+	{
+		"ko"		"{green}[IC]{default} AI 특수 감염자가 약 {olive}%d{default}초 후 갱신됩니다."
+	}
+	"InfectedControl_TraitorWaveMayExtend"
+	{
+		"ko"		"{green}[IC]{default} 지금 스폰 위치를 찾으세요. 생존자가 정체하면 이번 웨이브와 스폰 해제가 늦어질 수 있습니다."
+	}
+	"InfectedControl_TraitorReadyCountdown"
+	{
+		"ko"		"가장 빠른 스폰: %d초 (정체 시 연장될 수 있음)"
+	}
+	"InfectedControl_TraitorWaveExtended"
+	{
+		"ko"		"{green}[IC]{default} 생존자가 유리한 위치에서 정체 중입니다. 웨이브가 풀릴 때까지 스폰할 수 없습니다."
+	}
+	"InfectedControl_TraitorWaveExtendedHint"
+	{
+		"ko"		"생존자 정체로 스폰이 지연됨"
+	}
+	"InfectedControl_TraitorSpawnWindow"
+	{
+		"ko"		"{green}[IC]{default} 특수 감염자 갱신 시점입니다. {olive}%d{default}초 안에 직접 스폰하세요."
+	}
+	"InfectedControl_TraitorSpawnCountdown"
+	{
+		"ko"		"지금 스폰: %d초 남음"
+	}
+	"InfectedControl_TraitorTankSpawnWindow"
+	{
+		"ko"		"{green}[IC]{default} Tank 생성 시점입니다. {olive}%d{default}초 동안 AI Tank 생성과 조종권 이전을 시도합니다."
+	}
+	"InfectedControl_TraitorTankSpawnCountdown"
+	{
+		"ko"		"Tank 생성 대기: %d초 남음"
+	}
+	"InfectedControl_TraitorSpawnExpired"
+	{
+		"ko"		"{green}[IC]{default} 제때 스폰하지 않아 AI 특수 감염자가 이 슬롯을 사용합니다."
+	}
+	"InfectedControl_TraitorWaitForWave"
+	{
+		"ko"		"{green}[IC]{default} 일반 특수 감염자 웨이브를 기다린 뒤 스폰하세요."
+	}
+	"InfectedControl_TraitorSpawnAllowed"
+	{
+		"ko"		"{green}[IC]{default} 이제 일반 고스트 규칙으로 스폰할 수 있습니다."
+	}
+	"InfectedControl_TraitorReghostBlocked"
+	{
+		"ko"		"{green}[IC]{default} 트레이터는 생성된 후 죽을 때까지 싸워야 합니다. 생존자에게서 멀어져 고스트 상태로 돌아가 다시 생성할 수 없습니다."
+	}
+	"InfectedControl_TraitorNoSlot"
+	{
+		"ko"		"{green}[IC]{default} 사용 가능한 트레이터 슬롯이 없습니다."
+	}
+	"InfectedControl_TraitorNotQueued"
+	{
+		"ko"		"{green}[IC]{default} 트레이터로 등록되어 있지 않습니다."
+	}
+	"InfectedControl_TraitorCancelled"
+	{
+		"ko"		"{green}[IC]{default} 트레이터 등록을 취소했습니다."
+	}
+	"InfectedControl_TraitorCancelledJoinedSurvivor"
+	{
+		"ko"		"{green}[IC]{default} 생존자 팀에 합류하여 트레이터 등록이 취소되었습니다."
+	}
+	"InfectedControl_TraitorTankTookSlot"
+	{
+		"ko"		"{green}[IC]{default} Tank가 공유 트레이터 슬롯을 사용했습니다. AI가 당신의 {olive}%s{default}를 인계받았고 사용된 일일 할당량은 반환되었습니다."
+	}
+	"InfectedControl_TraitorTankCancelledSlot"
+	{
+		"ko"		"{green}[IC]{default} Tank가 공유 트레이터 슬롯을 사용했습니다. 아직 생성되지 않은 {olive}%s{default} 등록은 취소되었으며 일일 할당량은 차감되지 않았습니다."
+	}
+	"InfectedControl_TraitorSpawned"
+	{
+		"ko"		"{green}[IC]{default} 트레이터 {olive}%s{default}(으)로 스폰했습니다."
+	}
+	"InfectedControl_TraitorFailed"
+	{
+		"ko"		"{green}[IC]{default} 트레이터 생성 또는 조종권 이전에 실패했습니다."
+	}
+	"InfectedControl_TraitorClassSmoker"
+	{
+		"ko"		"Smoker"
+	}
+	"InfectedControl_TraitorClassBoomer"
+	{
+		"ko"		"Boomer"
+	}
+	"InfectedControl_TraitorClassHunter"
+	{
+		"ko"		"Hunter"
+	}
+	"InfectedControl_TraitorClassSpitter"
+	{
+		"ko"		"Spitter"
+	}
+	"InfectedControl_TraitorClassJockey"
+	{
+		"ko"		"Jockey"
+	}
+	"InfectedControl_TraitorClassCharger"
+	{
+		"ko"		"Charger"
+	}
+	"InfectedControl_TraitorClassTank"
+	{
+		"ko"		"Tank"
+	}
+
+	"InfectedControl_TraitorWaveStatusReserved"
+	{
+		"ko"		"{green}[IC]{default} 트레이터 예약 슬롯: %d"
+	}
+	"InfectedControl_NavCacheRebuildStarted"
+	{
+		"ko"		"[IC] Nav 그래프와 영역별 진행도 캐시를 다시 빌드하고 있습니다."
+	}
+	"InfectedControl_WaveStatusNotStarted"
+	{
+		"ko"		"[IC] 스폰 시스템이 아직 시작되지 않았습니다."
+	}
+	"InfectedControl_WaveStatusState"
+	{
+		"ko"		"[IC] 웨이브 결정기 상태: %s"
+	}
+	"InfectedControl_WaveStatusWaveIndex"
+	{
+		"ko"		"  웨이브 번호: %d"
+	}
+	"InfectedControl_WaveStatusElapsed"
+	{
+		"ko"		"  경과 시간: %.1f초"
+	}
+	"InfectedControl_WaveStatusSiCount"
+	{
+		"ko"		"  특수 감염자: %d/%d"
+	}
+	"InfectedControl_WaveStatusAntiBaitHold"
+	{
+		"ko"		"  Anti-Bait: 홀드 중"
+	}
+	"InfectedControl_WaveStatusAntiBaitRelease"
+	{
+		"ko"		"  Anti-Bait: 웨이브 해제"
+	}
+	"InfectedControl_NavDebugNotCompiled"
+	{
+		"ko"		"[IC] Nav 디버그 명령이 컴파일되지 않았습니다. 필요하면 DEBUG_NAV로 다시 컴파일하세요."
+	}
+
+}

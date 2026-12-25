@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"L4D2LagcompManager_SuccessfullyEntitySuccessfullyAddedArray"
+	{
+		"en"		"[Successfully] The entity '%s (%d)' was successfully added to the array for lag compensation!"
+	}
+	"L4D2LagcompManager_ErrorCouldNotFindEntity"
+	{
+		"en"		"[Error] Could not find the entity '%s (%d)' in the array for lag compensation!"
+	}
+	"L4D2LagcompManager_ErrorEntityNotRemovedAfter"
+	{
+		"en"		"[Error] The entity '%s (%d)' is not removed after being destroyed from the array for lag compensation!"
+	}
+	"L4D2LagcompManager_SuccessfullyEntityRemovedAfterDestroyed"
+	{
+		"en"		"[Successfully] The entity '%s (%d)' was removed after being destroyed from the array for lag compensation!"
+	}
+	"L4D2LagcompManager_ErrorEntityNeverAddedArray"
+	{
+		"en"		"[Error] The entity '%s (%d)' has never been added to the array for lag compensation!"
+	}
+}

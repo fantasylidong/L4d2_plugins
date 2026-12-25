@@ -1,0 +1,99 @@
+"Phrases"
+{
+	"RYGive_TryingKickDeadInfectedRobot"
+	{
+		"vi"		"Hãy thử loại bỏ bot bị nhiễm bệnh đã chết..."
+	}
+	"RYGive_KickedBots"
+	{
+		"vi"		"Hãy khởi động bot %i."
+	}
+	"RYGive_AdminSpawnedInfected"
+	{
+		"vi"		"Quản trị viên {lightgreen} {default}[{olive}%N{default}] đã sinh ra {olive}%s"
+	}
+	"RYGive_FriendlyDamageCoefficientResetDefault"
+	{
+		"vi"		"Hệ số sát thương thân thiện đã được đặt lại về giá trị mặc định"
+	}
+	"RYGive_FriendlyDamageCoefficientSet"
+	{
+		"vi"		"Hệ số sát thương thân thiện {default} đã được đặt thành {green}%.1f"
+	}
+	"RYGive_FailedObtainCrosshairPositionTry"
+	{
+		"vi"		"Không thể lấy được vị trí tâm ngắm! Vui lòng thử lại."
+	}
+	"RYGive_ImmuneDamage"
+	{
+		"vi"		"{green} miễn nhiễm với sát thương từ %s {olive}%N {default}"
+	}
+	"RYGive_TargetPlayerExpired"
+	{
+		"vi"		"Người chơi mục tiêu đã hết hạn"
+	}
+	"RYGive_ImmuneSpecialSenseControl"
+	{
+		"vi"		"{green}%s {olive}%N Miễn nhiễm với sự kiểm soát giác quan đặc biệt"
+	}
+	"RYGive_OnlySurvivorsCanIdle"
+	{
+		"vi"		"Chỉ những người sống sót mới có thể nhàn rỗi"
+	}
+	"RYGive_Survival"
+	{
+		"vi"		"Sự sống còn đã kết thúc"
+	}
+	"RYGive_NumberInfectedPeopleFull"
+	{
+		"vi"		"Người nhiễm bệnh đầy rẫy"
+	}
+	"RYGive_TraitorModeInfectedTeamRestricted"
+	{
+		"vi"		"Trong chế độ nội gián, quản trị viên có mức miễn nhiễm từ 90 trở xuống không thể chuyển người chơi sang đội nhiễm bệnh."
+	}
+	"RYGive_PlayerAlreadyTargetTeam"
+	{
+		"vi"		"Người chơi đã ở trong đội mục tiêu"
+	}
+	"RYGive_AllPlayersWeaponManeuverabilitySet"
+	{
+		"vi"		"{olive} Khả năng cơ động của vũ khí của tất cả người chơi {default} đã được đặt thành {green}%.1fx"
+	}
+	"RYGive_WeaponManeuverabilitySet"
+	{
+		"vi"		"Khả năng cơ động của vũ khí {olive}%N {default} đã được đặt thành {green}%.1fx"
+	}
+	"RYGive_SelfNoFFEnabled"
+	{
+		"vi"		"{default}[{green}RYGive{default}] Đã {green}tắt{default} sát thương đồng đội do bạn gây ra (vẫn chịu sát thương tự gây, chỉ có hiệu lực trong phiên hiện tại)."
+	}
+	"RYGive_SelfNoFFDisabled"
+	{
+		"vi"		"{default}[{green}RYGive{default}] Đã {olive}khôi phục{default} sát thương đồng đội do bạn gây ra."
+	}
+	"RYGive_SelfNoFFModeRestricted"
+	{
+		"vi"		"{default}[{green}RYGive{default}] Tắt sát thương đồng đội của bản thân chỉ khả dụng ở chế độ PVE/Coop/Anne (bị tắt trong Đối kháng/Thu thập)."
+	}
+	"RYGive_SelfNoFFNoAccess"
+	{
+		"vi"		"{default}[{green}RYGive{default}] Bạn không có quyền bật/tắt sát thương đồng đội của bản thân."
+	}
+	"RYGive_SelfNoFFUsage"
+	{
+		"vi"		"{default}[{green}RYGive{default}] Cách dùng: {olive}!noff [on|off]{default}"
+	}
+	"RYGive_UpgradePackRoundLimitReached"
+	{
+		"vi"		"{default}[{green}RYGive{default}] Bạn đã đạt giới hạn {olive}{1}{default} gói đạn nâng cấp trong hiệp này."
+	}
+	"RYGive_UpgradePackSingleTargetOnly"
+	{
+		"vi"		"{default}[{green}RYGive{default}] Gói đạn nâng cấp chỉ có thể cấp cho từng người sống sót một."
+	}
+	"RYGive_SpecialAmmoRestricted"
+	{
+		"vi"		"{default}[{green}RYGive{default}] Quản trị viên thường không thể cấp trực tiếp đạn cháy/đạn nổ, vui lòng dùng gói đạn nâng cấp."
+	}
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ANNE-FUN-03",
+  "slug": "healing_gnome",
+  "name_cn": "治疗侏儒回血玩具",
+  "name_en": "[L4D2] Healing Gnome",
+  "category": "fun",
+  "type": "plugin",
+  "version": "1.16",
+  "author": "SilverShot, 东 (多语言与药役兼容调整)",
+  "origin": "modified-community",
+  "summary": "手持花园侏儒玩偶可持续恢复实血或虚血（可选满血清除黑白状态与范围治疗光环），支持安全屋自动刷出与地图固定刷点。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "entries": [
+    {
+      "sp": "gnome.sp",
+      "smx": "gnome.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/gnome.phrases.txt",
+    "translations/gnome.phrases.txt",
+    "translations/jp/gnome.phrases.txt",
+    "translations/ko/gnome.phrases.txt",
+    "translations/vi/gnome.phrases.txt",
+    "translations/zho/gnome.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [],
+  "optional_extensions": []
+}

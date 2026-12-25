@@ -1,0 +1,570 @@
+"Phrases"
+{
+	"L4D2ScriptedHUD_HUDTextsDataFileReloaded"
+		{
+			"zho"		"{green}[資料檔案中的 HUD 文字已重新載入]"
+		}
+		"L4D2ScriptedHUD_PrefsTitle"
+		{
+			"zho"		"HUD 顯示設定"
+		}
+			"L4D2ScriptedHUD_PrefsLoading"
+			{
+				"zho"		"偏好正在載入，請稍後重新開啟選單。"
+			}
+			"L4D2ScriptedHUD_KillFeedOn"
+			{
+				"zho"		"開啟"
+			}
+			"L4D2ScriptedHUD_KillFeedOff"
+			{
+				"zho"		"關閉"
+			}
+			"L4D2ScriptedHUD_KillFeedMenu"
+			{
+				"#format"	"{1:s}"
+				"zho"		"個人 CS 擊殺 HUD：{1}（佔用 HUD 9-15）"
+			}
+			"L4D2ScriptedHUD_HUDPrimaryMenu"
+			{
+				"zho"		"核心 HUD（槽位 1-4）"
+			}
+			"L4D2ScriptedHUD_HUDExtraMenu"
+			{
+				"zho"		"擴充 HUD（槽位 5-8）"
+			}
+			"L4D2ScriptedHUD_HUDReservedMenu"
+			{
+				"zho"		"更多 HUD（槽位 9-15）"
+			}
+			"L4D2ScriptedHUD_HUDPrimaryTitle"
+			{
+				"zho"		"核心 HUD"
+			}
+			"L4D2ScriptedHUD_HUDExtraTitle"
+			{
+				"zho"		"擴充 HUD"
+			}
+			"L4D2ScriptedHUD_HUDReservedTitle"
+			{
+				"zho"		"更多 HUD"
+			}
+			"L4D2ScriptedHUD_SlotEnabled"
+			{
+				"zho"		"顯示此槽位"
+			}
+		"L4D2ScriptedHUD_HUD1"
+		{
+			"zho"		"HUD 1：進度 / Tank / Witch"
+		}
+		"L4D2ScriptedHUD_HUD2"
+		{
+			"zho"		"HUD 2：伺服器狀態"
+		}
+		"L4D2ScriptedHUD_HUD3"
+		{
+			"zho"		"HUD 3：倖存者狀態"
+		}
+		"L4D2ScriptedHUD_HUD4"
+		{
+			"zho"		"HUD 4：自訂文字"
+		}
+		"L4D2ScriptedHUD_HUD2Parts"
+		{
+			"zho"		"設定 HUD 2 顯示欄位"
+		}
+		"L4D2ScriptedHUD_HUD2PartsTitle"
+		{
+			"zho"		"HUD 2 顯示欄位"
+		}
+		"L4D2ScriptedHUD_Reset"
+		{
+			"zho"		"恢復預設設定"
+		}
+		"L4D2ScriptedHUD_PartServerName"
+		{
+			"zho"		"伺服器名稱"
+		}
+		"L4D2ScriptedHUD_PartMode"
+		{
+			"zho"		"遊戲模式"
+		}
+		"L4D2ScriptedHUD_PartAIDifficulty"
+		{
+			"zho"		"AI 難度"
+		}
+		"L4D2ScriptedHUD_PartMissingPlayers"
+		{
+			"zho"		"缺人狀態"
+		}
+		"L4D2ScriptedHUD_PartMod"
+		{
+			"zho"		"MOD 狀態"
+		}
+		"L4D2ScriptedHUD_PartInfectedTiming"
+		{
+			"zho"		"特感數量 / 間隔"
+		}
+		"L4D2ScriptedHUD_PartPlayerCount"
+		{
+			"zho"		"玩家人數"
+		}
+		"L4D2ScriptedHUD_LayoutPreset"
+		{
+			"zho"		"螢幕配置"
+		}
+		"L4D2ScriptedHUD_LayoutPresetTitle"
+		{
+			"zho"		"螢幕配置"
+		}
+		"L4D2ScriptedHUD_LayoutStandard"
+		{
+			"zho"		"16:9 寬螢幕（預設座標）"
+		}
+		"L4D2ScriptedHUD_Layout4x3"
+		{
+			"zho"		"4:3 / 5:4 窄螢幕（收窄防右側裁切）"
+		}
+		"L4D2ScriptedHUD_LayoutUltrawide"
+		{
+			"zho"		"21:9 超寬（收到中間安全區）"
+		}
+		"L4D2ScriptedHUD_Layout16x10"
+		{
+			"zho"		"16:10 顯示器"
+		}
+		"L4D2ScriptedHUD_HUD3Content"
+		{
+			"zho"		"HUD 3 顯示內容"
+		}
+		"L4D2ScriptedHUD_HUD4Content"
+		{
+			"zho"		"HUD 4 顯示內容"
+		}
+		"L4D2ScriptedHUD_ContentTitle"
+		{
+			"#format"	"{1:d}"
+			"zho"		"HUD {1} 顯示內容"
+		}
+		"L4D2ScriptedHUD_SourceDefault"
+		{
+			"zho"		"跟隨伺服器預設"
+		}
+		"L4D2ScriptedHUD_SourceSurvivors"
+		{
+			"zho"		"生還者狀態"
+		}
+		"L4D2ScriptedHUD_SourceSpecials"
+		{
+			"zho"		"特感血量"
+		}
+		"L4D2ScriptedHUD_SourceKills"
+		{
+			"zho"		"擊殺統計"
+		}
+		"L4D2ScriptedHUD_SourcePing"
+		{
+			"zho"		"玩家延遲"
+		}
+		"L4D2ScriptedHUD_SurvHeader"
+		{
+			"zho"		"玩家狀態[藥][倒地次數]"
+		}
+		"L4D2ScriptedHUD_PillsYes"
+		{
+			"zho"		"有"
+		}
+		"L4D2ScriptedHUD_PillsNo"
+		{
+			"zho"		"無"
+		}
+		"L4D2ScriptedHUD_SpecialsHeader"
+		{
+			"#format"	"{1:d},{2:d}"
+			"zho"		"特感 {1}/{2}"
+		}
+		"L4D2ScriptedHUD_SpecialsHeaderNoLimit"
+		{
+			"#format"	"{1:d}"
+			"zho"		"特感 x{1}"
+		}
+		"L4D2ScriptedHUD_WitchCount"
+		{
+			"#format"	"{1:d}"
+			"zho"		"女巫x{1}"
+		}
+		"L4D2ScriptedHUD_TankLine"
+		{
+			"#format"	"{1:s}"
+			"zho"		"坦克 {1}"
+		}
+		"L4D2ScriptedHUD_ClsSmoker"
+		{
+			"zho"		"舌"
+		}
+		"L4D2ScriptedHUD_ClsBoomer"
+		{
+			"zho"		"胖"
+		}
+		"L4D2ScriptedHUD_ClsHunter"
+		{
+			"zho"		"獵"
+		}
+		"L4D2ScriptedHUD_ClsSpitter"
+		{
+			"zho"		"口"
+		}
+		"L4D2ScriptedHUD_ClsJockey"
+		{
+			"zho"		"猴"
+		}
+		"L4D2ScriptedHUD_ClsCharger"
+		{
+			"zho"		"牛"
+		}
+		"L4D2ScriptedHUD_KillsHeader"
+		{
+			"zho"		"擊殺 [特感|普感]"
+		}
+		"L4D2ScriptedHUD_PingHeader"
+		{
+			"zho"		"延遲 (ms)"
+		}
+		"L4D2ScriptedHUD_PartWipeCount"
+		{
+			"zho"		"團滅次數"
+		}
+		"L4D2ScriptedHUD_WipeCount"
+		{
+			"#format"	"{1:d}"
+			"zho"		"[團滅x{1}]"
+		}
+		"L4D2ScriptedHUD_HUD2InfectedTiming"
+		{
+			"#format"	"{1:d},{2:d}"
+			"zho"		"[{1}特{2}秒]"
+		}
+		"L4D2ScriptedHUD_SourceTankDmg"
+		{
+			"zho"		"坦克傷害榜"
+		}
+		"L4D2ScriptedHUD_SourceItems"
+		{
+			"zho"		"隊伍道具"
+		}
+		"L4D2ScriptedHUD_SourceWave"
+		{
+			"zho"		"下一波特感"
+		}
+		"L4D2ScriptedHUD_SourceSpeed"
+		{
+			"zho"		"速度 / 連跳"
+		}
+		"L4D2ScriptedHUD_SourceRound"
+		{
+			"zho"		"回合計時"
+		}
+		"L4D2ScriptedHUD_SourceWitch"
+		{
+			"zho"		"女巫距離預警"
+		}
+		"L4D2ScriptedHUD_SourceQueue"
+		{
+			"zho"		"下一波刷新隊列"
+		}
+		"L4D2ScriptedHUD_SourceSpecSIOnly"
+		{
+			"zho"		"（旁觀/特感）"
+		}
+		"L4D2ScriptedHUD_TankDmgHeader"
+		{
+			"zho"		"坦克傷害"
+		}
+		"L4D2ScriptedHUD_TankDmgDead"
+		{
+			"zho"		"坦克已擊殺"
+		}
+		"L4D2ScriptedHUD_TankDmgEmpty"
+		{
+			"zho"		"坦克傷害 --"
+		}
+		"L4D2ScriptedHUD_TankDmgNone"
+		{
+			"zho"		"目前無坦克"
+		}
+		"L4D2ScriptedHUD_ItemsHeader"
+		{
+			"zho"		"道具"
+		}
+		"L4D2ScriptedHUD_ItemEmpty"
+		{
+			"zho"		"-"
+		}
+		"L4D2ScriptedHUD_ItemMolotov"
+		{
+			"zho"		"火"
+		}
+		"L4D2ScriptedHUD_ItemPipe"
+		{
+			"zho"		"管"
+		}
+		"L4D2ScriptedHUD_ItemBile"
+		{
+			"zho"		"膽"
+		}
+		"L4D2ScriptedHUD_ItemKit"
+		{
+			"zho"		"包"
+		}
+		"L4D2ScriptedHUD_ItemDefib"
+		{
+			"zho"		"電"
+		}
+		"L4D2ScriptedHUD_ItemIncendiary"
+		{
+			"zho"		"燃"
+		}
+		"L4D2ScriptedHUD_ItemExplosive"
+		{
+			"zho"		"爆"
+		}
+		"L4D2ScriptedHUD_ItemPills"
+		{
+			"zho"		"藥"
+		}
+		"L4D2ScriptedHUD_ItemAdrenaline"
+		{
+			"zho"		"針"
+		}
+		"L4D2ScriptedHUD_WaveHeader"
+		{
+			"#format"	"{1:s}"
+			"zho"		"下一波 {1}"
+		}
+		"L4D2ScriptedHUD_WaveKillPhase"
+		{
+			"zho"		"擊殺階段"
+		}
+		"L4D2ScriptedHUD_WaveAntiBaitHold"
+		{
+			"zho"		"Anti-Bait 攔截中"
+		}
+		"L4D2ScriptedHUD_WaveAlive"
+		{
+			"#format"	"{1:d},{2:d}"
+			"zho"		"場上 {1}/{2}"
+		}
+		"L4D2ScriptedHUD_WaveAliveNoLimit"
+		{
+			"#format"	"{1:d}"
+			"zho"		"場上 {1}"
+		}
+		"L4D2ScriptedHUD_QueueHeader"
+		{
+			"zho"		"刷新隊列"
+		}
+		"L4D2ScriptedHUD_QueueEmpty"
+		{
+			"zho"		"空"
+		}
+		"L4D2ScriptedHUD_SpeedNone"
+		{
+			"zho"		"速度 --"
+		}
+		"L4D2ScriptedHUD_SpeedLine"
+		{
+			"#format"	"{1:d}"
+			"zho"		"速度 {1}"
+		}
+		"L4D2ScriptedHUD_BhopLine"
+		{
+			"#format"	"{1:d}"
+			"zho"		"連跳 {1}"
+		}
+		"L4D2ScriptedHUD_BhopNone"
+		{
+			"zho"		"連跳 --"
+		}
+		"L4D2ScriptedHUD_RoundTimer"
+		{
+			"#format"	"{1:s}"
+			"zho"		"回合 {1}"
+		}
+		"L4D2ScriptedHUD_HordeActive"
+		{
+			"zho"		"屍潮 進行中"
+		}
+		"L4D2ScriptedHUD_HordeSoon"
+		{
+			"#format"	"{1:d}"
+			"zho"		"屍潮 {1}s"
+		}
+		"L4D2ScriptedHUD_HordeIdle"
+		{
+			"zho"		"屍潮 --"
+		}
+		"L4D2ScriptedHUD_WitchNone"
+		{
+			"zho"		"目前無女巫"
+		}
+		"L4D2ScriptedHUD_WitchLine"
+		{
+			"#format"	"{1:.1f},{2:s}"
+			"zho"		"女巫 {1}m {2}"
+		}
+		"L4D2ScriptedHUD_WitchEnraged"
+		{
+			"zho"		"激怒"
+		}
+		"L4D2ScriptedHUD_WitchNear"
+		{
+			"zho"		"近"
+		}
+		"L4D2ScriptedHUD_WitchAlert"
+		{
+			"zho"		"警覺"
+		}
+		"L4D2ScriptedHUD_WitchCalm"
+		{
+			"zho"		"靜"
+		}
+		"L4D2ScriptedHUD_WitchExtra"
+		{
+			"#format"	"{1:d}"
+			"zho"		"另有{1}隻"
+		}
+		"L4D2ScriptedHUD_SlotsMenu"
+		{
+			"zho"		"全部 15 個 HUD 槽位"
+		}
+		"L4D2ScriptedHUD_SlotsTitle"
+		{
+			"zho"		"HUD 槽位（1-15）"
+		}
+		"L4D2ScriptedHUD_SlotItem"
+		{
+			"#format"	"{1:d},{2:s},{3:s}"
+			"zho"		"HUD {1} {2}：{3}"
+		}
+		"L4D2ScriptedHUD_ContentTitleKillHud"
+		{
+			"#format"	"{1:d}"
+			"zho"		"HUD {1} 顯示內容（與擊殺列表共用）"
+		}
+		"L4D2ScriptedHUD_SourceOff"
+		{
+			"zho"		"未使用（隱藏）"
+		}
+		"L4D2ScriptedHUD_SourceProgress"
+		{
+			"zho"		"進度 / 坦克 / 女巫"
+		}
+		"L4D2ScriptedHUD_SourceServer"
+		{
+			"zho"		"伺服器狀態"
+		}
+		"L4D2ScriptedHUD_SlotLeftTop"
+		{
+			"zho"		"左上"
+		}
+		"L4D2ScriptedHUD_SlotLeftBot"
+		{
+			"zho"		"左下"
+		}
+		"L4D2ScriptedHUD_SlotMidTop"
+		{
+			"zho"		"中上"
+		}
+		"L4D2ScriptedHUD_SlotMidBot"
+		{
+			"zho"		"中下"
+		}
+		"L4D2ScriptedHUD_SlotRightTop"
+		{
+			"zho"		"右上"
+		}
+		"L4D2ScriptedHUD_SlotRightBot"
+		{
+			"zho"		"右下"
+		}
+		"L4D2ScriptedHUD_SlotTicker"
+		{
+			"zho"		"滾動條"
+		}
+		"L4D2ScriptedHUD_SlotFarLeft"
+		{
+			"zho"		"最左"
+		}
+		"L4D2ScriptedHUD_SlotFarRight"
+		{
+			"zho"		"最右"
+		}
+		"L4D2ScriptedHUD_SlotMidBox"
+		{
+			"zho"		"中框"
+		}
+		"L4D2ScriptedHUD_SlotScoreTitle"
+		{
+			"zho"		"計分標題"
+		}
+		"L4D2ScriptedHUD_SlotScore1"
+		{
+			"zho"		"計分1"
+		}
+		"L4D2ScriptedHUD_SlotScore2"
+		{
+			"zho"		"計分2"
+		}
+		"L4D2ScriptedHUD_SlotScore3"
+		{
+			"zho"		"計分3"
+		}
+		"L4D2ScriptedHUD_SlotScore4"
+		{
+			"zho"		"計分4"
+		}
+		"L4D2ScriptedHUD_SlotTeams"
+		{
+			"#format"	"{1:s}"
+			"zho"		"顯示隊伍：{1}"
+		}
+		"L4D2ScriptedHUD_SlotTeamsTitle"
+		{
+			"#format"	"{1:d}"
+			"zho"		"HUD {1} 顯示隊伍"
+		}
+		"L4D2ScriptedHUD_TeamSpectator"
+		{
+			"zho"		"旁觀"
+		}
+		"L4D2ScriptedHUD_TeamSurvivor"
+		{
+			"zho"		"生還"
+		}
+		"L4D2ScriptedHUD_TeamInfected"
+		{
+			"zho"		"特感"
+		}
+		"L4D2ScriptedHUD_TeamsAll"
+		{
+			"zho"		"全部隊伍"
+		}
+		"L4D2ScriptedHUD_SourceTeamTag"
+		{
+			"#format"	"{1:s}"
+			"zho"		"（僅{1}）"
+		}
+		"L4D2ScriptedHUD_LanguageMenu"
+		{
+			"#format"	"{1:s}"
+			"zho"		"語言: {1}"
+		}
+		"L4D2ScriptedHUD_LanguageTitle"
+		{
+			"zho"		"顯示語言"
+		}
+		"L4D2ScriptedHUD_LanguageAuto"
+		{
+			"zho"		"跟隨遊戲語言"
+		}
+	}

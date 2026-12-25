@@ -1,0 +1,39 @@
+{
+  "id": "ANNE-SRV-42",
+  "slug": "confogl_autoloader",
+  "name_cn": "服务器冷启动默认模式配置自动加载器",
+  "name_en": "Confogl Default Config Autoloader",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.1.0",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "服务器完全重启后通过 sm_startmode 检测 sv_tags 是否尚未载入任何业务模式标签，若为空载状态则自动执行 sm_forcematch 加载 sm_autoload_default_cfg 指定默认配置。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "confogl_autoloader.sp",
+      "smx": "confogl_autoloader.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [],
+  "optional_dependencies": [
+    "ANNE-SRV-43"
+  ],
+  "optional_extensions": [
+    "ANNE-SRV-43 (confoglcompmod 提供 sm_forcematch 模式切换能力)"
+  ],
+  "related_items": [
+    "ANNE-SRV-37",
+    "ANNE-SRV-41",
+    "ANNE-SRV-43"
+  ]
+}

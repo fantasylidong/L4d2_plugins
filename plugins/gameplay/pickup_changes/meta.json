@@ -1,0 +1,48 @@
+{
+  "id": "ANNE-GP-13",
+  "slug": "pickup_changes",
+  "name_cn": "拾取切枪偏好记忆与倒地交互限制",
+  "name_en": "L4D2 Pick-up Changes",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "4.5",
+  "author": "Sir, Forgetest, A1m`, AnneHappy",
+  "origin": "anne-adapted",
+  "summary": "控制捡枪/接药时是否自动切出新物品（支持玩家个人 Cookie / RPG 偏好持久化），并可配置倒地吃酸/吃拳/吃石时打断捡物读条。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_pickup.sp",
+      "smx": "l4d2_pickup.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_pickup.txt"
+  ],
+  "translations": [
+    "translations/chi/l4d2_pickup.phrases.txt",
+    "translations/jp/l4d2_pickup.phrases.txt",
+    "translations/ko/l4d2_pickup.phrases.txt",
+    "translations/l4d2_pickup.phrases.txt",
+    "translations/vi/l4d2_pickup.phrases.txt",
+    "translations/zho/l4d2_pickup.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "dhooks",
+    "left4dhooks (dhooks)",
+    "sourcescramble",
+    "clientprefs"
+  ],
+  "optional_extensions": [
+    "ANNE-STA-03 (anne_rpg)"
+  ],
+  "related_items": [
+    "ANNE-GP-10",
+    "ANNE-GP-16"
+  ]
+}

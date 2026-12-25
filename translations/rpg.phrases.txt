@@ -1,0 +1,388 @@
+"Phrases"
+{
+	"RPG_ProfilePermissionExpiredAutomaticallyClosed"
+	{
+		"en"		"{default}[{green}RPG{default}] {olive}Your profile permission has expired and has been automatically closed."
+	}
+	"RPG_Message"
+	{
+		"en"		"{default}[{green}RPG{default}] %s"
+	}
+	"RPG_RANKVariablesRequiredDetermineExtra"
+	{
+		"en"		"{default}[{green}RANK{default}]{green} The variables required to determine extra points have changed. Extra points cannot be obtained in this round, and extra points will not be awarded for passing levels."
+	}
+	"RPG_TitleUnset"
+	{
+		"en"		"{green}Your title is unset"
+	}
+	"RPG_TitleUpdatedSuccessfullyNewTitle"
+	{
+		"en"		"{green} Your title has been updated successfully. The new title is: {lightgreen}%s"
+	}
+	"RPG_RANKCannotObtainAdditionalPoints"
+	{
+		"en"		"{default}[{green}RANK{default}]{green} Extra points cannot be earned and map records will not be updated because advanced bots are enabled."
+	}
+	"RPG_StoreClosedFunctionCannotUsed"
+	{
+		"en"		"{lightgreen}The store is closed, so this function cannot be used."
+	}
+	"RPG_AddedBullets"
+	{
+		"en"		"{green}%N {lightgreen} added bullets"
+	}
+	"RPG_FirstTimeRandomTrollFree"
+	{
+		"en"		"{green}%N {lightgreen}got a random shotgun for free for the first time."
+	}
+	"RPG_QuicklySpend50BuySingle"
+	{
+		"en"		"{green}%N {lightgreen}quickly spent 50 B points to buy a random shotgun."
+	}
+	"RPG_NotEnoughMoneyForShotgun"
+	{
+		"en"		"{lightgreen}No money, no shotgun. Count your B points first."
+	}
+	"RPG_FirstTimeGotSecondsondGeneration"
+	{
+		"en"		"{green}%N {lightgreen}got a Chrome Shotgun for free for the first time."
+	}
+	"RPG_QuicklySpend50BuySecondsond"
+	{
+		"en"		"{green}%N {lightgreen}quickly spent 50 B points to buy a Chrome Shotgun."
+	}
+	"RPG_FirstGenerationSingleSpray"
+	{
+		"en"		"{green}%N {lightgreen}got a pump shotgun for free for the first time."
+	}
+	"RPG_QuicklySpend50BuyFirst"
+	{
+		"en"		"{green}%N {lightgreen}quickly spent 50 B points to buy a pump shotgun."
+	}
+	"RPG_FirstTimeBoughtSilencedSMG"
+	{
+		"en"		"{green}%N {lightgreen}got a silenced SMG for free for the first time."
+	}
+	"RPG_QuicklySpend50BuySilenced"
+	{
+		"en"		"{green}%N {lightgreen}quickly spent 50 B points to buy a silenced SMG."
+	}
+	"RPG_DonMoneyCanBuyCrappy"
+	{
+		"en"		"{lightgreen}No money, no SMG. Count your B points first."
+	}
+	"RPG_FirstTimeFreeUzi"
+	{
+		"en"		"{green}%N {lightgreen}got an Uzi for free for the first time."
+	}
+	"RPG_QuicklySpend50RandomlyBuy"
+	{
+		"en"		"{green}%N {lightgreen}quickly spent 50 B points to buy an Uzi."
+	}
+	"RPG_QuicklySpent400BuyBottle"
+	{
+		"en"		"{green}%N {lightgreen}quickly spent 400 B points to buy pills."
+	}
+	"RPG_FirstUseSetchTitleName"
+	{
+		"en"		"{green} You must first use {lightgreen}!setch \"the title name you want\" {green} to set your custom title"
+	}
+	"RPG_TitleModuleNotEnabledTitle"
+	{
+		"en"		"{green} title module is not enabled and the title cannot be set"
+	}
+	"RPG_CurrentlyProhibitedUseNumberPurchase"
+	{
+		"en"		"{lightgreen}Purchases with B points are currently disabled. Only 0B items are allowed."
+	}
+	"RPG_ShopSkillsCoolingDownCooling"
+	{
+		"en"		"{lightgreen}Store skill is cooling down (15s cooldown)."
+	}
+	"RPG_ServerClosedCoinUsageChannel"
+	{
+		"en"		"The server has disabled B-coin purchases. Start a vote if you want to enable them."
+	}
+	"RPG_DonPointMind"
+	{
+		"en"		"{lightgreen}Do you even know how many B points you have?"
+	}
+	"RPG_SecondarySwitchSaveFailed"
+	{
+		"en"		"{green}[RPG]{default} Could not save your pickup setting. Please try again."
+	}
+	"RPG_SurvivorPrefSaveFailed"
+	{
+		"en"		"{green}[RPG]{default} Could not save your character preferences. Please try again."
+	}
+	"RPG_NewUserCreatingDatabase"
+	{
+		"en"		"{green}New user, creating database record."
+	}
+	"RPG_ChangeOutlineColorGreen"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}green{default}!"
+	}
+	"RPG_SetOutlineColorBlue"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}blue{default}!"
+	}
+	"RPG_SetOutlineColorBlueViolet"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}blue-violet{default}!"
+	}
+	"RPG_ChangeOutlineColorCyan"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}cyan{default}!"
+	}
+	"RPG_SetOutlineColorOrange"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}orange{default}!"
+	}
+	"RPG_SetOutlineColorRed"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}red{default}!"
+	}
+	"RPG_SetOutlineColorGray"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}gray{default}!"
+	}
+	"RPG_SetOutlineColorYellow"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}yellow{default}!"
+	}
+	"RPG_SetOutlineColorLime"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}lime{default}!"
+	}
+	"RPG_SetOutlineColorMaroon"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}maroon{default}!"
+	}
+	"RPG_SetOutlineColorTeal"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}teal{default}!"
+	}
+	"RPG_SetOutlineColorPink"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}pink{default}!"
+	}
+	"RPG_SetOutlineColorPurple"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}purple{default}!"
+	}
+	"RPG_SetOutlineColorWhite"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}white{default}!"
+	}
+	"RPG_SetOutlineColorGold"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}gold{default}!"
+	}
+	"RPG_SetOutlineColorRainbow"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}rainbow{default}!"
+	}
+	"RPG_SetOutlineColorCustomOutline"
+	{
+		"en"		"{olive}You {green}changed your outline color to{default}: {green}custom outline color{default}!"
+	}
+	"RPG_ClosedSurvivorProfile"
+	{
+		"en"		"{olive}You closed the survivor profile"
+	}
+	"RPG_ChangeSkinColorGreen"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}green{default}!"
+	}
+	"RPG_SetSkinColorBlue"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}blue{default}!"
+	}
+	"RPG_SetSkinColorBlueViolet"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}blue-violet{default}!"
+	}
+	"RPG_SetSkinColorCyan"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}cyan{default}!"
+	}
+	"RPG_SetSkinColorOrange"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}orange{default}!"
+	}
+	"RPG_SetSkinColorRed"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}red{default}!"
+	}
+	"RPG_SetSkinColorGray"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}gray{default}!"
+	}
+	"RPG_SetSkinColorYellow"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}yellow{default}!"
+	}
+	"RPG_SetSkinColorLime"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}lime{default}!"
+	}
+	"RPG_SetSkinColorMaroon"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}maroon{default}!"
+	}
+	"RPG_SetSkinColorTeal"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}teal{default}!"
+	}
+	"RPG_SetSkinColorPink"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}pink{default}!"
+	}
+	"RPG_SetSkinColorPurple"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}purple{default}!"
+	}
+	"RPG_SetSkinColorBlack"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}black{default}!"
+	}
+	"RPG_SetSkinColorGold"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}gold{default}!"
+	}
+	"RPG_ChangeSkinColorTransparentColor"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}transparent{default}!"
+	}
+	"RPG_SetSkinColorCustomSkin"
+	{
+		"en"		"{olive}You {green}changed your skin color to{default}: {green}custom skin color{default}!"
+	}
+	"RPG_FirstFreePurchase"
+	{
+		"en"		"{green}%N{lightgreen} got %s for free for the first time, with %d B points remaining."
+	}
+	"RPG_BoughtItemWithPoints"
+	{
+		"en"		"{green}%N{lightgreen} spent %d B points to buy %s, with %d B points remaining."
+	}
+	"RPG_MeleeWeaponSetMacheteGo"
+	{
+		"en"		"{green}Set your melee weapon as a machete."
+	}
+	"RPG_MeleeWeaponSetFireAx"
+	{
+		"en"		"{green}Set your melee weapon as a fire ax when you go out."
+	}
+	"RPG_SetMeleeWeaponKnifeGo"
+	{
+		"en"		"{green}Set your melee weapon as a knife when you go out."
+	}
+	"RPG_MeleeWeaponSetKatana"
+	{
+		"en"		"{green}Set your melee weapon as katana."
+	}
+	"RPG_MeleeWeaponSetMagnum"
+	{
+		"en"		"{green} Your melee weapon is set to Magnum."
+	}
+	"RPG_SetMeleeWeaponGoingElectric"
+	{
+		"en"		"{green}Set your melee weapon as an electric guitar."
+	}
+	"RPG_SetMeleeWeaponGoingBaton"
+	{
+		"en"		"{green}Your starting melee weapon has been set to a nightstick."
+	}
+	"RPG_SetOutgoingMeleeWeaponPitchfork"
+	{
+		"en"		"{green}Your starting melee weapon has been set to a pitchfork."
+	}
+	"RPG_SetExitMeleeWeaponShovel"
+	{
+		"en"		"{green}Set your melee weapon as a shovel."
+	}
+	"RPG_SetMeleeWeaponGoingSmall"
+	{
+		"en"		"{green}Your starting melee weapon has been set to a pistol."
+	}
+	"RPG_SetExitMeleeWeaponPan"
+	{
+		"en"		"{green}Your starting melee weapon has been set to a frying pan."
+	}
+	"RPG_SetMeleeWeaponGoingCrowbar"
+	{
+		"en"		"{green}Your starting melee weapon has been set to a crowbar."
+	}
+	"RPG_SetRandomMelee"
+	{
+		"en"		"{green}Your starting melee weapon will be chosen at random."
+	}
+	"RPG_SetMeleeWeaponCricketBat"
+	{
+		"en"		"{green}Set your melee weapon as a cricket bat."
+	}
+	"RPG_CanceledMeleeWeaponGoing"
+	{
+		"en"		"{green}You canceled your starting melee weapon."
+	}
+	"RPG_MeleeWeaponSettingFailedExceeded"
+	{
+		"en"		"{lightgreen}Failed to set your starting melee weapon: limit exceeded."
+	}
+	"RPG_TurnedBloodRecoveryFunctionKilling"
+	{
+		"en"		"{green}Special-infected kill healing is now enabled. Killing a special infected restores 2 HP, but cannot restore HP beyond the health cap."
+	}
+	"RPG_TurnedOffBloodRecoverySpecial"
+	{
+		"en"		"{green} You have turned off the blood recovery for special kills."
+	}
+	"RPG_AntiKickPlayerAdministratorAnti"
+	{
+		"en"		"{green}[AntiKick]{default} The player {olive}%N{default} is the administrator, anti-kick has been enabled, and the vote is invalid."
+	}
+	"RPG_AntiKickNotPermissionKick"
+	{
+		"en"		"{green}[AntiKick]{default} You do not have permission to kick protected admins: {olive}%N{default}."
+	}
+	"RPG_TraitorCannotUseShop"
+	{
+		"en"		"{green}[RPG]{default} The shop is unavailable while you are registered as a traitor."
+	}
+	"RPG_TitleInvalidClient"
+	{
+		"en"		"{lightgreen}This command can only be used by an in-game player."
+	}
+	"RPG_TitleDataLoading"
+	{
+		"en"		"{lightgreen}Your data is still loading, please try again shortly."
+	}
+	"RPG_TitleScoreRequired"
+	{
+		"en"		"{lightgreen}You need at least 500,000 points to set a custom title."
+	}
+	"RPG_TitleUnsetScoreRequired"
+	{
+		"en"		"{lightgreen}You need at least 500,000 points to unset a custom title."
+	}
+	"RPG_SetchUsage"
+	{
+		"en"		"{lightgreen}Invalid arguments. Usage: !setch <your desired title>"
+	}
+	"RPG_TitleInvalidLength"
+	{
+		"en"		"{lightgreen}Invalid title length. The title cannot be empty."
+	}
+	"RPG_TitleInvalidChars"
+	{
+		"en"		"{lightgreen}The title contains invalid control characters."
+	}
+	"RPG_TitleTooLong"
+	{
+		"#format"	"{1:d}"
+		"en"		"{lightgreen}The title is too long (maximum {1} bytes, about 8 CJK characters)."
+	}
+}

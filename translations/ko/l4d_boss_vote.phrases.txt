@@ -1,0 +1,159 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+	"NotAvailable"
+	{
+		"ko"		"이 지도에서 보스 위치를 변경하기 위해 투표할 수 없습니다."
+	}
+	"Available"
+	{
+		"ko"		"보스 포지션 투표는 준비 시작 전에만 가능합니다."
+	}
+	"FirstRound"
+	{
+		"ko"		"보스 포지션 투표는 1라운드에서만 가능합니다."
+	}
+	"NotAvailableForSpec"
+	{
+		"ko"		"보스 포지션 투표는 관중에게 공개되지 않습니다."
+	}
+	"CannotBeCalled"
+	{
+		"ko"		"일시적으로 보스 직위 투표가 불가능합니다..."
+	}
+	"Usage"
+	{
+		"ko"		"사용법: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+	"Usage2"
+	{
+		"ko"		"{default}\"{blue}0{default}\"를 사용하여 {olive}가 {default}를 생성하지 않음을 나타내고, \"{blue}-1{default}\"를 사용하여 {olive}가 변경되지 않음을 나타냅니다."
+	}
+	"Invalid"
+	{
+		"ko"		"백분율은 잘못된 {default}인 {olive}입니다."
+	}
+	"DisableBossesRestricted"
+	{
+		"ko"		"면역 레벨이 90보다 높은 관리자만 Tank 또는 Witch를 비활성화할 수 있습니다."
+	}
+	"TankStatic"
+	{
+		"ko"		"이 지도에서 Tank의 위치는 고정되어 있으며 변경할 수 없습니다."
+	}
+	"TankAlreadySpawned"
+	{
+		"ko"		"이번 라운드의 Tank가 이미 등장했거나 처치되어 위치를 변경할 수 없습니다."
+	}
+	"TankChangeCooldown"
+	{
+		"#format"	"{1:i}"
+		"ko"		"Tank 위치가 방금 변경되었습니다. 다시 변경하려면 {blue}{1}{default}초 기다려 주세요."
+	}
+	"WitchStatic"
+	{
+		"ko"		"이 지도에서 Witch의 위치는 고정되어 있으며 변경할 수 없습니다."
+	}
+	"TankBanned"
+	{
+		"ko"		"이 Tank 진행은 {blue} 및 {default}에 의해 비활성화되었습니다."
+	}
+	"WitchBanned"
+	{
+		"ko"		"이 Witch 진행은 {blue} 및 {default}에 의해 비활성화되었습니다."
+	}
+	"SetBosses"
+	{
+		"ko"		"Tank의 진행률을 %s로 설정하고 Witch의 진행률을 %s로 설정하시겠습니까?"
+	}
+	"SetTank"
+	{
+		"ko"		"Tank 진행률을 %s로 설정하고 Witch를 비활성화하시겠습니까?"
+	}
+	"SetOnlyTank"
+	{
+		"ko"		"Tank 진행률을 다음으로 설정합니다: %s?"
+	}
+	"SetWitch"
+	{
+		"ko"		"Tank를 비활성화하고 Witch 진행률을 다음으로 설정합니다: %s?"
+	}
+	"SetOnlyWitch"
+	{
+		"ko"		"Witch 진행률을 다음으로 설정합니다: %s?"
+	}
+	"SetBossesDisabled"
+	{
+		"ko"		"Tank 및 Witch 생성을 모두 끄시겠습니까?"
+	}
+	"SetTankDisabled"
+	{
+		"ko"		"Tank 생성을 끄기로 설정하시겠습니까?"
+	}
+	"SetWitchDisabled"
+	{
+		"ko"		"Witch 생성을 끄기로 설정하시겠습니까?"
+	}
+	"OnlyReadyUp"
+	{
+		"ko"		"탱크 생성은 준비 전에만 설정할 수 있습니다."
+	}
+	"SettingBoss"
+	{
+		"ko"		"보스 스폰 설정..."
+	}
+	"SettingTank"
+	{
+		"ko"		"생성하려면 Tank를 설정하세요..."
+	}
+	"SettingWitch"
+	{
+		"ko"		"생성하려면 Witch를 설정하세요..."
+	}
+	"SettingBossDisabled"
+	{
+		"ko"		"보스를 비활성화로 설정하세요..."
+	}
+	"CommandNotAvailable"
+	{
+		"ko"		"이 이미지에는 명령을 사용할 수 없습니다."
+	}
+	"InGameOnly"
+	{
+		"ko"		"이 명령은 게임 내 플레이어만 사용할 수 있습니다."
+	}
+	"TankSpawnStatic"
+	{
+		"ko"		"이 지도에서 Tank의 위치는 고정되어 있으며 변경할 수 없습니다."
+	}
+	"PercentageInvalid"
+	{
+		"ko"		"이 진행 상황은 잘못된 {default}인 {blue}입니다."
+	}
+	"Percentagebanned"
+	{
+		"ko"		"이 진행 상황은 {blue}{default}에 의해 비활성화됩니다."
+	}
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"ko"		"Tank 위치는 관리자 {blue}{2}{default}에 의해 {olive}{1}%{default}로 설정되었습니다."
+	}
+	"WitchSpawnStatic"
+	{
+		"ko"		"이 지도에서 Witch의 위치는 고정되어 있으며 변경할 수 없습니다."
+	}
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"ko"		"Witch 위치는 관리자 {blue}{2}{default}에 의해 {olive}{1}%{default}로 설정되었습니다."
+	}
+	"RoundNotReachLimit"
+	{
+		"#format"	"{1:i}"
+		"ko"		"이 난이도에서는 보스 투표 제한을 건너뛸 수도 없습니다. 또한 {olive}Boss 투표 기능 {default}를 사용하려면 먼저 {blue}{1}{default}를 여러 번 시도하고 실패해야 합니다."
+	}
+}

@@ -1,0 +1,63 @@
+{
+  "id": "ANNE-SRV-39",
+  "slug": "global_chat",
+  "name_cn": "Anne 跨服全服聊天、找队友广播与地图纪录通报",
+  "name_en": "Anne Cross-Server Global Chat & LFG",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.1.1",
+  "author": "AnneHappy",
+  "origin": "self-authored",
+  "summary": "基于共享 MySQL 表的跨服全服聊天 (!qf) 与旁观找队友 HUD/聊天广播 (!zd)，支持按 l4d_stats 积分阶梯分配每日配额、自动同步 blacklist 屏蔽列表，并暴露跨服广播与地图破纪录通报 Native。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "global_chat.sp",
+      "smx": "global_chat.smx"
+    }
+  ],
+  "public_includes": [
+    "include/global_chat.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/global_chat.phrases.txt",
+    "translations/chi/l4d_stats.phrases.txt",
+    "translations/global_chat.phrases.txt",
+    "translations/jp/global_chat.phrases.txt",
+    "translations/jp/l4d_stats.phrases.txt",
+    "translations/ko/global_chat.phrases.txt",
+    "translations/ko/l4d_stats.phrases.txt",
+    "translations/l4d_stats.phrases.txt",
+    "translations/vi/global_chat.phrases.txt",
+    "translations/vi/l4d_stats.phrases.txt",
+    "translations/zho/global_chat.phrases.txt",
+    "translations/zho/l4d_stats.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/databases.cfg.example",
+    "configs/sql/global_chat.sql"
+  ],
+  "extra_files": [],
+  "required_extensions": [
+    "dbi.mysql (SourceMod Built-in)"
+  ],
+  "optional_dependencies": [
+    "ANNE-SRV-01",
+    "ANNE-STA-01"
+  ],
+  "optional_extensions": [
+    "ANNE-SRV-01 (anne_db 异步数据库连接中心)",
+    "ANNE-STA-01 (l4d_stats 积分阶梯配额与地图破纪录广播)",
+    "ANNE-SRV-36 (blacklist 跨服屏蔽发言过滤)"
+  ],
+  "related_items": [
+    "ANNE-SRV-01",
+    "ANNE-SRV-36",
+    "ANNE-SRV-38",
+    "ANNE-STA-01"
+  ]
+}

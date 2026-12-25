@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"NetworkQualityHint_CurrentNetworkPingMSLoss"
+	{
+		"en"		"%s Current network: ping {olive}%dms{default}, loss {olive}%.2f%%{default}, choke {olive}%.2f%%{default}."
+	}
+	"NetworkQualityHint_DetectionCaliberChokeUseDirection"
+	{
+		"en"		"%s Measurement: loss counts packets you send to the server; choke counts packets the server sends to you. Choke on your packets to the server is currently {olive}%.2f%%{default}."
+	}
+	"NetworkQualityHint_AbnormalDelayPacketLossOpen"
+	{
+		"en"		"%s If there is an abnormal delay or packet loss, please open the IP page and copy the current server address and reconnect: {green}%s{default}"
+	}
+	"NetworkQualityHint_AbnormalityNetworkStatusDetectedCurrent"
+	{
+		"en"		"%s An abnormality in your network status has been detected: {olive}%s{default}. Current ping {olive}%dms{default}, loss {olive}%.2f%%{default}, choke {olive}%.2f%%{default}."
+	}
+	"NetworkQualityHint_OpenIPPageCopyConnect"
+	{
+		"en"		"%s Please open the IP page, copy the connect command corresponding to the current server, and paste it into the console to reconnect: {green}%s{default}"
+	}
+	"NetworkQualityHint_ThirdLineServersGivePriority"
+	{
+		"en"		"%s For third-line servers, please give priority to using the diversion entrance displayed on the web page to avoid taking the wrong route from collections or history records."
+	}
+	"NetworkQualityHint_Tag"
+	{
+		"en"		"{green}[Network]{default}"
+	}
+	"NetworkQualityHint_ReasonPing"
+	{
+		"en"		"high ping"
+	}
+	"NetworkQualityHint_ReasonLoss"
+	{
+		"en"		"high packet loss"
+	}
+	"NetworkQualityHint_ReasonChoke"
+	{
+		"en"		"high choke"
+	}
+	"NetworkQualityHint_ReasonTimeout"
+	{
+		"en"		"connection timing out"
+	}
+}

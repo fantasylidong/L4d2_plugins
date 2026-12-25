@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"L4D2ExplosiondmgPrev_TakeDamageVictimAttackerInflictor"
+	{
+		"vi"		"hOnTakeDamage Nạn nhân: %d, Kẻ tấn công: %d (%s), Kẻ gây thương tích: %d, Sát thương: %f, Loại sát thương: %d"
+	}
+}

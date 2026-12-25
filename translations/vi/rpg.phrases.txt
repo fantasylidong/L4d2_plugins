@@ -1,0 +1,388 @@
+"Phrases"
+{
+	"RPG_ProfilePermissionExpiredAutomaticallyClosed"
+	{
+		"vi"		"{default}[{green}RPG{default}] {olive}Quyền hồ sơ của bạn đã hết hạn và đã tự động bị đóng."
+	}
+	"RPG_Message"
+	{
+		"vi"		"{default} [ {green} RPG {default}] %s"
+	}
+	"RPG_RANKVariablesRequiredDetermineExtra"
+	{
+		"vi"		"{default}[{green}RANK{default}]{green} Các biến cần thiết để xác định điểm bổ sung đã thay đổi. Không thể nhận thêm điểm trong vòng này và điểm bổ sung sẽ không được thưởng cho các cấp độ vượt qua."
+	}
+	"RPG_TitleUnset"
+	{
+		"vi"		"{green}Tiêu đề của bạn chưa được đặt"
+	}
+	"RPG_TitleUpdatedSuccessfullyNewTitle"
+	{
+		"vi"		"{green} Tiêu đề của bạn đã được cập nhật thành công. Tiêu đề mới là: {lightgreen}%s"
+	}
+	"RPG_RANKCannotObtainAdditionalPoints"
+	{
+		"vi"		"{default}[{green}RANK{default}]{green} không thể nhận thêm điểm và sẽ không cập nhật bản ghi bản đồ vì máy móc tiên tiến của con người đã được bật."
+	}
+	"RPG_StoreClosedFunctionCannotUsed"
+	{
+		"vi"		"Cửa hàng {lightgreen} đã đóng và không thể sử dụng chức năng này."
+	}
+	"RPG_AddedBullets"
+	{
+		"vi"		"{green}%N {lightgreen} đã thêm đạn"
+	}
+	"RPG_FirstTimeRandomTrollFree"
+	{
+		"vi"		"{green}%N {lightgreen} Lần đầu tiên ngẫu nhiên được troll miễn phí"
+	}
+	"RPG_QuicklySpend50BuySingle"
+	{
+		"vi"		"{green}%N {lightgreen} Nhanh tay chi 50B mua ngẫu nhiên một bình xịt duy nhất"
+	}
+	"RPG_NotEnoughMoneyForShotgun"
+	{
+		"vi"		"{lightgreen} Không có tiền thì mua một thứ vớ vẩn cũng không có ý kiến ​​gì."
+	}
+	"RPG_FirstTimeGotSecondsondGeneration"
+	{
+		"vi"		"{green}%N {lightgreen} Đây là lần đầu tiên bạn được nhận miễn phí một bình xịt đơn thế hệ thứ hai"
+	}
+	"RPG_QuicklySpend50BuySecondsond"
+	{
+		"vi"		"{green}%N {lightgreen} Nhanh tay bỏ ra 50 tỷ mua bình xịt đơn thế hệ thứ hai"
+	}
+	"RPG_FirstGenerationSingleSpray"
+	{
+		"vi"		"{green}%N {lightgreen} Lần đầu tiên miễn phí, bình xịt đơn thế hệ đầu tiên"
+	}
+	"RPG_QuicklySpend50BuyFirst"
+	{
+		"vi"		"{green}%N {lightgreen} Nhanh tay chi 50B mua ngẫu nhiên một bình xịt duy nhất thế hệ đầu tiên"
+	}
+	"RPG_FirstTimeBoughtSilencedSMG"
+	{
+		"vi"		"{green}%N {lightgreen} Lần đầu tiên tôi mua miễn phí một khẩu súng máy giảm thanh SMG"
+	}
+	"RPG_QuicklySpend50BuySilenced"
+	{
+		"vi"		"{green}%N {lightgreen} Nhanh tay bỏ 50B mua súng máy giảm thanh SMG"
+	}
+	"RPG_DonMoneyCanBuyCrappy"
+	{
+		"vi"		"{lightgreen}Nếu không có tiền, bạn có thể mua một khẩu súng máy dở tệ. Bạn không có ý tưởng nào cả."
+	}
+	"RPG_FirstTimeFreeUzi"
+	{
+		"vi"		"{green}%N {lightgreen}Lần đầu tiên tôi làm tình với Uzi mà chẳng được gì"
+	}
+	"RPG_QuicklySpend50RandomlyBuy"
+	{
+		"vi"		"{green}%N {lightgreen} Nhanh tay chi 50B mua ngẫu nhiên súng máy Uzi"
+	}
+	"RPG_QuicklySpent400BuyBottle"
+	{
+		"vi"		"{green}%N {lightgreen} nhanh chóng bỏ ra 400 tỷ mua một lọ thuốc"
+	}
+	"RPG_FirstUseSetchTitleName"
+	{
+		"vi"		"{green} Trước tiên bạn phải sử dụng {lightgreen}!setch \"tên tiêu đề bạn muốn\" {green} để đặt tiêu đề tùy chỉnh của bạn"
+	}
+	"RPG_TitleModuleNotEnabledTitle"
+	{
+		"vi"		"Mô-đun tiêu đề {green} chưa được bật và không thể đặt tiêu đề"
+	}
+	"RPG_CurrentlyProhibitedUseNumberPurchase"
+	{
+		"vi"		"{lightgreen} Hiện tại, việc sử dụng số B để mua hàng bị cấm (chỉ cho phép các mặt hàng 0B)."
+	}
+	"RPG_ShopSkillsCoolingDownCooling"
+	{
+		"vi"		"Kỹ năng lưu trữ {lightgreen} đang hạ nhiệt (thời gian hồi chiêu 15 giây)"
+	}
+	"RPG_ServerClosedCoinUsageChannel"
+	{
+		"vi"		"Máy chủ đã đóng kênh sử dụng B coin. Nếu bạn muốn sử dụng nó, hãy bỏ phiếu để mở nó."
+	}
+	"RPG_DonPointMind"
+	{
+		"vi"		"{lightgreen}Bạn không có ý tưởng nào trong đầu sao?"
+	}
+	"RPG_SecondarySwitchSaveFailed"
+	{
+		"vi"		"{green}[RPG]{default} Không thể lưu tùy chọn nhặt vũ khí. Vui lòng thử lại."
+	}
+	"RPG_SurvivorPrefSaveFailed"
+	{
+		"vi"		"{green}[RPG]{default} Không thể lưu tùy chọn nhân vật. Vui lòng thử lại."
+	}
+	"RPG_NewUserCreatingDatabase"
+	{
+		"vi"		"{green} người dùng mới, tạo cơ sở dữ liệu"
+	}
+	"RPG_ChangeOutlineColorGreen"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} xanh {default}!"
+	}
+	"RPG_SetOutlineColorBlue"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} xanh {default}!"
+	}
+	"RPG_SetOutlineColorBlueViolet"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} xanh tím {default}!"
+	}
+	"RPG_ChangeOutlineColorCyan"
+	{
+		"vi"		"{olive} bạn {green} thay đổi màu đường viền thành {default}: {green} màu lục lam {default}!"
+	}
+	"RPG_SetOutlineColorOrange"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} màu cam {default}!"
+	}
+	"RPG_SetOutlineColorRed"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} màu đỏ {default}!"
+	}
+	"RPG_SetOutlineColorGray"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} xám {default}!"
+	}
+	"RPG_SetOutlineColorYellow"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} màu vàng {default}!"
+	}
+	"RPG_SetOutlineColorLime"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} cam chanh {default}!"
+	}
+	"RPG_SetOutlineColorMaroon"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} màu hạt dẻ {default}!"
+	}
+	"RPG_SetOutlineColorTeal"
+	{
+		"vi"		"{olive} bạn {green} thay đổi màu đường viền thành {default}: {green} màu mòng két {default}!"
+	}
+	"RPG_SetOutlineColorPink"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} màu hồng {default}!"
+	}
+	"RPG_SetOutlineColorPurple"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} tím {default}!"
+	}
+	"RPG_SetOutlineColorWhite"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} màu trắng {default}!"
+	}
+	"RPG_SetOutlineColorGold"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} vàng vàng {default}!"
+	}
+	"RPG_SetOutlineColorRainbow"
+	{
+		"vi"		"{olive} bạn {green} đổi màu đường viền thành {default}: {green} màu cầu vồng {default}!"
+	}
+	"RPG_SetOutlineColorCustomOutline"
+	{
+		"vi"		"{olive} Bạn {green} Thay đổi màu đường viền thành {default}: {green} Đường viền màu tùy chỉnh {default}!"
+	}
+	"RPG_ClosedSurvivorProfile"
+	{
+		"vi"		"{olive}Bạn đã đóng hồ sơ người sống sót"
+	}
+	"RPG_ChangeSkinColorGreen"
+	{
+		"vi"		"{olive} bạn {green} đổi màu skin thành {default}: {green} xanh {default}!"
+	}
+	"RPG_SetSkinColorBlue"
+	{
+		"vi"		"{olive} bạn {green} đổi màu skin thành {default}: {green} xanh {default}!"
+	}
+	"RPG_SetSkinColorBlueViolet"
+	{
+		"vi"		"{olive} bạn {green} đổi màu skin thành {default}: {green} xanh tím {default}!"
+	}
+	"RPG_SetSkinColorCyan"
+	{
+		"vi"		"{olive} bạn {green} đổi màu da thành {default}: {green} màu lục lam {default}!"
+	}
+	"RPG_SetSkinColorOrange"
+	{
+		"vi"		"{olive} bạn {green} đổi màu da thành {default}: {green} cam {default}!"
+	}
+	"RPG_SetSkinColorRed"
+	{
+		"vi"		"{olive} bạn {green} đổi màu skin thành {default}: {green} màu đỏ {default}!"
+	}
+	"RPG_SetSkinColorGray"
+	{
+		"vi"		"{olive} bạn {green} đổi màu skin thành {default}: {green} xám {default}!"
+	}
+	"RPG_SetSkinColorYellow"
+	{
+		"vi"		"{olive} bạn {green} đổi màu skin thành {default}: {green} màu vàng {default}!"
+	}
+	"RPG_SetSkinColorLime"
+	{
+		"vi"		"{olive}you {green} đổi màu da thành {default}: {green}lime cam {default}!"
+	}
+	"RPG_SetSkinColorMaroon"
+	{
+		"vi"		"{olive} bạn {green} đổi màu da thành {default}: {green}maroon {default}!"
+	}
+	"RPG_SetSkinColorTeal"
+	{
+		"vi"		"{olive} bạn {green} đổi màu da thành {default}: {green} xanh-xanh {default}!"
+	}
+	"RPG_SetSkinColorPink"
+	{
+		"vi"		"{olive} bạn {green} đổi màu da thành {default}: {green} hồng {default}!"
+	}
+	"RPG_SetSkinColorPurple"
+	{
+		"vi"		"{olive} bạn {green} đổi màu skin thành {default}: {green} tím {default}!"
+	}
+	"RPG_SetSkinColorBlack"
+	{
+		"vi"		"{olive} bạn {green} đổi màu da thành {default}: {green} đen {default}!"
+	}
+	"RPG_SetSkinColorGold"
+	{
+		"vi"		"{olive} bạn {green} đổi màu skin thành {default}: {green} vàng vàng {default}!"
+	}
+	"RPG_ChangeSkinColorTransparentColor"
+	{
+		"vi"		"{olive} bạn {green} đổi màu skin thành {default}: {green} màu trong suốt {default}!"
+	}
+	"RPG_SetSkinColorCustomSkin"
+	{
+		"vi"		"{olive} {green} của bạn Thay đổi màu da thành {default}: {green} Da tùy chỉnh của bạn {default}!"
+	}
+	"RPG_FirstFreePurchase"
+	{
+		"vi"		"{green}%N{lightgreen} lần đầu nhận miễn phí %s, còn %d điểm B"
+	}
+	"RPG_BoughtItemWithPoints"
+	{
+		"vi"		"Số {green}%N{lightgreen}B-%d, đã mua %s và vẫn còn B số %d"
+	}
+	"RPG_MeleeWeaponSetMacheteGo"
+	{
+		"vi"		"{green}Đặt vũ khí cận chiến của bạn làm dao rựa."
+	}
+	"RPG_MeleeWeaponSetFireAx"
+	{
+		"vi"		"{green}Đặt vũ khí cận chiến của bạn làm rìu lửa khi bạn ra ngoài."
+	}
+	"RPG_SetMeleeWeaponKnifeGo"
+	{
+		"vi"		"{green}Đặt vũ khí cận chiến của bạn như một con dao khi bạn ra ngoài."
+	}
+	"RPG_MeleeWeaponSetKatana"
+	{
+		"vi"		"{green}Đặt vũ khí cận chiến của bạn là katana."
+	}
+	"RPG_MeleeWeaponSetMagnum"
+	{
+		"vi"		"{green} Vũ khí cận chiến của bạn được đặt ở mức Magnum."
+	}
+	"RPG_SetMeleeWeaponGoingElectric"
+	{
+		"vi"		"{green}Đặt vũ khí cận chiến của bạn là một cây đàn guitar điện."
+	}
+	"RPG_SetMeleeWeaponGoingBaton"
+	{
+		"vi"		"{green}Đặt vũ khí cận chiến của bạn khi rời nhà thành dùi cui"
+	}
+	"RPG_SetOutgoingMeleeWeaponPitchfork"
+	{
+		"vi"		"{green}Đặt vũ khí cận chiến sắp ra mắt của bạn thành một cây chĩa"
+	}
+	"RPG_SetExitMeleeWeaponShovel"
+	{
+		"vi"		"{green}Đặt vũ khí cận chiến của bạn là một cái xẻng."
+	}
+	"RPG_SetMeleeWeaponGoingSmall"
+	{
+		"vi"		"{green}Đặt vũ khí cận chiến của bạn khi ra ngoài với một khẩu súng lục nhỏ"
+	}
+	"RPG_SetExitMeleeWeaponPan"
+	{
+		"vi"		"{green} Đặt vũ khí cận chiến thoát ra của bạn thành một cái chảo"
+	}
+	"RPG_SetMeleeWeaponGoingCrowbar"
+	{
+		"vi"		"{green}Đặt vũ khí cận chiến thoát hiểm của bạn thành xà beng"
+	}
+	"RPG_SetRandomMelee"
+	{
+		"vi"		"{green}Vũ khí cận chiến khởi đầu sẽ được chọn ngẫu nhiên."
+	}
+	"RPG_SetMeleeWeaponCricketBat"
+	{
+		"vi"		"{green}Đặt vũ khí cận chiến của bạn làm gậy cricket."
+	}
+	"RPG_CanceledMeleeWeaponGoing"
+	{
+		"vi"		"{green}Bạn đã hủy vũ khí cận chiến khi đi ra ngoài"
+	}
+	"RPG_MeleeWeaponSettingFailedExceeded"
+	{
+		"vi"		"{lightgreen} Cài đặt vũ khí cận chiến của bạn không thành công và vượt quá giới hạn."
+	}
+	"RPG_TurnedBloodRecoveryFunctionKilling"
+	{
+		"vi"		"{green} Bạn đã bật chức năng phục hồi máu để giết một người đặc biệt. Giết một người đặc biệt sẽ trả lại 2 giọt máu, lượng máu không vượt quá giới hạn trên."
+	}
+	"RPG_TurnedOffBloodRecoverySpecial"
+	{
+		"vi"		"{green} Bạn đã tắt tính năng phục hồi máu cho những lần tiêu diệt đặc biệt."
+	}
+	"RPG_AntiKickPlayerAdministratorAnti"
+	{
+		"vi"		"{green}[AntiKick]{default} Người chơi {olive}%N{default} là quản trị viên, tính năng chống đá đã được bật và phiếu bầu không hợp lệ."
+	}
+	"RPG_AntiKickNotPermissionKick"
+	{
+		"vi"		"{green}[AntiKick]{default} Bạn không có quyền loại bỏ quản trị viên được bảo vệ: {olive}%N{default}."
+	}
+	"RPG_TraitorCannotUseShop"
+	{
+		"vi"		"{green}[RPG]{default} Không thể mua vật phẩm khi bạn đang đăng ký làm nội gián."
+	}
+	"RPG_TitleInvalidClient"
+	{
+		"vi"		"{lightgreen}Lệnh này chỉ dành cho người chơi đang trong trò chơi."
+	}
+	"RPG_TitleDataLoading"
+	{
+		"vi"		"{lightgreen}Dữ liệu của bạn đang được tải, vui lòng thử lại sau."
+	}
+	"RPG_TitleScoreRequired"
+	{
+		"vi"		"{lightgreen}Bạn cần ít nhất 500,000 điểm để đặt danh hiệu tùy chỉnh."
+	}
+	"RPG_TitleUnsetScoreRequired"
+	{
+		"vi"		"{lightgreen}Bạn cần ít nhất 500,000 điểm để gỡ danh hiệu tùy chỉnh."
+	}
+	"RPG_SetchUsage"
+	{
+		"vi"		"{lightgreen}Tham số không hợp lệ. Cách dùng: !setch tên danh hiệu bạn muốn"
+	}
+	"RPG_TitleInvalidLength"
+	{
+		"vi"		"{lightgreen}Độ dài danh hiệu không hợp lệ, không thể để trống."
+	}
+	"RPG_TitleInvalidChars"
+	{
+		"vi"		"{lightgreen}Danh hiệu chứa ký tự điều khiển không hợp lệ."
+	}
+	"RPG_TitleTooLong"
+	{
+		"#format"	"{1:d}"
+		"vi"		"{lightgreen}Danh hiệu quá dài (tối đa {1} byte, khoảng 8 ký tự CJK)."
+	}
+}

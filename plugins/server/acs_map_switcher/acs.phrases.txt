@@ -1,0 +1,123 @@
+"Phrases"
+{
+	"Choose a Map"
+	{
+		"en"		"Choose a Map"
+	}
+	"Choose a Mission"
+	{
+		"en"		"Choose a Campaign"
+	}
+	"I dont care"
+	{
+		"en"		"I don't care"
+	}
+	"All maps"
+	{
+		"en"		"All Maps"
+	}
+	"Mission"
+	{
+		"en"		"Campaign"
+	}
+	"Map"
+	{
+		"en"		"Map"
+	}
+	"Change Map To"
+	{
+		"#format"	"{1:s}"
+		"en"		"Change map to {1}?"
+	}
+	"Mission is now winning the vote"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} is now winning the campaign vote."
+	}
+	"Map is now winning the vote"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} is now winning the map vote."
+	}
+	"Changing map"
+	{
+		"#format"	"{1:s}"
+		"en"		"Changing map to {1}..."
+	}
+	"Change map advertise"
+	{
+		"#format"	"{1:s}"
+		"en"		"Type {1} in chat to start a map change vote."
+	}
+	"Campaign finished"
+	{
+		"#format"	"{1:s}"
+		"en"		"Campaign finished! Switching to {1} shortly..."
+	}
+	"Switching to the vote winner"
+	{
+		"#format"	"{1:s}"
+		"en"		"Switching to vote winner: {1}..."
+	}
+	"Switching campaign to"
+	{
+		"#format"	"{1:s}"
+		"en"		"Switching campaign to {1}..."
+	}
+	"Switching map to"
+	{
+		"#format"	"{1:s}"
+		"en"		"Switching map to {1}..."
+	}
+	"The next map is currently"
+	{
+		"#format"	"{1:s}"
+		"en"		"The next map is currently {1}"
+	}
+	"The next map will be one of"
+	{
+		"#format"	"{1:s}"
+		"en"		"Tied! The next map will be one of: {1}"
+	}
+	"The next campaign is currently"
+	{
+		"#format"	"{1:s}"
+		"en"		"The next campaign is currently {1}"
+	}
+	"The next campaign will be one of"
+	{
+		"#format"	"{1:s}"
+		"en"		"Tied! The next campaign will be one of: {1}"
+	}
+	"Voting is disable"
+	{
+		"en"		"Map voting is currently disabled on this server."
+	}
+	"Voting is not available"
+	{
+		"en"		"Map voting is only available on the finale map."
+	}
+	"No one has voted yet"
+	{
+		"en"		"No one has voted for the next map yet."
+	}
+	"Votes"
+	{
+		"en"		"votes"
+	}
+	"Map vote advertise"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"Type {1} to vote for the next map, or {2} to view current votes."
+	}
+	"You did not vote"
+	{
+		"#format"	"{1:s}"
+		"en"		"You have not voted yet! Type {1} to cast your vote."
+	}
+	"You voted for"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"en"		"You voted for {1}. ({2} to change, {3} to view votes)"
+	}
+}

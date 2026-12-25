@@ -1,0 +1,11 @@
+"Phrases"
+{
+	"L4D2BlockBotPills_BotBlockPillsPreventedAccidental"
+	{
+		"en"		"{green}[{default}Bot Block Pills{green}]{default}: Prevented accidental pills take by %N"
+	}
+	"L4D2BlockBotPills_BotBlockPillsBotWants"
+	{
+		"en"		"{green}[{default}Bot Block Pills{green}]{default}: Bot {blue}%N{default} wants to use pain pills. Blocking this action..."
+	}
+}

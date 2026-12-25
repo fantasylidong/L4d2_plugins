@@ -1,0 +1,55 @@
+{
+  "id": "ANNE-STA-18",
+  "slug": "spechud",
+  "name_cn": "竞技旁观者全局战术面板与 Tank HUD",
+  "name_en": "Hyper-V Spectator & Tank HUD Manager",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "3.10.3",
+  "author": "Visor, Forgetest, morzlee",
+  "origin": "modified",
+  "summary": "面向旁观者与特感阵营的左侧全局状态面板（!spechud / !tankhud），聚合四人生还血量/装备、特感冷却、Boss 进度与 AI Tank 仇恨目标。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "spechud.sp",
+      "smx": "spechud.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/spechud.phrases.txt",
+    "translations/chi/spechud.phrases.txt",
+    "translations/zho/spechud.phrases.txt",
+    "translations/es/spechud.phrases.txt",
+    "translations/jp/spechud.phrases.txt",
+    "translations/ko/spechud.phrases.txt",
+    "translations/pt/spechud.phrases.txt",
+    "translations/vi/spechud.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)",
+    "builtinvotes"
+  ],
+  "optional_extensions": [
+    "ANNE-SRV-30 (readyup)",
+    "ANNE-SRV-31 (pause)",
+    "l4d2_boss_percents",
+    "l4d2_hybrid_scoremod",
+    "l4d_tank_control_eq",
+    "ANNE-AI-09 (l4d_target_override)",
+    "lerpmonitor",
+    "witch_and_tankifier"
+  ],
+  "related_items": [
+    "ANNE-SRV-30",
+    "ANNE-SRV-31",
+    "ANNE-AI-09",
+    "ANNE-STA-17"
+  ]
+}

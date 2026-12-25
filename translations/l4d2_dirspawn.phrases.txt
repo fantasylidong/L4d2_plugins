@@ -1,0 +1,11 @@
+"Phrases"
+{
+	"L4D2Dirspawn_DirSpawnKVGenerated"
+	{
+		"en"		"[DirSpawn] KV generated: %s"
+	}
+	"L4D2Dirspawn_DirSpawnFailedWriteKV"
+	{
+		"en"		"[DirSpawn] Failed to write KV: %s"
+	}
+}

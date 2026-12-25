@@ -1,0 +1,13 @@
+"Phrases"
+{
+	"SurvivorSay"
+	{
+		"#format"	"{1:N},{2:s}"
+		"en"		"{default}(Survivor) {blue}{1} {default}: {2}"
+	}
+	"InfectedSay"
+	{
+		"#format"	"{1:N},{2:s}"
+		"en"		"{default}(Infected) {red}{1} {default}: {2}"
+	}
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ANNE-FIX-22",
+  "slug": "hunter_patch",
+  "name_cn": "Hunter 飞扑机制内存补丁与空服扑人防崩",
+  "name_en": "L4D2 Hunter Memory Patch & Empty-Server Pounce Crash Fix",
+  "category": "fixes",
+  "type": "plugin",
+  "version": "0.2",
+  "author": "fdxx, AnneHappy",
+  "origin": "anne-enhanced",
+  "summary": "基于 SourceScramble 0-CPU 内存补丁按需控制 Hunter 普通跳跃转飞扑、平地免蹲飞扑与高扑加成伤害开关，并修复空服触发 lunge_pounce 空事件指针崩溃。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_hunter_patch.sp",
+      "smx": "l4d2_hunter_patch.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_hunter_patch.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "sourcescramble"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-FIX-02"
+  ]
+}

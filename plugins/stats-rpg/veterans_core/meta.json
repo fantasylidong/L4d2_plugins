@@ -1,0 +1,47 @@
+{
+  "id": "ANNE-STA-08",
+  "slug": "veterans_core",
+  "name_cn": "Veterans 玩家游戏时长查询核心 (ripext 版)",
+  "name_en": "Veterans Playtime Query Core (ripext)",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "1.5.0",
+  "author": "Soroush Falahati, 东 (fantasylidong)",
+  "origin": "heavily-modified",
+  "summary": "基于 ripext 直连官方 Steam Web API 与可选 l4d_stats 的玩家游戏时长/Steam 组查询、本地缓存及 Veterans_Get Native 提供器（纯查询不含踢人）。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "veterans.sp",
+      "smx": "veterans.smx"
+    }
+  ],
+  "public_includes": [
+    "include/veterans.inc"
+  ],
+  "gamedata": [],
+  "translations": [
+    "translations/veterans.phrases.txt",
+    "translations/chi/veterans.phrases.txt",
+    "translations/zho/veterans.phrases.txt",
+    "translations/jp/veterans.phrases.txt",
+    "translations/ko/veterans.phrases.txt",
+    "translations/vi/veterans.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "ripext (REST in Pawn)"
+  ],
+  "optional_extensions": [
+    "ANNE-STA-01 (l4d_stats)",
+    "ANNE-STA-09 (veterans_gatekeeper)"
+  ],
+  "related_items": [
+    "ANNE-STA-01",
+    "ANNE-STA-09",
+    "ANNE-STA-10"
+  ]
+}

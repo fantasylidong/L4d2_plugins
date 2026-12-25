@@ -1,0 +1,19 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{olive}Teamflip{default}]"
+	}
+	"FlippedSurvivor"
+	{
+		"zho"		"{green}%s{default}  隨機挑選了一個隊伍，是 {blue}倖存者{default} 隊伍!"
+	}
+	"FlippedInfected"
+	{
+		"zho"		"{green}%s{default} 隨機挑選了一個隊伍，是 {red}感染者{default} 隊伍!"
+	}
+	"Wait"
+	{
+		"zho"		"[Teamflip] 哇，夥計，慢點。至少要等 %d 秒。"
+	}
+}

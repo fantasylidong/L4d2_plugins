@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"VisualiseImpacts_NoteUseCommandRemovedecalsClient"
+	{
+		"vi"		"[Lưu ý] Khách hàng có thể sử dụng `r_removedecals` để dọn sạch decal cũ."
+	}
+}

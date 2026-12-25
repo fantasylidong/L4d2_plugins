@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"SimpleWitchBonus_KillingWitchAwardedPoints"
+	{
+		"en"		"{default}Killing the witch has awarded: {olive}%d {default}points!"
+	}
+}

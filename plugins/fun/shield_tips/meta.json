@@ -1,0 +1,28 @@
+{
+  "id": "ANNE-FUN-10",
+  "slug": "shield_tips",
+  "name_cn": "系统闲置/断连/参数变更刷屏提示屏蔽器",
+  "name_en": "[L4D2] Shield Tips (System Message Filter)",
+  "category": "fun",
+  "type": "plugin",
+  "version": "1.0.0",
+  "author": "东 (AnneHappy)",
+  "origin": "self-authored",
+  "summary": "按需精准屏蔽 L4D2 原生玩家闲置提示、默认玩家离开提示、server_cvar 参数变动刷屏及 SourceMod [SM] 广播提示，保持聊天框清爽。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "entries": [
+    {
+      "sp": "ShieldTips.sp",
+      "smx": "ShieldTips.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [],
+  "optional_extensions": []
+}

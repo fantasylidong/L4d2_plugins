@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"SimpleWitchBonus_KillingWitchAwardedPoints"
+	{
+		"chi"		"{default}击杀 Witch 获得：{olive}%d {default}奖励分！"
+	}
+}

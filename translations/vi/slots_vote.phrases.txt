@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"{blue}[{default}Slots{blue}]{default}"
+	}
+	"NotConsoleVote"
+	{
+		"vi"		"[Slots] Lệnh slot phải được sử dụng trong trò chơi."
+	}
+	"LimitSlotsAbove"
+	{
+		"#format"	"{1:i},{2:i}"
+		"vi"		"Bạn không thể đặt quá {olive}{1}{default} slot. Giới hạn là giá trị nhỏ hơn giữa slots_max_slots={blue}{2}{default} và giới hạn cứng của máy chủ {blue}31{default} (32-1, để tổng số client dưới 32)."
+	}
+	"InvalidSlots"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Số slot phải nằm trong khoảng từ 1 đến {blue}{1}{default}."
+	}
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"vi"		"{olive}{1}{default} Đặt vị trí thành {blue}{2}{default}"
+	}
+	"RequiredPlayers"
+	{
+		"vi"		"Bạn không thể đặt vị trí tối thiểu ít hơn số lượng người cần thiết cho chế độ."
+	}
+	"SlotsUsage"
+	{
+		"vi"		"Cách sử dụng: {olive}!slots{default} <{olive}Số lượng vị trí bạn muốn đặt {default}> {blue}|{default} Ví dụ: {olive}!slots 8{default}"
+	}
+	"Spectators"
+	{
+		"vi"		"Khán giả không được phép sử dụng lệnh vị trí."
+	}
+	"LimitSlots"
+	{
+		"vi"		"Vị trí bị giới hạn ở '%s'?"
+	}
+	"CannotBeStarted"
+	{
+		"vi"		"Bỏ phiếu tạm thời không có sẵn."
+	}
+	"LimitingSlots"
+	{
+		"vi"		"Đang đặt vị trí máy chủ..."
+	}
+	"SlotsVote_AdminOnlyBelowMinimumSlots"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Chỉ quản trị viên mới có thể đặt Slots thấp hơn {blue}{1}{default} mọi người"
+	}
+	"LimitSlotsBelow"
+	{
+		"vi"		"Chỉ quản trị viên mới có thể đặt vị trí ít hơn {blue}{1}{default} người"
+	}
+}

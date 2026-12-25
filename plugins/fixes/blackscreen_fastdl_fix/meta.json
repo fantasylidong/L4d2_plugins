@@ -1,0 +1,39 @@
+{
+  "id": "ANNE-FIX-11",
+  "slug": "blackscreen_fastdl_fix",
+  "name_cn": "进服黑屏与分阶段增量 FastDL 下载优化",
+  "name_en": "Additive Staged FastDL Blackscreen Fix",
+  "category": "fixes",
+  "type": "plugin",
+  "version": "1.3.0",
+  "author": "BHaType, Dragokas, AnneHappy",
+  "origin": "anne-enhanced",
+  "summary": "将自定义材质/音效/模型拆分为首连高优列表与过关换图洗牌增量批次加入下载表，解决一次性下发过多下载项引发的客户端进服黑屏卡死。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_blackscreen_fix.sp",
+      "smx": "l4d2_blackscreen_fix.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [
+    {
+      "src": "restrict_strings.cfg.example",
+      "dest": "addons/sourcemod/data/restrict_strings.cfg.example"
+    },
+    {
+      "src": "deferred_strings.cfg.example",
+      "dest": "addons/sourcemod/data/deferred_strings.cfg.example"
+    }
+  ],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": []
+}

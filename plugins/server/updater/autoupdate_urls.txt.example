@@ -1,0 +1,6 @@
+// autoupdate 多清单源配置文件示例
+// 使用方法：复制并重命名为 addons/sourcemod/configs/autoupdate_urls.txt，并在 cfg/sourcemod/autoupdate.cfg 中设置 sm_autoupdate_enable "1"
+// 每行填写一个符合 Updater SMC 清单格式的 HTTP(S) URL；以 //、# 或 ; 开头的行为注释。
+
+// https://example.com/l4d2/manifests/core_updater.txt
+// https://example.com/l4d2/manifests/maps_updater.txt

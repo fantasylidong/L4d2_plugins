@@ -1,0 +1,59 @@
+{
+  "id": "ANNE-AI-36",
+  "slug": "neko_specials_suite",
+  "name_cn": "Neko 多特刷特与玩家投票套件（冷启动 !ntg 修复版）",
+  "name_en": "Neko Specials Multi-SI Suite (Cold-Start !ntg Fix)",
+  "category": "ai-spawn",
+  "type": "plugin",
+  "version": "1.0-fix",
+  "author": "Neko Channel, Mr Cheng (东 修复开服首次 !ntg 失效)",
+  "origin": "modified",
+  "summary": "基于 BinHooks 的 Neko 多特战役五件套（刷特核心 NekoSpecials + 击杀统计 NekoKillHud + 玩家投票 NekoVote + 动态服名 NekoServerName + 管理菜单 NekoAdminMenu），已修复刚开服非管理员无法用 !ntg 投票修改特感配置的问题。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "NekoSpecials.sp",
+      "smx": "NekoSpecials.smx"
+    },
+    {
+      "sp": "NekoKillHud.sp",
+      "smx": "NekoKillHud.smx"
+    },
+    {
+      "sp": "NekoVote.sp",
+      "smx": "NekoVote.smx"
+    },
+    {
+      "sp": "NekoServerName.sp",
+      "smx": "NekoServerName.smx"
+    },
+    {
+      "sp": "NekoAdminMenu.sp",
+      "smx": "NekoAdminMenu.smx"
+    }
+  ],
+  "public_includes": [
+    "include/binhooks.inc",
+    "include/neko/nekotools.inc",
+    "include/neko/nekonative.inc",
+    "include/nativevotes.inc"
+  ],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)",
+    "binhooks (Neko 体系外部前置扩展，需服主另行安装 binhooks 扩展与对应 gamedata)",
+    "nativevotes (仅 NekoVote.smx 需要)"
+  ],
+  "optional_extensions": [
+    "topmenus / adminmenu (仅 NekoAdminMenu.smx 需要)"
+  ],
+  "related_items": [
+    "ANNE-AI-01"
+  ]
+}

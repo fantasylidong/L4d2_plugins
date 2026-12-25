@@ -1,0 +1,36 @@
+{
+  "id": "ANNE-FIX-05",
+  "slug": "clientprintf_disconnect_fix",
+  "name_cn": "ClientPrintf 空通道与早期断连漏回调防崩修复",
+  "name_en": "ClientPrintf & Early Disconnect Crash Fix",
+  "category": "fixes",
+  "type": "plugin",
+  "version": "1.0",
+  "author": "Anne (AnneHappy)",
+  "origin": "self-authored",
+  "summary": "通过 SourceScramble 修补 Linux engine_srv.so：为 CBaseClient::ClientPrintf 增加空 m_NetChannel 防崩守卫，并修复握手早期断连漏发 ClientDisconnect 导致的假客户端污染。",
+  "platform": "smx-linux-only",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_clientprintf_disconnect_fix.sp",
+      "smx": "l4d2_clientprintf_disconnect_fix.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_clientprintf_disconnect_fix.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "sourcescramble"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-EXT-01",
+    "ANNE-FIX-06"
+  ]
+}

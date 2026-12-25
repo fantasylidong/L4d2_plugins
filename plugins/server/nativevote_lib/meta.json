@@ -1,0 +1,51 @@
+{
+  "id": "ANNE-SRV-24",
+  "slug": "nativevote_lib",
+  "name_cn": "原生投票与引擎 KeyValues 底层库",
+  "name_en": "L4D2 NativeVote & Source KeyValues Library",
+  "category": "server",
+  "type": "plugin",
+  "version": "0.3.0",
+  "authors": [
+    "fdxx"
+  ],
+  "origin": "community-verbatim",
+  "decoupled_from": null,
+  "platform": "smx-cross-platform-gamedata",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_nativevote.sp",
+      "smx": "l4d2_nativevote.smx"
+    },
+    {
+      "sp": "l4d2_source_keyvalues.sp",
+      "smx": "l4d2_source_keyvalues.smx"
+    }
+  ],
+  "dependencies": [],
+  "optional_dependencies": [],
+  "required_extensions": [],
+  "public_includes": [
+    "include/l4d2_nativevote.inc",
+    "include/l4d2_source_keyvalues.inc"
+  ],
+  "gamedata": [
+    "gamedata/l4d2_source_keyvalues.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "tags": [
+    "nativevote",
+    "keyvalues",
+    "library",
+    "fdxx"
+  ],
+  "summary": "fdxx 编写的 L4D2 引擎原生投票控制器（l4d2_nativevote）与底层内存 KeyValues 读写器（l4d2_source_keyvalues）双插件基础库。",
+  "author": "fdxx",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "optional_extensions": [],
+  "related_items": []
+}

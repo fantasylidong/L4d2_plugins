@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"BoomerHordeEqualizer_PassedBiledSurvivor"
+	{
+		"vi"		"Trạng thái mật của %N đã được chuyển sang %N"
+	}
+	"BoomerHordeEqualizer_NoLongerBoomedSurvivorCount"
+	{
+		"vi"		"Trạng thái mật của %N đã kết thúc (số người được phun hiện tại: %i)"
+	}
+	"BoomerHordeEqualizer_BoomedTotal"
+	{
+		"vi"		"%N đã được phun mật (Tổng cộng: %d)"
+	}
+	"BoomerHordeEqualizer_BoomHordeEventBoomedSurvivor"
+	{
+		"vi"		"BoomHordeEvent[BoomedSurvivorCount]:%i"
+	}
+	"BoomerHordeEqualizer_UncoveredBileEvent"
+	{
+		"vi"		"Đã phát hiện sự kiện mật không sống sót"
+	}
+}

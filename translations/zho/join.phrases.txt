@@ -1,0 +1,351 @@
+"Phrases"
+{
+	"Join_CrawlingServer"
+	{
+		"zho"		"{green}玩家 %N {olive}正在加入遊戲"
+	}
+	"Join_AdminJoinedGame"
+	{
+		"zho"		"{green}管理員 %N {olive}已經加入遊戲"
+	}
+	"Join_LeftGameReason"
+	{
+		"zho"		"{green}%N {olive}離開了遊戲 - 理由: [{green}%s{olive}]"
+	}
+	"Join_ReasonConnectionRejected"
+	{
+		"zho"		"連線被拒絕"
+	}
+	"Join_ReasonTimedOut"
+	{
+		"zho"		"逾時"
+	}
+	"Join_ReasonKickedByConsole"
+	{
+		"zho"		"主控台踢出"
+	}
+	"Join_ReasonDisconnectByUser"
+	{
+		"zho"		"自行中斷連線"
+	}
+	"Join_ReasonPingTooHigh"
+	{
+		"zho"		"ping 太高了"
+	}
+	"Join_ReasonNoSteamLogon"
+	{
+		"zho"		"no steam logon/ Steam 驗證失敗"
+	}
+	"Join_ReasonSteamAccountInUse"
+	{
+		"zho"		"Steam 帳號在他處登入"
+	}
+	"Join_ReasonSteamConnectionLost"
+	{
+		"zho"		"Steam 連線中斷"
+	}
+	"Join_ReasonGameNotOwned"
+	{
+		"zho"		"未擁有本遊戲"
+	}
+	"Join_ReasonValidationRejected"
+	{
+		"zho"		"驗證失敗"
+	}
+	"Join_ReasonCertificateLength"
+	{
+		"zho"		"certificate length"
+	}
+	"Join_ReasonPureServer"
+	{
+		"zho"		"純淨伺服器檢查未通過"
+	}
+	"Join_AnneDonatePaymentMethodOnly"
+	{
+		"zho"		"{green}[AnneDonate]{default} 付款方式只支援 wechat 或 alipay，請重新選擇。"
+	}
+	"Join_FinishRemindsAdministratorVerify"
+	{
+		"zho"		"{green}[AnneDonate]{default} {olive}【贊助尚未登記】{default}付款後必須回遊戲輸入 {olive}!wc 你的信箱{default}，否則管理員收不到贊助記錄。"
+	}
+	"Join_AnneDonateCompletionHint"
+	{
+		"zho"		"付款後輸入 !wc 你的信箱；誤觸輸入 !wccancel"
+	}
+	"Join_AnneDonatePaymentSubmitInProgress"
+	{
+		"zho"		"{green}[AnneDonate]{default} 正在提交付款完成提示，請稍候，不要重複提交或重新選擇檔位。"
+	}
+	"Join_AnneDonateCancelled"
+	{
+		"zho"		"{green}[AnneDonate]{default} 已取消本次誤觸的贊助操作，沒有提交贊助記錄。"
+	}
+	"Join_AnneDonateAmountMenuTitle"
+	{
+		"zho"		"請選擇贊助金額："
+	}
+	"Join_AnneDonateAmountMenuWebOnly"
+	{
+		"zho"		"只開啟贊助網頁"
+	}
+	"Join_AnneDonateMethodMenuTitle"
+	{
+		"zho"		"請選擇付款方式："
+	}
+	"Join_AnneDonateMethodWeChat"
+	{
+		"zho"		"微信支付"
+	}
+	"Join_AnneDonateMethodAlipay"
+	{
+		"zho"		"支付寶"
+	}
+	"Join_AnneDonateEmailRequired"
+	{
+		"zho"		"{green}[AnneDonate]{default} 請在指令後輸入郵箱，例如：{olive}!wc user@example.com{default}。"
+	}
+	"Join_AnneDonateEmailInvalid"
+	{
+		"zho"		"{green}[AnneDonate]{default} 郵箱格式不正確，請重新輸入，例如：{olive}!wc user@example.com{default}。"
+	}
+	"Join_AnneDonateSponsorshipConfirmedNot"
+	{
+		"zho"		"{green}[AnneDonate]{default} 暫時找不到你的待確認贊助，請先輸入 {olive}!donate{default} 選擇檔位和付款方式。"
+	}
+	"Join_AnneDonateRecordingPaymentCompletion"
+	{
+		"zho"		"{green}[AnneDonate]{default} 正在記錄你的付款完成提示，請等待管理員核實到帳。"
+	}
+	"Join_AnneDonateCurrentlyPeakPeriod"
+	{
+		"zho"		"{green}[AnneDonate]{default} 目前屬於高峰期，僅管理員可遊玩。請贊助管理員後繼續遊玩。"
+	}
+	"Join_AnneDonateUnableObtainSteam"
+	{
+		"zho"		"{green}[AnneDonate]{default} 無法取得 SteamID64，請稍後再試。"
+	}
+	"Join_AnneDonateSteamWorksNot"
+	{
+		"zho"		"{green}[AnneDonate]{default} SteamWorks 不可用，已開啟贊助頁面，請掃碼付款後聯絡管理員核實。"
+	}
+	"Join_AnneDonateFailedCreateSponsorship"
+	{
+		"zho"		"{green}[AnneDonate]{default} 建立贊助申請失敗，請稍後重試。"
+	}
+	"Join_AnneDonateFailedSendSponsorship"
+	{
+		"zho"		"{green}[AnneDonate]{default} 發送贊助申請失敗，請稍後重試。"
+	}
+	"Join_AnneDonateSponsorshipRecordCreated"
+	{
+		"zho"		"{green}[AnneDonate]{default} 正在建立贊助記錄，贊助頁面將直接顯示對應收款碼。"
+	}
+	"Join_AnneDonateSponsorshipInformationSubmission"
+	{
+		"zho"		"{green}[AnneDonate]{default} 贊助資訊提交失敗，HTTP 狀態: %d。請掃碼付款後聯絡管理員核實。"
+	}
+	"Join_AnneDonateSponsorshipRecordCreatedScan"
+	{
+		"zho"		"{green}[AnneDonate]{default} 贊助記錄已創建，請在打開的頁面掃碼支付。"
+	}
+	"Join_AnneDonateUnableObtainSteamID64"
+	{
+		"zho"		"{green}[AnneDonate]{default} 無法取得 SteamID64，請聯絡管理員核實。"
+	}
+	"Join_AnneDonateSteamWorksNotAvailable"
+	{
+		"zho"		"{green}[AnneDonate]{default} SteamWorks 不可用，請聯絡管理員核實到帳。"
+	}
+	"Join_AnneDonatePaymentCompletionPrompt"
+	{
+		"zho"		"{green}[AnneDonate]{default} 付款完成提示傳送失敗，請聯絡管理員核實。"
+	}
+	"Join_AnneDonatePaymentCompletionPrompts"
+	{
+		"zho"		"{green}[AnneDonate]{default} 支付完成提示同步失敗，HTTP 狀態: %d。請聯絡管理員核實。"
+	}
+	"Join_AnneDonatePaymentCompletionPromptSynchronized"
+	{
+		"zho"		"{green}[AnneDonate]{default} 付款完成提示已同步，管理員核對到帳後會開通權限。"
+	}
+	"Join_UseCommandsTooFast"
+	{
+		"zho"		"{lightgreen} 你使用指令的速度太快了"
+	}
+	"Join_SurvivorTeamFullNoOther"
+	{
+		"zho"		"{lightgreen} 生還者團隊已滿，無其他生還者bot可供接管"
+	}
+	"Join_TraitorRegistrationRequired"
+	{
+		"zho"		"{green}[Join]{default} 請先使用 {olive}!it{default} 登記內鬼；內鬼模式下未登記玩家不能加入特感方。"
+	}
+	"Join_TraitorTeamManagedAutomatically"
+	{
+		"zho"		"{green}[Join]{default} 你已登記內鬼，請等待系統在輪到你時自動切入特感方。"
+	}
+	"Join_TraitorStateSynchronizing"
+	{
+		"zho"		"{green}[Join]{default} 內鬼模式正在更新，請等待下一回合後再登記或切換隊伍。"
+	}
+	"Join_AwayPinned"
+	{
+		"zho"		"{green}[Join]{default} 你正在被控，無法切換旁觀，切隊請求已取消。"
+	}
+	"Join_AwayScheduled"
+	{
+		"zho"		"{green}[Join]{default} 將在 3 秒後切換到旁觀隊伍，輸入 /join 可取消。"
+	}
+	"Join_AwayCancelled"
+	{
+		"zho"		"{green}[Join]{default} 已取消切換旁觀隊伍。"
+	}
+	"Join_AwayPending"
+	{
+		"zho"		"{green}[Join]{default} 正在等待切換旁觀隊伍，輸入 /join 可取消。"
+	}
+	"Join_AwayGettingUp"
+	{
+		"zho"		"{green}[Join]{default} 你正在起身，無法切換旁觀，切隊請求已取消。"
+	}
+	"Join_SteamAuthPending"
+	{
+		"zho"		"{green}[Join]{default} 你的 SteamID 尚未通過 Steam 驗證，驗證前只能旁觀，且無法使用指令、聊天和語音。若長時間仍未通過，請重新連線。"
+	}
+	"Join_SteamAuthPassed"
+	{
+		"zho"		"{green}[Join]{default} SteamID 已通過驗證，現在可以加入隊伍並正常使用指令、聊天和語音了。"
+	}
+	"Join_SteamAuthKick"
+	{
+		"zho"		"你的 SteamID 未能通過 Steam 驗證，請重新連線。"
+	}
+	"Join_SteamAuthCmdBlocked"
+	{
+		"zho"		"{green}[Join]{default} 你的 SteamID 尚未通過 Steam 驗證，暫不能使用指令，請等待驗證通過或重新連線。"
+	}
+	"Join_SteamAuthChatBlocked"
+	{
+		"zho"		"{green}[Join]{default} 你的 SteamID 尚未通過 Steam 驗證，暫不能聊天或語音，請等待驗證通過或重新連線。"
+	}
+	"Join_PrefMenuEntry"
+	{
+		"zho"		"★ 角色喜好設定 [{1} | 強換:{2}]"
+	}
+	"Join_PrefMenuEntryEmpty"
+	{
+		"zho"		"★ 角色喜好設定 [未設定]"
+	}
+	"Join_PrefMenuTitle"
+	{
+		"zho"		"角色喜好設定 (按優先級)\n目前: {1}\n強制頂替(非管理/低級管理): {2}"
+	}
+	"Join_PrefNone"
+	{
+		"zho"		"未設定"
+	}
+	"Join_PrefStateOn"
+	{
+		"zho"		"開"
+	}
+	"Join_PrefStateOff"
+	{
+		"zho"		"關"
+	}
+	"Join_PrefMenuToggleForce"
+	{
+		"zho"		"強制頂替普通玩家/低級管理: [{1}]"
+	}
+	"Join_PrefMenuApplyNow"
+	{
+		"zho"		"立即按喜好切換"
+	}
+	"Join_PrefMenuClear"
+	{
+		"zho"		"清空全部喜好"
+	}
+	"Join_PrefMenuCharRanked"
+	{
+		"zho"		"[#{1}] {2} (調整/移除)"
+	}
+	"Join_PrefMenuCharAdd"
+	{
+		"zho"		"[+] {1}"
+	}
+	"Join_PrefItemTitle"
+	{
+		"zho"		"管理順位: {1} (目前第 {2} 順位)"
+	}
+	"Join_PrefItemTop"
+	{
+		"zho"		"移到第 1 順位"
+	}
+	"Join_PrefItemUp"
+	{
+		"zho"		"上移一位"
+	}
+	"Join_PrefItemRemove"
+	{
+		"zho"		"從喜好清單移除"
+	}
+	"Join_PrefDisabled"
+	{
+		"zho"		"{green}[Join]{default} 管理員角色喜好功能目前已經關閉。"
+	}
+	"Join_PrefDbUnavailable"
+	{
+		"zho"		"{green}[Join]{default} RPG 資料庫尚未就緒，暫時無法儲存角色喜好。"
+	}
+	"Join_PrefSaved"
+	{
+		"zho"		"{green}[Join]{default} 角色喜好已提交：{olive}{1}{default}（強制頂替：{olive}{2}{default}）。"
+	}
+	"Join_PrefCleared"
+	{
+		"zho"		"{green}[Join]{default} 已清空你的角色喜好設定。"
+	}
+	"Join_PrefForceUpdated"
+	{
+		"zho"		"{green}[Join]{default} 強制頂替模式已設為：{olive}{1}{default}。"
+	}
+	"Join_PrefUsage"
+	{
+		"zho"		"{green}[Join]{default} 用法: !cpref [角色名清單 | off | force [on|off] | apply]，例: !cpref zoey rochelle nick"
+	}
+	"Join_PrefAppliedSelf"
+	{
+		"zho"		"{green}[Join]{default} 已按角色喜好切換為 {olive}{1}{default}。"
+	}
+	"Join_PrefAppliedSwap"
+	{
+		"zho"		"{green}[Join]{default} 已按角色喜好切換為 {olive}{1}{default}（已與 {olive}{2}{default} 互換）。"
+	}
+	"Join_PrefDisplacedByAdmin"
+	{
+		"zho"		"{green}[Join]{default} 管理員 {olive}{1}{default} 按角色喜好使用了 {olive}{2}{default}，你的角色已切換為 {olive}{3}{default}。"
+	}
+	"Join_PrefNoMatch"
+	{
+		"zho"		"{green}[Join]{default} 目前所有喜好角色均無法切換（可能已被同級或更高級管理員佔用）。"
+	}
+	"Join_PrefAlreadyBest"
+	{
+		"zho"		"{green}[Join]{default} 你目前已經是最高可用順位角色 {olive}{1}{default}。"
+	}
+	"Join_PrefTooLate"
+	{
+		"zho"		"{green}[Join]{default} 本模式只能在首名倖存者離開起始區域前套用角色喜好（設定已儲存，下回合自動生效）。"
+	}
+	"Join_PrefNeedSurvivor"
+	{
+		"zho"		"{green}[Join]{default} 僅在倖存者陣營存活且可自由行動時才能套用角色喜好（設定已儲存，進隊後自動生效）。"
+	}
+	"Join_ModelNeedSurvivor"
+	{
+		"zho"		"{green}[Join]{default} 必須在倖存者陣營（或閒置在倖存者 Bot 上）才能更換倖存者模型。"
+	}
+	"Join_ModelAlreadyUsed"
+	{
+		"zho"		"{green}[Join]{default} 該角色模型已被其他倖存者佔用，禁止重複角色；如需互換請使用 !c。"
+	}
+}

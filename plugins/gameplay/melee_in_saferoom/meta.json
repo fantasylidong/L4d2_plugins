@@ -1,0 +1,31 @@
+{
+  "id": "ANNE-GP-46",
+  "slug": "melee_in_saferoom",
+  "name_cn": "开局安全屋随机或自定义近战武器刷新器",
+  "name_en": "Melee In The Saferoom (MeleeInTheSafeRoom)",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "2.0.7",
+  "author": "N3wton, AnneHappy (东)",
+  "origin": "adapted",
+  "summary": "每回合开局在安全屋内自动刷出指定数量随机或按武器种类精确配比的近战武器，内置地图近战解锁表回退与延迟重试机制防空刷。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "MeleeInTheSafeRoom.sp",
+      "smx": "MeleeInTheSafeRoom.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-47"
+  ]
+}

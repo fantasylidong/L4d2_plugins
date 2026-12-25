@@ -1,0 +1,36 @@
+{
+  "id": "ANNE-GP-18",
+  "slug": "saferoom_medkit_dynamic",
+  "name_cn": "多人战役安全屋医疗包按人数动态发放",
+  "name_en": "Saferoom Medkit Dynamic",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "2.1.0",
+  "author": "morzlee (AnneHappy)",
+  "origin": "self-authored",
+  "summary": "回合开始清理起点安全屋内固定医疗包，并在生还者离开安全区域时按当前实际生还者人数动态分发对应数量的医疗包。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_med_dynamic.sp",
+      "smx": "l4d2_med_dynamic.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/sr_medkit.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-17",
+    "ANNE-GP-19"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ANNE-FIX-03",
+  "slug": "survivor_bot_fix",
+  "name_cn": "生还者 Bot 战斗与救援行为增强修复",
+  "name_en": "L4D2 Survivor Bot Fix (Anne Edition)",
+  "category": "fixes",
+  "type": "plugin",
+  "version": "1.10",
+  "author": "DingbatFlat, HarryPotter, 东 (AnneHappy)",
+  "origin": "anne-enhanced",
+  "summary": "改进生还者 AI Bot 救控、推飞扑特感、打石头、控喷秒妹与倒地自保逻辑；Anne 版加入 13.3Hz 索敌缓存降耗与按需启用联动。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d2_sb_fix.sp",
+      "smx": "l4d2_sb_fix.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/l4d2_sb_fix.phrases.txt",
+    "translations/jp/l4d2_sb_fix.phrases.txt",
+    "translations/ko/l4d2_sb_fix.phrases.txt",
+    "translations/l4d2_sb_fix.phrases.txt",
+    "translations/vi/l4d2_sb_fix.phrases.txt",
+    "translations/zho/l4d2_sb_fix.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-FIX-16",
+    "ANNE-FIX-19"
+  ]
+}

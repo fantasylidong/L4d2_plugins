@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"L4D2SniperBodyshot_VictimAttackerHitgroupWeapon"
+	{
+		"en"		"Victim %N, attacker %N, hitgroup %s (%d), weapon: %s, "
+	}
+}

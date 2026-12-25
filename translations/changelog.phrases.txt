@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"Changelog_ChangeLogViewChangeLog"
+	{
+		"en"		"{blue}[{green}ChangeLog{blue}]{default} You can view the change log @ {blue}%s"
+	}
+}

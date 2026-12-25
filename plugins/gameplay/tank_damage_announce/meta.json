@@ -1,0 +1,43 @@
+{
+  "id": "ANNE-GP-01",
+  "slug": "tank_damage_announce",
+  "name_cn": "多人 Tank 伤害结算与血量同步播报",
+  "name_en": "Tank Damage Announce 2.0",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "2023.01.16",
+  "author": "夜羽真白 (AnneHappy 适配)",
+  "origin": "anne-adapted",
+  "summary": "支持 8 人以上多生还者同场及多克并存的 Tank 伤害百分比、存活时长与团灭残血结算播报插件。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d_tank_damage_announce.sp",
+      "smx": "l4d_tank_damage_announce.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/l4d_tank_damage_announce.phrases.txt",
+    "translations/es/l4d_tank_damage_announce.phrases.txt",
+    "translations/jp/l4d_tank_damage_announce.phrases.txt",
+    "translations/ko/l4d_tank_damage_announce.phrases.txt",
+    "translations/l4d_tank_damage_announce.phrases.txt",
+    "translations/vi/l4d_tank_damage_announce.phrases.txt",
+    "translations/zho/l4d_tank_damage_announce.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-GP-02",
+    "ANNE-GP-03",
+    "ANNE-GP-04"
+  ]
+}

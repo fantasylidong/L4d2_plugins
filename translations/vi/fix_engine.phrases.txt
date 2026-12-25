@@ -1,0 +1,55 @@
+"Phrases"
+{
+	"FixEngine_IdrowndamageDamageTempHPRestore"
+	{
+		"vi"		"m_idrowndmg = %d, dmg = %d, lượng máu tạm thời được phục hồi = %d"
+	}
+	"FixEngine_RestoringStartedPlayerUsingGlitch"
+	{
+		"vi"		"Bắt đầu khôi phục (trình phát đã sử dụng khai thác ở 1-10 HP)"
+	}
+	"FixEngine_RestoreCountBeginningSeconds"
+	{
+		"vi"		"Số lần khôi phục = %d (bắt đầu từ %.0f giây)"
+	}
+	"FixEngine_RestoringStarted"
+	{
+		"vi"		"Bắt đầu phục hồi"
+	}
+	"FixEngine_TempHealthLimitExceeded"
+	{
+		"vi"		"Đã vượt quá giới hạn lượng máu tạm thời"
+	}
+	"FixEngine_ResetDrownRestoredProp"
+	{
+		"vi"		"Đặt lại các mục hồi phục đuối nước %N"
+	}
+	"FixEngine_TempGlitchFixed"
+	{
+		"vi"		"Đã sửa lỗi sức khỏe tạm thời"
+	}
+	"FixEngine_StoppedTempGlitchFixTimer"
+	{
+		"vi"		"Đã dừng đồng hồ sửa lỗi sức khỏe tạm thời"
+	}
+	"FixEngine_RestoringStopped"
+	{
+		"vi"		"Quá trình khôi phục đã dừng lại"
+	}
+	"FixEngine_AttemptedUseLadderSpeedGlitch"
+	{
+		"vi"		"%N (%s) Cố gắng sử dụng lỗ hổng tăng tốc bậc thang."
+	}
+	"FixEngine_SuspectedUsingNoFallDamage"
+	{
+		"vi"		"%N (%s) bị nghi ngờ sử dụng lỗ hổng sát thương không rơi."
+	}
+	"FixEngine_AttemptedUseHealthBoostGlitch"
+	{
+		"vi"		"%N (%s) Cố gắng sử dụng lỗ hổng tăng cường sức khỏe."
+	}
+	"FixEngine_AttemptedUseLadderReloadGlitch"
+	{
+		"vi"		"%N (%s) Cố gắng sử dụng lỗ hổng tải lại bậc thang."
+	}
+}

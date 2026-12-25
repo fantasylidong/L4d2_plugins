@@ -1,0 +1,82 @@
+"Phrases"
+{
+	"Banned Check Site"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Bạn đã bị cấm từ máy chủ này. Để biết chi tiết, vui lòng xem: {1}."
+	}
+	"DB Connect Fail"
+	{
+		"vi"		"Kết nối cơ sở dữ liệu không thành công, vui lòng liên hệ với quản trị viên máy chủ."
+	}
+	"Not In Game"
+	{
+		"vi"		"Người chơi này hiện không có trong trò chơi. Hãy cấm nó thông qua bảng quản lý web."
+	}
+	"Ban Not Verified"
+	{
+		"vi"		"Người chơi này chưa được xác thực, vui lòng đợi 30 giây và thử lại."
+	}
+	"Can Not Unban"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Bạn không thể bỏ cấm khỏi trò chơi, vui lòng truy cập liên kết này để bỏ cấm: {1} ."
+	}
+	"Can Not Add Ban"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Bạn không thể thêm lệnh cấm trong trò chơi, vui lòng truy cập liên kết này để cấm: {1}."
+	}
+	"Check Menu"
+	{
+		"vi"		"Vui lòng chọn lý do cấm từ menu."
+	}
+	"Include Reason"
+	{
+		"vi"		"Vui lòng điền lý do cấm người chơi này."
+	}
+	"Ban Fail"
+	{
+		"vi"		"Không thể cấm người chơi này, vui lòng thử lại."
+	}
+	"Chat Reason"
+	{
+		"vi"		"Vui lòng điền lý do cấm vào hộp trò chuyện và gửi hoặc nhập '!noreason' để từ bỏ thao tác."
+	}
+	"Chat Reason Aborted"
+	{
+		"vi"		"Lệnh cấm đã được hủy thành công."
+	}
+	"SourceBans_FailedBan"
+	{
+		"vi"		"%s không cấm được %s."
+	}
+	"SourceBans_AlreadyBanned"
+	{
+		"vi"		"%s%s đã bị cấm."
+	}
+	"SourceBans_SMBanipFailed"
+	{
+		"vi"		"%ssm_banip không thành công"
+	}
+	"SourceBans_SuccessfullyBanned"
+	{
+		"vi"		"%s%s đã cấm thành công"
+	}
+	"SourceBans_SMUnbanFailed"
+	{
+		"vi"		"%ssm_unban không thành công"
+	}
+	"SourceBans_NoActiveBansFoundFilter"
+	{
+		"vi"		"%s Không tìm thấy lệnh cấm hợp lệ cho bộ lọc này"
+	}
+	"SourceBans_SuccessfullyUnbanned"
+	{
+		"vi"		"%s%s đã dỡ bỏ lệnh cấm thành công"
+	}
+	"SourceBans_SMAddbanFailed"
+	{
+		"vi"		"%ssm_addban không thành công"
+	}
+}

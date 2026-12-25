@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"L4D2MapVote_MapnextChatPrompt"
+	{
+		"en"		"Enter {default} in the chat bar {olive}!mapnext {default} to vote for the next map."
+	}
+	"L4D2MapVote_VPKCampaignListsRefreshed"
+	{
+		"en"		"{olive}[MapVote]{default} The VPK and campaign lists have been refreshed."
+	}
+	"L4D2MapVote_VPKRefreshCooldownRemaining"
+	{
+		"en"		"The VPK refresh is cooling down and it will take %.1f seconds."
+	}
+	"L4D2MapVote_PrePluginNotInstalled"
+	{
+		"en"		"Pre-plugin not installed"
+	}
+	"L4D2MapVote_CurrentMapNotFinalMap"
+	{
+		"en"		"The current map is not the final map"
+	}
+	"L4D2MapVote_SpectatorsCannotVote"
+	{
+		"en"		"Spectators cannot vote"
+	}
+	"L4D2MapVote_VotingInProgressCannotStartNewVote"
+	{
+		"en"		"The voting is in progress, new voting cannot be initiated yet"
+	}
+	"L4D2MapVote_NoValidChapterMapExists"
+	{
+		"en"		"No valid chapter map exists"
+	}
+	"L4D2MapVote_InitiatesVoteSetsNextMap"
+	{
+		"en"		"{blue}%N {default} initiates a vote {olive} sets the next map to: %s"
+	}
+	"L4D2MapVote_Voted"
+	{
+		"en"		"{blue}%N {default} has voted"
+	}
+	"L4D2MapVote_SetupFailed"
+	{
+		"en"		"Setup failed"
+	}
+	"L4D2MapVote_NextMapSet"
+	{
+		"en"		"{default}The next map has been set to {olive}%s"
+	}
+	"L4D2MapVote_InitiatesVoteReplacementCampaign"
+	{
+		"en"		"{blue}%N {default} initiates a vote {olive} Replacement campaign: %s"
+	}
+	"L4D2MapVote_InitiatesVoteChangeMap"
+	{
+		"en"		"{blue}%N {default} initiates a vote {olive} Change map: %s (%s)"
+	}
+}

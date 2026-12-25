@@ -1,0 +1,15 @@
+"Phrases"
+{
+	"SurvivorChatSelect_TeamUseCommand"
+	{
+		"en"		"You must be in the survivor team to use this command!"
+	}
+	"SurvivorChatSelect_DefaultCharacterSet"
+	{
+		"en"		"%s Your {olive}default {default}character is now set to {lightgreen}%s{default}."
+	}
+	"SurvivorChatSelect_CouldnLoadDefaultCharacterType"
+	{
+		"en"		"%s Couldn't load your default character. Type {olive}!csm {default}to choose your {lightgreen}default {default}character."
+	}
+}

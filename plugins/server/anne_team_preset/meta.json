@@ -1,0 +1,37 @@
+{
+  "id": "ANNE-SRV-03",
+  "slug": "anne_team_preset",
+  "name_cn": "Anne 车队持久化配置预设管理",
+  "name_en": "Anne Team Persistent Preset",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.0.0",
+  "author": "morzlee",
+  "origin": "self-authored",
+  "summary": "在车队成员在场期间保持指定模式/配置预设持久化生效，全员离开后自动恢复默认配置。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "anne_team_preset.sp",
+      "smx": "anne_team_preset.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [
+    "confoglcompmod (ANNE-SRV-43)",
+    "anne_cvar_shield (ANNE-SRV-02)"
+  ],
+  "related_items": [
+    "ANNE-SRV-02",
+    "ANNE-SRV-20",
+    "ANNE-SRV-43"
+  ],
+  "extra_files": []
+}

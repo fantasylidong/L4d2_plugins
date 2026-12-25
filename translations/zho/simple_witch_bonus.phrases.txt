@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"SimpleWitchBonus_KillingWitchAwardedPoints"
+	{
+		"zho"		"{default}擊殺 Witch 獲得：{olive}%d {default}獎勵分！"
+	}
+}

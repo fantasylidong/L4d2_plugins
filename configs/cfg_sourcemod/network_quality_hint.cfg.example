@@ -1,0 +1,5 @@
+// network_quality_hint 默认脱敏配置示例（默认关闭外部 HTTP 上报）
+nqh_enable "1"
+nqh_report_enable "0"
+nqh_report_url ""
+nqh_ip_page_url ""

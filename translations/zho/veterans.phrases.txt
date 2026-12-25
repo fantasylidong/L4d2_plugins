@@ -1,0 +1,58 @@
+"Phrases"
+{
+	"ERROR"
+	{
+		"zho"		"獲取你的遊戲時間失敗"
+	}
+	"PRIVATEPROFILE"
+	{
+		"zho"		"你需要將 Steam 社群資料設為公開，伺服器才能檢查你的遊戲時長。"
+	}
+	"REJECTED"
+	{
+		"#format"	"{1:.1f},{2:.1f},{3:.1f}"
+		"zho"		"你需要在本伺服器組至少遊玩 {1} 小時、總遊戲時長達到 {2} 小時，並且扣除最近兩週後的總時長達到 {3} 小時，才能進入此伺服器。"
+	}
+	"EXCLUDED"
+	{
+		"#format"	"{1:s}"
+		"zho"		"SteamId {1} 玩家已經被加入白名單"
+	}
+	"INCLUDED"
+	{
+		"#format"	"{1:s}"
+		"zho"		"SteamId {1} 玩家已經被刪除出白名單"
+	}
+	"PRIMENEEDED"
+	{
+		"zho"		"你需要擁有 Prime 狀態才能在此伺服器遊玩。"
+	}
+	"Veterans_PlayerDurationDetectionNotMeet"
+	{
+		"zho"		"{default}[{green}玩家時長檢測{default}] 你因為 {blue}不滿足 {default}時長要求，只允許觀戰."
+	}
+	"Veterans_PlayerTimeDetectionPlayerTotal"
+	{
+		"zho"		"{default}[{green}玩家時長檢測{default}] 玩家 {blue}%N {default}總共遊玩時間共：{green}%.1f小時{default}(實際：{green}%.1f小時{default})，本伺服器內遊玩總時長為：{green}%.1f小時{default}."
+	}
+	"Veterans_PlayerTimeDetectionPlayerPlaying"
+	{
+		"zho"		"{default}[{green}玩家時長檢測{default}] 玩家 {blue}%N {default}遊玩時間：{green}未知{default}，本伺服器內遊玩總時長為：{green}%.1f小時{default}."
+	}
+	"Veterans_PlayerDurationDetectionAdministratorExempt"
+	{
+		"zho"		"{default}[{green}玩家時長檢測{default}] 管理員 {blue}%N {default}免去時長檢測."
+	}
+	"Veterans_PlayerDurationDetectionPlayerGame"
+	{
+		"zho"		"{default}[{green}玩家時長檢測{default}] 玩家 {blue}%N{default} 在本伺服器組遊戲時長{green}不達標{default}，但屬於電信伺服器組玩家，允許正常遊玩。"
+	}
+	"Veterans_PlayerTimeDetectionPlayerGame"
+	{
+		"zho"		"{default}[{green}玩家時長檢測{default}] 玩家 {blue}%N{default} 在本伺服器組遊戲時長{green}不達標{default}，但屬於電信伺服器組玩家，只允許旁觀。"
+	}
+	"Veterans_PlayerTimeDetectionPlayerGameTime"
+	{
+		"zho"		"{default}[{green}玩家時長檢測{default}] 玩家 {blue}%N{default} 在本伺服器組遊戲時長{green}不達標{default}，且不屬於電信伺服器組玩家，已自動請去休息。"
+	}
+}

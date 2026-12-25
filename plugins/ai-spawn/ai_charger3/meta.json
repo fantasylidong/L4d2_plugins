@@ -1,0 +1,42 @@
+{
+  "id": "ANNE-AI-04",
+  "slug": "ai_charger3",
+  "name_cn": "Anne 3.0 Charger 多阶段博弈与连跳冲锋状态机",
+  "name_en": "Anne 3.0 Charger Behavior AI (ai_charger3)",
+  "category": "ai-spawn",
+  "type": "plugin",
+  "version": "3.0",
+  "author": "夜羽真白, AnneHappy (morzlee)",
+  "origin": "self-authored",
+  "summary": "基于 Actions 状态机的第三代 Charger AI：包含接近（Approach）、诱骗拉扯（Bait）、锁定预判（Locked）与冲锋微调（Charging）四态状态机及近战博弈防遛机制。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "ai_charger3.sp",
+      "smx": "ai_charger3.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_ai_charger3.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "ANNE-EXT-04 (actions >= 3.7.6-anne.2)",
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "ANNE-EXT-02 (anne_nextbot >= 1.4.1)"
+  ],
+  "related_items": [
+    "ANNE-EXT-02",
+    "ANNE-EXT-04",
+    "ANNE-AI-02",
+    "ANNE-AI-22"
+  ]
+}

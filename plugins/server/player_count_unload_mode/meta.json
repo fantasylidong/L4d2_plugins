@@ -1,0 +1,53 @@
+{
+  "id": "ANNE-SRV-37",
+  "slug": "player_count_unload_mode",
+  "name_cn": "高峰期与低人数自动卸载单人/特殊模式控制器",
+  "name_en": "High Peak Server Status & Mode Unload Controller",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.1.3",
+  "author": "morzlee",
+  "origin": "self-authored",
+  "summary": "支持按固定时段或跨服共享数据库活跃服比例判定高峰期：优质服全天保留给多人模式，高峰期普通服禁止占用单人模式，空位不足且无管理员在场时自动执行 sm_resetmatch 释放服务器。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "l4d_player_count_unload_mode.sp",
+      "smx": "l4d_player_count_unload_mode.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/chi/l4d_player_count_unload_mode.phrases.txt",
+    "translations/jp/l4d_player_count_unload_mode.phrases.txt",
+    "translations/ko/l4d_player_count_unload_mode.phrases.txt",
+    "translations/l4d_player_count_unload_mode.phrases.txt",
+    "translations/vi/l4d_player_count_unload_mode.phrases.txt",
+    "translations/zho/l4d_player_count_unload_mode.phrases.txt"
+  ],
+  "configs": [
+    "configs/sourcemod/databases.cfg.example",
+    "configs/sql/dynamic_ai_and_server_status.sql"
+  ],
+  "extra_files": [],
+  "required_extensions": [
+    "SteamWorks"
+  ],
+  "optional_dependencies": [
+    "ANNE-SRV-01"
+  ],
+  "optional_extensions": [
+    "ANNE-SRV-01 (anne_db 异步数据库连接中心)",
+    "ANNE-SRV-43 (confoglcompmod 执行 sm_resetmatch 卸载模式)"
+  ],
+  "related_items": [
+    "ANNE-SRV-01",
+    "ANNE-SRV-42",
+    "ANNE-SRV-43",
+    "ANNE-AI-16"
+  ]
+}

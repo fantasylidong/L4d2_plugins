@@ -1,0 +1,49 @@
+{
+  "id": "ANNE-SRV-17",
+  "slug": "server_name",
+  "name_cn": "动态服务器主机名",
+  "name_en": "Dynamic Server Hostname",
+  "category": "server",
+  "type": "plugin",
+  "version": "1.4.8",
+  "authors": [
+    "Sir",
+    "东"
+  ],
+  "origin": "anne-adapted",
+  "decoupled_from": null,
+  "platform": "smx-cross-platform",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "server_name.sp",
+      "smx": "server_name.smx"
+    }
+  ],
+  "dependencies": [],
+  "optional_dependencies": [
+    "ANNE-SRV-43"
+  ],
+  "required_extensions": [],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [
+    "configs/sourcemod/hostname/hostname.txt.example"
+  ],
+  "extra_files": [],
+  "tags": [
+    "hostname",
+    "server-name",
+    "dynamic-tag",
+    "port"
+  ],
+  "summary": "按服务端端口读取 hostname.txt 模板并实时拼接特感数量、刷特间隔、当前模式与自定义标签的动态服务器名管理器。",
+  "author": "Sir, 东",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-SRV-43"
+  ]
+}

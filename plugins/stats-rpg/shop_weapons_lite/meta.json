@@ -1,0 +1,32 @@
+{
+  "id": "ANNE-STA-02",
+  "slug": "shop_weapons_lite",
+  "name_cn": "轻量免数据库局内武器补给商店",
+  "name_en": "Shop Weapons Lite (Zero-DB In-Round Shop)",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "1.1.0",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "从 rpg.sp / rpg24t.sp 解耦的零 MySQL、零外部插件依赖局内武器、药品与弹药快捷购买商店（!buy / !chr / !pum / !smg / !mp5 / !pill 等）。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "shop_weapons_lite.sp",
+      "smx": "shop_weapons_lite.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-STA-03",
+    "ANNE-STA-04"
+  ]
+}

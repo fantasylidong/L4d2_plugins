@@ -1,0 +1,15 @@
+"Phrases"
+{
+	"L4D2SmokerDragDamageInterval_TongueContinuityDragChokeDamage"
+	{
+		"chi"		"[tongue_continuity] %N 拖拽->窒息: 伤害计时继续 - 下次伤害将在 %.2fs 后触发（原版会重置为 %.2fs）"
+	}
+	"L4D2SmokerDragDamageInterval_TongueContinuityChokeDragDamage"
+	{
+		"chi"		"[tongue_continuity] %N 窒息->拖拽: 伤害计时继续 - 下次伤害将在 %.2fs 后触发（原版会立刻触发）"
+	}
+	"L4D2SmokerDragDamageInterval_DebugVictimDamageTimeGame"
+	{
+		"chi"		"[调试] 受害者：%N，%s伤害：%f，时间：%f，游戏时间：%f"
+	}
+}

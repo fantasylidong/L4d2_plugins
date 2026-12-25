@@ -1,0 +1,83 @@
+"Phrases"
+{
+	"Gnome_ErrorAddAnymoreGnomesUsed"
+	{
+		"vi"		"%sError: Không thể thêm thần lùn nữa. Sử dụng: ({olive}%d/%d{default})."
+	}
+	"Gnome_CannotPlaceGnomeTryAgain"
+	{
+		"vi"		"%s không thể đặt gnome, vui lòng thử lại."
+	}
+	"Gnome_ErrorCannotReadGnomeConfig"
+	{
+		"vi"		"%sError: Không thể đọc cấu hình gnome, giả sử tệp trống. ({olive}%s{default})."
+	}
+	"Gnome_ErrorFailedAddMapGnome"
+	{
+		"vi"		"%sError: Không thể thêm bản đồ vào cấu hình bản dựng gnome."
+	}
+	"Gnome_SavedPosAng"
+	{
+		"vi"		"%s({olive}%d/%d{default}) - Lưu vị trí: [{olive}%f %f %f{default}] và:[{olive}%f %f %f{default}]"
+	}
+	"Gnome_FailedSaveGnome"
+	{
+		"vi"		"%s({olive}%d/%d{default}) - Không thể lưu Gnome."
+	}
+	"Gnome_ErrorCannotFindGnomeConfig"
+	{
+		"vi"		"%sError: không tìm thấy cấu hình gnome ({olive}%s{default})."
+	}
+	"Gnome_ErrorCannotLoadGnomeConfig"
+	{
+		"vi"		"%sError: Không thể tải cấu hình gnome ({olive}%s{default})."
+	}
+	"Gnome_ErrorCurrentMapNotGnome"
+	{
+		"vi"		"%sError: Bản đồ hiện tại không có trong cấu hình gnome."
+	}
+	"Gnome_RemovedConfig"
+	{
+		"vi"		"%s({olive}%d/%d{default}) - Gnome bị xóa khỏi cấu hình."
+	}
+	"Gnome_FailedRemoveGnomeConfig"
+	{
+		"vi"		"%s({olive}%d/%d{default}) - Không thể xóa Gnome khỏi cấu hình."
+	}
+	"Gnome_0AllGnomesRemovedConfig"
+	{
+		"vi"		"%s(0/%d) - Xóa tất cả các chú lùn khỏi cấu hình, thêm {olive}sm_gnomesave{default}."
+	}
+	"Gnome_GlowTurned"
+	{
+		"vi"		"%sGlow đã trở thành %s"
+	}
+	"Gnome_Total"
+	{
+		"vi"		"%s Tổng cộng: %d."
+	}
+	"Gnome_Teleported"
+	{
+		"vi"		"%s được truyền tới %d."
+	}
+	"Gnome_CouldNotFindIndexTeleportation"
+	{
+		"vi"		"%s Không thể tìm thấy chỉ mục truyền."
+	}
+	"Gnome_UsageSMGnometeleIndex1"
+	{
+		"vi"		"%sUsử dụng: sm_gnometele <chỉ mục 1-%d>."
+	}
+	"Gnome_NewAngles"
+	{
+		"vi"		"%s Góc mới: %f %f %f"
+	}
+	"Gnome_NewOrigin"
+	{
+		"vi"		"%s Xuất xứ mới: %f %f %f"
+	}
+	"Gnome_SavedOriginAnglesDataConfig"
+	{
+		"vi"		"%s lưu nguồn gốc và góc cấu hình dữ liệu"
+	}
+}

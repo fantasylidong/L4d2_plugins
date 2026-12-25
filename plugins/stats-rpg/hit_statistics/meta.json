@@ -1,0 +1,41 @@
+{
+  "id": "ANNE-STA-13",
+  "slug": "hit_statistics",
+  "name_cn": "轻量特感与僵尸击杀数据统计面板",
+  "name_en": "Kills & Hit Statistics",
+  "category": "stats-rpg",
+  "type": "plugin",
+  "version": "2.2",
+  "author": "Lin, Hoongdou",
+  "origin": "adapted",
+  "summary": "超轻量回合与累计特感、小僵尸、友伤统计面板（!kills / !killsme），支持管理员顶层菜单集成且无外部扩展依赖。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": true,
+  "entries": [
+    {
+      "sp": "HitStatistics.sp",
+      "smx": "HitStatistics.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/HitStatistics.phrases.txt",
+    "translations/chi/HitStatistics.phrases.txt",
+    "translations/zho/HitStatistics.phrases.txt",
+    "translations/jp/HitStatistics.phrases.txt",
+    "translations/ko/HitStatistics.phrases.txt",
+    "translations/vi/HitStatistics.phrases.txt"
+  ],
+  "configs": [],
+  "required_extensions": [],
+  "optional_extensions": [
+    "adminmenu (topmenus)"
+  ],
+  "related_items": [
+    "ANNE-STA-12",
+    "ANNE-STA-14"
+  ]
+}

@@ -1,0 +1,159 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+	"NotAvailable"
+	{
+		"en"		"Boss voting is not available on this map."
+	}
+	"Available"
+	{
+		"en"		"Boss voting is only available during ready up."
+	}
+	"FirstRound"
+	{
+		"en"		"Boss voting is only available during the first round of a map."
+	}
+	"NotAvailableForSpec"
+	{
+		"en"		"Boss voting is not available for spectators."
+	}
+	"CannotBeCalled"
+	{
+		"en"		"Boss Vote cannot be called right now..."
+	}
+	"Usage"
+	{
+		"en"		"Usage: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+	"Usage2"
+	{
+		"en"		"Use {default}\"{blue}0{default}\" for {olive}No Spawn{default}, \"{blue}-1{default}\" for {olive}Ignorance."
+	}
+	"Invalid"
+	{
+		"en"		"Percentages are {olive}invalid{default}."
+	}
+	"DisableBossesRestricted"
+	{
+		"en"		"Only administrators with an immunity level above 90 may disable Tank or Witch."
+	}
+	"TankStatic"
+	{
+		"en"		"Tank spawn is static and can not be changed on this map."
+	}
+	"TankAlreadySpawned"
+	{
+		"en"		"The Tank has already spawned or been killed this round and can no longer be changed."
+	}
+	"TankChangeCooldown"
+	{
+		"#format"	"{1:i}"
+		"en"		"Tank spawn was just changed. Please wait {blue}{1}{default}s before changing it again."
+	}
+	"WitchStatic"
+	{
+		"en"		"Witch spawn is static and can not be changed on this map."
+	}
+	"TankBanned"
+	{
+		"en"		"Tank percentage is {blue}banned{default}."
+	}
+	"WitchBanned"
+	{
+		"en"		"Witch percentage is {blue}banned{default}."
+	}
+	"SetBosses"
+	{
+		"en"		"Set Tank to: %s and Witch to: %s?"
+	}
+	"SetTank"
+	{
+		"en"		"Set Tank to: %s and Witch to: Disabled?"
+	}
+	"SetOnlyTank"
+	{
+		"en"		"Set Tank to: %s?"
+	}
+	"SetWitch"
+	{
+		"en"		"Set Tank to: Disabled and Witch to: %s?"
+	}
+	"SetOnlyWitch"
+	{
+		"en"		"Set Witch to: %s?"
+	}
+	"SetBossesDisabled"
+	{
+		"en"		"Set Bosses to: Disabled?"
+	}
+	"SetTankDisabled"
+	{
+		"en"		"Set Tank to: Disabled?"
+	}
+	"SetWitchDisabled"
+	{
+		"en"		"Set Witch to: Disabled?"
+	}
+	"OnlyReadyUp"
+	{
+		"en"		"Spawns can only be set during ready up."
+	}
+	"SettingBoss"
+	{
+		"en"		"Setting Boss Spawns..."
+	}
+	"SettingTank"
+	{
+		"en"		"Setting Tank Spawn..."
+	}
+	"SettingWitch"
+	{
+		"en"		"Setting Witch Spawn..."
+	}
+	"SettingBossDisabled"
+	{
+		"en"		"Setting Boss Disabled..."
+	}
+	"CommandNotAvailable"
+	{
+		"en"		"Command not available on this map."
+	}
+	"InGameOnly"
+	{
+		"en"		"This command can only be used by an in-game player."
+	}
+	"TankSpawnStatic"
+	{
+		"en"		"Tank spawn is static and can not be changed on this map."
+	}
+	"PercentageInvalid"
+	{
+		"en"		"Percentage is {blue}invalid{default}."
+	}
+	"Percentagebanned"
+	{
+		"en"		"Percentage is {blue}banned{default}."
+	}
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"en"		"Tank spawn set to {olive}{1}%{default} by Admin {blue}{2}{default}."
+	}
+	"WitchSpawnStatic"
+	{
+		"en"		"Witch spawn is static and can not be changed on this map."
+	}
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"en"		"Witch spawn set to {olive}{1}%{default} by Admin {blue}{2}{default}."
+	}
+	"RoundNotReachLimit"
+	{
+		"#format"	"{1:i}"
+		"en"		"This difficulty does not allow Boss voting yet. You still need to try and fail {blue}{1}{default} times before using {olive}Boss voting{default}."
+	}
+}

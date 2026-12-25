@@ -1,0 +1,388 @@
+"Phrases"
+{
+	"RPG_ProfilePermissionExpiredAutomaticallyClosed"
+	{
+		"jp"		"{default}[{green}RPG{default}] {olive}あなたのプロフィール権限は有効期限が切れており、自動的に閉じられています。"
+	}
+	"RPG_Message"
+	{
+		"jp"		"{default} [ {green} RPG {default} ] %s"
+	}
+	"RPG_RANKVariablesRequiredDetermineExtra"
+	{
+		"jp"		"{default}[{green}RANK{default}]{green} 追加ポイントを決定するために必要な変数が変更されました。このラウンドでは追加ポイントを取得することはできません。また、レベルを通過しても追加ポイントは付与されません。"
+	}
+	"RPG_TitleUnset"
+	{
+		"jp"		"{green}タイトルが未設定です"
+	}
+	"RPG_TitleUpdatedSuccessfullyNewTitle"
+	{
+		"jp"		"{green} タイトルは正常に更新されました。新しいタイトルは: {lightgreen}%s"
+	}
+	"RPG_RANKCannotObtainAdditionalPoints"
+	{
+		"jp"		"{default}[{green}RANK{default}]{green} は、高度なヒューマンマシンがオンになっているため、追加のポイントを取得できず、マップ レコードを更新しません。"
+	}
+	"RPG_StoreClosedFunctionCannotUsed"
+	{
+		"jp"		"{lightgreen}ストアは閉店しているため、この機能はご利用いただけません。"
+	}
+	"RPG_AddedBullets"
+	{
+		"jp"		"{green}%N {lightgreen} 弾丸を追加しました"
+	}
+	"RPG_FirstTimeRandomTrollFree"
+	{
+		"jp"		"{green}%N {lightgreen} 初めてランダムに無料でトロルを手に入れたとき"
+	}
+	"RPG_QuicklySpend50BuySingle"
+	{
+		"jp"		"{green}%N {lightgreen} すぐに 50B を使ってスプレーを 1 つランダムに購入します"
+	}
+	"RPG_NotEnoughMoneyForShotgun"
+	{
+		"jp"		"{lightgreen} お金がないなら、クソみたいなものを買ってもいいし、何も考えていない。"
+	}
+	"RPG_FirstTimeGotSecondsondGeneration"
+	{
+		"jp"		"{green}%N {lightgreen} 第二世代のシングルスプレーを無料で手に入れるのは初めてです"
+	}
+	"RPG_QuicklySpend50BuySecondsond"
+	{
+		"jp"		"{green}%N {lightgreen} 50B すぐに使って第 2 世代のシングル スプレーを購入する"
+	}
+	"RPG_FirstGenerationSingleSpray"
+	{
+		"jp"		"{green}%N {lightgreen} 初回無料、初代シングルスプレー"
+	}
+	"RPG_QuicklySpend50BuyFirst"
+	{
+		"jp"		"{green}%N {lightgreen} すぐに 50B を使って第一世代のシングル スプレーをランダムに購入します"
+	}
+	"RPG_FirstTimeBoughtSilencedSMG"
+	{
+		"jp"		"{green}%N {lightgreen} 初めて消音機能付き SMG マシンガンを無料で購入しました"
+	}
+	"RPG_QuicklySpend50BuySilenced"
+	{
+		"jp"		"{green}%N {lightgreen} すぐに 50B 使って消音機能付き SMG マシンガンを購入しましょう"
+	}
+	"RPG_DonMoneyCanBuyCrappy"
+	{
+		"jp"		"{lightgreen}お金がないなら、くだらない機関銃を買うこともできます。あなたには何の考えもありません。"
+	}
+	"RPG_FirstTimeFreeUzi"
+	{
+		"jp"		"{green}%N {lightgreen}初めてUziと無償でセックスしたときのこと"
+	}
+	"RPG_QuicklySpend50RandomlyBuy"
+	{
+		"jp"		"{green}%N {lightgreen} すぐに 50B を使って Uzi マシンガンをランダムに購入します"
+	}
+	"RPG_QuicklySpent400BuyBottle"
+	{
+		"jp"		"{green}%N {lightgreen} はすぐに 400B を使って薬のボトルを購入しました"
+	}
+	"RPG_FirstUseSetchTitleName"
+	{
+		"jp"		"{green} カスタム タイトルを設定するには、最初に {lightgreen}!setch 「必要なタイトル名」 {green} を使用する必要があります。"
+	}
+	"RPG_TitleModuleNotEnabledTitle"
+	{
+		"jp"		"{green} タイトル モジュールが有効になっていないため、タイトルを設定できません"
+	}
+	"RPG_CurrentlyProhibitedUseNumberPurchase"
+	{
+		"jp"		"{lightgreen} 現在、B 番号を使用して商品を購入することは禁止されています (0B アイテムのみが許可されています)。"
+	}
+	"RPG_ShopSkillsCoolingDownCooling"
+	{
+		"jp"		"{lightgreen} ストアスキルが冷却中（冷却時間 15 秒）"
+	}
+	"RPG_ServerClosedCoinUsageChannel"
+	{
+		"jp"		"サーバーは B コインの使用チャネルを閉じました。使用したい場合は、開くために投票してください。"
+	}
+	"RPG_DonPointMind"
+	{
+		"jp"		"{lightgreen}何かアイデアはありませんか?"
+	}
+	"RPG_SecondarySwitchSaveFailed"
+	{
+		"jp"		"{green}[RPG]{default} 拾得時の設定を保存できませんでした。もう一度お試しください。"
+	}
+	"RPG_SurvivorPrefSaveFailed"
+	{
+		"jp"		"{green}[RPG]{default} キャラクター優先設定を保存できませんでした。もう一度お試しください。"
+	}
+	"RPG_NewUserCreatingDatabase"
+	{
+		"jp"		"{green} 新しいユーザー、データベースを作成しています"
+	}
+	"RPG_ChangeOutlineColorGreen"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} 緑 {default} に変更します。"
+	}
+	"RPG_SetOutlineColorBlue"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} 青 {default} に変更します。"
+	}
+	"RPG_SetOutlineColorBlueViolet"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} 青紫 {default} に変更します。"
+	}
+	"RPG_ChangeOutlineColorCyan"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} シアン {default} に変更します。"
+	}
+	"RPG_SetOutlineColorOrange"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} オレンジ {default} に変更します。"
+	}
+	"RPG_SetOutlineColorRed"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} 赤 {default} に変更します。"
+	}
+	"RPG_SetOutlineColorGray"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} グレー {default} に変更します。"
+	}
+	"RPG_SetOutlineColorYellow"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} 黄色 {default} に変更します。"
+	}
+	"RPG_SetOutlineColorLime"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} ライム オレンジ {default} に変更します。"
+	}
+	"RPG_SetOutlineColorMaroon"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} マルーン {default} に変更します。"
+	}
+	"RPG_SetOutlineColorTeal"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} ティール {default} に変更します。"
+	}
+	"RPG_SetOutlineColorPink"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} ピンク {default} に変更します。"
+	}
+	"RPG_SetOutlineColorPurple"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} 紫 {default} に変更します。"
+	}
+	"RPG_SetOutlineColorWhite"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} 白 {default} に変更します。"
+	}
+	"RPG_SetOutlineColorGold"
+	{
+		"jp"		"{olive} {green} は、アウトラインの色を {default}: {green} ゴールデンイエロー {default} に変更します。"
+	}
+	"RPG_SetOutlineColorRainbow"
+	{
+		"jp"		"{olive} あなたは {green} 輪郭の色を {default} に変更します: {green} 虹色 {default}!"
+	}
+	"RPG_SetOutlineColorCustomOutline"
+	{
+		"jp"		"{olive} あなた {green} アウトラインの色を {default} に変更します: {green} カスタム カラーのアウトライン {default}!"
+	}
+	"RPG_ClosedSurvivorProfile"
+	{
+		"jp"		"{olive}生存者プロフィールを閉じました"
+	}
+	"RPG_ChangeSkinColorGreen"
+	{
+		"jp"		"{olive} あなた、{green} 肌の色を {default}: {green} 緑 {default} に変更してください!"
+	}
+	"RPG_SetSkinColorBlue"
+	{
+		"jp"		"{olive} あなたは {green} 肌の色を {default}: {green} ブルー {default} に変更します!"
+	}
+	"RPG_SetSkinColorBlueViolet"
+	{
+		"jp"		"{olive} あなたは {green} 肌の色を {default}: {green} 青紫 {default} に変更します!"
+	}
+	"RPG_SetSkinColorCyan"
+	{
+		"jp"		"{olive} あなた {green} は、肌の色を {default}: {green} シアン {default} に変更します。"
+	}
+	"RPG_SetSkinColorOrange"
+	{
+		"jp"		"{olive} あなた {green} は、肌の色を {default}: {green} オレンジ {default} に変更します。"
+	}
+	"RPG_SetSkinColorRed"
+	{
+		"jp"		"{olive} あなた、{green} 肌の色を {default}: {green} 赤 {default} に変更してください!"
+	}
+	"RPG_SetSkinColorGray"
+	{
+		"jp"		"{olive} あなた {green} は、肌の色を {default}: {green} グレー {default} に変更します。"
+	}
+	"RPG_SetSkinColorYellow"
+	{
+		"jp"		"{olive} あなたは {green} 肌の色を {default}: {green} 黄色 {default} に変更します!"
+	}
+	"RPG_SetSkinColorLime"
+	{
+		"jp"		"{olive}you {green} 肌の色を {default}: {green}ライムオレンジ {default} に変更してください!"
+	}
+	"RPG_SetSkinColorMaroon"
+	{
+		"jp"		"{olive} あなた、{green} 肌の色を {default}: {green}マルーン {default} に変更してください!"
+	}
+	"RPG_SetSkinColorTeal"
+	{
+		"jp"		"{olive} あなたは {green} 肌の色を {default}: {green} 青緑 {default} に変更します!"
+	}
+	"RPG_SetSkinColorPink"
+	{
+		"jp"		"{olive} {green} 肌の色を {default}: {green} ピンク {default} に変更してください!"
+	}
+	"RPG_SetSkinColorPurple"
+	{
+		"jp"		"{olive} あなた {green} 肌の色を {default}: {green} 紫 {default} に変更してください!"
+	}
+	"RPG_SetSkinColorBlack"
+	{
+		"jp"		"{olive} あなたは {green} 肌の色を {default}: {green} 黒 {default} に変更します!"
+	}
+	"RPG_SetSkinColorGold"
+	{
+		"jp"		"{olive} あなたは {green} 肌の色を {default}: {green} ゴールデンイエロー {default} に変更します!"
+	}
+	"RPG_ChangeSkinColorTransparentColor"
+	{
+		"jp"		"{olive} あなたは {green} 肌の色を {default} に変更します: {green} 透明色 {default}!"
+	}
+	"RPG_SetSkinColorCustomSkin"
+	{
+		"jp"		"{olive} あなたの {green} スキンの色を {default} に変更します: {green} カスタム スキン {default}!"
+	}
+	"RPG_FirstFreePurchase"
+	{
+		"jp"		"{green}%N{lightgreen} は初回無料で %s を入手しました。残りB数: %d"
+	}
+	"RPG_BoughtItemWithPoints"
+	{
+		"jp"		"{green}%N{lightgreen}B 番号 - %d、%s を購入、%d の B 番号がまだあります"
+	}
+	"RPG_MeleeWeaponSetMacheteGo"
+	{
+		"jp"		"{green}近接武器をマチェーテとして設定します。"
+	}
+	"RPG_MeleeWeaponSetFireAx"
+	{
+		"jp"		"{green}外出するときは近接武器を火斧として設定します。"
+	}
+	"RPG_SetMeleeWeaponKnifeGo"
+	{
+		"jp"		"{green}外出時は近接武器をナイフとしてセットします。"
+	}
+	"RPG_MeleeWeaponSetKatana"
+	{
+		"jp"		"{green}近接武器を刀に設定します。"
+	}
+	"RPG_MeleeWeaponSetMagnum"
+	{
+		"jp"		"{green} 近接武器はマグナムに設定されています。"
+	}
+	"RPG_SetMeleeWeaponGoingElectric"
+	{
+		"jp"		"{green}近接武器をエレキギターとして設定します。"
+	}
+	"RPG_SetMeleeWeaponGoingBaton"
+	{
+		"jp"		"{green}家を出るときは近接武器を警棒にセットしてください"
+	}
+	"RPG_SetOutgoingMeleeWeaponPitchfork"
+	{
+		"jp"		"{green}発信用の近接武器を熊手にセットします"
+	}
+	"RPG_SetExitMeleeWeaponShovel"
+	{
+		"jp"		"{green}近接武器をシャベルとして設定します。"
+	}
+	"RPG_SetMeleeWeaponGoingSmall"
+	{
+		"jp"		"{green}外出時は近接武器を小型ピストルにセットしてください"
+	}
+	"RPG_SetExitMeleeWeaponPan"
+	{
+		"jp"		"{green} 出口近接武器を鍋にセットします"
+	}
+	"RPG_SetMeleeWeaponGoingCrowbar"
+	{
+		"jp"		"{green}出口近接武器をバールに設定します"
+	}
+	"RPG_SetRandomMelee"
+	{
+		"jp"		"{green}開始時の近接武器をランダムに設定しました。"
+	}
+	"RPG_SetMeleeWeaponCricketBat"
+	{
+		"jp"		"{green}近接武器をクリケットのバットとして設定します。"
+	}
+	"RPG_CanceledMeleeWeaponGoing"
+	{
+		"jp"		"{green}外出時に近接武器をキャンセルしました"
+	}
+	"RPG_MeleeWeaponSettingFailedExceeded"
+	{
+		"jp"		"{lightgreen} 近接武器の設定に失敗し、制限を超えました。"
+	}
+	"RPG_TurnedBloodRecoveryFunctionKilling"
+	{
+		"jp"		"{green} 特別な人物を殺害した場合の血液回復機能をオンにしました。特別な人物を殺すと2滴の血液が返されますが、血液の量は上限を超えません。"
+	}
+	"RPG_TurnedOffBloodRecoverySpecial"
+	{
+		"jp"		"{green} 必殺技の血液回復をオフにしました。"
+	}
+	"RPG_AntiKickPlayerAdministratorAnti"
+	{
+		"jp"		"{green}[AntiKick]{default} プレイヤー {olive}%N{default} は管理者で、アンチキックが有効になっており、投票は無効です。"
+	}
+	"RPG_AntiKickNotPermissionKick"
+	{
+		"jp"		"{green}[AntiKick]{default} 保護された管理者をキックする権限がありません: {olive}%N{default}。"
+	}
+	"RPG_TraitorCannotUseShop"
+	{
+		"jp"		"{green}[RPG]{default} 内鬼として登録中は購入機能を利用できません。"
+	}
+	"RPG_TitleInvalidClient"
+	{
+		"jp"		"{lightgreen}このコマンドはゲーム内のプレイヤーのみ使用できます。"
+	}
+	"RPG_TitleDataLoading"
+	{
+		"jp"		"{lightgreen}データを読み込み中です。しばらくしてからもう一度お試しください。"
+	}
+	"RPG_TitleScoreRequired"
+	{
+		"jp"		"{lightgreen}ポイントが 50 万未満のため、カスタム称号を設定できません。"
+	}
+	"RPG_TitleUnsetScoreRequired"
+	{
+		"jp"		"{lightgreen}ポイントが 50 万未満のため、カスタム称号を解除できません。"
+	}
+	"RPG_SetchUsage"
+	{
+		"jp"		"{lightgreen}引数が正しくありません。使い方: !setch 設定したい称号名"
+	}
+	"RPG_TitleInvalidLength"
+	{
+		"jp"		"{lightgreen}称号の長さが不正です。空にはできません。"
+	}
+	"RPG_TitleInvalidChars"
+	{
+		"jp"		"{lightgreen}称号に無効な制御文字が含まれています。"
+	}
+	"RPG_TitleTooLong"
+	{
+		"#format"	"{1:d}"
+		"jp"		"{lightgreen}称号が長すぎます（最大 {1} バイト、日本語で約 8 文字まで）。"
+	}
+}

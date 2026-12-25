@@ -1,0 +1,83 @@
+"Phrases"
+{
+	"Gnome_ErrorAddAnymoreGnomesUsed"
+	{
+		"en"		"%sError: Cannot add anymore gnomes. Used: ({olive}%d/%d{default})."
+	}
+	"Gnome_CannotPlaceGnomeTryAgain"
+	{
+		"en"		"%sCannot place gnome, please try again."
+	}
+	"Gnome_ErrorCannotReadGnomeConfig"
+	{
+		"en"		"%sError: Cannot read the gnome config, assuming empty file. ({olive}%s{default})."
+	}
+	"Gnome_ErrorFailedAddMapGnome"
+	{
+		"en"		"%sError: Failed to add map to gnome spawn config."
+	}
+	"Gnome_SavedPosAng"
+	{
+		"en"		"%s({olive}%d/%d{default}) - Saved at pos:[{olive}%f %f %f{default}] ang:[{olive}%f %f %f{default}]"
+	}
+	"Gnome_FailedSaveGnome"
+	{
+		"en"		"%s({olive}%d/%d{default}) - Failed to save Gnome."
+	}
+	"Gnome_ErrorCannotFindGnomeConfig"
+	{
+		"en"		"%sError: Cannot find the gnome config ({olive}%s{default})."
+	}
+	"Gnome_ErrorCannotLoadGnomeConfig"
+	{
+		"en"		"%sError: Cannot load the gnome config ({olive}%s{default})."
+	}
+	"Gnome_ErrorCurrentMapNotGnome"
+	{
+		"en"		"%sError: Current map not in the gnome config."
+	}
+	"Gnome_RemovedConfig"
+	{
+		"en"		"%s({olive}%d/%d{default}) - Gnome removed from config."
+	}
+	"Gnome_FailedRemoveGnomeConfig"
+	{
+		"en"		"%s({olive}%d/%d{default}) - Failed to remove Gnome from config."
+	}
+	"Gnome_0AllGnomesRemovedConfig"
+	{
+		"en"		"%s(0/%d) - All gnomes removed from config, add with {olive}sm_gnomesave{default}."
+	}
+	"Gnome_GlowTurned"
+	{
+		"en"		"%sGlow has been turned %s"
+	}
+	"Gnome_Total"
+	{
+		"en"		"%sTotal: %d."
+	}
+	"Gnome_Teleported"
+	{
+		"en"		"%sTeleported to %d."
+	}
+	"Gnome_CouldNotFindIndexTeleportation"
+	{
+		"en"		"%sCould not find index for teleportation."
+	}
+	"Gnome_UsageSMGnometeleIndex1"
+	{
+		"en"		"%sUsage: sm_gnometele <index 1-%d>."
+	}
+	"Gnome_NewAngles"
+	{
+		"en"		"%sNew angles: %f %f %f"
+	}
+	"Gnome_NewOrigin"
+	{
+		"en"		"%sNew origin: %f %f %f"
+	}
+	"Gnome_SavedOriginAnglesDataConfig"
+	{
+		"en"		"%sSaved origin and angles to the data config"
+	}
+}

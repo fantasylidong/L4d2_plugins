@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"SAMVS_DebugChatting"
+	{
+		"en"		"[debug] %N chatting"
+	}
+	"SAMVS_DebugPressedButton"
+	{
+		"en"		"[debug] %N pressed a button (%d)"
+	}
+	"SAMVS_DebugSAMCheckIdlesFired"
+	{
+		"en"		"[debug] SAM_t_CheckIdles()-> fired, RUP = %b!"
+	}
+	"SAMVS_DebugSAMCheckIdlesBussy"
+	{
+		"en"		"[debug] SAM_t_CheckIdles()-> %N are bussy/tank. We skip him..."
+	}
+	"SAMVS_DebugSAMCheckIdlesDancing"
+	{
+		"en"		"[debug] SAM_t_CheckIdles()-> %N are dancing, skip he..."
+	}
+	"SAMVS_DebugSAMCheckIdlesMoved"
+	{
+		"en"		"[debug] SAM_t_CheckIdles()-> %N moved to spec (Was AFK for %.1fsec)"
+	}
+	"SAMVS_DebugSAMCheckIdlesAFK"
+	{
+		"en"		"[debug] SAM_t_CheckIdles()-> %N AFK, timer %x hndl"
+	}
+	"SAMVS_DebugSAMTimeKillTimer"
+	{
+		"en"		"[debug] SAM_TimeToKill(%N)-> Kill %x timer hndl"
+	}
+	"SAMVS_DebugSAMActionKickPlayer"
+	{
+		"en"		"[debug] SAM_t_ActionKick(%N) Kick player"
+	}
+}
