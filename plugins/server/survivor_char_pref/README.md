@@ -12,7 +12,7 @@
 | **作者 / 来源** | 东, morzlee · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
-| **可选协同模块** | `anne_db (SRV-01)`、`rpg_system (STA-03)`、`survivor_identity_select (GP-26)`、`SRV-01`、`SRV-05`、`STA-03`、`GP-26` |
+| **可选协同模块** | `anne_db (SRV-01)`、`rpg_system (STA-03)`、`survivor_identity_select (GP-21)`、`SRV-01`、`SRV-05`、`STA-03`、`GP-21` |
 
 ## 直接下载（双轨直链）
 
@@ -29,7 +29,7 @@
 
 - **完整一代 + 二代 8 人生还者模型与手臂同步**：内置 `join_character_select.inc` 角色模型、第一人称手臂（Viewmodel Arms）与 `m_survivorCharacter` 净值映射，支持 `!c` 自由选人与 `!csc` 管理员指定角色。
 - **智能双通道偏好持久化**：若服务器同时运行 `STA-03 (rpg_system)` 则直接委托其读写角色偏好；若未安装 RPG 但安装了 `SRV-01 (anne_db)`，则自带带代数计数器重连保护的异步 SQL 持久化；两者均未安装时退化为纯当局内存选人。
-- **自动避让全回合角色系统**：检测到 `All_round_survivor_identity_select`（`GP-26`）在线时自动让出控制权，杜绝多选人插件冲突抢改模型。
+- **自动避让全回合角色系统**：检测到 `All_round_survivor_identity_select`（`GP-21`）在线时自动让出控制权，杜绝多选人插件冲突抢改模型。
 
 ## 安装方法
 

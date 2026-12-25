@@ -1,5 +1,5 @@
 {
-  "id": "GP-22",
+  "id": "GP-18",
   "slug": "anne_traitor_quota",
   "name_cn": "内鬼模式 MySQL 每日配额与控克封禁服务",
   "name_en": "Traitor Daily Quota & Tank Block Service",
@@ -43,7 +43,6 @@
   ],
   "related_items": [
     "SRV-01",
-    "AI-01",
-    "GP-21"
+    "AI-01"
   ]
 }

@@ -25,11 +25,11 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [
-    "veterans_core (STA-07)"
+    "veterans_core (STA-06)"
   ],
   "related_items": [
     "SRV-05",
-    "STA-07"
+    "STA-06"
   ],
   "extra_files": []
 }

@@ -26,7 +26,7 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **3.0 有向路网刷特与全局协同层**，可同时驱动 Actions 3.0 状态机 AI（`AI-03..09`）或 HardSI 2.0/Classic 轻量 AI（`AI-18..26`）。
+> **体系选型指引**：属于 **3.0 有向路网刷特与全局协同层**，可同时驱动 Actions 3.0 状态机特感 AI（`AI-03..09`）或纯 SourcePawn 轻量特感总控 [`AI-18` (`hardsi_core_2`)](../hardsi_core_2/README.md)。
 
 - **分兵种爬梯倍率控制**：可针对 Tank、Charger、Boomer、Spitter、Smoker、Hunter、Jockey 分别调节爬梯速度倍率与适用范围，避免高处防守点因梯子过长导致特感排队送死。
 

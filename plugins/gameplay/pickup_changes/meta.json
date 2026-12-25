@@ -1,5 +1,5 @@
 {
-  "id": "GP-10",
+  "id": "GP-08",
   "slug": "pickup_changes",
   "name_cn": "拾取切枪偏好记忆与倒地交互限制",
   "name_en": "L4D2 Pick-up Changes",
@@ -42,6 +42,6 @@
     "STA-03 (rpg_system)"
   ],
   "related_items": [
-    "GP-09"
+    "GP-07"
   ]
 }

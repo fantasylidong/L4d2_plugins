@@ -1,5 +1,5 @@
 {
-  "id": "SRV-33",
+  "id": "SRV-31",
   "slug": "player_count_unload_mode",
   "name_cn": "高峰期与低人数自动卸载单人/特殊模式控制器",
   "name_en": "High Peak Server Status & Mode Unload Controller",
@@ -46,7 +46,6 @@
   ],
   "related_items": [
     "SRV-01",
-    "SRV-37",
     "AI-15"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "id": "SRV-21",
+  "id": "SRV-20",
   "slug": "vote_custom_cfg",
   "name_cn": "自定义配置与命令投票菜单",
   "name_en": "Custom Config & Command Vote Menu",
@@ -21,9 +21,9 @@
   ],
   "dependencies": [],
   "optional_dependencies": [
-    "SRV-20",
-    "SRV-22",
-    "SRV-25"
+    "SRV-19",
+    "SRV-21",
+    "SRV-23"
   ],
   "required_extensions": [
     "builtinvotes",
@@ -56,8 +56,8 @@
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
   "related_items": [
-    "SRV-20",
-    "SRV-22",
-    "SRV-25"
+    "SRV-19",
+    "SRV-21",
+    "SRV-23"
   ]
 }

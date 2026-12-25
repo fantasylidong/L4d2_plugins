@@ -1,4 +1,4 @@
-# [STA-07] Veterans 玩家游戏时长查询核心 (ripext 版) (`veterans_core`)
+# [STA-06] Veterans 玩家游戏时长查询核心 (ripext 版) (`veterans_core`)
 
 > 一句话定位：从 `veterans.sp` 解耦出来的纯净版玩家游戏时长与 Steam 群组成员查询/缓存/Native 提供器（`ripext` 官方 Steam Web API 版，**默认不强制踢出任何玩家**）。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `STA-07` |
+| **插件编号** | `STA-06` |
 | **所属分类** | 积分统计、RPG 商店与称号 HUD（`plugins/stats-rpg/veterans_core`） |
 | **当前版本** | `1.5.0` |
 | **作者 / 来源** | `Soroush Falahati`, 东 (`fantasylidong`) · 深度重构与职责解耦 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
-| **必需依赖** | `ripext`（REST in Pawn HTTP/JSON 扩展）；若服务器未安装 `ripext` 但安装了 `SteamWorks`，请改选 [`STA-09` (`veterans_steamworks`)](../veterans_steamworks/README.md) |
-| **可选配套模块** | [`STA-08` (`veterans_gatekeeper`)](../veterans_gatekeeper/README.md)（独立准入踢人/强制旁观策略） · [`STA-01` (`l4d_stats`)](../l4d_stats/README.md)（提供本服游玩时长） |
+| **必需依赖** | `ripext`（REST in Pawn HTTP/JSON 扩展，用于异步请求 Steam Web API） |
+| **可选配套模块** | [`STA-07` (`veterans_gatekeeper`)](../veterans_gatekeeper/README.md)（独立准入踢人/强制旁观策略） · [`STA-01` (`l4d_stats`)](../l4d_stats/README.md)（提供本服游玩时长） |
 
 ## 直接下载
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `veterans.smx`、多语言翻译与 `veterans.inc`） | [`STA-07-veterans_core.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-07-veterans_core.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `veterans.smx`、多语言翻译与 `veterans.inc`） | [`STA-06-veterans_core.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-06-veterans_core.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件放入 `addons/sourcemod/plugins/` | [`veterans.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/veterans_core/veterans.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`veterans.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/veterans_core/veterans.sp) |
 | **公共头文件 (`.inc` Raw)** | 供 `veterans_gatekeeper`、`join` 等模块调用 `Veterans_Get` | [`veterans.inc`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/include/veterans.inc) |
@@ -26,8 +26,8 @@
 ## 核心功能与解耦架构
 
 - **查询与门禁彻底分离**：许多服务器只想使用 `!time` / `!timeall` 查看玩家总时长与真实对局时长，或用 `Veterans_Get(client, GOURP_MEMBER)` 为本服 Steam 群组成员免除进服弹窗，并不希望踢人。解耦后：
-  - `STA-07` (`veterans_core`) **只负责查询、缓存与暴露 `Veterans_Get` Native**，绝不主动踢人；
-  - 需要设置最低/最高时长门槛踢人或限制旁观时，再叠加加载 [`STA-08` (`veterans_gatekeeper`)](../veterans_gatekeeper/README.md) 即可。
+  - `STA-06` (`veterans_core`) **只负责查询、缓存与暴露 `Veterans_Get` Native**，绝不主动踢人；
+  - 需要设置最低/最高时长门槛踢人或限制旁观时，再叠加加载 [`STA-07` (`veterans_gatekeeper`)](../veterans_gatekeeper/README.md) 即可。
 - **三维度时长聚合 + 端口隔离磁盘缓存**：
   - 同时获取 Steam 商店总时长（`GetOwnedGames`）、L4D2 统计系统的真实存活对局时长（`Stat.TotalPlayTime.Total`）、最近两周时长、Steam 群组归属（`GetUserGroupList` 对照 `sv_steamgroup`）以及 `l4d_stats` 本服累计时长。
   - 查询结果自动缓存至 `addons/sourcemod/data/veterans_cache_<port>.txt`，大幅降低 Steam Web API 请求频率。
@@ -36,7 +36,7 @@
 ## 安装方法
 
 1. 确保服务器已安装 `ripext` 扩展（`addons/sourcemod/extensions/rip.ext.so` 或 `.dll`）。
-2. 下载 [`STA-07-veterans_core.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-07-veterans_core.zip) 解压覆盖至 `left4dead2/`。
+2. 下载 [`STA-06-veterans_core.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-06-veterans_core.zip) 解压覆盖至 `left4dead2/`。
 3. 在 `cfg/server.cfg` 中填写你自己在 `https://steamcommunity.com/dev/apikey` 申请的密钥：
    ```cfg
    l4d2_playtime_apikey "在此填入你的32位SteamWebAPIKey"

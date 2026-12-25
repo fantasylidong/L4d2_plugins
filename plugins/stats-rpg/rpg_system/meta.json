@@ -42,7 +42,7 @@
   "optional_extensions": [
     "SRV-01 (anne_db)",
     "STA-01 (l4d_stats)",
-    "STA-05 (hextags_lite / hextags)",
+    "STA-05 (hextags_lite)",
     "FUN-02 (l4d_hats)",
     "FUN-05 (l4d_random_beam_item)"
   ],

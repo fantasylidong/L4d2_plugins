@@ -1,4 +1,4 @@
-# [GP-18] 玩家个人射击后坐力与受击视角去抖开关 (`punch_angle`)
+# [GP-15] 玩家个人射击后坐力与受击视角去抖开关 (`punch_angle`)
 
 > 一句话定位：允许每位玩家通过 !recoil / !punch 独立开关开火垂直上跳与受击屏幕视角抖动，自动软适配 RPG 数据库或本地 Cookie 持久化。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `GP-18` |
+| **插件编号** | `GP-15` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/punch_angle`） |
 | **当前版本** | `1.4.1` |
 | **作者 / 来源** | sorallll, blueblur, morzlee · 双模持久化定制版（`#undef REQUIRE_PLUGIN` 可选联动 `rpg`，无库自动降级 Cookie） |
@@ -18,7 +18,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-18-punch_angle.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-18-punch_angle.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含标准目录层级、配套依赖文件与构建信息，解压覆盖至 `left4dead2/` 即可） | [`GP-15-punch_angle.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-15-punch_angle.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`punch_angle.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/punch_angle/punch_angle.smx) |
 | **插件源码 (`.sp` Raw)** | 源码审阅与二次开发 | [`punch_angle.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/punch_angle/punch_angle.sp) |
 | **配套签名文件 (`gamedata` Raw)** | 必装，放入 `addons/sourcemod/gamedata/` | [`punch_angle.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/punch_angle.txt) |
@@ -31,7 +31,7 @@
 
 ## 安装方法
 
-1. **推荐方式（完整包覆盖）**：下载上方 [`GP-18-punch_angle.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-18-punch_angle.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
+1. **推荐方式（完整包覆盖）**：下载上方 [`GP-15-punch_angle.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-15-punch_angle.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/{plugins,gamedata,translations}` 排布）。
 2. **单文件热更方式**：将 [`punch_angle.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/punch_angle/punch_angle.smx) 放入 `left4dead2/addons/sourcemod/plugins/`（若上方列有配套 `gamedata` 或 `translations`，请确保对应目录已存在该文件）。
 3. 重启服务器或在服务端控制台执行 `sm plugins load punch_angle` 即可生效。
 

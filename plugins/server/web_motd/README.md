@@ -12,7 +12,7 @@
 | **作者 / 来源** | 东 (fantasylidong) · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外强依赖（纯 SourceMod 原生运行） |
-| **可选协同模块** | `veterans_core (STA-07)`、`SRV-05`、`STA-07` |
+| **可选协同模块** | `veterans_core (STA-06)`、`SRV-05`、`STA-06` |
 
 ## 直接下载（双轨直链）
 

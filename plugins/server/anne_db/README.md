@@ -12,7 +12,7 @@
 | **作者 / 来源** | morzlee · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `dbi.mysql (SourceMod Built-in)` |
-| **可选协同模块** | `SRV-07`、`SRV-32`、`SRV-34`、`SRV-35`、`SRV-38`、`STA-01`、`STA-03` |
+| **可选协同模块** | `SRV-07`、`SRV-30`、`SRV-32`、`SRV-33`、`SRV-35`、`STA-01`、`STA-03` |
 
 ## 直接下载（双轨直链）
 

@@ -1,5 +1,5 @@
 {
-  "id": "STA-07",
+  "id": "STA-06",
   "slug": "veterans_core",
   "name_cn": "Veterans 玩家游戏时长查询核心 (ripext 版)",
   "name_en": "Veterans Playtime Query Core (ripext)",
@@ -37,11 +37,10 @@
   ],
   "optional_extensions": [
     "STA-01 (l4d_stats)",
-    "STA-08 (veterans_gatekeeper)"
+    "STA-07 (veterans_gatekeeper)"
   ],
   "related_items": [
     "STA-01",
-    "STA-08",
-    "STA-09"
+    "STA-07"
   ]
 }

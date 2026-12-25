@@ -27,7 +27,7 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-18..26` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
+> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列（`AI-02..09`）**，需搭配 [`EXT-04` (`actions`)](../../../extensions/actions/README.md) 并推荐同装 [`EXT-02` (`anne_nextbot`)](../../../extensions/anne_nextbot/README.md)；若服务器不便安装自定义 C++ `actions` 扩展，可改用纯 SourcePawn 轻量总控 [`AI-18` (`hardsi_core_2`)](../hardsi_core_2/README.md)（**切勿将 3.0 状态机系列与 `AI-18` 同时加载**）。
 
 - **跨兵种协同态势共享**：通过 `anne_ai_blackboard` 插件库向 Tank、Charger、Boomer、Spitter、Smoker、Hunter、Jockey 暴露统一的战术黑板 Native，共享当前被胆汁覆盖目标、被控生还者、地面燃烧瓶/火区坐标与冲锋集火窗口。
 - **100% 软依赖可选设计**：所有 Actions 3.0 单兵种 AI 插件均以 `#undef REQUIRE_PLUGIN` / `MarkNativeAsOptional` 方式接入本黑板——加载本插件即激活多特战术联动，不加载时各兵种 AI 亦可完全独立运行。

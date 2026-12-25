@@ -12,7 +12,7 @@
 | **作者 / 来源** | 东 (`fantasylidong`) · 原创解耦模块 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `clientprefs`（SourceMod 官方自带本地 Cookie 存储） |
-| **可选桥接对象** | [`STA-05` (`hextags_lite`)](../hextags_lite/README.md) 或 [`STA-06` (`hextags`)](../hextags/README.md) · [`STA-01` (`l4d_stats`)](../l4d_stats/README.md) · `l4d_hats` · [`SRV-01` (`anne_db`)](../../server/anne_db/README.md) |
+| **可选桥接对象** | [`STA-05` (`hextags_lite`)](../hextags_lite/README.md) · [`STA-01` (`l4d_stats`)](../l4d_stats/README.md) · `l4d_hats` · [`SRV-01` (`anne_db`)](../../server/anne_db/README.md) |
 
 ## 直接下载
 
@@ -32,7 +32,7 @@
 
 ## 安装方法
 
-1. 确保服务器已安装 [`STA-05` (`hextags_lite`)](../hextags_lite/README.md) 或 [`STA-06` (`hextags`)](../hextags/README.md) 以渲染聊天和计分板称号。
+1. 确保服务器已安装 [`STA-05` (`hextags_lite`)](../hextags_lite/README.md)（或兼容 `hextags` Native 的称号插件）以渲染聊天和计分板称号。
 2. 下载 [`STA-04-rpg_cosmetics_tags.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-04-rpg_cosmetics_tags.zip) 解压至 `left4dead2/`，执行 `sm plugins load rpg_cosmetics_tags`。
 
 ## 核心参数与指令（ConVars & Commands）

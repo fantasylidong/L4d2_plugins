@@ -8,7 +8,7 @@
   "version": "2.0",
   "author": "def075, Caibiii, 夜羽真白, 东 (fantasylidong)",
   "origin": "self-authored",
-  "summary": "纯 SourcePawn 实现的 HardSI 2.0 特感增强总控（零 C++ actions 扩展依赖），负责全局特感攻击反应加速、爬梯/贴地突袭与各 2.0/Classic 分兵种协同。",
+  "summary": "纯 SourcePawn 实现的 HardSI 2.0 轻量特感增强核心（零 C++ actions 扩展依赖），负责全局特感攻击反应加速、爬梯/贴地突袭与基础特感行为增强。",
   "platform": "smx-cross-platform",
   "compiler": "spcomp64 1.12.0.7263",
   "sm_min_version": "1.12.0",
@@ -29,13 +29,7 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "AI-19",
-    "AI-20",
-    "AI-21",
-    "AI-22",
-    "AI-23",
-    "AI-24",
-    "AI-25",
-    "AI-26"
+    "AI-01",
+    "AI-16"
   ]
 }

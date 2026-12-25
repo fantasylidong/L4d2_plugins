@@ -1,4 +1,4 @@
-# [AI-31] 生还者倒地自动刷新妹子 (Witch on Incap) (`witch_on_incap`)
+# [AI-19] 生还者倒地自动刷新妹子 (Witch on Incap) (`witch_on_incap`)
 
 > **定位**：每当有生还者倒地时自动在附近生成一只 Witch 并全服多语言播报，修复旧版 IncapSpwanWitch 重复生成与硬编码报错缺陷。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `AI-31` |
+| **插件编号** | `AI-19` |
 | **所属分类** | 特感 AI 与导演刷特（`plugins/ai-spawn/witch_on_incap`） |
 | **当前版本** | `1.1` |
 | **作者 / 来源** | epilimic, morzlee (多语言修复版) · 社区二改与深度适配 |
@@ -19,7 +19,7 @@
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-31-witch_on_incap.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-31-witch_on_incap.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好插件及配套 GameData/翻译/配置，直接解压覆盖至 `left4dead2/`） | [`AI-19-witch_on_incap.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-19-witch_on_incap.zip) |
 | **预编译二进制 (`witch_on_incap.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`witch_on_incap.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/witch_on_incap/witch_on_incap.smx) |
 | **插件源码 (`witch_on_incap.sp`)** | 代码审阅或二次开发 | [`witch_on_incap.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/ai-spawn/witch_on_incap/witch_on_incap.sp) |
 | **配套翻译文件 (`witch_on_incap.phrases.txt`)** | 放入 `addons/sourcemod/translations/`（完整多语种见 `.zip` 包） | [`witch_on_incap.phrases.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/translations/witch_on_incap.phrases.txt) |
@@ -32,7 +32,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`AI-31-witch_on_incap.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-31-witch_on_incap.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
+1. **完整包一键安装（推荐）**：下载 [`AI-19-witch_on_incap.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/AI-19-witch_on_incap.zip)，解压直接覆盖至服务端 `left4dead2/` 目录（自动就位 `plugins/`、`gamedata/`、`translations/` 等全部关联文件）。
 2. **单文件手动安装**：将 `witch_on_incap.smx` 放入 `left4dead2/addons/sourcemod/plugins/`，并按上方下载表同步放入配套的 `gamedata` / `translations` / 配置文件。
 3. **加载生效**：重启服务端或通过控制台执行 `sm plugins load witch_on_incap`。
 

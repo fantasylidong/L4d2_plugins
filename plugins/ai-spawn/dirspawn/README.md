@@ -13,7 +13,7 @@
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)`、`sourcescramble (启用 dirspawn_unlock_maxspecial 解锁战役 3 特上限时必需)` |
 | **可选加速 / 协同** | 无 |
-| **关联模块** | `AI-01` · `GP-13` |
+| **关联模块** | `AI-01` · `GP-11` |
 
 ## 直接下载（双轨直链）
 
@@ -27,10 +27,10 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **3.0 有向路网刷特与全局协同层**，可同时驱动 Actions 3.0 状态机 AI（`AI-03..09`）或 HardSI 2.0/Classic 轻量 AI（`AI-18..26`）。
+> **体系选型指引**：属于 **3.0 有向路网刷特与全局协同层**，可同时驱动 Actions 3.0 状态机特感 AI（`AI-03..09`）或纯 SourcePawn 轻量特感总控 [`AI-18` (`hardsi_core_2`)](../hardsi_core_2/README.md)。
 
 - **战役 / 写实模式最佳拍档**：与药役强压定时刷特的 `AI-01 (infected_control)` 不同，`dirspawn` 保留 Valve 导演系统（AIDirector）的高潮/缓和自然节奏，同时通过 `infected_control.txt` 中的 `CDirector::GetMaxPlayerZombies` 补丁突破战役模式最多 3 只特感的引擎死锁。
-- **与动态备弹插件无缝配合**：可搭配 `GP-13 (dynamic_ammo)` 按特感强度自动缩放战役弹药补给。
+- **与动态备弹插件无缝配合**：可搭配 `GP-11 (dynamic_ammo)` 按特感强度自动缩放战役弹药补给。
 
 ## 安装方法
 

@@ -1,4 +1,4 @@
-# [SRV-28] 旁观与战役分级带宽降频控制器 (`specrates`)
+# [SRV-26] 旁观与战役分级带宽降频控制器 (`specrates`)
 
 > **定位**：面向 L4D2 高 Tick（100Tick / 128Tick）多特合作与药役对抗服的每客户端带宽与更新率分级治理插件，支持按旁观人数、中转入口与玩家积分自动分档调节 `rate` / `cl_cmdrate` / `cl_updaterate` 及战役 `nb_update_frequency`。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `SRV-28` |
+| **插件编号** | `SRV-26` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/specrates`） |
 | **当前版本** | `2.0.3`（源码构建标识 `2.0.3-coop-bandwidth-relay`） |
 | **作者 / 来源** | Visor, lechuga, 东 (`merge`), `morzlee` · 社区经典深度融合增强 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无第三方扩展硬依赖（仅使用 SourceMod 官方标准库与 `sdktools`） |
 | **可选协同依赖** | `STA-01` (`l4d_stats` 玩家积分分级提频) · `confoglcompmod`（可选对抗框架，竞技模式识别） · `caster_system`（解说员免降频） |
-| **关联模块** | [`SRV-29` (`spec_listener`)](../spec_listener/README.md) · [`SRV-30` (`spec_target_memory`)](../spec_target_memory/README.md) |
+| **关联模块** | [`SRV-27` (`spec_listener`)](../spec_listener/README.md) · [`SRV-28` (`spec_target_memory`)](../spec_target_memory/README.md) |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx`、公共 `.inc` 与 6 语种翻译文件，解压覆盖至 `left4dead2/`） | [`SRV-28-specrates.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-28-specrates.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx`、公共 `.inc` 与 6 语种翻译文件，解压覆盖至 `left4dead2/`） | [`SRV-26-specrates.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-26-specrates.zip) |
 | **预编译二进制 (`specrates.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`specrates.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/specrates/specrates.smx) |
 | **插件源码 (`specrates.sp`)** | 代码审阅或二次开发 | [`specrates.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/specrates/specrates.sp) |
 | **公共头文件 (`specrates.inc`)** | 供其他插件调用 `SetStatusRates` / `GetStatusRates` Native | [`specrates.inc`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/include/specrates.inc) |
@@ -42,7 +42,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`SRV-28-specrates.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-28-specrates.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. **完整包一键安装（推荐）**：下载 [`SRV-26-specrates.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-26-specrates.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. **单文件手动安装**：
    - 将 `specrates.smx` 放入 `left4dead2/addons/sourcemod/plugins/`。
    - 将 `translations/` 下的 `specrates.phrases.txt`（及 `chi/`、`zho/`、`jp/`、`ko/`、`vi/` 子目录同名文件）放入 `left4dead2/addons/sourcemod/translations/`。

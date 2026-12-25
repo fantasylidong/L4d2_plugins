@@ -47,7 +47,7 @@
 | `!ammo` / `!pill` | 快速补充弹药 / 购买止痛药 |
 | `!pen` / `!chr` / `!pum` | 快速随机单喷 / 二代铁喷 / 一代木喷 |
 | `!smg` / `!uzi` / `!mp5` | 快速购买消音 SMG / Uzi / MP5 |
-| `!setch` / `!unsetch` / `!applytags` | 设置 / 清除 / 重新佩戴自定义称号（需加载 `hextags` 或 `hextags_lite`） |
+| `!setch` / `!unsetch` / `!applytags` | 设置 / 清除 / 重新佩戴自定义称号（需加载 [`STA-05` (`hextags_lite`)](../hextags_lite/README.md)） |
 | `sm_rpginfo` / `sm_rpgglowdebug` | *(Root 管理员)* 查看玩家 RPG 持久化数据与轮廓排名权限诊断信息 |
 
 ### 配置参数（ConVars）

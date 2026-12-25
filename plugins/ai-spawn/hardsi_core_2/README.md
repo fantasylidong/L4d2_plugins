@@ -1,6 +1,6 @@
 # [AI-18] HardSI 2.0 轻量特感 AI 总控与突袭连跳核心 (`hardsi_core_2`)
 
-> **定位**：纯 SourcePawn 实现的 HardSI 2.0 特感增强总控（零 C++ actions 扩展依赖），负责全局特感攻击反应加速、爬梯/贴地突袭与各 2.0/Classic 分兵种协同。
+> **定位**：纯 SourcePawn 实现的 HardSI 2.0 轻量特感增强核心（零 C++ actions 扩展依赖），负责全局特感攻击反应加速、爬梯/贴地突袭与基础特感行为增强。
 
 ## 元数据与编译信息
 
@@ -13,7 +13,7 @@
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
 | **可选加速 / 协同** | 无 |
-| **关联模块** | `AI-19` · `AI-20` · `AI-21` · `AI-22` · `AI-23` · `AI-24` · `AI-25` · `AI-26` |
+| **关联模块** | [`AI-01` (`infected_control`)](../infected_control/README.md) · [`AI-16` (`dirspawn`)](../dirspawn/README.md) |
 
 ## 直接下载（双轨直链）
 
@@ -25,10 +25,10 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **HardSI 2.0 / Classic 纯 SourcePawn 轻量特感 AI 系列**：**零自定义 C++ `actions`/`anne_nextbot` 扩展依赖**，仅需 `left4dhooks` 即可在任何 Linux / Windows 服运行（**同一兵种切勿与 `AI-03..09` 3.0 系列同时加载**）。
+> **体系选型指引**：属于 **纯 SourcePawn 轻量特感 AI 增强核心（`AI-18`）**：**零自定义 C++ `actions` / `anne_nextbot` 扩展依赖**，仅需 `left4dhooks` 即可在任何 Linux / Windows 服运行（**若已启用 `AI-03..09` Actions 3.0 状态机特感 AI 系列，请勿重复加载本插件**）。
 
 - **零自定义 C++ 扩展门槛**：仅需标准 `SourceMod 1.12` + `left4dhooks` 即可在任何 Linux / Windows 虚拟主机或轻量租用服直接运行，无需安装 `actions` 或 `anne_nextbot` 原生扩展。
-- **自由混搭选装**：作为 **HardSI 2.0 / Classic 轻量体系 (`AI-18..26`)** 的总控模块，可与该系列任意单兵种插件组合使用（注意：同一兵种请勿与 `AI-03..09` 3.0 状态机版重复加载）。
+- **刷特与个体 AI 解耦搭配**：作为纯 SourcePawn 轻量全局特感增强核心（`AI-18`），可直接搭配 [`AI-01` (`infected_control`)](../infected_control/README.md) 或 [`AI-16` (`dirspawn`)](../dirspawn/README.md) 等刷特控制器使用（注意：请勿与 `AI-03..09` Actions 3.0 状态机特感 AI 系列同时启用）。
 
 ## 安装方法
 

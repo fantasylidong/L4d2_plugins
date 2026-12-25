@@ -1,4 +1,4 @@
-# [STA-12] 动态 EMS 脚本路程与击杀信息流 HUD (`scripted_hud`)
+# [STA-10] 动态 EMS 脚本路程与击杀信息流 HUD (`scripted_hud`)
 
 > 一句话定位：深度定制版 L4D2 屏幕顶部路程/Tank-Witch 百分比、服务器模式参数条与右上角 CS 风格实时击杀播报流（Kill Feed）一体化 HUD 系统。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `STA-12` |
+| **插件编号** | `STA-10` |
 | **所属分类** | 积分统计、RPG 商店与称号 HUD（`plugins/stats-rpg/scripted_hud`） |
 | **当前版本** | `1.7.1` |
 | **作者 / 来源** | `Mart`（原作者）, 东 / `morzlee`（深度重构个人 HUD 定制、多语言切换与 CS 击杀流） |
@@ -18,7 +18,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx`、必装 `l4d2_ems_hud_sig.txt`、6 语种翻译与 `.inc`） | [`STA-12-scripted_hud.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-12-scripted_hud.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx`、必装 `l4d2_ems_hud_sig.txt`、6 语种翻译与 `.inc`） | [`STA-10-scripted_hud.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-10-scripted_hud.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件放入 `addons/sourcemod/plugins/` | [`l4d2_scripted_hud.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/scripted_hud/l4d2_scripted_hud.smx) |
 | **配套 GameData (`.txt` Raw)** | **必装**，放入 `addons/sourcemod/gamedata/` | [`l4d2_ems_hud_sig.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/l4d2_ems_hud_sig.txt) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发（内部子头文件位于 `include/`） | [`l4d2_scripted_hud.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/stats-rpg/scripted_hud/l4d2_scripted_hud.sp) |
@@ -33,7 +33,7 @@
 ## 安装方法
 
 1. 确保服务器已安装 `left4dhooks` 与 `sourcescramble` 扩展（Linux 服强烈推荐同时安装 `sendproxy` 扩展）。
-2. 下载 [`STA-12-scripted_hud.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-12-scripted_hud.zip) 解压覆盖至 `left4dead2/` 目录（切勿遗漏 `addons/sourcemod/gamedata/l4d2_ems_hud_sig.txt`）。
+2. 下载 [`STA-10-scripted_hud.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/STA-10-scripted_hud.zip) 解压覆盖至 `left4dead2/` 目录（切勿遗漏 `addons/sourcemod/gamedata/l4d2_ems_hud_sig.txt`）。
 3. 执行 `sm plugins load l4d2_scripted_hud`。
 
 ## 核心参数与指令（ConVars & Commands）

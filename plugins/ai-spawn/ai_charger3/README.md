@@ -13,7 +13,7 @@
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `EXT-04 (actions >= 3.7.6-anne.2)`、`left4dhooks (dhooks)` |
 | **可选加速 / 协同** | `EXT-02 (anne_nextbot >= 1.4.1)` |
-| **关联模块** | `EXT-02` · `EXT-04` · `AI-02` · `AI-21` |
+| **关联模块** | `EXT-02` · `EXT-04` · `AI-02` |
 
 ## 直接下载（双轨直链）
 
@@ -26,10 +26,10 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列**（需搭配 [`EXT-04 actions`](../../../extensions/actions/README.md)，推荐同装 [`EXT-02 anne_nextbot`](../../../extensions/anne_nextbot/README.md)）；若服务器不安装自定义 C++ `actions` 扩展，请改选 `AI-18..26` 轻量纯 SourcePawn 系列（**同一兵种切勿 3.0 与 2.0 同时加载**）。
+> **体系选型指引**：属于 **Actions 3.0 NextBot 状态机特感 AI 系列（`AI-02..09`）**，需搭配 [`EXT-04` (`actions`)](../../../extensions/actions/README.md) 并推荐同装 [`EXT-02` (`anne_nextbot`)](../../../extensions/anne_nextbot/README.md)；若服务器不便安装自定义 C++ `actions` 扩展，可改用纯 SourcePawn 轻量总控 [`AI-18` (`hardsi_core_2`)](../hardsi_core_2/README.md)（**切勿将 3.0 状态机系列与 `AI-18` 同时加载**）。
 
 - **四阶段显式状态机（`state/*.inc`）**：将 Charger 行为拆解为 `state_approach.inc`（掩体推进与路径连跳）、`state_bait.inc`（准星注视规避与近战博弈晃点）、`state_locked.inc`（目标移速外推锁定与冲锋阻挡预检 `IsChargeBlocked`）和 `state_charging.inc`（空中冲锋与转向修正）。
-- **自包含源码结构**：所有配套运动学与视线防抖头文件均随目录打包，单插件独立编译零跨目录私有引用；无 `actions` 扩展环境可选用 [`AI-21 ai_charger_2`](../ai_charger_2/README.md)。
+- **自包含源码结构**：所有配套运动学与视线防抖头文件均随目录打包，单插件独立编译零跨目录私有引用，同时向下兼容旧版 ConVar 配置平滑迁移。
 
 ## 安装方法
 

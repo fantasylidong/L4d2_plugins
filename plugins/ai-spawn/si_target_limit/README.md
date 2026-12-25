@@ -26,7 +26,7 @@
 
 ## 核心功能与模块化选型说明
 
-> **体系选型指引**：属于 **3.0 有向路网刷特与全局协同层**，可同时驱动 Actions 3.0 状态机 AI（`AI-03..09`）或 HardSI 2.0/Classic 轻量 AI（`AI-18..26`）。
+> **体系选型指引**：属于 **3.0 有向路网刷特与全局协同层**，可同时驱动 Actions 3.0 状态机特感 AI（`AI-03..09`）或纯 SourcePawn 轻量特感总控 [`AI-18` (`hardsi_core_2`)](../hardsi_core_2/README.md)。
 
 - **多特分流核心保护（修复旧仓损坏版本）**：本版本为 `CompetitiveWithAnne` 现行 `2.1` 稳定版，彻底修复早期旧仓库中孤立备份的句柄与越界问题。
 - **跨插件 Native 联动**：对外暴露 `si_target_limit.inc` 接口，与 `AI-01 (infected_control)` 的 `AnneSpawn_NavCandidatesCollectTeamEx` 满员目标排除及 `AI-10 (l4d_target_override)` 选靶重定向无缝配合。

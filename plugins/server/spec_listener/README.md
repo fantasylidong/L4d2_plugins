@@ -1,4 +1,4 @@
-# [SRV-29] 旁观者全队语音监听面板 (`spec_listener`)
+# [SRV-27] 旁观者全队语音监听面板 (`spec_listener`)
 
 > **定位**：允许处于旁观者（Spectator）阵营的玩家在关闭全局语音（`sv_alltalk 0`）的竞技对抗或多特房间中自由开关收听生还者与特感双方的队内语音，支持跨会话 Cookie 记忆。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `SRV-29` |
+| **插件编号** | `SRV-27` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/spec_listener`） |
 | **当前版本** | `3.0` |
 | **作者 / 来源** | waertf, bear, bman, lechuga · 社区适配版 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `clientprefs`（SourceMod 官方内置 Client Cookies 扩展） |
 | **可选协同依赖** | `readyup`（打开监听菜单时自动临时隐藏准备面板，关闭后自动恢复） · `pause`（暂停期间面板自动避让） |
-| **关联模块** | [`SRV-28` (`specrates`)](../specrates/README.md) · [`SRV-30` (`spec_target_memory`)](../spec_target_memory/README.md) |
+| **关联模块** | [`SRV-26` (`specrates`)](../specrates/README.md) · [`SRV-28` (`spec_target_memory`)](../spec_target_memory/README.md) |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx` 与 6 语种翻译文件，解压覆盖至 `left4dead2/`） | [`SRV-29-spec_listener.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-29-spec_listener.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx` 与 6 语种翻译文件，解压覆盖至 `left4dead2/`） | [`SRV-27-spec_listener.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-27-spec_listener.zip) |
 | **预编译二进制 (`SpecListener.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`SpecListener.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/spec_listener/SpecListener.smx) |
 | **插件源码 (`SpecListener.sp`)** | 代码审阅或二次开发 | [`SpecListener.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/spec_listener/SpecListener.sp) |
 | **多语言翻译 (`SpecListener.phrases.txt`)** | 基础翻译文件（完整 `chi/zho/jp/ko/vi` 多语种见 `.zip` 包） | [`SpecListener.phrases.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/translations/SpecListener.phrases.txt) |
@@ -36,7 +36,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`SRV-29-spec_listener.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-29-spec_listener.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. **完整包一键安装（推荐）**：下载 [`SRV-27-spec_listener.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-27-spec_listener.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. **单文件手动安装**：
    - 将 `SpecListener.smx` 放入 `left4dead2/addons/sourcemod/plugins/`。
    - 将 `translations/` 下的 `SpecListener.phrases.txt`（含 `chi/`、`zho/`、`jp/`、`ko/`、`vi/` 子目录）放入 `left4dead2/addons/sourcemod/translations/`。

@@ -1,5 +1,5 @@
 {
-  "id": "SRV-19",
+  "id": "SRV-18",
   "slug": "restrict_gamemode",
   "name_cn": "游戏模式黑白名单与难度锁定",
   "name_en": "Restricted Game Modes & Difficulty Lock",

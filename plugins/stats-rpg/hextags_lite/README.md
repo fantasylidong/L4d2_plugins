@@ -13,7 +13,7 @@
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `clientprefs`（SourceMod 内置） |
 | **可选联动** | [`STA-01` (`l4d_stats`)](../l4d_stats/README.md)（`#积分段位` 与 `{score}` 变量） · [`STA-03` (`rpg_system`)](../rpg_system/README.md) · [`STA-04` (`rpg_cosmetics_tags`)](../rpg_cosmetics_tags/README.md) |
-| **互斥提示** | 与完整版 [`STA-06` (`hextags`)](../hextags/README.md) 同注册 `"hextags"` 库，**请只启用其中一个（强烈推荐大多数服务器使用本 Lite 版）** |
+| **互斥提示** | 注册标准 `"hextags"` 插件库，若服务器曾安装社区原版 `hextags.smx` 请先移除，**切勿同时加载两套称号主插件** |
 
 ## 直接下载
 

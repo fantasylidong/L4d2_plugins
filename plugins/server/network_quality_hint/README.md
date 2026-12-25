@@ -1,4 +1,4 @@
-# [SRV-31] 玩家网络质量秒级采样提示与可选遥测上报 (`network_quality_hint`)
+# [SRV-29] 玩家网络质量秒级采样提示与可选遥测上报 (`network_quality_hint`)
 
 > **定位**：针对多特尸潮与大快照场景突发卡顿漏检问题设计的 1 秒滑动窗口网络质量监测插件：为玩家提供 `!net` / `!ping` / `!loss` 自助诊断与连续异常提醒，并支持**默认关闭、需显式配置**的可选 SteamWorks HTTP 质量摘要上报。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `SRV-31` |
+| **插件编号** | `SRV-29` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/network_quality_hint`） |
 | **当前版本** | `1.1.7` |
 | **作者 / 来源** | 东 (fantasylidong) · 原创自研（已做公开发布脱敏与默认零上报改造） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `SteamWorks`（编译期头文件绑定；运行期本地聊天检测不强依赖 HTTP，仅在手动启用遥测上报时调用 `SteamWorks_CreateHTTPRequest`） |
 | **可选协同依赖** | 自建 Web 线路列表页与连接质量接收 API（完全可选，默认均为空） |
-| **关联模块** | [`SRV-28` (`specrates`)](../specrates/README.md) |
+| **关联模块** | [`SRV-26` (`specrates`)](../specrates/README.md) |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx`、脱敏配置模板与 6 语种翻译文件，解压覆盖至 `left4dead2/`） | [`SRV-31-network_quality_hint.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-31-network_quality_hint.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含预编译 `.smx`、脱敏配置模板与 6 语种翻译文件，解压覆盖至 `left4dead2/`） | [`SRV-29-network_quality_hint.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-29-network_quality_hint.zip) |
 | **预编译二进制 (`network_quality_hint.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`network_quality_hint.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/network_quality_hint/network_quality_hint.smx) |
 | **插件源码 (`network_quality_hint.sp`)** | 代码审阅或二次开发 | [`network_quality_hint.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/network_quality_hint/network_quality_hint.sp) |
 | **配置模板 (`network_quality_hint.cfg.example`)** | 参考配置（放入 `cfg/sourcemod/network_quality_hint.cfg`） | [`network_quality_hint.cfg.example`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/configs/cfg_sourcemod/network_quality_hint.cfg.example) |
@@ -40,7 +40,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`SRV-31-network_quality_hint.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-31-network_quality_hint.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. **完整包一键安装（推荐）**：下载 [`SRV-29-network_quality_hint.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-29-network_quality_hint.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. **可选自定义配置**：首次加载会自动生成 `cfg/sourcemod/network_quality_hint.cfg`（亦可复制 `network_quality_hint.cfg.example` 重命名修改），按服务器线路情况调整 `nqh_ping_limit`、`nqh_loss_limit` 与 `nqh_choke_limit`。
 3. **加载生效**：重启服务器或执行 `sm plugins load network_quality_hint`。
 

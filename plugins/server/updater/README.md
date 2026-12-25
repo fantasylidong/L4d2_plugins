@@ -1,4 +1,4 @@
-# [SRV-36] SteamWorks 插件在线热更新核心与多源清单加载器 (`updater`)
+# [SRV-34] SteamWorks 插件在线热更新核心与多源清单加载器 (`updater`)
 
 > **定位**：包含 **版本缓存持久化增强版 `updater.smx`** 与 **脱敏配置驱动的多源自动订阅加载器 `autoupdate.smx`** 的双插件套件，彻底替代旧版硬编码域名的多份 `autoupdate_*.sp`，默认零外部请求。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `SRV-36` |
+| **插件编号** | `SRV-34` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/updater`） |
 | **当前版本** | `1.3.4-anne.1`（`updater.smx` `1.3.4-anne.1` + `autoupdate.smx` `1.1.0`） |
 | **作者 / 来源** | GoD-Tony, Tk (`/id/Teamkiller324`), 东 (`fantasylidong`), `AnneHappy` · 深度重构与脱敏合一版 |
@@ -19,7 +19,7 @@
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含 `updater.smx` + `autoupdate.smx`、公共 `updater.inc` 与多源配置模板，解压覆盖至 `left4dead2/`） | [`SRV-36-updater.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-36-updater.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含 `updater.smx` + `autoupdate.smx`、公共 `updater.inc` 与多源配置模板，解压覆盖至 `left4dead2/`） | [`SRV-34-updater.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-34-updater.zip) |
 | **热更核心二进制 (`updater.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`updater.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/updater/updater.smx) |
 | **多源订阅器二进制 (`autoupdate.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`autoupdate.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/updater/autoupdate.smx) |
 | **热更核心源码 (`updater.sp`)** | 核心框架入口源码（子模块位于同目录 `updater/*.sp`） | [`updater.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/updater/updater.sp) |
@@ -41,7 +41,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`SRV-36-updater.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-36-updater.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. **完整包一键安装（推荐）**：下载 [`SRV-34-updater.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-34-updater.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. **按需配置自建更新源**（若仅作为被动库供其他自带更新源的插件调用，只需启用 `updater.smx`，无需开启 `autoupdate`）：
    - 在 `cfg/sourcemod/autoupdate.cfg` 中设置 `sm_autoupdate_enable "1"`。
    - 单源场景可直接填写 `sm_autoupdate_url "https://your-domain.example/updater_manifest.txt"`；多源场景可将 `addons/sourcemod/configs/autoupdate_urls.txt.example` 复制为 `autoupdate_urls.txt` 并每行填入一个清单 URL。
