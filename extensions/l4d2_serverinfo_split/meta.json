@@ -1,0 +1,30 @@
+{
+  "id": "EXT-02",
+  "slug": "l4d2_serverinfo_split",
+  "name_cn": "SendServerInfo 字符串表分片防炸服拓展",
+  "name_en": "L4D2 SendServerInfo Baseline Split Extension",
+  "category": "extensions",
+  "type": "extension",
+  "version": "1.0.0",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "在 CBaseClient::SendServerInfo 序列化网络字符串表基线即将突破 228KB NET_MAX_PAYLOAD 前自动分片刷入 CNetChan 可靠流，彻底根治大型三方图 Scenes 字符串表基线溢出炸服。",
+  "platform": "native-ext-dual-x86",
+  "compiler": "Clang 22 (Linux x86 -fPIC -gdwarf-4 -static-libgcc) / MSVC (Windows x86) | AMBuild + SM SDK 1.12 (API v8)",
+  "sm_min_version": "1.12.0",
+  "binaries": {
+    "linux": "bin/l4d2_serverinfo_split.ext.2.l4d2.so",
+    "windows": "bin/l4d2_serverinfo_split.ext.2.l4d2.dll",
+    "autoload": "l4d2_serverinfo_split.autoload"
+  },
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_serverinfo_split.games.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "Metamod:Source >= 1.12",
+    "SourceMod >= 1.12"
+  ]
+}

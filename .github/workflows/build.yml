@@ -36,11 +36,22 @@ jobs:
         env:
           INPUT_REBUILD_EXT: ${{ inputs.rebuild_extensions }}
         run: |
-          if ! compgen -G "extensions/*/AMBuilder" > /dev/null; then
+          shopt -s nullglob
+          amb_files=(extensions/*/AMBuilder anne-ai/extensions/*/AMBuilder)
+          missing_bin=false
+          for amb in "${amb_files[@]}"; do
+            ext_dir="$(dirname "$amb")"
+            ext="$(basename "$ext_dir")"
+            if [ ! -f "$ext_dir/bin/${ext}.ext.2.l4d2.so" ] || [ ! -f "$ext_dir/bin/${ext}.ext.2.l4d2.dll" ]; then
+              missing_bin=true
+              break
+            fi
+          done
+          if [ "${#amb_files[@]}" -eq 0 ]; then
             echo "rebuild_ext=false" >> "$GITHUB_OUTPUT"
-          elif [ "${INPUT_REBUILD_EXT:-false}" = "true" ]; then
+          elif [ "${INPUT_REBUILD_EXT:-false}" = "true" ] || [ "$missing_bin" = "true" ]; then
             echo "rebuild_ext=true" >> "$GITHUB_OUTPUT"
-          elif git rev-parse HEAD~1 >/dev/null 2>&1 && git diff --name-only HEAD~1 HEAD | grep -Eq '^extensions/.+\.(cpp|h|rc)$|^extensions/.+/AMBuilder$'; then
+          elif git rev-parse HEAD~1 >/dev/null 2>&1 && git diff --name-only HEAD~1 HEAD | grep -Eq '^(anne-ai/)?extensions/.+\.(cpp|h|rc)$|^(anne-ai/)?extensions/.+/AMBuilder$'; then
             echo "rebuild_ext=true" >> "$GITHUB_OUTPUT"
           else
             echo "rebuild_ext=false" >> "$GITHUB_OUTPUT"
@@ -85,21 +96,29 @@ jobs:
           git -C "$RUNNER_TEMP/sourcemod" submodule update --init --recursive --depth 1
           grep -Eq '^[[:space:]]*#define[[:space:]]+SMINTERFACE_EXTENSIONAPI_VERSION[[:space:]]+8[[:space:]]*$' \
             "$RUNNER_TEMP/sourcemod/public/IExtensionSys.h"
-          mkdir -p "$RUNNER_TEMP/dependencies/sourcemod"
-          cd "$RUNNER_TEMP/dependencies"
-          "$RUNNER_TEMP/sourcemod/tools/checkout-deps.sh" -m -s l4d2
+          mkdir -p "$RUNNER_TEMP/dependencies"
+          git clone --depth 1 --recurse-submodules --shallow-submodules -b 1.12-dev \
+            https://github.com/alliedmodders/metamod-source "$RUNNER_TEMP/dependencies/mmsource-1.12"
+          git clone --depth 1 --recurse-submodules --shallow-submodules -b l4d2 \
+            https://github.com/alliedmodders/hl2sdk "$RUNNER_TEMP/dependencies/hl2sdk-l4d2"
       - name: Configure & Build x86 Native Extensions
         shell: bash
         env:
           EXT_SUFFIX: "${{ matrix.suffix }}"
         run: |
           set -euo pipefail
+          shopt -s nullglob
           py_bin="$(command -v python3 || command -v python)"
           ext_names=()
-          for amb in extensions/*/AMBuilder; do
-            ext="$(basename "$(dirname "$amb")")"
+          for amb in extensions/*/AMBuilder anne-ai/extensions/*/AMBuilder; do
+            ext_dir="$(dirname "$amb")"
+            ext="$(basename "$ext_dir")"
+            if [ -e "$RUNNER_TEMP/sourcemod/extensions/$ext" ]; then
+              echo "Duplicate extension slug across extensions/ and anne-ai/extensions/: $ext" >&2
+              exit 1
+            fi
             ext_names+=("$ext")
-            cp -R "extensions/$ext" "$RUNNER_TEMP/sourcemod/extensions/$ext"
+            cp -R "$ext_dir" "$RUNNER_TEMP/sourcemod/extensions/$ext"
           done
           "$py_bin" - "$RUNNER_TEMP/sourcemod/AMBuildScript" "${ext_names[@]}" <<'PY'
           import sys
@@ -147,11 +166,14 @@ jobs:
       - name: Overlay freshly built extension binaries
         if: needs.build-native-extensions.result == 'success'
         run: |
-          for amb in extensions/*/AMBuilder; do
-            ext="$(basename "$(dirname "$amb")")"
-            mkdir -p "extensions/$ext/bin"
-            cp -f "/tmp/rebuilt-ext/${ext}.ext.2.l4d2.so" "extensions/$ext/bin/"
-            cp -f "/tmp/rebuilt-ext/${ext}.ext.2.l4d2.dll" "extensions/$ext/bin/"
+          set -euo pipefail
+          shopt -s nullglob
+          for amb in extensions/*/AMBuilder anne-ai/extensions/*/AMBuilder; do
+            ext_dir="$(dirname "$amb")"
+            ext="$(basename "$ext_dir")"
+            mkdir -p "$ext_dir/bin"
+            cp -f "/tmp/rebuilt-ext/${ext}.ext.2.l4d2.so" "$ext_dir/bin/"
+            cp -f "/tmp/rebuilt-ext/${ext}.ext.2.l4d2.dll" "$ext_dir/bin/"
           done
 
       - name: Validate catalog, compile all SourcePawn plugins & build Release archives

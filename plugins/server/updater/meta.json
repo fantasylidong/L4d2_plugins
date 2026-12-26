@@ -1,5 +1,5 @@
 {
-  "id": "SRV-34",
+  "id": "SRV-32",
   "slug": "updater",
   "name_cn": "SteamWorks 插件在线热更新核心与多源清单加载器",
   "name_en": "Updater (Persisted Cache Fork) & Unified AutoUpdate Loader",

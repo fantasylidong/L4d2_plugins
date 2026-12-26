@@ -1,0 +1,24 @@
+"Games"
+{
+    "left4dead2"
+    {
+        "Signatures"
+        {
+            "CBaseClient::SendServerInfo"
+            {
+                "library"   "engine"
+                "linux"     "@_ZN11CBaseClient14SendServerInfoEv"
+            }
+            "SVC_CreateStringTable::WriteToBuffer"
+            {
+                "library"   "engine"
+                "linux"     "@_ZN21SVC_CreateStringTable13WriteToBufferER8bf_write"
+            }
+            "CNetChan::CreateFragmentsFromBuffer"
+            {
+                "library"   "engine"
+                "linux"     "@_ZN8CNetChan25CreateFragmentsFromBufferEP8bf_writei"
+            }
+        }
+    }
+}

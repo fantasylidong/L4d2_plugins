@@ -12,7 +12,7 @@
 | **作者 / 来源** | morzlee · 原创自研平衡插件（零扩展依赖，动态幂函数自适应备弹） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外第三方扩展依赖（仅需 SourceMod 内置基础库） |
-| **可选联动 / 配套模块** | [`AI-16` DirSpawn 导演刷特解锁](../../ai-spawn/dirspawn/README.md) · [`GP-12` 安全屋动态医疗包](../saferoom_medkit_dynamic/README.md) |
+| **可选联动 / 配套模块** | [`GP-21` DirSpawn 导演刷特解锁](../dirspawn/README.md) · [`GP-12` 安全屋动态医疗包](../saferoom_medkit_dynamic/README.md) |
 
 ## 直接下载
 

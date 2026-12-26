@@ -1,0 +1,9 @@
+"Games"
+{
+    "left4dead2"
+    {
+        // l4d2_reliable_sound dispatches directly through Metamod VInterfaces
+        // (IEngineSoundServer + INetworkStringTableContainer::FindTable("soundprecache"))
+        // and requires no binary signatures or vtable offsets.
+    }
+}

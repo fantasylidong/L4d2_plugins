@@ -26,7 +26,7 @@
   "required_extensions": [],
   "optional_extensions": [
     "GP-13 (rygive_menu)",
-    "AI-01 (infected_control)",
+    "ANNE-AI-01 (infected_control)",
     "versus_coop_mode（可选内鬼对抗底座）"
   ],
   "related_items": [

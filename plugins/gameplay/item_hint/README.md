@@ -12,7 +12,7 @@
 | **作者 / 来源** | BHaType, fdxx, HarryPotter, 东 (适配版) · 统一维护版（消除旧仓 `l4d2_item_hint_neko.sp` 分支分裂，软兼容有无 `l4d_stats` 环境） |
 | **编译平台** | 跨平台（`Linux / Windows` 含双端 GameData 签名 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外第三方扩展依赖（仅需 SourceMod 内置基础库） |
-| **可选联动 / 配套模块** | [`GP-10` 出门药丸路程播报](../pill_hint/README.md) · [`STA-01` 积分排行系统](../../stats-rpg/)（可选软联动） |
+| **可选联动 / 配套模块** | [`GP-10` 出门药丸路程播报](../pill_hint/README.md) · [`STA-01` 积分排行系统](../../stats-rpg)（可选软联动） |
 
 ## 直接下载
 

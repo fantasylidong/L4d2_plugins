@@ -1,4 +1,4 @@
-# [GP-19] 纯战役三方图对抗机关实体兼容层 (`coop_versus_compat`)
+# [GP-18] 纯战役三方图对抗机关实体兼容层 (`coop_versus_compat`)
 
 > **一句话定位**：在不伪造引擎游戏模式、不干扰其他插件模式检测的前提下，于地图 `EntityLump` 载入阶段自动把纯战役三方图的 `info_gamemode` 机关连接（`OnCoop` / `OnCoopPostIO`）无损重映射至对抗阶段（`OnVersus` / `OnVersusPostIO`）。
 
@@ -8,7 +8,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **编号** | `GP-19` |
+| **编号** | `GP-18` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/coop_versus_compat`） |
 | **当前版本** | `1.0.0` |
 | **作者 / 来源** | 东 (`Anne`) · 原创自研 |
@@ -22,7 +22,7 @@
 
 | 下载项 | 适用场景 | 下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx`、双端 `l4d2_map_vote.txt` 与地图覆盖配置模板，解压至 `left4dead2/` 即可） | [`GP-19-coop_versus_compat.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-19-coop_versus_compat.zip) |
+| **开箱即用完整包 (`.zip`)** | 首次安装（含 `.smx`、双端 `l4d2_map_vote.txt` 与地图覆盖配置模板，解压至 `left4dead2/` 即可） | [`GP-18-coop_versus_compat.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-18-coop_versus_compat.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件快速替换更新（放入 `addons/sourcemod/plugins/`） | [`l4d2_coop_versus_compat.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/coop_versus_compat/l4d2_coop_versus_compat.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`l4d2_coop_versus_compat.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/coop_versus_compat/l4d2_coop_versus_compat.sp) |
 | **GameData 签名 (`.txt` Raw)** | 放入 `addons/sourcemod/gamedata/`（提供双端 `g_pMatchExtL4D` 地址） | [`l4d2_map_vote.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/l4d2_map_vote.txt) |
@@ -50,7 +50,7 @@
 ## 四、安装步骤
 
 1. 确保服务器运行 `SourceMod >= 1.12` 且已安装 `l4d2_source_keyvalues` 扩展。
-2. 下载 [`GP-19-coop_versus_compat.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-19-coop_versus_compat.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+2. 下载 [`GP-18-coop_versus_compat.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-18-coop_versus_compat.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 3. 切换一次地图（`changelevel`）使 `OnMapInit` 生效，可通过服务端控制台执行 `sm_coop_versus_status` 核验当前地图改写统计。
 
 ---

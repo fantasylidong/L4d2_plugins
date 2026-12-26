@@ -1,0 +1,30 @@
+{
+  "id": "EXT-01",
+  "slug": "l4d2_engine_fixes",
+  "name_cn": "引擎防崩与 CFG 解析修复拓展",
+  "name_en": "L4D2 Engine Crash & Parser Fixes Extension",
+  "category": "extensions",
+  "type": "extension",
+  "version": "1.0.0",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "零依赖独立原生 C++ 引擎防崩拓展：修复 Linux COM_ParseLine 中文 UTF-8 注释截断误执行、控制台 Picker 空指针 SIGSEGV、CChainsaw::Drop 悬垂玩家指针崩溃与 CGameMovement 碰撞缓存 UAF 崩溃。",
+  "platform": "native-ext-dual-x86",
+  "compiler": "Clang 22 (Linux x86 -fPIC -gdwarf-4 -static-libgcc) / MSVC (Windows x86) | AMBuild + SM SDK 1.12 (API v8)",
+  "sm_min_version": "1.12.0",
+  "binaries": {
+    "linux": "bin/l4d2_engine_fixes.ext.2.l4d2.so",
+    "windows": "bin/l4d2_engine_fixes.ext.2.l4d2.dll",
+    "autoload": "l4d2_engine_fixes.autoload"
+  },
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_engine_fixes.games.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "Metamod:Source >= 1.12",
+    "SourceMod >= 1.12"
+  ]
+}

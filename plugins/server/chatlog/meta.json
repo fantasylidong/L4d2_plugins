@@ -1,5 +1,5 @@
 {
-  "id": "SRV-32",
+  "id": "SRV-30",
   "slug": "chatlog",
   "name_cn": "聊天记录归档与全指令行为审计系统",
   "name_en": "Chat Log & Command Audit System",
@@ -39,6 +39,6 @@
   ],
   "related_items": [
     "SRV-01",
-    "SRV-33"
+    "SRV-31"
   ]
 }

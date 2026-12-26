@@ -44,7 +44,7 @@
   "optional_extensions": [
     "SRV-01 (anne_db)",
     "STA-03 (rpg_system)",
-    "SRV-33 (global_chat)"
+    "SRV-31 (global_chat)"
   ],
   "related_items": [
     "SRV-01",

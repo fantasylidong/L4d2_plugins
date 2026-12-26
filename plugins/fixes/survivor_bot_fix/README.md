@@ -15,6 +15,7 @@
 | **必需依赖** | SourceMod 内置 `sdktools`、`sdkhooks`（编译含 `colors.inc`） |
 | **多语言翻译** | `translations/{.,chi,zho,jp,ko,vi}/l4d2_sb_fix.phrases.txt`（共 6 语言） |
 | **配置文件** | 自动生成 `cfg/sourcemod/l4d2_sb_fix.cfg`；注册运行时库 `l4d2_sb_fix` |
+| **关联项目** | [`EXT-05` (`l4d2_bot_perf_guard`)](../../../extensions/l4d2_bot_perf_guard/README.md) · [`EXT-03` (`l4d2_shove_fixes`)](../../../extensions/l4d2_shove_fixes/README.md) |
 
 ## 直接下载
 

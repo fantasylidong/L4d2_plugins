@@ -1,0 +1,35 @@
+{
+  "id": "GP-22",
+  "slug": "hardsi_core_2",
+  "name_cn": "HardSI 2.0 轻量特感 AI 总控与突袭连跳核心",
+  "name_en": "HardSI 2.0 Lightweight Core Controller",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "2.0",
+  "author": "def075, Caibiii, 夜羽真白, 东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "纯 SourcePawn 实现的 HardSI 2.0 轻量特感增强核心（零 C++ actions 扩展依赖），负责全局特感攻击反应加速、爬梯/贴地突袭与基础特感行为增强。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "AI_HardSI_2.sp",
+      "smx": "AI_HardSI_2.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-AI-01",
+    "GP-21"
+  ]
+}

@@ -1,4 +1,4 @@
-# [SRV-28] 旁观观战目标记忆与复活自动切回 (`spec_target_memory`)
+# [SRV-26] 旁观观战目标记忆与复活自动切回 (`spec_target_memory`)
 
 > **定位**：自动记录每位纯旁观者手动选定的生还者观战目标（兼顾玩家 UserID 与生还者角色槽位），当该目标阵亡后重新复活、电击器救起或跨回合重建时，自动将旁观视角平滑切回原目标。
 
@@ -6,20 +6,20 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `SRV-28` |
+| **插件编号** | `SRV-26` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/spec_target_memory`） |
 | **当前版本** | `1.1.0` |
 | **作者 / 来源** | `morzlee` · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外扩展依赖（纯 SourceMod 标准库实现，零 GameData 依赖） |
 | **可选协同依赖** | 无 |
-| **关联模块** | [`SRV-26` (`specrates`)](../specrates/README.md) · [`SRV-27` (`spec_listener`)](../spec_listener/README.md) |
+| **关联模块** | [`SRV-24` (`specrates`)](../specrates/README.md) · [`SRV-25` (`spec_listener`)](../spec_listener/README.md) |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（解压覆盖至 `left4dead2/` 即可） | [`SRV-28-spec_target_memory.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-28-spec_target_memory.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（解压覆盖至 `left4dead2/` 即可） | [`SRV-26-spec_target_memory.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-26-spec_target_memory.zip) |
 | **预编译二进制 (`l4d2_spec_target_memory.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`l4d2_spec_target_memory.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/spec_target_memory/l4d2_spec_target_memory.smx) |
 | **插件源码 (`l4d2_spec_target_memory.sp`)** | 代码审阅或二次开发 | [`l4d2_spec_target_memory.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/spec_target_memory/l4d2_spec_target_memory.sp) |
 
@@ -38,7 +38,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载 [`SRV-28-spec_target_memory.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-28-spec_target_memory.zip)，解压覆盖至服务端 `left4dead2/` 目录。
+1. **完整包一键安装（推荐）**：下载 [`SRV-26-spec_target_memory.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-26-spec_target_memory.zip)，解压覆盖至服务端 `left4dead2/` 目录。
 2. **单文件手动安装**：将 `l4d2_spec_target_memory.smx` 放入 `left4dead2/addons/sourcemod/plugins/`。
 3. **加载生效**：重启服务器或执行 `sm plugins load l4d2_spec_target_memory`。
 

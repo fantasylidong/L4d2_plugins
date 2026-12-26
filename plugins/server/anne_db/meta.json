@@ -33,10 +33,10 @@
   "optional_extensions": [],
   "related_items": [
     "SRV-07",
+    "SRV-28",
     "SRV-30",
-    "SRV-32",
+    "SRV-31",
     "SRV-33",
-    "SRV-35",
     "STA-01",
     "STA-03"
   ],

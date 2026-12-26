@@ -32,5 +32,8 @@
   "configs": [],
   "required_extensions": [],
   "optional_extensions": [],
-  "related_items": []
+  "related_items": [
+    "EXT-03",
+    "EXT-05"
+  ]
 }

@@ -1,0 +1,49 @@
+"Games"
+{
+    "left4dead2"
+    {
+        "Signatures"
+        {
+            "COM_ParseLine"
+            {
+                "library"   "engine"
+                "linux"     "@_Z13COM_ParseLinePKc"
+            }
+            "FindPickerEntityClass"
+            {
+                "library"   "server"
+                "linux"     "@_Z21FindPickerEntityClassP11CBasePlayerPc"
+            }
+            "FindPickerEntity"
+            {
+                "library"   "server"
+                "linux"     "@_Z16FindPickerEntityP11CBasePlayer"
+            }
+            "FindEntityClassForward"
+            {
+                "library"   "server"
+                "linux"     "@_Z22FindEntityClassForwardP11CBasePlayerPc"
+            }
+            "CChainsaw::Drop"
+            {
+                "library"   "server"
+                "linux"     "@_ZN9CChainsaw4DropERK6Vector"
+            }
+            "CChainsaw::UpdateOwnerAndViewmodel"
+            {
+                "library"   "server"
+                "linux"     "@_ZN9CChainsaw23UpdateOwnerAndViewmodelEv"
+            }
+            "CGameMovement::ProcessMovement"
+            {
+                "library"   "server"
+                "linux"     "@_ZN13CGameMovement15ProcessMovementEP11CBasePlayerP9CMoveData"
+            }
+            "CTerrorGameMovement::UnblockPusher"
+            {
+                "library"   "server"
+                "linux"     "@_ZN19CTerrorGameMovement13UnblockPusherEP11CBasePlayerP11CBaseEntity"
+            }
+        }
+    }
+}

@@ -1,5 +1,5 @@
 {
-  "id": "SRV-29",
+  "id": "SRV-27",
   "slug": "network_quality_hint",
   "name_cn": "玩家网络质量秒级采样提示与可选遥测上报",
   "name_en": "Network Quality Hint",
@@ -38,6 +38,6 @@
   ],
   "optional_extensions": [],
   "related_items": [
-    "SRV-26"
+    "SRV-24"
   ]
 }

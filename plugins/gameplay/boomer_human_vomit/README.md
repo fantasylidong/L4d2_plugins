@@ -14,7 +14,7 @@
 | **作者 / 来源** | 东 (`anne` / `AnneHappy`) · 原创自研 |
 | **编译平台** | **仅 Linux (`Linux x86 SRCDS`)**<br>`依赖 Linux server_srv.so 专属签名与字节校验 \| spcomp64 1.12.0.7263 \| SourceMod >= 1.12` |
 | **必需依赖** | `sourcescramble`、配套 `gamedata/l4d2_boomer_human_vomit.txt`（仅含 `linux` 平台签名与字节补丁） |
-| **可选联动** | [`AI-05` Boomer 智能喷吐 AI](../../ai-spawn/ai_boomer3/README.md) · `l4d2_air_abilities_patch` / `l4d2_m2_control_eq`（可选社区竞技补丁） |
+| **可选联动** | [`ANNE-AI-05` Boomer 智能喷吐 AI](../../../anne-ai/plugins/ai_boomer3/README.md) · `l4d2_air_abilities_patch` / `l4d2_m2_control_eq`（可选社区竞技补丁） |
 
 ---
 

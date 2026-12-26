@@ -1,0 +1,42 @@
+{
+  "id": "ANNE-AI-14",
+  "slug": "ai_ladder_boost",
+  "name_cn": "特感爬梯速度增强与防堵梯卡死",
+  "name_en": "Infected Ladder Speed Boost",
+  "category": "anne-ai",
+  "type": "plugin",
+  "version": "1.1.5",
+  "author": "AiMee, morzlee",
+  "origin": "self-authored",
+  "summary": "按兵种提升 AI（及可选真人）特感爬梯速度并处理梯顶卡顿，缩短高台地图特感上下梯暴露活靶子时间。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "l4d2_ai_ladder_boost.sp",
+      "smx": "l4d2_ai_ladder_boost.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/l4d2_ai_ladder_boost.phrases.txt",
+    "translations/chi/l4d2_ai_ladder_boost.phrases.txt",
+    "translations/jp/l4d2_ai_ladder_boost.phrases.txt",
+    "translations/ko/l4d2_ai_ladder_boost.phrases.txt",
+    "translations/vi/l4d2_ai_ladder_boost.phrases.txt",
+    "translations/zho/l4d2_ai_ladder_boost.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-AI-01",
+    "ANNE-AI-13"
+  ]
+}

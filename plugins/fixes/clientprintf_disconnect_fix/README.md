@@ -14,7 +14,7 @@
 | **编译平台** | **仅 Linux (`Linux x86 SRCDS`)** · 针对 `engine_srv.so` 字节校验补丁 \| `spcomp64 1.12.0.7263` |
 | **必需依赖** | `sourcescramble` |
 | **配套 GameData** | [`gamedata/l4d2_clientprintf_disconnect_fix.txt`](../../../gamedata/l4d2_clientprintf_disconnect_fix.txt)（仅 Linux 引擎签名） |
-| **关联项目** | [`EXT-01` (`anne_fixes`)](../../../extensions/anne_fixes/README.md) · [`FIX-05` No Steam Logon 防踢](../block_no_steam_logon/README.md) |
+| **关联项目** | [`EXT-01` (`l4d2_engine_fixes`)](../../../extensions/l4d2_engine_fixes/README.md) · [`EXT-02` (`l4d2_serverinfo_split`)](../../../extensions/l4d2_serverinfo_split/README.md) · [`FIX-05` No Steam Logon 防踢](../block_no_steam_logon/README.md) |
 
 ## 直接下载
 

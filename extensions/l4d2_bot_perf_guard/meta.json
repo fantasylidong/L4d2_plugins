@@ -1,0 +1,30 @@
+{
+  "id": "EXT-05",
+  "slug": "l4d2_bot_perf_guard",
+  "name_cn": "Bot 防崩与多特刷波性能守护拓展",
+  "name_en": "L4D2 Bot Crash & Spawn Churn Performance Guard",
+  "category": "extensions",
+  "type": "extension",
+  "version": "1.0.0",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "独立原生 C++ Bot 防崩与降载拓展：修复 SurvivorBot::IsReachable(NULL) 崩溃，合并多特刷波期 Steam 详情上报尖峰，跳过 FakeClient 冗余全图实体扫描，并附带按需挂载的 ConVar 分兵种 NextBot Tick 调度器。",
+  "platform": "native-ext-dual-x86",
+  "compiler": "Clang 22 (Linux x86 -fPIC -gdwarf-4 -static-libgcc) / MSVC (Windows x86) | AMBuild + SM SDK 1.12 (API v8)",
+  "sm_min_version": "1.12.0",
+  "binaries": {
+    "linux": "bin/l4d2_bot_perf_guard.ext.2.l4d2.so",
+    "windows": "bin/l4d2_bot_perf_guard.ext.2.l4d2.dll",
+    "autoload": "l4d2_bot_perf_guard.autoload"
+  },
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_bot_perf_guard.games.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "Metamod:Source >= 1.12",
+    "SourceMod >= 1.12"
+  ]
+}

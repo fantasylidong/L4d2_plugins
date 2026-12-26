@@ -1,5 +1,5 @@
 {
-  "id": "SRV-26",
+  "id": "SRV-24",
   "slug": "specrates",
   "name_cn": "旁观与战役分级带宽降频控制器",
   "name_en": "Lightweight Spectating & Coop Bandwidth Limiter",
@@ -43,8 +43,8 @@
     "caster_system (解说白名单免降频)"
   ],
   "related_items": [
-    "SRV-27",
-    "SRV-28",
+    "SRV-25",
+    "SRV-26",
     "STA-01"
   ]
 }

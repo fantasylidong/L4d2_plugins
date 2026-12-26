@@ -1,5 +1,5 @@
 {
-  "id": "SRV-24",
+  "id": "SRV-22",
   "slug": "readyup",
   "name_cn": "竞技准备面板系统 (支持团队准备)",
   "name_en": "Competitive Ready-Up System (Player/Auto/Team Ready)",
@@ -22,8 +22,8 @@
   ],
   "dependencies": [],
   "optional_dependencies": [
-    "SRV-25",
-    "SRV-26"
+    "SRV-23",
+    "SRV-24"
   ],
   "required_extensions": [
     "left4dhooks",
@@ -65,7 +65,7 @@
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
   "related_items": [
-    "SRV-25",
-    "SRV-26"
+    "SRV-23",
+    "SRV-24"
   ]
 }

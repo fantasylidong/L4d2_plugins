@@ -1,5 +1,5 @@
 {
-  "id": "SRV-21",
+  "id": "SRV-19",
   "slug": "vote_punish_sbpp",
   "name_cn": "玩家投票踢人与 SourceBans++ 封禁",
   "name_en": "Vote Kick & SourceBans++ Ban Punish",
@@ -21,8 +21,8 @@
   ],
   "dependencies": [],
   "optional_dependencies": [
-    "SRV-20",
-    "SRV-35",
+    "SRV-18",
+    "SRV-33",
     "STA-01"
   ],
   "required_extensions": [
@@ -53,8 +53,8 @@
   "sm_min_version": "1.12.0",
   "optional_extensions": [],
   "related_items": [
-    "SRV-20",
-    "SRV-35",
+    "SRV-18",
+    "SRV-33",
     "STA-01"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "id": "SRV-16",
+  "id": "SRV-15",
   "slug": "lobby_gamedesc",
   "name_cn": "大厅预约自动解绑、席位与游戏描述",
   "name_en": "Lobby Unreserve, Slots & Game Description",
@@ -29,8 +29,8 @@
     "SteamWorks (用于自定义游戏描述)"
   ],
   "related_items": [
-    "SRV-15",
-    "SRV-23"
+    "ANNE-AI-18",
+    "SRV-21"
   ],
   "extra_files": []
 }

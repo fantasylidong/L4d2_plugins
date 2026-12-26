@@ -1,6 +1,6 @@
 # [FUN-04] 命中/爆头/击杀音效与准星图标反馈 Plus (`hitsound`)
 
-> **一句话定位**：高并发散弹/冲锋枪连射不吞音的 L4D2 命中反馈增强插件——支持玩家通过 `!snd` 独立混搭**普通命中、爆头、击杀、爆头致死**四类音效与三类准星覆盖图标，原生支持 [`EXT-01` (`anne_fixes`)](../../../extensions/anne_fixes/README.md) 可靠单播音效通道与零下载纯音效模式。
+> **一句话定位**：高并发散弹/冲锋枪连射不吞音的 L4D2 命中反馈增强插件——支持玩家通过 `!snd` 独立混搭**普通命中、爆头、击杀、爆头致死**四类音效与三类准星覆盖图标，原生支持 [`EXT-04` (`l4d2_reliable_sound`)](../../../extensions/l4d2_reliable_sound/README.md) 可靠单播音效通道与零下载纯音效模式。
 
 ---
 
@@ -14,7 +14,7 @@
 | **作者 / 来源** | TsukasaSato, Hesh233 · morzlee（去重公共音效池、可靠单播声道与数据库入库重构） |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无硬性第三方扩展依赖 |
-| **可选增强** | • [`EXT-01` (`anne_fixes >= 1.5.0`)](../../../extensions/anne_fixes/README.md)：提供 `SVC_Sounds` 可靠单播通道，未安装自动回退 `EmitSoundToClient`<br>• `SRV-01` (`anne_db` / MySQL `RPG` 表)：跨服保存个人音效偏好，设 `sm_hitsound_db_enable 0` 即可纯无库运行 |
+| **可选增强** | • [`EXT-04` (`l4d2_reliable_sound >= 1.0.0`)](../../../extensions/l4d2_reliable_sound/README.md)：提供 `SVC_Sounds` 可靠单播通道，未安装自动回退 `EmitSoundToClient`<br>• `SRV-01` (`anne_db` / MySQL `RPG` 表)：跨服保存个人音效偏好，设 `sm_hitsound_db_enable 0` 即可纯无库运行 |
 
 ---
 
@@ -38,7 +38,7 @@
    - 配合服务端 FastDL 下发自定义 `.mp3`/`.wav` 与 `materials/overlays/*` 准星图标材质，开启 `sm_hitsound_pic_enable "1"` 与 `sm_hitsound_db_enable "1"`（所需 SQL 列已包含在 [`configs/sql/rpg.sql`](../../../configs/sql/rpg.sql) 与增量迁移 [`configs/sql/rpg_migrations.sql`](../../../configs/sql/rpg_migrations.sql) 中）。
 3. **短窗口并发合并与可靠声道**：
    - 内置 `sm_hitsound_throttle_window`（默认 `25ms`）自动将同一帧/极短窗口内霰弹多弹丸命中合并为最高优先级反馈（爆头致死 > 击杀 > 爆头 > 普通命中），保护客户端 64 静态声道池不爆音。
-   - 检测到 `anne_fixes` 时自动启用 `AnneFixes_EmitSoundToClientReliable`，防止公网丢包或 `sv_multiplayer_sounds` 队列溢出吃掉命中声。
+   - 检测到 `l4d2_reliable_sound` 时自动启用 `L4D2_EmitSoundToClientReliable`，防止公网丢包或 `sv_multiplayer_sounds` 队列溢出吃掉命中声。
 
 ---
 
@@ -69,7 +69,7 @@
 | `sm_hitsound_showtime` | `0.3` | 准星覆盖图标持续显示秒数 |
 | `sm_blast_damage_enable` | `0` | 爆炸伤害是否触发命中反馈（默认 `0` 关闭防刷屏爆音） |
 | `sm_hitsound_throttle_window` | `0.025` | 多弹丸/高射速并发合并限流时间窗（秒，`0`=仅同帧合并） |
-| `sm_hitsound_reliable` | `1` | 是否优先使用 `anne_fixes` 可靠单播通道发声（`1`=是，`0`=强制普通通道） |
+| `sm_hitsound_reliable` | `1` | 是否优先使用 `l4d2_reliable_sound` 可靠单播通道发声（`1`=是，`0`=强制普通通道） |
 | `sm_hitsound_db_enable` | `1` | 是否使用 MySQL 数据库存取玩家偏好（无库服设 `0`，修改后重载插件生效） |
 | `sm_hitsound_db_conf` | `"rpg"` | `databases.cfg` 中的数据库连接配置节名称 |
 | `sm_hitsound_db_table` | `"RPG"` | 存储玩家音效偏好的数据表名 |

@@ -1,0 +1,37 @@
+{
+  "id": "ANNE-EXT-02",
+  "slug": "anne_nextbot",
+  "name_cn": "Anne AI 路径快照分发与跳跃射线拓展",
+  "name_en": "Anne NextBot Path Snapshot Broker & Jump Trace Extension",
+  "category": "anne-ext",
+  "type": "extension",
+  "version": "1.5.0",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "Anne 特感 AI 3.0 专属原生 C++ 路径中枢：提供全服唯一的 PathFollower::Update 安全快照分发 Broker、多步前瞻选点、64 点采样保护的连跳落点射线检测与原生调度 API（已与 EXT-05 彻底去重，可零冲突并存）。",
+  "platform": "native-ext-dual-x86",
+  "compiler": "Clang 22 (Linux x86 -fPIC -gdwarf-4 -static-libgcc) / MSVC (Windows x86) | AMBuild + SM SDK 1.12 (API v8)",
+  "sm_min_version": "1.12.0",
+  "binaries": {
+    "linux": "bin/anne_nextbot.ext.2.l4d2.so",
+    "windows": "bin/anne_nextbot.ext.2.l4d2.dll",
+    "autoload": "anne_nextbot.autoload"
+  },
+  "public_includes": [
+    "include/anne_nextbot.inc"
+  ],
+  "gamedata": [
+    "gamedata/anne_nextbot.games.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "Metamod:Source >= 1.12",
+    "SourceMod >= 1.12"
+  ],
+  "related_items": [
+    "EXT-05",
+    "ANNE-EXT-01",
+    "EXT-06"
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "id": "SRV-27",
+  "id": "SRV-25",
   "slug": "spec_listener",
   "name_cn": "旁观者全队语音监听面板",
   "name_en": "Spectator Voice Listener (SpecListener)",
@@ -39,7 +39,7 @@
     "pause (打开菜单时自动隐藏暂停面板)"
   ],
   "related_items": [
-    "SRV-26",
-    "SRV-28"
+    "SRV-24",
+    "SRV-26"
   ]
 }

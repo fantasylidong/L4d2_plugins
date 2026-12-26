@@ -1,0 +1,32 @@
+{
+  "id": "ANNE-EXT-01",
+  "slug": "anne_spawn_accel",
+  "name_cn": "有向路网与战术距离场刷特加速拓展",
+  "name_en": "Directed NavGraph & Tactical Spawn Accel Extension",
+  "category": "anne-ext",
+  "type": "extension",
+  "version": "1.7.2",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "后台双线程有向 Nav 路网图构建缓存、多策略刷点候选快照、DropToGround 落点安全与 O(1) 可见性快筛、0.2s 双缓冲反向距离场及零射线伏击/动态战术代价 A* 原生算力扩展。",
+  "platform": "native-ext-dual-x86",
+  "compiler": "Clang 22 (Linux x86 -fPIC -gdwarf-4 -pthread -static-libgcc) / MSVC (Windows x86) | AMBuild + SM SDK 1.12 (API v8)",
+  "sm_min_version": "1.12.0",
+  "binaries": {
+    "linux": "bin/anne_spawn_accel.ext.2.l4d2.so",
+    "windows": "bin/anne_spawn_accel.ext.2.l4d2.dll",
+    "autoload": "anne_spawn_accel.autoload"
+  },
+  "public_includes": [
+    "include/anne_spawn_accel.inc"
+  ],
+  "gamedata": [
+    "gamedata/anne_spawn_accel.games.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "Metamod:Source >= 1.12",
+    "SourceMod >= 1.12"
+  ]
+}

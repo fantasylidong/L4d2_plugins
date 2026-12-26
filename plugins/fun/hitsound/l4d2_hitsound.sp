@@ -22,7 +22,7 @@
  *
  * 四个音效字段：正数=兼容来源套装ID，负数=公共音效ID，0=关闭；爆头击杀0=跟随普通爆头音。
  * 致死那发默认只由死亡事件播一声；套装 lethal_hit=1 或玩家选「强制补播」时 hurt 会补播命中/爆头音。
- * 播放一律使用 SNDCHAN_STATIC + SNDLEVEL_NORMAL（绕过客户端动态池抢杀），优先经 anne_fixes 可靠通道单播，
+ * 播放一律使用 SNDCHAN_STATIC + SNDLEVEL_NORMAL（绕过客户端动态池抢杀），优先经 l4d2_reliable_sound 可靠通道单播，
  * 并结合同帧/短窗口并发限流防止霰弹/近战刷爆客户端 64 静态声道池。
  *
  * 重要编号约定：
@@ -49,7 +49,7 @@
 #include <sdkhooks>
 #include <adminmenu>
 #undef REQUIRE_EXTENSIONS
-#include <anne_fixes>
+#include <l4d2_reliable_sound>
 #define REQUIRE_EXTENSIONS
 
 #define PLUGIN_VERSION "2.10.0"
@@ -84,7 +84,7 @@ ConVar cv_db_enable;
 ConVar cv_db_conf;
 ConVar cv_db_table;       // 可配置表名（默认 RPG）
 ConVar cv_throttle_window; // 短窗口并发限流时长(秒)，保护客户端 64 静态声道池
-ConVar cv_reliable_enable; // 优先使用 anne_fixes 可靠通道单播命中音效
+ConVar cv_reliable_enable; // 优先使用 l4d2_reliable_sound 可靠通道单播命中音效
 
 enum SoundFeedbackPriority
 {
@@ -145,7 +145,7 @@ int    g_ActiveOverlayCount = 0;
 float  g_OverlayShowTime = 0.3;
 float  g_ThrottleWindow = HITSOUND_DEFAULT_THROTTLE_WINDOW;
 bool   g_ReliableSoundEnabled = true;
-bool   g_HasAnneFixesReliable = false;
+bool   g_HasReliableSound = false;
 bool   g_IsVictimDeadPlayer[MAXPLAYERS + 1] = { false, ... };
 bool   g_SoundFramePending[MAXPLAYERS + 1] = { false, ... };
 int    g_PendingSoundCount[MAXPLAYERS + 1] = { 0, ... };
@@ -585,10 +585,11 @@ static bool GetKillSoundSample(int attacker, bool headshot, char[] out, int maxl
     return GetSoundPathByChoice(choice, headshot ? SOUND_CHOICE_HEADSHOT : SOUND_CHOICE_KILL, out, maxlen);
 }
 
-static void RefreshAnneFixesSoundSupport()
+static void RefreshReliableSoundSupport()
 {
-    g_HasAnneFixesReliable = LibraryExists(ANNE_FIXES_LIBRARY)
-        && GetFeatureStatus(FeatureType_Native, "AnneFixes_EmitSoundToClientReliable") == FeatureStatus_Available;
+    g_HasReliableSound = LibraryExists(L4D2_RELIABLE_SOUND_LIBRARY)
+        && GetFeatureStatus(FeatureType_Native, "L4D2_IsReliableSoundAvailable") == FeatureStatus_Available
+        && GetFeatureStatus(FeatureType_Native, "L4D2_EmitSoundToClientReliable") == FeatureStatus_Available;
 }
 
 static void EmitHitsoundToClient(int client, const char[] sample)
@@ -596,9 +597,9 @@ static void EmitHitsoundToClient(int client, const char[] sample)
     if (!IsValidClient(client) || IsFakeClient(client) || sample[0] == '\0')
         return;
 
-    if (g_ReliableSoundEnabled && g_HasAnneFixesReliable)
+    if (g_ReliableSoundEnabled && g_HasReliableSound && L4D2_IsReliableSoundAvailable())
     {
-        if (AnneFixes_EmitSoundToClientReliable(
+        if (L4D2_EmitSoundToClientReliable(
             client,
             sample,
             SOUND_FROM_PLAYER,
@@ -930,7 +931,7 @@ public void OnPluginStart()
     cv_db_conf                = CreateConVar("sm_hitsound_db_conf", "rpg", "databases.cfg 中的连接名（运行时修改需重载插件）", CVAR_FLAGS);
     cv_db_table               = CreateConVar("sm_hitsound_db_table", "RPG", "存储表名（运行时修改需重载插件）", CVAR_FLAGS);
     cv_throttle_window        = CreateConVar("sm_hitsound_throttle_window", "0.025", "Short-window hitsound throttle duration in seconds (0=same-tick coalesce only)", CVAR_FLAGS, true, 0.0, true, 0.2);
-    cv_reliable_enable        = CreateConVar("sm_hitsound_reliable", "1", "Prefer anne_fixes reliable unicast channel for hitsounds (0=off,1=on)", CVAR_FLAGS, true, 0.0, true, 1.0);
+    cv_reliable_enable        = CreateConVar("sm_hitsound_reliable", "1", "Prefer l4d2_reliable_sound reliable unicast channel for hitsounds (0=off,1=on)", CVAR_FLAGS, true, 0.0, true, 1.0);
     cv_debug                  = CreateConVar("sm_hitsound_debug", "0", "调试输出(0关,1开)", CVAR_FLAGS);
 
     g_OverlayShowTime = GetConVarFloat(cv_showtime);
@@ -1001,7 +1002,7 @@ public void OnPluginStart()
     HookEvent("round_start",         Event_RoundStart,    EventHookMode_Post);
     HookEvent("player_incapacitated",Event_PlayerIncap);
 
-    RefreshAnneFixesSoundSupport();
+    RefreshReliableSoundSupport();
 }
 
 public void ConVarChanged_OverlayShowTime(ConVar convar, const char[] oldValue, const char[] newValue)
@@ -1037,19 +1038,19 @@ public void ConVarChanged_FeedbackEnable(ConVar convar, const char[] oldValue, c
 
 public void OnAllPluginsLoaded()
 {
-    RefreshAnneFixesSoundSupport();
+    RefreshReliableSoundSupport();
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-    if (StrEqual(name, ANNE_FIXES_LIBRARY))
-        RefreshAnneFixesSoundSupport();
+    if (StrEqual(name, L4D2_RELIABLE_SOUND_LIBRARY))
+        RefreshReliableSoundSupport();
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-    if (StrEqual(name, ANNE_FIXES_LIBRARY))
-        g_HasAnneFixesReliable = false;
+    if (StrEqual(name, L4D2_RELIABLE_SOUND_LIBRARY))
+        g_HasReliableSound = false;
 }
 
 public void OnMapEnd()

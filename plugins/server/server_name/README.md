@@ -1,4 +1,4 @@
-# [SRV-17] 动态服务器主机名 (`server_name`)
+# [SRV-16] 动态服务器主机名 (`server_name`)
 
 > **定位**：按服务端端口读取 hostname.txt 模板并实时拼接特感数量、刷特间隔、当前模式与自定义标签的动态服务器名管理器。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `SRV-17` |
+| **插件编号** | `SRV-16` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/server_name`） |
 | **当前版本** | `1.4.8` |
 | **作者 / 来源** | Sir, 东 · 深度定制增强 |
@@ -18,7 +18,7 @@
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`SRV-17-server_name.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-17-server_name.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`SRV-16-server_name.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-16-server_name.zip) |
 | **预编译二进制 (`server_name.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`server_name.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/server_name/server_name.smx) |
 | **插件源码 (`server_name.sp`)** | 代码审阅或二次开发（放入 `addons/sourcemod/scripting/`） | [`server_name.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/server_name/server_name.sp) |
 | **配置 / SQL 模板 (`hostname.txt.example`)** | 参考模板配置服务端或初始化表结构 | [`hostname.txt.example`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/configs/sourcemod/hostname/hostname.txt.example) |
@@ -30,7 +30,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载上方 [`SRV-17-server_name.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-17-server_name.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
+1. **完整包一键安装（推荐）**：下载上方 [`SRV-16-server_name.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-16-server_name.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
 2. **单文件手动安装**：下载 `server_name.smx` 放入 `left4dead2/addons/sourcemod/plugins/`；若上方下载表列出了配套的 `gamedata`、`translations` 或配置文件模板，请一并放入对应目录（首次使用 `.example` 配置模板时请复制并去掉 `.example` 后缀后按本服实际信息填写）。
 3. **加载验证**：重启服务器或在服务端控制台执行 `sm plugins load server_name`，随后通过 `sm plugins list` 确认状态为运行中。
 

@@ -1,4 +1,4 @@
-# [SRV-16] 大厅预约自动解绑、席位与游戏描述 (`lobby_gamedesc`)
+# [SRV-15] 大厅预约自动解绑、席位与游戏描述 (`lobby_gamedesc`)
 
 > **定位**：从 duoteserver.sp 拆出并重构的事件驱动型 !slots 席位查询、满员大厅自动解绑与 SteamWorks 游戏描述标签设置插件。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `SRV-16` |
+| **插件编号** | `SRV-15` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/lobby_gamedesc`） |
 | **当前版本** | `1.2.0` |
 | **作者 / 来源** | 东 (fantasylidong) · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外强依赖（纯 SourceMod 原生运行） |
-| **可选协同模块** | `left4dhooks (dhooks, 用于 L4D_LobbyUnreserve)`、`SteamWorks (用于自定义游戏描述)`、`SRV-15`、`SRV-23` |
+| **可选协同模块** | `left4dhooks (dhooks, 用于 L4D_LobbyUnreserve)`、`SteamWorks (用于自定义游戏描述)`、`ANNE-AI-18`、`SRV-21` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`SRV-16-lobby_gamedesc.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-16-lobby_gamedesc.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`SRV-15-lobby_gamedesc.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-15-lobby_gamedesc.zip) |
 | **预编译二进制 (`lobby_gamedesc.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`lobby_gamedesc.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/lobby_gamedesc/lobby_gamedesc.smx) |
 | **插件源码 (`lobby_gamedesc.sp`)** | 代码审阅或二次开发（放入 `addons/sourcemod/scripting/`） | [`lobby_gamedesc.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/lobby_gamedesc/lobby_gamedesc.sp) |
 
@@ -28,7 +28,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载上方 [`SRV-16-lobby_gamedesc.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-16-lobby_gamedesc.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
+1. **完整包一键安装（推荐）**：下载上方 [`SRV-15-lobby_gamedesc.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-15-lobby_gamedesc.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
 2. **单文件手动安装**：下载 `lobby_gamedesc.smx` 放入 `left4dead2/addons/sourcemod/plugins/`；若上方下载表列出了配套的 `gamedata`、`translations` 或配置文件模板，请一并放入对应目录（首次使用 `.example` 配置模板时请复制并去掉 `.example` 后缀后按本服实际信息填写）。
 3. **加载验证**：重启服务器或在服务端控制台执行 `sm plugins load lobby_gamedesc`，随后通过 `sm plugins list` 确认状态为运行中。
 

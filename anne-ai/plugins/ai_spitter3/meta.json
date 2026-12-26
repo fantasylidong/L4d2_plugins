@@ -1,0 +1,42 @@
+{
+  "id": "ANNE-AI-06",
+  "slug": "ai_spitter3",
+  "name_cn": "Actions 3.0 Spitter 弹道抛物线与被控协同喷吐 AI",
+  "name_en": "Actions 3.0 Spitter Behavior AI (ai_spitter3)",
+  "category": "anne-ai",
+  "type": "plugin",
+  "version": "3.0.14",
+  "author": "夜羽真白, morzlee",
+  "origin": "self-authored",
+  "summary": "基于 Actions 与抛物线弹道解算的第三代 Spitter AI：优先集火被控生还者、支持超远掩体后高抛酸液弧线投射与吐后战术撤退。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "ai_spitter_3.sp",
+      "smx": "ai_spitter_3.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/anne_ai_spitter_arc.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "EXT-06 (actions >= 3.7.6-anne.2)",
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "ANNE-EXT-02 (anne_nextbot >= 1.4.1)",
+    "ANNE-EXT-01 (anne_spawn_accel)"
+  ],
+  "related_items": [
+    "ANNE-EXT-02",
+    "EXT-06",
+    "ANNE-AI-02"
+  ]
+}

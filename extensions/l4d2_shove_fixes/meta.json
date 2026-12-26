@@ -1,0 +1,33 @@
+{
+  "id": "EXT-03",
+  "slug": "l4d2_shove_fixes",
+  "name_cn": "推击救 Jockey 与高 Tick 滞后补偿修复拓展",
+  "name_en": "L4D2 Jockey Shove Rescue & High-Tick LagComp Extension",
+  "category": "extensions",
+  "type": "extension",
+  "version": "1.0.0",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "Linux & Windows 双端原生 C++ 推击机制修复：补齐推击被骑队友转发解救 Jockey（含腾空、大偏角与手持药丸/针场景），并在 60/100-tick 服点按 M2 挥击全程保持滞后补偿有效。",
+  "platform": "native-ext-dual-x86",
+  "compiler": "Clang 22 (Linux x86 -fPIC -gdwarf-4 -static-libgcc) / MSVC (Windows x86) | AMBuild + SM SDK 1.12 (API v8)",
+  "sm_min_version": "1.12.0",
+  "binaries": {
+    "linux": "bin/l4d2_shove_fixes.ext.2.l4d2.so",
+    "windows": "bin/l4d2_shove_fixes.ext.2.l4d2.dll",
+    "autoload": "l4d2_shove_fixes.autoload"
+  },
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_shove_fixes.games.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "Metamod:Source >= 1.12",
+    "SourceMod >= 1.12"
+  ],
+  "optional_extensions": [
+    "SDKHooks (随 SourceMod 自带，用于 Windows 虚表兜底挂载)"
+  ]
+}

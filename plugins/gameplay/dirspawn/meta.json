@@ -1,0 +1,45 @@
+{
+  "id": "GP-21",
+  "slug": "dirspawn",
+  "name_cn": "战役导演多特刷特解锁器 (DirSpawn + MaxSpecial Unlock)",
+  "name_en": "L4D2 Director Spawner & MaxSpecial Unlock",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "1.6.2",
+  "author": "morzlee (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "面向战役 / 写实 / 绝境模式的原生导演节奏多特刷特器，通过 SourceScramble 解锁 Coop 引擎硬编码 3 特上限，保留原汁原味导演波次感。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "l4d2_dirspawn.sp",
+      "smx": "l4d2_dirspawn.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/infected_control.txt"
+  ],
+  "translations": [
+    "translations/l4d2_dirspawn.phrases.txt",
+    "translations/chi/l4d2_dirspawn.phrases.txt",
+    "translations/jp/l4d2_dirspawn.phrases.txt",
+    "translations/ko/l4d2_dirspawn.phrases.txt",
+    "translations/vi/l4d2_dirspawn.phrases.txt",
+    "translations/zho/l4d2_dirspawn.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "left4dhooks (dhooks)",
+    "sourcescramble (启用 dirspawn_unlock_maxspecial 解锁战役 3 特上限时必需)"
+  ],
+  "optional_extensions": [],
+  "related_items": [
+    "ANNE-AI-01",
+    "GP-11"
+  ]
+}

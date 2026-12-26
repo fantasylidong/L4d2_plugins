@@ -1,5 +1,5 @@
 {
-  "id": "GP-20",
+  "id": "GP-19",
   "slug": "nav_variant_loader",
   "name_cn": "地图 Nav 导航网格变体按需重定向加载器",
   "name_en": "L4D2 Nav Variant Dynamic FileSystem Loader",
@@ -35,7 +35,7 @@
     "readyup (l4d_ready_cfg_name 可选配置名匹配守卫)"
   ],
   "related_items": [
-    "EXT-03",
-    "AI-01"
+    "ANNE-EXT-01",
+    "ANNE-AI-01"
   ]
 }

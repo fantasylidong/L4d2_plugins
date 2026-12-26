@@ -12,7 +12,7 @@
 | **作者 / 来源** | `Mart`（原作者）, 东 / `morzlee`（深度重构个人 HUD 定制、多语言切换与 CS 击杀流） |
 | **编译平台** | 跨平台含双端签名（`Linux / Windows` SMX 字节码 + 双端 `l4d2_ems_hud_sig.txt` \| `spcomp64 1.12.0.7263`） |
 | **必需依赖** | `left4dhooks`（含 `dhooks`）、`sourcescramble`（配 `gamedata/l4d2_ems_hud_sig.txt`）、`clientprefs` |
-| **可选增强依赖** | `sendproxy`（安装后每位玩家可通过 `!hud` 独立开关自己的各个 HUD 模块与个人语言，互不干扰） · [`SRV-01` (`anne_db`)](../../server/anne_db/README.md) · [`AI-01` (`infected_control`)](../../ai-spawn/infected_control/README.md) · `witch_and_tankifier`（可选静态 Boss 插件） |
+| **可选增强依赖** | `sendproxy`（安装后每位玩家可通过 `!hud` 独立开关自己的各个 HUD 模块与个人语言，互不干扰） · [`SRV-01` (`anne_db`)](../../server/anne_db/README.md) · [`ANNE-AI-01` (`infected_control`)](../../../anne-ai/plugins/infected_control/README.md) · `witch_and_tankifier`（可选静态 Boss 插件） |
 
 ## 直接下载
 

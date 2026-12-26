@@ -1,0 +1,39 @@
+{
+  "id": "GP-23",
+  "slug": "witch_on_incap",
+  "name_cn": "生还者倒地自动刷新妹子 (Witch on Incap)",
+  "name_en": "Spawn Witch on Survivor Incapacitation",
+  "category": "gameplay",
+  "type": "plugin",
+  "version": "1.1",
+  "author": "epilimic, morzlee (多语言修复版)",
+  "origin": "modified",
+  "summary": "每当有生还者倒地时自动在附近生成一只 Witch 并全服多语言播报，修复旧版 IncapSpwanWitch 重复生成与硬编码报错缺陷。",
+  "platform": "smx-cross-platform",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "witch_on_incap.sp",
+      "smx": "witch_on_incap.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [],
+  "translations": [
+    "translations/witch_on_incap.phrases.txt",
+    "translations/chi/witch_on_incap.phrases.txt",
+    "translations/jp/witch_on_incap.phrases.txt",
+    "translations/ko/witch_on_incap.phrases.txt",
+    "translations/vi/witch_on_incap.phrases.txt",
+    "translations/zho/witch_on_incap.phrases.txt"
+  ],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [],
+  "optional_extensions": [],
+  "related_items": [
+    "SRV-14"
+  ]
+}

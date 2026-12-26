@@ -7,7 +7,7 @@ set -euo pipefail
 # Modes:
 #   1) Single file:
 #      scripts/compile.sh <path/to/plugin.sp> [output.smx] [--no-strict]
-#   2) Batch parallel (reads plugins/*/*/meta.json):
+#   2) Batch parallel (reads plugins/*/*/meta.json and anne-ai/plugins/*/meta.json):
 #      scripts/compile.sh --all [--jobs N] [--category <cat>] [--no-strict]
 #
 # Backends (SPCOMP_BACKEND, default "auto"):
@@ -172,12 +172,18 @@ import os
 import sys
 
 repo_root, cat_filter, force_no_strict, manifest_path, tar_list_path = sys.argv[1:6]
-pattern = (
-    os.path.join(repo_root, "plugins", cat_filter, "*", "meta.json")
-    if cat_filter
-    else os.path.join(repo_root, "plugins", "*", "*", "meta.json")
-)
-meta_files = sorted(glob.glob(pattern))
+if cat_filter == "anne-ai":
+    patterns = [os.path.join(repo_root, "anne-ai", "plugins", "*", "meta.json")]
+elif cat_filter:
+    patterns = [os.path.join(repo_root, "plugins", cat_filter, "*", "meta.json")]
+else:
+    patterns = [
+        os.path.join(repo_root, "plugins", "*", "*", "meta.json"),
+        os.path.join(repo_root, "anne-ai", "plugins", "*", "meta.json"),
+    ]
+meta_files = []
+for pat in patterns:
+    meta_files.extend(sorted(glob.glob(pat)))
 rows = []
 plugin_dirs = set()
 

@@ -12,7 +12,7 @@
 | **作者 / 来源** | 东 (fantasylidong) · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `left4dhooks (dhooks)` |
-| **可选协同模块** | `infected_control (AI-01)`、`steam_auth_guard (SRV-06)`、`SRV-06`、`SRV-07`、`SRV-08`、`SRV-09`、`SRV-10` |
+| **可选协同模块** | `infected_control (ANNE-AI-01)`、`steam_auth_guard (SRV-06)`、`SRV-06`、`SRV-07`、`SRV-08`、`SRV-09`、`SRV-10` |
 
 ## 直接下载（双轨直链）
 
@@ -27,7 +27,7 @@
 
 - **彻底解耦零外部强依赖**：旧版 `join.sp` 硬塞了数据库查询、网页 MOTD、SteamWorks 家庭共享鉴权、Updater 自动更新与角色菜单；本模块将其剥离为**纯内存零数据库、零 SteamWorks、零网页弹窗**的纯粹换队核心。
 - **智能第一视角 Bot 接管**：旁观者使用 `!join` / `!jg` 或输入 `2` 时，优先接管自己正在第一视角观察的空闲生还者 Bot；若无目标则弹出 `!getbot` 选人菜单或自动分配存活 Bot。
-- **可选软联动安全守卫**：自动通过可选 Native 探测 `SRV-06 (steam_auth_guard)`（未完成 Steam 验票者禁止进队）与 `AI-01 (infected_control)`（非内鬼模式禁止人类加入特感队），未安装对应插件时自动放行。
+- **可选软联动安全守卫**：自动通过可选 Native 探测 `SRV-06 (steam_auth_guard)`（未完成 Steam 验票者禁止进队）与 `ANNE-AI-01 (infected_control)`（非内鬼模式禁止人类加入特感队），未安装对应插件时自动放行。
 
 ## 安装方法
 

@@ -2,7 +2,8 @@
 """
 Validate repository metadata, GitHub Actions workflow YAML/expressions, dependencies,
 binary headers, and credential safety, and optionally package individual <ID>-<slug>.zip
-+ category L4D2-BUNDLE-*.zip archives for GitHub Releases.
++ category/track L4D2-BUNDLE-*.zip / L4D2-STANDALONE-ALL.zip / ANNE-AI-SUITE-ALL.zip archives
+for GitHub Releases.
 """
 
 from __future__ import annotations
@@ -25,15 +26,19 @@ except ImportError:
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
-CATEGORY_PREFIX_MAP: dict[str, tuple[str, str]] = {
-    "extensions": ("EXT", "L4D2-BUNDLE-EXT"),
-    "ai-spawn": ("AI", "L4D2-BUNDLE-AI"),
-    "gameplay": ("GP", "L4D2-BUNDLE-GP"),
-    "server": ("SRV", "L4D2-BUNDLE-SRV"),
-    "stats-rpg": ("STA", "L4D2-BUNDLE-STA"),
-    "fixes": ("FIX", "L4D2-BUNDLE-FIX"),
-    "fun": ("FUN", "L4D2-BUNDLE-FUN"),
+# category -> (id_prefix, category_bundle_name_or_empty, expected_type, track)
+CATEGORY_SPECS: dict[str, tuple[str, str, str, str]] = {
+    "extensions": ("EXT", "L4D2-BUNDLE-EXT", "extension", "standalone"),
+    "gameplay": ("GP", "L4D2-BUNDLE-GP", "plugin", "standalone"),
+    "server": ("SRV", "L4D2-BUNDLE-SRV", "plugin", "standalone"),
+    "stats-rpg": ("STA", "L4D2-BUNDLE-STA", "plugin", "standalone"),
+    "fixes": ("FIX", "L4D2-BUNDLE-FIX", "plugin", "standalone"),
+    "fun": ("FUN", "L4D2-BUNDLE-FUN", "plugin", "standalone"),
+    "anne-ext": ("ANNE-EXT", "", "extension", "anne-ai"),
+    "anne-ai": ("ANNE-AI", "", "plugin", "anne-ai"),
 }
+
+TRACK1_PLUGIN_CATEGORIES = ("gameplay", "server", "stats-rpg", "fixes", "fun")
 
 VALID_PLATFORMS = {
     "smx-cross-platform",
@@ -196,29 +201,63 @@ def scan_security_and_private_files(errors: list[str]) -> int:
     return scanned_files
 
 
-def discover_item_dirs() -> list[tuple[str, Path]]:
+def discover_item_dirs(errors: list[str]) -> list[tuple[str, Path]]:
     items: list[tuple[str, Path]] = []
+
+    # Track 1: extensions/*
     ext_root = REPO_ROOT / "extensions"
     if ext_root.is_dir():
         for child in sorted(ext_root.iterdir()):
             if child.is_dir() and not child.name.startswith("."):
                 items.append(("extensions", child))
 
+    # Track 1: plugins/{gameplay,server,stats-rpg,fixes,fun}/*
     plugins_root = REPO_ROOT / "plugins"
     if plugins_root.is_dir():
-        for cat in ("ai-spawn", "gameplay", "server", "stats-rpg", "fixes", "fun"):
+        for sub in sorted(plugins_root.iterdir()):
+            if sub.is_dir() and not sub.name.startswith(".") and sub.name not in TRACK1_PLUGIN_CATEGORIES:
+                errors.append(
+                    f"[LAYOUT] Unexpected plugin category directory 'plugins/{sub.name}' "
+                    f"(allowed: {list(TRACK1_PLUGIN_CATEGORIES)})"
+                )
+        for cat in TRACK1_PLUGIN_CATEGORIES:
             cat_dir = plugins_root / cat
             if not cat_dir.is_dir():
                 continue
             for child in sorted(cat_dir.iterdir()):
                 if child.is_dir() and not child.name.startswith("."):
                     items.append((cat, child))
+
+    # Track 2: anne-ai/{extensions,plugins}/*
+    anne_root = REPO_ROOT / "anne-ai"
+    if anne_root.is_dir():
+        for sub in sorted(anne_root.iterdir()):
+            if sub.is_dir() and not sub.name.startswith(".") and sub.name not in {"extensions", "plugins"}:
+                errors.append(
+                    f"[LAYOUT] Unexpected directory 'anne-ai/{sub.name}' (allowed: ['extensions', 'plugins'])"
+                )
+        anne_ext_root = anne_root / "extensions"
+        if anne_ext_root.is_dir():
+            for child in sorted(anne_ext_root.iterdir()):
+                if child.is_dir() and not child.name.startswith("."):
+                    items.append(("anne-ext", child))
+        anne_plugins_root = anne_root / "plugins"
+        if anne_plugins_root.is_dir():
+            for child in sorted(anne_plugins_root.iterdir()):
+                if child.is_dir() and not child.name.startswith("."):
+                    items.append(("anne-ai", child))
+
     return items
 
 
-def validate_items(items: list[tuple[str, Path]], errors: list[str]) -> list[dict[str, Any]]:
+def validate_items(
+    items: list[tuple[str, Path]],
+    errors: list[str],
+    allow_missing_win_dll: bool = False,
+) -> list[dict[str, Any]]:
     seen_ids: dict[str, str] = {}
     seen_slugs: dict[str, str] = {}
+    cat_numbers: dict[str, list[int]] = {cat: [] for cat in CATEGORY_SPECS}
     validated: list[dict[str, Any]] = []
 
     for expected_cat, item_dir in items:
@@ -253,31 +292,34 @@ def validate_items(items: list[tuple[str, Path]], errors: list[str]) -> list[dic
         if cat != expected_cat:
             errors.append(f"[META] category '{cat}' does not match parent '{expected_cat}' ({rel_dir})")
 
-        expected_prefix, _ = CATEGORY_PREFIX_MAP[expected_cat]
-        if not re.match(rf"^{re.escape(expected_prefix)}-\d{{2,3}}$", item_id):
+        expected_prefix, _, expected_type, _ = CATEGORY_SPECS[expected_cat]
+        m_id = re.match(rf"^{re.escape(expected_prefix)}-(\d{{2,3}})$", item_id)
+        if not m_id:
             errors.append(
                 f"[ID] Invalid ID '{item_id}' in {rel_dir} (expected '{expected_prefix}-XX')"
             )
+        else:
+            cat_numbers[expected_cat].append(int(m_id.group(1)))
 
         if item_id in seen_ids:
             errors.append(f"[ID] Duplicate catalog ID '{item_id}' in {rel_dir} and {seen_ids[item_id]}")
         else:
             seen_ids[item_id] = rel_dir
 
-        slug_key = f"{expected_cat}/{slug}"
-        if slug_key in seen_slugs:
-            errors.append(f"[SLUG] Duplicate slug '{slug_key}'")
-        seen_slugs[slug_key] = rel_dir
+        if slug in seen_slugs:
+            errors.append(f"[SLUG] Duplicate slug '{slug}' in {rel_dir} and {seen_slugs[slug]}")
+        else:
+            seen_slugs[slug] = rel_dir
 
         if platform not in VALID_PLATFORMS:
             errors.append(
                 f"[PLATFORM] Invalid platform '{platform}' in {rel_dir} (allowed: {sorted(VALID_PLATFORMS)})"
             )
 
-        if expected_cat == "extensions" and item_type != "extension":
-            errors.append(f"[TYPE] Items in extensions/ must have type='extension' ({rel_dir})")
-        if expected_cat != "extensions" and item_type != "plugin":
-            errors.append(f"[TYPE] Items in plugins/ must have type='plugin' ({rel_dir})")
+        if item_type != expected_type:
+            errors.append(
+                f"[TYPE] Items in '{expected_cat}' must have type='{expected_type}', got '{item_type}' ({rel_dir})"
+            )
 
         if item_type == "plugin":
             entries = meta.get("entries") or []
@@ -309,10 +351,13 @@ def validate_items(items: list[tuple[str, Path]], errors: list[str]) -> list[dic
                 errors.append(f"[EXT] Invalid ELF header in {rel_dir}/{linux_rel}")
 
             if platform == "native-ext-dual-x86":
-                if not win_rel or not (item_dir / win_rel).is_file():
+                if not win_rel:
+                    errors.append(f"[EXT] Missing binaries.windows declaration in {rel_dir}/meta.json")
+                elif (item_dir / win_rel).is_file():
+                    if (item_dir / win_rel).read_bytes()[:2] != b"MZ":
+                        errors.append(f"[EXT] Invalid PE/DLL header in {rel_dir}/{win_rel}")
+                elif not allow_missing_win_dll:
                     errors.append(f"[EXT] Missing Windows .dll '{win_rel}' in {rel_dir}")
-                elif (item_dir / win_rel).read_bytes()[:2] != b"MZ":
-                    errors.append(f"[EXT] Invalid PE/DLL header in {rel_dir}/{win_rel}")
             elif win_rel and (item_dir / win_rel).is_file():
                 if (item_dir / win_rel).read_bytes()[:2] != b"MZ":
                     errors.append(f"[EXT] Invalid PE/DLL header in {rel_dir}/{win_rel}")
@@ -336,6 +381,29 @@ def validate_items(items: list[tuple[str, Path]], errors: list[str]) -> list[dic
 
         meta["_dir"] = item_dir
         validated.append(meta)
+
+    # Verify sequential gapless 01..N numbering per populated category
+    for cat, nums in cat_numbers.items():
+        if not nums:
+            continue
+        prefix = CATEGORY_SPECS[cat][0]
+        sorted_nums = sorted(nums)
+        expected_nums = list(range(1, len(sorted_nums) + 1))
+        if sorted_nums != expected_nums:
+            errors.append(
+                f"[ID-SEQ] Non-sequential IDs in category '{cat}' ({prefix}): "
+                f"got {sorted_nums}, expected 1..{len(sorted_nums)}"
+            )
+
+    # Verify related_items and optional_dependencies reference valid existing catalog IDs
+    for meta in validated:
+        rel_dir = meta["_dir"].relative_to(REPO_ROOT).as_posix()
+        for field_name in ("related_items", "optional_dependencies"):
+            for rel_id in meta.get(field_name) or []:
+                if rel_id not in seen_ids:
+                    errors.append(
+                        f"[RELATED] Unknown catalog ID '{rel_id}' in {field_name} of {rel_dir}/meta.json"
+                    )
 
     return validated
 
@@ -412,6 +480,16 @@ def collect_item_archive_entries(meta: dict[str, Any]) -> dict[str, Path]:
     return entries_map
 
 
+def write_bundle_archive(out_path: Path, files_map: dict[str, Path], info_text: str, root_readme: Path | None = None) -> Path:
+    with zipfile.ZipFile(out_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        for arc_path, host_path in sorted(files_map.items()):
+            zf.write(host_path, arc_path)
+        if root_readme is not None and root_readme.is_file():
+            zf.write(root_readme, "README.md")
+        zf.writestr("BUILD_INFO.txt", info_text)
+    return out_path
+
+
 def package_all(
     validated: list[dict[str, Any]],
     out_dir: Path,
@@ -422,28 +500,45 @@ def package_all(
     built_utc = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     created_archives: list[Path] = []
 
-    bundle_files: dict[str, dict[str, Path]] = {cat: {} for cat in CATEGORY_PREFIX_MAP}
+    cat_order = list(CATEGORY_SPECS.keys())
+    bundle_files: dict[str, dict[str, Path]] = {cat: {} for cat in CATEGORY_SPECS}
+    standalone_all_files: dict[str, Path] = {}
+    standalone_item_count = 0
+    anne_suite_files: dict[str, Path] = {}
+    anne_suite_item_count = 0
     all_bundle_files: dict[str, Path] = {}
 
-    def id_sort_key(m: dict[str, Any]) -> tuple[str, int]:
+    def id_sort_key(m: dict[str, Any]) -> tuple[int, int]:
         parts = m["id"].rsplit("-", 1)
-        return (parts[0], int(parts[1]))
+        c_idx = cat_order.index(m["category"]) if m["category"] in cat_order else 99
+        return (c_idx, int(parts[1]))
 
     for meta in sorted(validated, key=id_sort_key):
         item_id = meta["id"]
         slug = meta["slug"]
         cat = meta["category"]
+        track = CATEGORY_SPECS[cat][3]
         item_dir: Path = meta["_dir"]
 
         files_map = collect_item_archive_entries(meta)
         zip_name = f"{item_id}-{slug}.zip"
         zip_path = out_dir / zip_name
 
+        # ANNE-AI-SUITE-ALL includes all Track 2 items (ANNE-EXT-* + ANNE-AI-*) PLUS EXT-06 (actions)
+        in_standalone = track == "standalone"
+        in_anne_suite = (track == "anne-ai") or (cat == "extensions" and slug == "actions")
+
+        if in_standalone:
+            standalone_item_count += 1
+        if in_anne_suite:
+            anne_suite_item_count += 1
+
         build_info = (
             f"Catalog ID : {item_id}\n"
             f"Name       : {meta['name_cn']} ({slug})\n"
             f"Version    : {meta['version']}\n"
             f"Category   : {cat}\n"
+            f"Track      : {track}\n"
             f"Platform   : {meta['platform']}\n"
             f"Compiler   : {meta.get('compiler', 'spcomp64 1.12.0.7263')}\n"
             f"Build      : #{build_number}\n"
@@ -457,22 +552,32 @@ def package_all(
                 zf.write(host_path, arc_path)
                 bundle_files[cat][arc_path] = host_path
                 all_bundle_files[arc_path] = host_path
+                if in_standalone:
+                    standalone_all_files[arc_path] = host_path
+                if in_anne_suite:
+                    anne_suite_files[arc_path] = host_path
+
             readme_file = item_dir / "README.md"
             if readme_file.is_file():
                 zf.write(readme_file, "README.md")
                 doc_arc = f"docs/{item_id}-{slug}.md"
                 bundle_files[cat][doc_arc] = readme_file
                 all_bundle_files[doc_arc] = readme_file
+                if in_standalone:
+                    standalone_all_files[doc_arc] = readme_file
+                if in_anne_suite:
+                    anne_suite_files[doc_arc] = readme_file
             zf.writestr("BUILD_INFO.txt", build_info)
 
         created_archives.append(zip_path)
 
-    # Category bundles
-    for cat, (_prefix, bundle_name) in CATEGORY_PREFIX_MAP.items():
+    # Track 1 per-category bundles (L4D2-BUNDLE-{EXT,GP,SRV,STA,FIX,FUN}.zip)
+    for cat, (_prefix, bundle_name, _etype, _track) in CATEGORY_SPECS.items():
+        if not bundle_name:
+            continue
         cat_map = bundle_files[cat]
         if not cat_map:
             continue
-        b_path = out_dir / f"{bundle_name}.zip"
         b_info = (
             f"Bundle     : {bundle_name}\n"
             f"Category   : {cat}\n"
@@ -480,32 +585,62 @@ def package_all(
             f"Commit     : {commit_sha}\n"
             f"Built UTC  : {built_utc}\n"
             f"Files      : {len(cat_map)}\n"
+            f"Repository : https://github.com/fantasylidong/L4d2_plugins\n"
         )
-        with zipfile.ZipFile(b_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-            for arc_path, host_path in sorted(cat_map.items()):
-                zf.write(host_path, arc_path)
-            zf.writestr("BUILD_INFO.txt", b_info)
-        created_archives.append(b_path)
+        created_archives.append(write_bundle_archive(out_dir / f"{bundle_name}.zip", cat_map, b_info))
 
-    # Master ALL bundle
-    if all_bundle_files:
-        all_path = out_dir / "L4D2-BUNDLE-ALL.zip"
-        all_info = (
-            f"Bundle     : L4D2-BUNDLE-ALL\n"
-            f"Total Items: {len(validated)}\n"
+    # Track 1 aggregated bundle: L4D2-STANDALONE-ALL.zip
+    if standalone_all_files:
+        st_info = (
+            f"Bundle     : L4D2-STANDALONE-ALL\n"
+            f"Track      : Direction 1 - Universal Standalone Extensions & Plugins\n"
+            f"Total Items: {standalone_item_count}\n"
+            f"Files      : {len(standalone_all_files)}\n"
             f"Build      : #{build_number}\n"
             f"Commit     : {commit_sha}\n"
             f"Built UTC  : {built_utc}\n"
             f"Repository : https://github.com/fantasylidong/L4d2_plugins\n"
         )
-        with zipfile.ZipFile(all_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-            for arc_path, host_path in sorted(all_bundle_files.items()):
-                zf.write(host_path, arc_path)
-            root_readme = REPO_ROOT / "README.md"
-            if root_readme.is_file():
-                zf.write(root_readme, "README.md")
-            zf.writestr("BUILD_INFO.txt", all_info)
-        created_archives.append(all_path)
+        created_archives.append(
+            write_bundle_archive(out_dir / "L4D2-STANDALONE-ALL.zip", standalone_all_files, st_info)
+        )
+
+    # Track 2 aggregated bundle: ANNE-AI-SUITE-ALL.zip (includes ANNE-EXT-* + ANNE-AI-* + EXT-06 actions)
+    if anne_suite_files:
+        anne_info = (
+            f"Bundle     : ANNE-AI-SUITE-ALL\n"
+            f"Track      : Direction 2 - Anne Special Infected AI & Directed NavGraph Spawning Suite\n"
+            f"Included   : ANNE-EXT-* + ANNE-AI-* + EXT-06 (actions)\n"
+            f"Total Items: {anne_suite_item_count}\n"
+            f"Files      : {len(anne_suite_files)}\n"
+            f"Build      : #{build_number}\n"
+            f"Commit     : {commit_sha}\n"
+            f"Built UTC  : {built_utc}\n"
+            f"Repository : https://github.com/fantasylidong/L4d2_plugins\n"
+        )
+        created_archives.append(
+            write_bundle_archive(out_dir / "ANNE-AI-SUITE-ALL.zip", anne_suite_files, anne_info)
+        )
+
+    # Full repository master bundle: L4D2-BUNDLE-ALL.zip
+    if all_bundle_files:
+        all_info = (
+            f"Bundle     : L4D2-BUNDLE-ALL\n"
+            f"Total Items: {len(validated)}\n"
+            f"Files      : {len(all_bundle_files)}\n"
+            f"Build      : #{build_number}\n"
+            f"Commit     : {commit_sha}\n"
+            f"Built UTC  : {built_utc}\n"
+            f"Repository : https://github.com/fantasylidong/L4d2_plugins\n"
+        )
+        created_archives.append(
+            write_bundle_archive(
+                out_dir / "L4D2-BUNDLE-ALL.zip",
+                all_bundle_files,
+                all_info,
+                root_readme=REPO_ROOT / "README.md",
+            )
+        )
 
     # SHA256SUMS.txt
     if created_archives:
@@ -525,21 +660,26 @@ def main() -> int:
     parser.add_argument("--out-dir", default="", help="Output directory for Release .zip packages")
     parser.add_argument("--validate-only", action="store_true", help="Run validations without building .zip files")
     parser.add_argument(
+        "--allow-missing-win-dll",
+        action="store_true",
+        help="Allow missing Windows .dll binaries during local pre-CI validation when Linux .so is present",
+    )
+    parser.add_argument(
         "--allow-empty",
         action="store_true",
-        help="Allow 0 catalog items (useful during Phase 2 foundation setup before plugins land)",
+        help="Allow 0 catalog items (useful during initial foundation setup)",
     )
     args = parser.parse_args()
 
     errors: list[str] = []
     wf_checked = validate_github_workflows(errors)
     scanned = scan_security_and_private_files(errors)
-    items = discover_item_dirs()
+    items = discover_item_dirs(errors)
 
     if not items and not args.allow_empty:
-        errors.append("[CATALOG] No extensions/* or plugins/*/* items discovered (pass --allow-empty if intentional)")
+        errors.append("[CATALOG] No extensions/*, plugins/*/*, or anne-ai/*/* items discovered")
 
-    validated = validate_items(items, errors)
+    validated = validate_items(items, errors, allow_missing_win_dll=args.allow_missing_win_dll)
 
     if errors:
         print(f"Validation FAILED with {len(errors)} error(s) (scanned {scanned} text files):", file=sys.stderr)
@@ -547,8 +687,9 @@ def main() -> int:
             print(f"  - {err}", file=sys.stderr)
         return 1
 
+    win_note = " (with --allow-missing-win-dll)" if args.allow_missing_win_dll else ""
     print(
-        f"Validation PASSED: {len(validated)} catalog item(s) verified, "
+        f"Validation PASSED{win_note}: {len(validated)} catalog item(s) verified, "
         f"{wf_checked} workflow file(s) AST-checked, "
         f"{scanned} text file(s) clean of credentials/private assets."
     )

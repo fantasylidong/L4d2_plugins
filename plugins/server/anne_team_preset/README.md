@@ -12,7 +12,7 @@
 | **作者 / 来源** | morzlee · 原创自研 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外强依赖（纯 SourceMod 原生运行） |
-| **可选协同模块** | `confoglcompmod`（可选对抗框架）、[`SRV-02` (`anne_cvar_shield`)](../anne_cvar_shield/README.md)、[`SRV-19` (`spawn_vote_menu`)](../spawn_vote_menu/README.md) |
+| **可选协同模块** | `confoglcompmod`（可选对抗框架）、[`SRV-02` (`anne_cvar_shield`)](../anne_cvar_shield/README.md)、[`ANNE-AI-17` (`spawn_vote_menu`)](../../../anne-ai/plugins/spawn_vote_menu/README.md) |
 
 ## 直接下载（双轨直链）
 
@@ -25,7 +25,7 @@
 ## 核心功能与解耦设计说明
 
 - **多参数原子联动**：通过单一服务端指令即可同步设置生还者槽位、AI 特感上限、特感刷新间隔及关联护盾状态，避免多条 `sm_cvar` 顺序竞争。
-- **与投票系统天然契合**：可直接写入 `configs/cfgs.txt` 供 `SRV-20 (vote_custom_cfg)` 或 `SRV-19 (spawn_vote_menu)` 调用。
+- **与投票系统天然契合**：可直接写入 `configs/cfgs.txt` 供 `SRV-18 (vote_custom_cfg)` 或 `ANNE-AI-17 (spawn_vote_menu)` 调用。
 
 ## 安装方法
 

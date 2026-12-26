@@ -1,0 +1,32 @@
+{
+  "id": "EXT-04",
+  "slug": "l4d2_reliable_sound",
+  "name_cn": "可靠单播音效通道拓展",
+  "name_en": "L4D2 Reliable Unicast Sound Extension",
+  "category": "extensions",
+  "type": "extension",
+  "version": "1.0.0",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "零 Detour 双端原生 C++ 可靠单播音效拓展：通过 SVC_Sounds 可靠网络流直接向单个玩家精准发送音效与单播 SND_STOP，绕过不可靠快照队列丢音与全局 StopSound 广播。",
+  "platform": "native-ext-dual-x86",
+  "compiler": "Clang 22 (Linux x86 -fPIC -gdwarf-4 -static-libgcc) / MSVC (Windows x86) | AMBuild + SM SDK 1.12 (API v8)",
+  "sm_min_version": "1.12.0",
+  "binaries": {
+    "linux": "bin/l4d2_reliable_sound.ext.2.l4d2.so",
+    "windows": "bin/l4d2_reliable_sound.ext.2.l4d2.dll",
+    "autoload": "l4d2_reliable_sound.autoload"
+  },
+  "public_includes": [
+    "include/l4d2_reliable_sound.inc"
+  ],
+  "gamedata": [
+    "gamedata/l4d2_reliable_sound.games.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "Metamod:Source >= 1.12",
+    "SourceMod >= 1.12"
+  ]
+}

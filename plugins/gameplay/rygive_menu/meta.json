@@ -38,7 +38,7 @@
   "optional_extensions": [
     "GP-14 (admin_noff)",
     "STA-03 (rpg_system)",
-    "AI-01 (infected_control)",
+    "ANNE-AI-01 (infected_control)",
     "versus_coop_mode（可选内鬼对抗底座）"
   ],
   "related_items": [

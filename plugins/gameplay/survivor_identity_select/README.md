@@ -1,4 +1,4 @@
-# [GP-21] 八人跨代生还者角色选择、互换与管理员喜好系统 (`survivor_identity_select`)
+# [GP-20] 八人跨代生还者角色选择、互换与管理员喜好系统 (`survivor_identity_select`)
 
 > 一句话定位：面向 合作/多特服务器的模块化八人生还者选角核心，支持 `!csm` 安全区换角、Bot/真人双向角色互换请求、跨代角色权限管控以及管理员多优先级喜好持久化自动分配。
 
@@ -6,7 +6,7 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **编号** | `GP-21` |
+| **编号** | `GP-20` |
 | **所属分类** | 游戏机制与战斗平衡（`plugins/gameplay/survivor_identity_select`） |
 | **当前版本** | `1.0.0` |
 | **作者 / 来源** | DeatChaos25, Mi123456, Merudo, Lux, SilverShot, $atanic $pirit, Easy, DeepSeek, 东 (fantasylidong) · 模块化重构与深度定制 |
@@ -18,7 +18,7 @@
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含 `.smx`、双端 `gamedata` 与中英双语 `translations`，解压覆盖至 `left4dead2/` 即可） | [`GP-21-survivor_identity_select.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-21-survivor_identity_select.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（含 `.smx`、双端 `gamedata` 与中英双语 `translations`，解压覆盖至 `left4dead2/` 即可） | [`GP-20-survivor_identity_select.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-20-survivor_identity_select.zip) |
 | **预编译插件 (`.smx` Raw)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`All_round_survivor_identity_select.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/survivor_identity_select/All_round_survivor_identity_select.smx) |
 | **插件源码 (`.sp` Raw)** | 审阅或二次开发 | [`All_round_survivor_identity_select.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/gameplay/survivor_identity_select/All_round_survivor_identity_select.sp) |
 | **配套签名 (`gamedata` Raw)** | Linux / Windows 双端 `CTerrorGameRules::GetMissionInfo` 与 `KeyValues::GetInt` 签名 | [`All_round_survivor_identity_select.txt`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/gamedata/All_round_survivor_identity_select.txt) |
@@ -37,7 +37,7 @@
 
 ## 安装方法
 
-1. **推荐完整包安装**：下载 [`GP-21-survivor_identity_select.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-21-survivor_identity_select.zip)，解压覆盖至服务端 `left4dead2/` 目录（多人跨代服建议搭配 `survivor_identity_manager` 使用）。
+1. **推荐完整包安装**：下载 [`GP-20-survivor_identity_select.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/GP-20-survivor_identity_select.zip)，解压覆盖至服务端 `left4dead2/` 目录（多人跨代服建议搭配 `survivor_identity_manager` 使用）。
 2. **手动单文件安装**：
    - 将 `All_round_survivor_identity_select.smx` 放入 `left4dead2/addons/sourcemod/plugins/`。
    - 将 `All_round_survivor_identity_select.txt` 放入 `left4dead2/addons/sourcemod/gamedata/`。

@@ -1,4 +1,4 @@
-# [SRV-25] 竞技安全暂停系统 (`pause`)
+# [SRV-23] 竞技安全暂停系统 (`pause`)
 
 > **定位**：竞技与多特通用的安全战术暂停插件（!pause / !unpause / !ready / !forcepause），内置防暂停期间特感偷刷保护。
 
@@ -6,19 +6,19 @@
 
 | 属性 | 详情 |
 | --- | --- |
-| **插件编号** | `SRV-25` |
+| **插件编号** | `SRV-23` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/pause`） |
 | **当前版本** | `6.7` |
 | **作者 / 来源** | CanadaRox, Sir, Forgetest, Target · 深度定制增强 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `builtinvotes` |
-| **可选协同模块** | `SRV-24` |
+| **可选协同模块** | `SRV-22` |
 
 ## 直接下载（双轨直链）
 
 | 下载项 | 适用场景 | 直接下载链接 |
 | --- | --- | --- |
-| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`SRV-25-pause.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-25-pause.zip) |
+| **开箱即用完整包 (`.zip`)** | 推荐首次安装（已按 `addons/sourcemod/...` 标准目录打包好二进制及全部配套资源，解压覆盖至 `left4dead2/` 即可） | [`SRV-23-pause.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-23-pause.zip) |
 | **预编译二进制 (`pause.smx`)** | 单文件热更替换（放入 `addons/sourcemod/plugins/`） | [`pause.smx`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/pause/pause.smx) |
 | **插件源码 (`pause.sp`)** | 代码审阅或二次开发（放入 `addons/sourcemod/scripting/`） | [`pause.sp`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/plugins/server/pause/pause.sp) |
 | **公共头文件 (`pause.inc`)** | 供其他插件编译引用（放入 `addons/sourcemod/scripting/include/`） | [`pause.inc`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/include/pause.inc) |
@@ -30,7 +30,7 @@
 
 ## 安装方法
 
-1. **完整包一键安装（推荐）**：下载上方 [`SRV-25-pause.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-25-pause.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
+1. **完整包一键安装（推荐）**：下载上方 [`SRV-23-pause.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/SRV-23-pause.zip)，直接解压覆盖至服务端 `left4dead2/` 目录（已自动按 `addons/sourcemod/plugins/`、`gamedata/`、`translations/`、`configs/` 标准层级排布）。
 2. **单文件手动安装**：下载 `pause.smx` 放入 `left4dead2/addons/sourcemod/plugins/`；若上方下载表列出了配套的 `gamedata`、`translations` 或配置文件模板，请一并放入对应目录（首次使用 `.example` 配置模板时请复制并去掉 `.example` 后缀后按本服实际信息填写）。
 3. **加载验证**：重启服务器或在服务端控制台执行 `sm plugins load pause`，随后通过 `sm plugins list` 确认状态为运行中。
 

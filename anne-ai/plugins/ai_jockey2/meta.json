@@ -1,0 +1,43 @@
+{
+  "id": "ANNE-AI-09",
+  "slug": "ai_jockey2",
+  "name_cn": "Actions 3.0 Jockey 节奏晃点与跳跃骑乘 AI",
+  "name_en": "Actions 3.0 Jockey Behavior AI (ai_jockey2)",
+  "category": "anne-ai",
+  "type": "plugin",
+  "version": "2026.12.20.1",
+  "author": "Breezy, High Cookie, Standalone, cravenge, Harry, Sorallll, PaimonQwQ, 夜羽真白, 东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "基于 Actions 状态机的第三代主力 Jockey AI：修复影响真人特感手感问题，支持视线防抖绕侧、高低差跳扑骑乘与被推硬直后节奏重整。",
+  "platform": "smx-cross-platform-gamedata",
+  "compiler": "spcomp64 1.12.0.7263",
+  "sm_min_version": "1.12.0",
+  "strict_warnings": false,
+  "entries": [
+    {
+      "sp": "ai_jockey_2.sp",
+      "smx": "ai_jockey_2.smx"
+    }
+  ],
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_si_ability.txt",
+    "gamedata/l4d2_ai_charger3.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "extra_files": [],
+  "required_extensions": [
+    "EXT-06 (actions >= 3.7.6-anne.2)",
+    "left4dhooks (dhooks)"
+  ],
+  "optional_extensions": [
+    "ANNE-EXT-02 (anne_nextbot >= 1.4.1)"
+  ],
+  "related_items": [
+    "EXT-03",
+    "ANNE-EXT-02",
+    "EXT-06",
+    "ANNE-AI-02"
+  ]
+}
