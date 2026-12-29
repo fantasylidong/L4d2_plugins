@@ -1,0 +1,29 @@
+{
+  "id": "EXT-07",
+  "slug": "l4d2_decal_no_edict",
+  "name_cn": "贴花实体免 Edict 槽位防炸服拓展",
+  "name_en": "L4D2 Decal Edict-Free Extension",
+  "category": "extensions",
+  "type": "extension",
+  "version": "1.0.0",
+  "author": "东 (fantasylidong)",
+  "origin": "self-authored",
+  "summary": "零 Detour、零画面损失的原生 C++ 引擎补丁拓展：将 infodecal 与 info_projecteddecal 工厂标记为 EFL_SERVER_ONLY，读图期走非网络实体池（0 个 Edict 占用），单图最高立省近千个 Edict，根治切尔诺贝利 ch04_pripyat03 等高贴花三方图 LevelInit ED_Alloc 2048 爆槽炸服。",
+  "platform": "native-ext-linux-x86",
+  "compiler": "Clang 22 (Linux x86 -fPIC -gdwarf-4 -static-libgcc) | AMBuild + SM SDK 1.12 (API v8)",
+  "sm_min_version": "1.12.0",
+  "binaries": {
+    "linux": "bin/l4d2_decal_no_edict.ext.2.l4d2.so",
+    "autoload": "l4d2_decal_no_edict.autoload"
+  },
+  "public_includes": [],
+  "gamedata": [
+    "gamedata/l4d2_decal_no_edict.games.txt"
+  ],
+  "translations": [],
+  "configs": [],
+  "required_extensions": [
+    "Metamod:Source >= 1.12",
+    "SourceMod >= 1.12"
+  ]
+}

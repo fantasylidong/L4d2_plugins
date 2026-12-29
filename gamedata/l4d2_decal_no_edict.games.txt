@@ -1,0 +1,29 @@
+"Games"
+{
+    "left4dead2"
+    {
+        "Signatures"
+        {
+            "CEntityFactory<CDecal>::Create"
+            {
+                "library"   "server"
+                "linux"     "@_ZN14CEntityFactoryI6CDecalE6CreateEPKc"
+            }
+            "CEntityFactory<CProjectedDecal>::Create"
+            {
+                "library"   "server"
+                "linux"     "@_ZN14CEntityFactoryI15CProjectedDecalE6CreateEPKc"
+            }
+            "CBaseEntity::CBaseEntity"
+            {
+                "library"   "server"
+                "linux"     "@_ZN11CBaseEntityC1Eb"
+            }
+            "CBaseEntity::PostConstructor"
+            {
+                "library"   "server"
+                "linux"     "@_ZN11CBaseEntity15PostConstructorEPKc"
+            }
+        }
+    }
+}

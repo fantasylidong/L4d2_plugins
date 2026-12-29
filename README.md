@@ -2,7 +2,7 @@
 
 本仓库整理并持续维护个人自研及深度定制改版的 **Left 4 Dead 2 SourceMod 原生 C++ 拓展（Extensions）与模块化 SourcePawn 插件（Plugins）**。为兼顾普通服务器**单装即用、零心智负担**与高强度药役服务器**底层 C++ 路网/状态机深度咬合**的差异化诉求，全仓清晰划分为 **两大方向**：
 
-- **当前收录总计**：**8 个原生/定制 C++ 拓展**（6 个通用独立拓展 + 2 个 Anne AI 专用拓展）与 **104 个 SourcePawn 插件**（85 个通用独立插件 + 19 个 Anne AI 强协同套件插件）。
+- **当前收录总计**：**9 个原生/定制 C++ 拓展**（7 个通用独立拓展 + 2 个 Anne AI 专用拓展）与 **104 个 SourcePawn 插件**（85 个通用独立插件 + 19 个 Anne AI 强协同套件插件）。
 - 所有项目均分配固定编号、由 **`SourcePawn Compiler 1.12.0.7263`** 统一重编译，并提供 **GitHub Raw 单文件即时直链** 与 **GitHub Releases 开箱即用 `.zip` 完整包直链**。
 
 ---
@@ -13,7 +13,7 @@
 | --- | --- | --- |
 | **设计目标** | **单装即用、彻底解耦、按需自由选配** | **C++ 底层路网/寻路快照与 3.0 状态机深度咬合，推荐整套部署** |
 | **适用场景** | 各类战役、写实、绝境、ZoneMod 对抗、RPG 积分服及虚拟主机/轻量租用服 | 追求极致特感协同压迫感、精准有向 Nav 找点与零卡顿高特药役/多特战役服 |
-| **扩展依赖** | 各 C++ 拓展按单一职责拆分（引擎防崩、进服分包、推救补偿、可靠单播音效、Bot 性能守卫），插件零私有扩展强绑 | 由 `ANNE-EXT-01 (anne_spawn_accel)` + `ANNE-EXT-02 (anne_nextbot)` + `EXT-06 (actions)` 三大 C++ 扩展驱动上层 `ANNE-AI-01..19` |
+| **扩展依赖** | 各 C++ 拓展按单一职责拆分（引擎防崩、进服分包、推救补偿、可靠单播音效、Bot 性能守卫、贴花免 Edict 防炸服），插件零私有扩展强绑 | 由 `ANNE-EXT-01 (anne_spawn_accel)` + `ANNE-EXT-02 (anne_nextbot)` + `EXT-06 (actions)` 三大 C++ 扩展驱动上层 `ANNE-AI-01..19` |
 | **刷特与 AI 建议** | 轻量服无需安装任何自定义 C++ 扩展即可选用 `GP-21 (dirspawn)` + `GP-22 (hardsi_core_2)` 获得多特体验 | 直接下载 **`ANNE-AI-SUITE-ALL.zip`** 一键部署完整 Anne 3.0 刷特 + 黑板 + 全兵种状态机体系（切勿与 `GP-22` 混装） |
 
 ---
@@ -37,8 +37,8 @@
 
 | 合集编号 | 合集范围 | 一键下载直链 (Latest Release) |
 | --- | --- | --- |
-| **`L4D2-STANDALONE-ALL`** | **方向一总合集**：全部通用独立 C++ 拓展（`EXT-01..06`）+ 全部五大分类通用插件（`GP/SRV/STA/FIX/FUN`） | [📦 下载 `L4D2-STANDALONE-ALL.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/L4D2-STANDALONE-ALL.zip) |
-| **`L4D2-BUNDLE-EXT`** | 通用原生与定制 C++ 拓展合集（`EXT-01..06`，含双端 `.so` / `.dll`） | [📦 下载 `L4D2-BUNDLE-EXT.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/L4D2-BUNDLE-EXT.zip) |
+| **`L4D2-STANDALONE-ALL`** | **方向一总合集**：全部通用独立 C++ 拓展（`EXT-01..07`）+ 全部五大分类通用插件（`GP/SRV/STA/FIX/FUN`） | [📦 下载 `L4D2-STANDALONE-ALL.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/L4D2-STANDALONE-ALL.zip) |
+| **`L4D2-BUNDLE-EXT`** | 通用原生与定制 C++ 拓展合集（`EXT-01..07`，含原生 `.so` / `.dll`） | [📦 下载 `L4D2-BUNDLE-EXT.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/L4D2-BUNDLE-EXT.zip) |
 | **`L4D2-BUNDLE-GP`** | 游戏机制、导演刷特与战斗平衡合集（`GP-*`） | [📦 下载 `L4D2-BUNDLE-GP.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/L4D2-BUNDLE-GP.zip) |
 | **`L4D2-BUNDLE-SRV`** | 服管运营与竞技对抗合集（`SRV-*`） | [📦 下载 `L4D2-BUNDLE-SRV.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/L4D2-BUNDLE-SRV.zip) |
 | **`L4D2-BUNDLE-STA`** | 积分统计、RPG 商店与称号 HUD 合集（`STA-*`） | [📦 下载 `L4D2-BUNDLE-STA.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/L4D2-BUNDLE-STA.zip) |
@@ -70,6 +70,7 @@
 | `EXT-04` | [**可靠单播音效通道拓展**](extensions/l4d2_reliable_sound/README.md)<br>`l4d2_reliable_sound` | `1.0.0` | 零 Detour 双端原生 C++ 可靠单播音效拓展：通过 SVC_Sounds 可靠网络流直接向单个玩家精准发送音效与单播 SND_STOP，绕过不可靠快照队列丢音与全局 StopSound 广播。 | 双端原生 (`Linux x86 .so` + `Win x86 .dll`)<br>`MM:S 1.12 / SM 1.12 API v8` | 必需: `Metamod:Source >= 1.12`, `SourceMod >= 1.12` | [📦 完整包 `.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/EXT-04-l4d2_reliable_sound.zip) · [🐧 `.so`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/l4d2_reliable_sound/bin/l4d2_reliable_sound.ext.2.l4d2.so) · [🪟 `.dll`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/l4d2_reliable_sound/bin/l4d2_reliable_sound.ext.2.l4d2.dll) |
 | `EXT-05` | [**Bot 防崩与多特刷波性能守护拓展**](extensions/l4d2_bot_perf_guard/README.md)<br>`l4d2_bot_perf_guard` | `1.0.0` | 独立原生 C++ Bot 防崩与降载拓展：修复 SurvivorBot::IsReachable(NULL) 崩溃，合并多特刷波期 Steam 详情上报尖峰，跳过 FakeClient 冗余全图实体扫描，并附带按需挂载的 ConVar 分兵种 NextBot Tick 调度器。 | 双端原生 (`Linux x86 .so` + `Win x86 .dll`)<br>`MM:S 1.12 / SM 1.12 API v8` | 必需: `Metamod:Source >= 1.12`, `SourceMod >= 1.12` | [📦 完整包 `.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/EXT-05-l4d2_bot_perf_guard.zip) · [🐧 `.so`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/l4d2_bot_perf_guard/bin/l4d2_bot_perf_guard.ext.2.l4d2.so) · [🪟 `.dll`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/l4d2_bot_perf_guard/bin/l4d2_bot_perf_guard.ext.2.l4d2.dll) |
 | `EXT-06` | [**Actions NextBot 行为树定制补丁版拓展**](extensions/actions/README.md)<br>`actions` | `3.7.6-anne.2` | 基于 BHaType Actions 3.7.6 定制补丁版：开启自定义 Behavior Action 构造器，修复 ClearUserData 内存残留、Pending 重复释放与嵌套重入移除监听者导致的迭代器崩溃。 | 双端原生 (`Linux x86 .so` + `Win x86 .dll`)<br>`MM:S 1.12 / SM 1.12 API v8` | 必需: `Metamod:Source >= 1.12`, `SourceMod >= 1.12` | [📦 完整包 `.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/EXT-06-actions.zip) · [🐧 `.so`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/actions/bin/actions.ext.2.l4d2.so) · [🪟 `.dll`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/actions/bin/actions.ext.2.l4d2.dll) |
+| `EXT-07` | [**贴花实体免 Edict 槽位防炸服拓展**](extensions/l4d2_decal_no_edict/README.md)<br>`l4d2_decal_no_edict` | `1.0.0` | 零 Detour、零画面损失的原生 C++ 引擎补丁拓展：将 infodecal 与 info_projecteddecal 工厂标记为 EFL_SERVER_ONLY，读图期走非网络实体池（0 个 Edict 占用），单图最高立省近千个 Edict，根治切尔诺贝利 ch04_pripyat03 等高贴花三方图 LevelInit ED_Alloc 2048 爆槽炸服。 | Linux 原生 (`Linux x86 .so`)<br>`MM:S 1.12 / SM 1.12 API v8` | 必需: `Metamod:Source >= 1.12`, `SourceMod >= 1.12` | [📦 完整包 `.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/EXT-07-l4d2_decal_no_edict.zip) · [🐧 `.so`](https://raw.githubusercontent.com/fantasylidong/L4d2_plugins/main/extensions/l4d2_decal_no_edict/bin/l4d2_decal_no_edict.ext.2.l4d2.so) |
 
 ### 1.2 游戏机制、导演刷特与战斗平衡（`GP` · `plugins/gameplay/`）
 
@@ -231,7 +232,7 @@
 
 ```text
 L4d2_plugins/
-├── extensions/                # [方向一 · EXT-01..06] 通用独立原生 C++ 拓展与双端二进制 (.so / .dll)
+├── extensions/                # [方向一 · EXT-01..07] 通用独立原生 C++ 拓展与二进制 (.so / .dll)
 ├── plugins/                   # [方向一 · 通用独立 SourcePawn 插件]
 │   ├── gameplay/              # [GP-01..23]  游戏机制、Tank 平衡、导演多特 (dirspawn) 与轻量 HardSI
 │   ├── server/                # [SRV-01..33] 服管运营、数据库连接中心 (anne_db)、投票、ReadyUp/Pause
