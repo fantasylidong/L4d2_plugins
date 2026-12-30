@@ -8,7 +8,7 @@
 | --- | --- |
 | **插件编号** | `STA-09` |
 | **所属分类** | 积分统计、RPG 商店与称号 HUD（`plugins/stats-rpg/damage_show`） |
-| **当前版本** | `2.5` |
+| **当前版本** | `2.6` |
 | **作者 / 来源** | `Loqi`, `morzlee` · 性能优化与双端存储重构 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | `clientprefs`（SourceMod 内置） |

@@ -8,7 +8,7 @@
 | --- | --- |
 | **插件编号** | `SRV-04` |
 | **所属分类** | 服管运营与竞技对抗（`plugins/server/plugin_manager`） |
-| **当前版本** | `1.2.3` |
+| **当前版本** | `1.2.6` |
 | **作者 / 来源** | Confogl Team, 东 (fantasylidong) · 定制改版 |
 | **编译平台** | 跨平台（`Linux / Windows` SMX 字节码 \| `spcomp64 1.12.0.7263` \| `SourceMod >= 1.12`） |
 | **必需依赖** | 无额外强依赖（纯 SourceMod 原生运行） |
@@ -41,6 +41,7 @@
 | `pm_cvar_restore_debug` | ConVar（默认 `"0"`） | Log pre-match ConVar capture and restore details. |
 | `pm_baseline_sv_pure` | ConVar（默认 `"-2"`） | sv_pure on match unload (-2 uses the last observed pre-match level, -1 skips, 0-2 override). |
 | `pm_refresh_execcfg` | ConVar（默认 `"anne_p.cfg;sourcemod/player_weapon_attrs_autoload.cfg"`） | Optional semicolon-separated cfg files under cfg/ executed after sm plugins refresh when not switching match modes. |
+| `pm_match_post_execcfg` | ConVar（默认 `"sourcemod/player_weapon_attrs_autoload.cfg"`） | Optional semicolon-separated cfg files under cfg/ inserted into staged match plugin loads before weapon-preset / stats dependent commands when present. |
 | `pm_unload_plugins` | 服务端指令 | pm_unload_plugins [match\|refresh] - Unloads every unprotected plugin from last to first loaded, restores ConVar baseline, then reloads auto-load plugins if \"refresh\" is given. |
 | `pm_protect` | 服务端指令 | pm_protect <plugin> - Keeps a plugin loaded through pm_unload_plugins. |
 | `pm_protect_list` | 服务端指令 | Lists the protected plugins. |

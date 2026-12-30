@@ -7,7 +7,7 @@
 #define REQUIRE_PLUGIN
 #include <untracked_cvars>
 
-#define PLUGIN_VERSION "1.2.3"
+#define PLUGIN_VERSION "1.2.6"
 #define UNLOAD_BATCH 16
 #define STAGED_LOAD_BATCH 16
 #define MAX_UNLOAD_WAIT_FRAMES 60
@@ -40,7 +40,9 @@ ConVar
 	g_cvCvarRestoreEnable,
 	g_cvCvarRestoreDebug,
 	g_cvBaselineSvPure,
-	g_cvRefreshExecCfg;
+	g_cvRefreshExecCfg,
+	g_cvMatchPostExecCfg,
+	g_cvHibernateWhenEmpty;
 
 // sv_pure is an engine command, not a ConVar. Unknown levels must not be guessed.
 int g_iLastSvPure = -1;
@@ -61,7 +63,8 @@ bool
 	g_bExecutingStaged = false,
 	g_bWaitingUnloadAck = false,
 	g_bWaitingStagedAck = false,
-	g_bReissuedUnload = false;
+	g_bReissuedUnload = false,
+	g_bInterruptedByMapChange = false;
 
 public Plugin myinfo =
 {
@@ -116,11 +119,17 @@ public void OnPluginStart()
 		"Optional semicolon-separated cfg files under cfg/ executed after sm plugins refresh when not switching match modes.",
 		FCVAR_NONE
 	);
+	g_cvMatchPostExecCfg = CreateConVar(
+		"pm_match_post_execcfg", "sourcemod/player_weapon_attrs_autoload.cfg",
+		"Optional semicolon-separated cfg files under cfg/ appended to staged match plugin loads when present.",
+		FCVAR_NONE
+	);
 
 	// Gotta protect ourself of course.
 	char sSelf[PLATFORM_MAX_PATH];
 	GetPluginFilename(null, sSelf, sizeof(sSelf));
 	Protect(sSelf);
+	Protect("linux_auto_restart.smx");
 
 	RegServerCmd("pm_unload_plugins", Cmd_UnloadPlugins, "pm_unload_plugins [match|refresh] - Unloads every unprotected plugin from last to first loaded, restores ConVar baseline, then reloads auto-load plugins if \"refresh\" is given.");
 	RegServerCmd("pm_protect", Cmd_Protect, "pm_protect <plugin> - Keeps a plugin loaded through pm_unload_plugins.");
@@ -131,6 +140,69 @@ public void OnPluginStart()
 
 	// Check out the .cfg file for instructions
 	ServerCommand("exec protectedplugins.cfg");
+
+	g_cvHibernateWhenEmpty = FindConVar("sv_hibernate_when_empty");
+	EnsureNoHibernate();
+}
+
+public void OnMapStart()
+{
+	EnsureNoHibernate();
+	if (!g_bInterruptedByMapChange)
+		return;
+
+	g_bInterruptedByMapChange = false;
+	ConVar reloading = FindConVar("confogl_match_reloaded");
+	if (reloading != null)
+		reloading.SetInt(0);
+	ServerCommand("sm plugins load_unlock");
+	ServerCommand("sm plugins refresh");
+	ExecRefreshConfigs();
+}
+
+public void OnMapEnd()
+{
+	delete g_hAckWatchdog;
+
+	bool interrupted = g_bUnloading
+		|| g_bWaitingUnloadAck
+		|| g_bFinalizing
+		|| g_bExecutingStaged
+		|| g_bWaitingStagedAck
+		|| g_iNextUnload > 0
+		|| (g_aStagedCmds != null && g_iNextStaged < g_aStagedCmds.Length);
+
+	if (!interrupted)
+		return;
+
+	LogError("[Plugin Manager] Map changed while plugin transition was in progress (unloading=%d finalizing=%d refresh=%d staged=%d); scheduling recovery refresh on next map.",
+		g_bUnloading, g_bFinalizing, g_bRefresh, g_bExecutingStaged);
+
+	if (g_aUnloadQueue != null)
+		g_aUnloadQueue.Clear();
+	if (g_aStagedCmds != null)
+		g_aStagedCmds.Clear();
+
+	g_iNextUnload = 0;
+	g_iNextStaged = 0;
+	g_iUnloadWaitFrames = 0;
+	g_bUnloading = false;
+	g_bWaitingUnloadAck = false;
+	g_bFinalizing = false;
+	g_bRefresh = false;
+	g_bExecutingStaged = false;
+	g_bWaitingStagedAck = false;
+	g_bReissuedUnload = false;
+	g_bInMatch = false;
+	g_bInterruptedByMapChange = true;
+}
+
+void EnsureNoHibernate()
+{
+	if (g_cvHibernateWhenEmpty == null)
+		g_cvHibernateWhenEmpty = FindConVar("sv_hibernate_when_empty");
+	if (g_cvHibernateWhenEmpty != null && g_cvHibernateWhenEmpty.IntValue != 0)
+		g_cvHibernateWhenEmpty.IntValue = 0;
 }
 
 public void OnPluginEnd()
@@ -336,6 +408,7 @@ Action Cmd_DiffBaseline(int args)
 
 void StartUnload(bool bRefresh, bool entering)
 {
+	EnsureNoHibernate();
 	g_aUnloadQueue.Clear();
 	delete g_hAckWatchdog;
 	g_bWaitingUnloadAck = false;
@@ -547,9 +620,122 @@ void CompleteMatchUnload()
 
 	if (g_aStagedCmds.Length > 0)
 	{
+		QueueOptionalMatchPostConfigs();
 		g_iNextStaged = 0;
 		g_bExecutingStaged = true;
 		ExecNextStagedBatch();
+	}
+}
+
+bool IsPluginLoadLockCommand(const char[] sLine)
+{
+	char sPart1[32], sPart2[32], sPart3[32];
+	int idx = BreakString(sLine, sPart1, sizeof(sPart1));
+	if (idx == -1 || !StrEqual(sPart1, "sm", false))
+		return false;
+	int next = BreakString(sLine[idx], sPart2, sizeof(sPart2));
+	if (next == -1 || !StrEqual(sPart2, "plugins", false))
+		return false;
+	idx += next;
+	next = BreakString(sLine[idx], sPart3, sizeof(sPart3));
+	if (!StrEqual(sPart3, "load_lock", false))
+		return false;
+	if (next == -1)
+		return true;
+	char sTrailing[16];
+	BreakString(sLine[idx + next], sTrailing, sizeof(sTrailing));
+	return sTrailing[0] == '\0';
+}
+
+bool IsCommandDependentOnPrivateAttrs(const char[] sLine)
+{
+	if (StrContains(sLine, "l4d2_player_attr_db_weapon_config", false) != -1
+		|| StrContains(sLine, "ZonemodWeapon", false) != -1
+		|| StrContains(sLine, "extend/l4d_stats", false) != -1
+		|| StrContains(sLine, "extend/l4d2_weapon_balance_stats", false) != -1)
+	{
+		return true;
+	}
+
+	char sCmd[64];
+	BreakString(sLine, sCmd, sizeof(sCmd));
+	return StrEqual(sCmd, "sm_weapon_attributes_reset", false)
+		|| StrEqual(sCmd, "sm_weapon", false);
+}
+
+int FindMatchPostInsertIndex()
+{
+	char sQueued[STAGED_CMD_MAXLEN];
+	for (int i = 0; i < g_aStagedCmds.Length; i++)
+	{
+		g_aStagedCmds.GetString(i, sQueued, sizeof(sQueued));
+		if (IsCommandDependentOnPrivateAttrs(sQueued))
+			return i;
+	}
+	return g_aStagedCmds.Length;
+}
+
+void QueueOptionalMatchPostConfigs()
+{
+	if (g_cvMatchPostExecCfg == null)
+		return;
+
+	char sRaw[256];
+	g_cvMatchPostExecCfg.GetString(sRaw, sizeof(sRaw));
+	TrimString(sRaw);
+	if (sRaw[0] == '\0')
+		return;
+
+	char sPieces[8][PLATFORM_MAX_PATH];
+	int iCount = ExplodeString(sRaw, ";", sPieces, sizeof(sPieces), sizeof(sPieces[]));
+	char sAbsPath[PLATFORM_MAX_PATH];
+	int insertIdx = FindMatchPostInsertIndex();
+
+	for (int i = 0; i < iCount; i++)
+	{
+		TrimString(sPieces[i]);
+		if (!sPieces[i][0] || StrContains(sPieces[i], "\"") != -1
+			|| StrContains(sPieces[i], "\n") != -1 || StrContains(sPieces[i], "\r") != -1)
+			continue;
+
+		char sNormalized[PLATFORM_MAX_PATH];
+		strcopy(sNormalized, sizeof(sNormalized), sPieces[i]);
+		int len = strlen(sNormalized);
+		if (len < 4 || !StrEqual(sNormalized[len - 4], ".cfg", false))
+			StrCat(sNormalized, sizeof(sNormalized), ".cfg");
+
+		BuildPath(Path_SM, sAbsPath, sizeof(sAbsPath), "../../cfg/%s", sNormalized);
+		if (!FileExists(sAbsPath))
+			continue;
+
+		int beforeLen = g_aStagedCmds.Length;
+		ExpandCfgIntoStagedQueue(sNormalized, 0);
+		for (int j = g_aStagedCmds.Length - 1; j >= beforeLen; j--)
+		{
+			char sQueued[STAGED_CMD_MAXLEN];
+			g_aStagedCmds.GetString(j, sQueued, sizeof(sQueued));
+			if (IsPluginLoadLockCommand(sQueued))
+				g_aStagedCmds.Erase(j);
+		}
+
+		int addedCount = g_aStagedCmds.Length - beforeLen;
+		if (insertIdx < beforeLen && addedCount > 0)
+		{
+			char sMoved[STAGED_CMD_MAXLEN];
+			for (int k = 0; k < addedCount; k++)
+			{
+				int srcIdx = beforeLen + k;
+				g_aStagedCmds.GetString(srcIdx, sMoved, sizeof(sMoved));
+				g_aStagedCmds.Erase(srcIdx);
+				g_aStagedCmds.ShiftUp(insertIdx);
+				g_aStagedCmds.SetString(insertIdx, sMoved);
+				insertIdx++;
+			}
+		}
+		else
+		{
+			insertIdx = g_aStagedCmds.Length;
+		}
 	}
 }
 

@@ -5,7 +5,7 @@
   "name_en": "L4D2 Damage Show HUD",
   "category": "stats-rpg",
   "type": "plugin",
-  "version": "2.5",
+  "version": "2.6",
   "author": "Loqi, morzlee",
   "origin": "heavily-modified",
   "summary": "按需动态挂载 SDKHook 的玩家个人浮动伤害数字显示插件，支持 MySQL 优先 + 本地 Cookie 双层偏好持久化与自定义菜单。",

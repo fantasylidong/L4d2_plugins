@@ -5,7 +5,7 @@
   "name_en": "Dynamic Optional Plugin Manager",
   "category": "server",
   "type": "plugin",
-  "version": "1.2.3",
+  "version": "1.2.6",
   "author": "Confogl Team, 东 (fantasylidong)",
   "origin": "modified",
   "summary": "按竞技/药役模式配置动态按需加载、卸载与锁定子插件列表，跟踪未纳管 ConVar 并在退回默认模式时干净还原。",
