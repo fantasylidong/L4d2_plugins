@@ -14,6 +14,7 @@
 | **作者 / 来源** | 东 (`fantasylidong`) · 原创自研独立 C++ 拓展 |
 | **编译平台** | **Linux 原生 32-bit x86**<br>• Linux: `l4d2_decal_no_edict.ext.2.l4d2.so` (`Debian 11 Clang 22`, `-fPIC -gdwarf-4 -static-libgcc -Wl,--strip-debug`)<br>• 运行时 ABI: `Metamod:Source >= 1.12` + `SourceMod SDK 1.12` (`SMINTERFACE_EXTENSIONAPI_VERSION = 8`, `hl2sdk-l4d2`)<br>• 源码兼容 Windows MSVC 编译（Windows 端以待机模式安全加载，不修改内存） |
 | **配套文件** | `l4d2_decal_no_edict.autoload` · [`gamedata/l4d2_decal_no_edict.games.txt`](../../gamedata/l4d2_decal_no_edict.games.txt) |
+| **关联推荐** | [`FIX-01` 实体压力安全清理器 (`anne_entity_cleaner`)](../../plugins/fixes/anne_entity_cleaner/README.md)（推荐搭配，覆盖局内动态实体高压）；[`FIX-06` 三方图补给柜展示模型预裁剪 (`supply_box_fix`)](../../plugins/fixes/supply_box_fix/README.md) |
 
 ---
 
@@ -41,7 +42,7 @@ Source 引擎的网络实体槽位（`edict_t`）硬上限为 **`2048`**，且�
 3. **多人服 `+maxplayers 31` 成为压垮骆驼的最后一根稻草**：
    - 以《切尔诺贝利：第一章》第 4 关 `ch04_pripyat03.bsp` 为例：全图 `2246` 个实体中，`infodecal` 一项就占 **`856` 个**；扣除 `73` 个 `EFL_SERVER_ONLY` 实体与 `158` 盏即时释放的无名灯后，BSP 读图峰值仍高达 **`2015` 个 Edict**。
    - 原版 L4D2（`maxplayers 18`）叠加引擎内置实体约 `2038~2043`，勉强压线进图；而使用 `l4dtoolz` 开启 `+maxplayers 31` 的多人服多永久预留 `+13` 个玩家槽位，总需求达到 **`~2051~2056 > 2048`**，导致解析到实体表末尾的 `func_brush` 时 **100% 必现 `Sys_Error("ED_Alloc: no free edicts")` 炸服**。
-   - 此外，此时尚在 `LevelInit` 中途，`OnMapStart` 还未触发，**任何 SourcePawn 实体清理插件（如 `anne_entity_cleaner`）都完全来不及介入**。
+   - 此外，此时尚在 `LevelInit` 中途，`OnMapStart` 还未触发，**任何 SourcePawn 实体清理插件（如 [`anne_entity_cleaner`](../../plugins/fixes/anne_entity_cleaner/README.md)）都完全来不及介入**。
 
 ---
 
@@ -82,7 +83,24 @@ Source 引擎的网络实体槽位（`edict_t`）硬上限为 **`2048`**，且�
 
 ---
 
-## 六、真服实测数据（`+maxplayers 31` 实机环境）
+## 六、适用边界与推荐搭配（防实体炸服组合）
+
+需要明确的是，本拓展**只针对贴花实体（`infodecal` / `info_projecteddecal`）在读图 `LevelInit` 阶段的瞬时峰值**：
+
+- **高贴花图收益极大，低/零贴花图几乎无感知**：一张地图的贴花越多（如《切尔诺贝利：第一章》单图 850~990+ 贴花），读图瞬间省下的 Edict 越多；如果地图本身贴花很少，或读图超限来自大量常驻装饰 `prop_*` / 机关实体，本拓展不会删除任何常驻模型或特效。
+- **不负责局内动态增长的实体**：进图后因为多特刷怪、尸潮堆积、丢弃武器、装饰光束、插件附加实体等持续上涨导致的**打到中途炸服**，并不属于贴花读图峰值范畴。
+
+因此，**强烈推荐将本拓展与本仓库的 [`FIX-01` 实体压力安全清理器 (`anne_entity_cleaner`)](../../plugins/fixes/anne_entity_cleaner/README.md) 搭配使用**，分别守住“读图瞬间”与“局内高压”两个阶段，最大程度降低实体炸服概率：
+
+| 防护阶段 | 负责组件 | 解决的问题 |
+| --- | --- | --- |
+| **读图 `LevelInit` 贴花峰值** | **本拓展 `EXT-07` (`l4d2_decal_no_edict`)** | 免除所有 `infodecal` / `info_projecteddecal` 的网络 Edict 占用，解决高贴花三方图切图瞬间直接 `ED_Alloc` 崩服（此时 `OnMapStart` 尚未触发，SP 插件无法介入）。 |
+| **读图 `OnMapInit` 补给柜展示模型** *(可选)* | **[`FIX-06` (`supply_box_fix`)](../../plugins/fixes/supply_box_fix/README.md)** | 在分配 Edict 前预裁剪三方图标准补给柜中成百上千个纯视觉展示模型，降低回合重开 `CleanUpMap` 峰值。 |
+| **游玩局内动态实体高压** | **[`FIX-01` (`anne_entity_cleaner`)](../../plugins/fixes/anne_entity_cleaner/README.md)** | 局内每 2 秒低开销巡检真实 Edict 占用；达到高水位阈值（默认 `1800 / 2048`）时，在严格保护地图机关与玩家近距物资的前提下，按“装饰光束 → 已死丧尸尸体 → 远距弃枪”渐进回收至目标水位（默认 `1700`），并提供 `sm_anne_entities` 实时查看 Top-20 实体分布，显著降低多特服与大型三方图打到中途的实体炸服风险。 |
+
+---
+
+## 七、真服实测数据（`+maxplayers 31` 实机环境）
 
 测试环境：Linux 生产服（L4D2 `2.2.4.3 build 9309`，`l4dtoolz +maxplayers 31`，安装全套《切尔诺贝利：第一章》VPK，同时加载 `Anne Fixes 1.5.1`、`Anne NextBot`、`Anne Spawn Accel`、`Actions` 等 28 个拓展），分别验证**运行期热加载**与**冷启动 `.autoload` 自动加载**：
 
@@ -102,7 +120,7 @@ Source 引擎的网络实体槽位（`edict_t`）硬上限为 **`2048`**，且�
 
 ---
 
-## 七、安装与核验步骤
+## 八、安装与核验步骤
 
 1. 下载 [`EXT-07-l4d2_decal_no_edict.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/EXT-07-l4d2_decal_no_edict.zip)，解压覆盖至服务端 `left4dead2/` 目录（包含 `.so`、`.autoload` 与 `gamedata/l4d2_decal_no_edict.games.txt`）。
 2. **重启 SRCDS 进程**（也支持通过 `sm exts load l4d2_decal_no_edict` 热加载，热加载后于下一次换图生效）。
@@ -112,10 +130,11 @@ Source 引擎的网络实体槽位（`edict_t`）硬上限为 **`2048`**，且�
    sm_l4d2_decal_no_edict_status
    ```
    确认看到 `L4D2 Decal Edict-Free (1.0.0)`，且 `errors=0`、`infodecal(verified=1 patched=1)`、`info_projecteddecal(verified=1 patched=1)`。
+4. *(强烈推荐)* 一并安装 [`FIX-01-anne_entity_cleaner.zip`](https://github.com/fantasylidong/L4d2_plugins/releases/latest/download/FIX-01-anne_entity_cleaner.zip)（[`FIX-01` `anne_entity_cleaner`](../../plugins/fixes/anne_entity_cleaner/README.md)），补齐游玩局内的动态实体水位防护，进一步降低实体炸服概率。
 
 ---
 
-## 八、ConVars 与诊断命令
+## 九、ConVars 与诊断命令
 
 | 名称 | 默认值 | 说明 |
 | --- | --- | --- |
